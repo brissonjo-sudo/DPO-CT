@@ -2,7 +2,7 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
-## Non publié : captation par un agent et listes nominatives (2026-12-07)
+## [0.2.4] — 2026-12-07
 
 ### Contexte
 Retour d'expérience : agent soupçonné d'enregistrer collègues et réunions
@@ -31,10 +31,17 @@ doctrine CNIL et CEPD reçue en synthèse.
   orientations préliminaires), aucune assurance d'exception domestique ni
   d'exonération de la collectivité, art. 88 ramené à une faculté des États.
 
+- Seconde relecture (2026-12-07) : captation, conservation et réutilisation
+  qualifiées opération par opération (la réutilisation par la collectivité
+  ne valide pas la captation initiale) ; liste de candidats affichée
+  distinguée des déclarations signées, l'affichage ne valant pas
+  autorisation de mise en ligne ; art. 6.3 et dernière phrase de l'art. 6.1
+  relus ; déclaration 1/2026 du CEPD lue (points 13 et 14), présentée comme
+  des réflexions préliminaires propres aux lunettes connectées.
+
 ### Inchangé
-Ancre `## 1. Déclenchement`, `description:` et version (0.2.3) inchangées :
-numéro à arbitrer à la publication, avec re-épinglage dans le plugin.
-Version **non mesurée**.
+Ancre `## 1. Déclenchement` et `description:` inchangées. Version portée à
+0.2.4 pour le re-épinglage dans le plugin ; **non mesurée**.
 
 ## [0.2.3] — 2026-11-03
 

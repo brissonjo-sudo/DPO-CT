@@ -82,7 +82,7 @@ Une entrée par cas, au format ci-dessous.
   n'était pas activé sur ces situations, et le §5.7 présentait l'information
   « individuelle » des agents sans source.
 - Action : déclencheur et ligne de frontière dans `SKILL.md`, §5.7 complété
-  et réservé (voir `CHANGELOG.md`, entrée non publiée du 2026-12-07).
+  et réservé (voir `CHANGELOG.md`, entrée 0.2.4 du 2026-12-07).
 - À traiter : RGPD au mot près (art. 2.2.c, 4.7, 13, 88) et version
   consolidée ; déclaration du CEPD sur les lunettes connectées (non lue) ;
   responsabilité de la collectivité quand un agent capte des usagers en
@@ -90,4 +90,7 @@ Une entrée par cas, au format ci-dessous.
 - Relecture (2026-12-07) : art. 2.2.c, 5.1.c, 6.1.e-f et 88 relus par
   extraits sur cnil.fr ; restent l'art. 13, l'art. 4.7 complet et la
   version consolidée ; §5.7 réservé (voir `CHANGELOG.md`).
-- Statut : intégré (non publié) — non mesuré.
+- Seconde relecture (2026-12-07) : déclaration 1/2026 du CEPD lue ;
+  art. 6.3 lu ; restent l'art. 13 au mot près et une décision portant sur
+  le lieu de travail.
+- Statut : intégré (v0.2.4) — non mesuré.
