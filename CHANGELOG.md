@@ -2,6 +2,40 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## Non publié : captation par un agent et listes nominatives (2026-12-07)
+
+### Contexte
+Retour d'expérience : agent soupçonné d'enregistrer collègues et réunions
+avec un objet connecté, note aux agents, affichage de listes de candidats.
+Le skill ne prévoyait que la surveillance par l'employeur. Dossier de
+sources du 2026-12-07 : CGFP (R. 211-58, R. 211-88, R. 253-7, L. 253-5) lu
+sur Légifrance ; RGPD lu par extraits seulement (art. 2.2.c, 5, 6) ;
+doctrine CNIL et CEPD reçue en synthèse.
+
+### Ajouté
+- `SKILL.md` §1 : déclencheur « captation et diffusion entre agents » ;
+  §5.4 : ligne de frontière (`drh-fpt`, `dsi-fpt`, `recherche-juridique`).
+- `references/secteur-collectivites.md` §5.7 : responsable d'une captation
+  par un agent (exception domestique, doctrine datée), règle interne,
+  listes nominatives ; §7, §8, §9, §11, §12 mis en cohérence.
+- `references/analyse-situation.md` §1.4 : renvoi vers §5.7.
+
+### Modifié
+- `references/secteur-collectivites.md` §5.7 : **réserve** — l'information
+  « individuelle » des agents n'est pas vérifiée (art. 13 non lu) ; la
+  consultation de l'instance est rattachée au CGFP, nécessité → `drh-fpt`.
+- Relecture indépendante (2026-12-07) : RGPD art. 2.2.c, 5.1.c, 6.1.e-f et
+  88 relus par extraits sur cnil.fr, CJUE C-212/13 par extraits sur
+  EUR-Lex, pages CNIL relues ; §5.7 : CST (L. 253-5 1° et 7°, R. 253-7 1°)
+  rattaché au bon article, doctrine CEPD ramenée à son objet (lunettes,
+  orientations préliminaires), aucune assurance d'exception domestique ni
+  d'exonération de la collectivité, art. 88 ramené à une faculté des États.
+
+### Inchangé
+Ancre `## 1. Déclenchement`, `description:` et version (0.2.3) inchangées :
+numéro à arbitrer à la publication, avec re-épinglage dans le plugin.
+Version **non mesurée**.
+
 ## [0.2.3] — 2026-11-03
 
 ### Contexte
