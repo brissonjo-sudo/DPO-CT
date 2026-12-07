@@ -16,8 +16,8 @@ description: >-
   statutaire (drh-fpt), la mise en œuvre technique de la sécurité (dsi-fpt),
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
-  version: 0.2.3
-  statut: éprouvé sur batterie de 10 cas complexes (59/60, 0 hallucination) — conformité politique d'usage et navigation des fichiers longs renforcées
+  version: 0.2.4
+  statut: candidate 0.2.4 non mesurée ; résultat historique 59/60 sans hallucination de référence sur 10 cas pour la v0.2.0, non transposable
   date_derniere_revue_methodologique: 2026-07-22
   date_derniere_verification_sources: 2026-07-22
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -34,7 +34,7 @@ metadata:
   langue: français
 ---
 
-# Skill : dpo-ct (v0.2.3)
+# Skill : dpo-ct (v0.2.4)
 
 > **Objet** : expertise d'un **Délégué à la Protection des Données** de
 > collectivité territoriale, à la fois **opérationnelle** (orientée avis,
