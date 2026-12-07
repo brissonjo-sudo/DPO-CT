@@ -206,8 +206,8 @@ skill **drh-fpt** ; la qualification du régime → `analyse-situation.md`.
   pour chaque opération (captation, conservation, réutilisation, diffusion) :
   art. 4.7 et, en cas de décisions conjointes, art. 26. Ni le port par un agent
   ni la propriété de l'appareil ne suffisent à qualifier le responsable.
-  - **l'agent, à ses propres fins** : l'art. 2.2.c exclut les activités
-    exclusivement personnelles ou domestiques. Cette exception **n'est pas
+  - **l'agent, à ses propres fins** : l'art. 2.2.c exclut l'activité
+    « strictement personnelle ou domestique ». Cette exception **n'est pas
     acquise** au travail. La [déclaration 1/2026 du CEPD](https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf)
     (13/10/2026, points 13–14) écarte l'exception si des lunettes connectées
     sont utilisées dans une activité professionnelle, officielle ou politique.
