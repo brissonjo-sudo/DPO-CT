@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.4
-  statut: éprouvé sur batterie de 10 cas complexes (59/60, 0 hallucination) — conformité politique d'usage et navigation des fichiers longs renforcées
+  statut: candidate 0.2.4 non mesurée ; résultat historique 59/60 sans hallucination de référence sur 10 cas pour la v0.2.0, non transposable
   date_derniere_revue_methodologique: 2026-07-22
   date_derniere_verification_sources: 2026-07-22
   perimetre: collectivité territoriale unique (commune, EPCI), France
