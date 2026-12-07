@@ -70,3 +70,24 @@ Une entrée par cas, au format ci-dessous.
   procédure de sanction mise à jour, revue datée dans le socle.
 - Statut : intégré (v0.2.3) — non mesuré.
 
+
+### 2026-12-07 — Captation par un agent, objets connectés, listes nominatives
+- Type : lacune
+- Branche : `secteur-collectivites`, `analyse-situation` et frontières du
+  `SKILL.md`
+- Contexte (anonymisé) : un agent est soupçonné d'enregistrer des collègues
+  et des réunions avec un objet connecté ; la direction prépare une note aux
+  agents ; une liste nominative d'agents doit être affichée.
+- Constat : le skill ne traitait que la surveillance par l'employeur ; il
+  n'était pas activé sur ces situations, et le §5.7 présentait l'information
+  « individuelle » des agents sans source.
+- Action : déclencheur et ligne de frontière dans `SKILL.md`, §5.7 complété
+  et réservé (voir `CHANGELOG.md`, entrée non publiée du 2026-12-07).
+- À traiter : RGPD au mot près (art. 2.2.c, 4.7, 13, 88) et version
+  consolidée ; déclaration du CEPD sur les lunettes connectées (non lue) ;
+  responsabilité de la collectivité quand un agent capte des usagers en
+  service ; listes CAP et CCP ; ré-épinglage et numéro de version.
+- Relecture (2026-12-07) : art. 2.2.c, 5.1.c, 6.1.e-f et 88 relus par
+  extraits sur cnil.fr ; restent l'art. 13, l'art. 4.7 complet et la
+  version consolidée ; §5.7 réservé (voir `CHANGELOG.md`).
+- Statut : intégré (non publié) — non mesuré.

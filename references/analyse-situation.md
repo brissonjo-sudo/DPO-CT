@@ -36,7 +36,9 @@ Dérouler dans cet ordre, sans sauter d'étape :
    morale distincte), syndicat mixte, État (état civil, élections : le maire
    agit au nom de l'État — rôles à vérifier au cas par cas), responsabilité
    conjointe (art. 26 — à confirmer). Puis : **qui est sous-traitant ?**
-   (éditeur, hébergeur, prestataire — art. 28).
+   (éditeur, hébergeur, prestataire — art. 28). Captation par un agent
+   (enregistrement, objet connecté) : agent responsable, collectivité ou
+   hors champ → `secteur-collectivites.md` §5.7.
 5. **Quelle base légale ?** Pour une collectivité, dans l'ordre de
    probabilité : obligation légale, mission d'intérêt public ; par exception
    contrat, intérêt légitime (indisponible pour les missions de service
