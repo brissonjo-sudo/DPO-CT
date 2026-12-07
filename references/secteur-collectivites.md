@@ -191,9 +191,9 @@ skill **drh-fpt** ; la qualification du régime → `analyse-situation.md`.
   surveillance permanente des postes) ; **données syndicales** = **données
   sensibles** (art. 9 — à confirmer) — cloisonner, hors dossier de carrière.
 - Tout dispositif de contrôle **mis en place par l'employeur** :
-  **information des agents** (contenu et modalités → `droits-personnes.md`
-  §5.1 ; son caractère « individuel » n'est pas vérifié, art. 13 non lu le
-  07/12/2026) et **consultation de l'instance** : le CST connaît du
+  **information des personnes concernées** (RGPD, art. 13 si collecte
+  auprès de la personne, art. 14 sinon ; modalités : `droits-personnes.md`
+  §5.1) et **consultation de l'instance** : le CST connaît du
   fonctionnement des services et des dispositifs de régulation de
   l'utilisation des outils numériques (CGFP, art. L. 253-5 1° et 7°) et
   est saisi pour avis des projets de décision relatifs au fonctionnement et
@@ -201,45 +201,46 @@ skill **drh-fpt** ; la qualification du régime → `analyse-situation.md`.
   nécessité de la saisine au cas par cas →
   **drh-fpt**. Accès de l'agent à son dossier → `droits-personnes.md`.
 - **Captation par un agent** (enregistrement audio ou vidéo, objet connecté
-  porté en service : lunettes, montre, dictaphone) — qualifier d'abord **qui
-  est responsable** :
-  - **l'agent, à ses propres fins** : le RGPD ne s'applique pas au
-    traitement effectué « par une personne physique dans le cadre d'une
-    activité strictement personnelle ou domestique » (art. 2.2.c — extrait
-    lu sur cnil.fr le 07/12/2026, version consolidée non vérifiée). Cette
-    exception **n'est pas acquise** au travail. **Doctrine, non jugée** :
-    déclaration du CEPD relayée par la CNIL (page du 13/10/2026,
-    orientations préliminaires, propre aux lunettes connectées) —
-    l'utilisateur de lunettes dans des activités « officielles,
-    professionnelles ou politiques » serait responsable du traitement ;
-    enregistrer collègues, hiérarchie ou usagers en service ne relève donc
-    probablement pas de l'exception (extension aux autres appareils :
-    inférence). CJUE, 4e ch., 11/12/2014, C-212/13 (directive 95/46 ;
+  porté en service : lunettes, montre, dictaphone) — distinguer le champ du
+  RGPD de la responsabilité. Identifier qui décide des **finalités et moyens**
+  pour chaque opération (captation, conservation, réutilisation, diffusion) :
+  art. 4.7 et, en cas de décisions conjointes, art. 26. Ni le port par un agent
+  ni la propriété de l'appareil ne suffisent à qualifier le responsable.
+  - **l'agent, à ses propres fins** : l'art. 2.2.c exclut les activités
+    exclusivement personnelles ou domestiques. Cette exception **n'est pas
+    acquise** au travail. La [déclaration 1/2026 du CEPD](https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf)
+    (13/10/2026, points 13–14) écarte l'exception si des lunettes connectées
+    sont utilisées dans une activité professionnelle, officielle ou politique.
+    C'est une interprétation du CEPD sur les lunettes, pas une décision de
+    justice ni une règle propre à tous les objets. CJUE, 4e ch., 11/12/2014,
+    C-212/13 (directive 95/46 ;
     points 29, 31 et 33 lus par extraits sur EUR-Lex le 07/12/2026) :
     dérogation d'interprétation stricte, limitée à la sphère
     « exclusivement » personnelle ou domestique ; une caméra couvrant même
     partiellement l'espace public n'en relève pas — sa transposition au
     travail est une inférence. Ne donner à l'agent aucune assurance que son
     enregistrement échappe au RGPD ;
-  - **la collectivité** : aucun texte lu ne la rend responsable d'un
-    enregistrement décidé par l'agent à ses propres fins — absence de
-    source, non exonération établie : ne pas l'affirmer comme règle. Si elle
-    **organise** la captation (réunion enregistrée pour le compte rendu),
-    elle l'est : finalité, base légale (`analyse-situation.md` §1.5),
-    minimisation, information, durée, accès, registre. Agent qui capte des
-    usagers en service de sa propre initiative : responsabilité de la
-    collectivité **non établie** → `recherche-juridique`.
+  - **la collectivité** : si elle détermine les finalités et moyens d'une
+    captation (ex. réunion enregistrée pour établir le compte rendu), examiner
+    base légale, minimisation, information, durée, accès et registre. Une
+    captation prise de sa propre initiative par un agent ne rend pas la
+    collectivité responsable d'office et ne l'exonère pas d'office non plus.
+    Distinguer une éventuelle utilisation ultérieure par la collectivité
+    (conservation, instruction d'un dossier ou diffusion) : qualifier cette
+    opération et sa base légale avant usage, sans en déduire la licéité de
+    l'enregistrement initial. Si les rôles restent incertains → DPO et
+    `recherche-juridique`.
 - **Règle interne** (note encadrant appareils et enregistrements) :
   inférence du dossier — une note qui interdit ou restreint des appareils ne
   crée pas en soi de traitement ; une note qui organise l'enregistrement en
-  crée un (volet traité ici). Vérifier : finalité, minimisation (art. 5.1.c)
-  et base légale (art. 6.1.e ; 6.1.f « ne s'applique pas au traitement
-  effectué par les autorités publiques », suite non lue) — extraits lus sur cnil.fr le
-  07/12/2026 ; l'art. 88 (relations de travail) permet aux États membres de
-  prévoir des règles plus spécifiques, il ne fixe pas à lui seul
-  d'exigence de proportionnalité (extrait lu ; règles françaises
-  d'application non recherchées) ; information des
-  agents, consultation de l'instance (point ci-dessus). **Règle de prudence,
+  crée un (volet traité ici). Vérifier finalité, minimisation (art. 5.1.c)
+  et base légale. Pour une mission d'intérêt public, rattacher la nécessité
+  du traitement à une mission fondée en droit (art. 6.1.e et 6.3) ; l'intérêt
+  légitime de l'art. 6.1.f est exclu pour les autorités publiques **dans
+  l'exécution de leurs missions**, pas par le seul statut public. L'art. 88
+  permet des règles nationales plus spécifiques pour les relations de
+  travail ; vérifier leur existence et leur champ. Informer les personnes
+  et vérifier la saisine de l'instance. **Règle de prudence,
   non prouvée** : une interdiction générale se motive par les besoins du
   service et se limite (lieux, moments, fonctions). Auteur, opposabilité,
   obligations de l'agent, discipline et preuve → **drh-fpt** ; outils
@@ -250,15 +251,16 @@ skill **drh-fpt** ; la qualification du régime → `analyse-situation.md`.
   La fiche CNIL de 2009 sur l'écoute des appels au travail est indiquée
   « obsolète » par la CNIL : ne pas la citer comme doctrine actuelle.
 - **Listes nominatives d'agents** (affichage, diffusion, organigramme) :
-  minimisation (art. 5.1.c — extrait lu sur cnil.fr le 07/12/2026) — ne
-  diffuser que ce que la finalité exige. Listes de candidats au CST : les
-  mentions de la liste déposée (nom, prénoms, sexe, nombre de femmes et
-  d'hommes) et son affichage (avec la répartition des suffrages en cas de
-  candidature commune) sont fixés par le CGFP (art. R. 211-58 et R. 211-88,
-  lus le 07/12/2026 ; fond → **drh-fpt**) ; reproduire la liste
-  telle que déposée, sans grade, direction ni date de dépôt (prudence :
-  aucune interdiction textuelle lue). CAP, CCP et autres listes : aucun
-  texte propre vérifié.
+  minimisation (art. 5.1.c) : ne diffuser que ce que la finalité exige.
+  **Candidatures au CST** : distinguer la liste régulièrement déposée
+  (mentions prévues à [R. 211-58](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050546957))
+  des déclarations signées qui accompagnent le dépôt : ne pas afficher ces
+  pièces. [R. 211-88](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050547025)
+  impose l'affichage dans la collectivité ou l'établissement auprès duquel
+  le CST est placé, avec la répartition des suffrages en cas de candidature
+  commune. Limiter l'affichage aux mentions nécessaires ; ne pas en déduire
+  une autorisation de mise en ligne ou de rediffusion plus large. CAP, CCP
+  et autres listes : vérifier leurs textes propres. Fond électoral → **drh-fpt**.
 
 ### 5.8 Cimetières et funéraire
 
@@ -387,11 +389,10 @@ Ne jamais citer de mémoire ; vérifier en version consolidée ou dater :
 - Référentiels et durées CNIL sectoriels (collectivités, GRU, RH, vidéo) ;
   doctrine élections, cookies et traceurs, publication des documents
   administratifs (CNIL/CADA) ; listes AIPD — **toujours dater la version**.
-- RGPD, art. 2.2.c, 5.1.c, 6.1.e-f et 88 (extraits lus sur cnil.fr le
-  07/12/2026), art. 13 (non lu) — version consolidée non lue ; CJUE
-  C-212/13 (extraits EUR-Lex) ; doctrine lunettes connectées (CNIL
-  11/05/2026, CEPD relayé 13/10/2026 ; déclaration du CEPD elle-même non
-  lue) — captation par un agent (§5.7).
+- [RGPD consolidé](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02016R0679-20160504),
+  art. 2.2.c, 4.7, 5.1.c, 6, 13, 14, 26 et 88 (consultés le 07/12/2026) ;
+  CJUE C-212/13 ; CNIL 11/05/2026 ; déclaration CEPD 1/2026 du 13 octobre
+  2026, points 13–14 (consultée le 07/12/2026) — captation par un agent (§5.7).
 
 ---
 
