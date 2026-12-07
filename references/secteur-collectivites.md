@@ -211,8 +211,10 @@ skill **drh-fpt** ; la qualification du régime → `analyse-situation.md`.
     acquise** au travail. La [déclaration 1/2026 du CEPD](https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf)
     (13/10/2026, points 13–14) écarte l'exception si des lunettes connectées
     sont utilisées dans une activité professionnelle, officielle ou politique.
-    C'est une interprétation du CEPD sur les lunettes, pas une décision de
-    justice ni une règle propre à tous les objets. CJUE, 4e ch., 11/12/2014,
+    Le CEPD présente ce texte comme des réflexions préliminaires et demande
+    une appréciation au cas par cas : c'est son interprétation sur les
+    lunettes, pas une décision de justice ni une règle propre à tous les
+    objets. CJUE, 4e ch., 11/12/2014,
     C-212/13 (directive 95/46 ;
     points 29, 31 et 33 lus par extraits sur EUR-Lex le 07/12/2026) :
     dérogation d'interprétation stricte, limitée à la sphère
