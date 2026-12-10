@@ -213,7 +213,7 @@ mois au plus. Nous vous répondrons au plus tard le [DATE LIMITE].
 Contact : [DPO — COORDONNÉES].
 ```
 
-À envoyer avant la fin du premier mois suivant la réception (art. 12.3).
+À envoyer avant la fin du premier mois suivant la réception (art. 12.3 — à lire en session).
 
 **Points à vérifier avant envoi** (hors du document) : envoi dans le premier
 mois ; motifs concrets (et non formules générales) ; date limite calculée à

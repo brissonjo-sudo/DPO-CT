@@ -54,6 +54,7 @@ le 2026-12-10 : à relire en session avant usage.
    destinataires (§5.2).
 8. TRACER — registre des demandes, RETEX si lacune d'information.
 ```
+> Sortie sans texte reçu : « Point à vérifier — délai d'un mois à compter de la réception de la demande — RGPD, art. 12.3 ».
 
 ---
 
@@ -75,6 +76,7 @@ le 2026-12-10 : à relire en session avant usage.
   portabilité), statut d'archive publique (conditionne l'effacement).
 - Demande **manifestement infondée ou excessive** (répétitive) ? En
   titre III, « manifestement infondée ou abusive » (art. 109 loi 78-17).
+  > Sortie sans texte reçu : « Point à vérifier — titre III : exercice direct de l'accès, voie indirecte, demande infondée ou abusive — loi 78-17, art. 105 à 109 ; STOP RÉGIME (`SKILL.md` §5.2.b) ».
 
 ---
 
@@ -87,6 +89,7 @@ dans un délai raisonnable, un mois au plus après l'obtention des données
 avant usage). Pratiquer l'information **à deux niveaux** : mention courte
 sur le support de collecte (finalité, responsable, droits, renvoi) + notice
 complète accessible (site, affichage, document remis).
+> Sortie sans texte reçu : « Point à vérifier — moment et modalités de l'information des personnes (collecte directe et indirecte) — RGPD, art. 12 à 14 (art. 13 et art. 14.3) ».
 
 Contenus à ne pas omettre (art. 13.1, 13.2, 14.1, 14.2) : identité et
 coordonnées du responsable et du DPO, finalités et base légale, catégories
@@ -98,12 +101,14 @@ consentement, droit de réclamation auprès de la CNIL, décision automatisée
 et profilage. La mention d'intérêts légitimes est sans objet pour les
 missions des autorités publiques (art. 6.1 al. 2 : le point f) ne s'applique
 pas à elles).
+> Sortie sans texte reçu : « Point à vérifier — contenu obligatoire des mentions d'information — RGPD, art. 13.1, 13.2, 14.1 et 14.2 ; art. 6.1 al. 2 ».
 
 **Ne pas taire un droit** : l'art. 13.2 b) vise l'existence des droits
 d'accès, de rectification, d'effacement, de limitation, d'opposition et de
 portabilité, sans filtre « applicable ». Lister chaque droit ou dire
 expressément qu'il est exclu (portabilité : art. 20.3 ; opposition limitée
 à l'art. 6.1 e) ou f) : art. 21.1).
+> Sortie sans texte reçu : « Point à vérifier — obligation d'informer sur chaque droit, et exclusions de portabilité et d'opposition — RGPD, art. 13.2 b), art. 20.3 et art. 21.1 ».
 
 Mentions nationales (loi 78-17, art. 48, LEGIARTI000043887431, relevé le
 2026-12-10 — à relire en session avant usage) : droit de définir des
@@ -112,6 +117,7 @@ en langage clair et facilement accessible. Exceptions pour les traitements
 de l'État intéressant la sécurité publique (collecte indirecte) et les
 administrations de contrôle ou de recouvrement, si l'acte instaurant le
 traitement le prévoit.
+> Sortie sans texte reçu : « Point à vérifier — mentions nationales d'information (directives post-mortem, mineur de moins de 15 ans, exceptions) — loi 78-17, art. 48 (LEGIARTI000043887431) et art. 85 ».
 
 Générateur → `assets/mention-information-modele.md`.
 
@@ -132,6 +138,7 @@ Générateur → `assets/mention-information-modele.md`.
   référé (loi 78-17, art. 49 al. 1, LEGIARTI000043887429, relevé le
   2026-12-10) : geler les données visées dès réception d'une demande
   d'accès.
+  > Sortie sans texte reçu : « Point à vérifier — contenu et limites du droit d'accès, y compris données inexistantes ou détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ; loi 78-17, art. 49 al. 1 ».
 - **Rectification** : données inexactes ou incomplètes. Attention aux actes
   authentiques (état civil) : procédures sectorielles propres — vérifier.
 - **Effacement** : cède devant l'**obligation légale** et l'**archivage
@@ -148,14 +155,17 @@ Générateur → `assets/mention-information-modele.md`.
   où ils rendent impossible ou entravent sérieusement ces finalités (loi
   78-17, art. 78, LEGIARTI000037813966, relevé le 2026-12-10). Renvoi
   `references/socle-sources-verification.md` §4.
+  > Sortie sans texte reçu : « Point à vérifier — effacement, archives publiques et visa préalable à toute élimination — code du patrimoine, art. R. 212-14 et L. 212-2 ; loi 78-17, art. 78 ; RGPD, art. 17 ».
 - **Limitation** : gel temporaire, notamment pendant la vérification d'une
   contestation d'exactitude.
+  > Sortie sans texte reçu : « Point à vérifier — contenu du droit à la limitation — RGPD, art. 18 ».
 - **Notification aux destinataires** (art. 19) : en cas de rectification,
   d'effacement **ou de limitation**, notifier chaque destinataire auquel les
   données ont été communiquées, sauf impossibilité ou efforts
   disproportionnés ; informer la personne de ces destinataires si elle le
   demande (texte lu sur cnil.fr le 2026-12-10 — à relire en session avant
   usage).
+  > Sortie sans texte reçu : « Point à vérifier — notification aux destinataires après rectification, effacement ou limitation — RGPD, art. 19 ».
 - **Opposition** : suppose des « raisons tenant à la situation
   particulière » (art. 21.1, limité aux traitements fondés sur l'art. 6.1 e)
   ou f)) et **ne s'applique pas aux traitements obligatoires** (obligation
@@ -164,6 +174,7 @@ Générateur → `assets/mention-information-modele.md`.
   art. 56, LEGIARTI000037823103, relevé le 2026-12-10 — à relire en session
   avant usage). Pour les traitements en mission d'intérêt public, elle
   s'examine — elle ne s'accorde pas d'office.
+  > Sortie sans texte reçu : « Point à vérifier — conditions et exclusions du droit d'opposition — RGPD, art. 21.1 et art. 23 ; loi 78-17, art. 56 ».
 - **Portabilité** : vise les bases **consentement** et **contrat**, avec
   traitement automatisé (art. 20.1 a) et b)). **Exclue** pour le traitement
   nécessaire à l'exécution d'une mission d'intérêt public ou relevant de
@@ -173,6 +184,7 @@ Générateur → `assets/mention-information-modele.md`.
   dominante est la mission d'intérêt public. Ne pas la promettre par
   défaut ; la variante portabilité du gabarit de réponse sera le plus
   souvent sans objet.
+  > Sortie sans texte reçu : « Point à vérifier — champ du droit à la portabilité et exclusion pour les missions d'intérêt public — RGPD, art. 20.1 et art. 20.3 ».
 - **Directives post-mortem** et droits des héritiers : les droits
   s'éteignent au décès (loi 78-17, art. 84). Ils peuvent être exercés selon
   les directives générales ou particulières du défunt (art. 85 I) ; à
@@ -182,6 +194,7 @@ Générateur → `assets/mention-information-modele.md`.
   régime des archives publiques (LEGIARTI000037813984 et
   LEGIARTI000039280582, relevés le 2026-12-10 — à relire en session avant
   usage).
+  > Sortie sans texte reçu : « Point à vérifier — droits des héritiers et directives post-mortem — loi 78-17, art. 84 et art. 85 (LEGIARTI000037813984 et LEGIARTI000039280582) ».
 - **Décision individuelle automatisée** (art. 22 RGPD) : la personne a le
   **droit** de ne pas faire l'objet d'une décision fondée exclusivement sur
   un traitement automatisé produisant des effets juridiques ou l'affectant
@@ -192,6 +205,7 @@ Générateur → `assets/mention-information-modele.md`.
   (art. 22.4) (texte lu sur cnil.fr le 2026-12-10 — à relire en session
   avant usage). La qualification d'« interdiction de principe » relève de la
   jurisprudence, non lue : ne pas l'affirmer sans la citer.
+  > Sortie sans texte reçu : « Point à vérifier — droit de ne pas faire l'objet d'une décision automatisée, exceptions et garanties — RGPD, art. 22 ; jurisprudence, non lue ».
 
 ### 5.3 Délais
 Art. 12.3 RGPD (texte lu sur cnil.fr le 2026-12-10 — à relire en session
@@ -204,6 +218,7 @@ au mauvais service : organiser le circuit interne de remontée au DPO.
 Rappel à l'ordre d'une commune par la CNIL sur ce fondement : CE,
 31/12/2025, n° 497866 (CETATEXT000053277545, relevé le 2026-12-10 — à
 relire en session avant usage).
+> Sortie sans texte reçu : « Point à vérifier — délai de réponse à une demande d'exercice de droits, prolongation et point de départ — RGPD, art. 12.3 ; CE, 31/12/2025, n° 497866 ».
 
 ### 5.4 Gratuité
 Réponse **gratuite** (art. 12.5 RGPD, texte lu sur cnil.fr le 2026-12-10 —
@@ -213,6 +228,7 @@ excessives** (notamment répétitives) ; il incombe au responsable de
 démontrer ce caractère : charge de la démonstration côté collectivité, à
 documenter. En titre III : « manifestement infondée ou **abusive** » (loi
 78-17, art. 109, LEGIARTI000037817694, relevé le 2026-12-10).
+> Sortie sans texte reçu : « Point à vérifier — gratuité de la réponse et demandes manifestement infondées ou excessives — RGPD, art. 12.5 ; loi 78-17, art. 109 (LEGIARTI000037817694) ».
 
 ### 5.5 Refus
 Tout refus (total ou partiel) est **motivé** et mentionne les **voies de
@@ -221,6 +237,7 @@ notifié sans tarder et au plus tard dans le délai d'un mois à compter de la
 réception de la demande (art. 12.4 RGPD, texte lu sur cnil.fr le
 2026-12-10 — à relire en session avant usage). Le refus est une décision du
 **responsable de traitement**, sur avis du DPO.
+> Sortie sans texte reçu : « Point à vérifier — motivation et voies de recours d'un refus, et délai de notification du refus — RGPD, art. 12.4 ».
 
 ### 5.6 Vérification d'identité proportionnée
 Art. 12.6 RGPD (texte lu sur cnil.fr le 2026-12-10 — à relire en session
@@ -239,6 +256,7 @@ données : un usager connu répondant depuis son compte de téléservice n'a
 pas à rejustifier son identité ; une demande portant sur un dossier social
 justifie plus de précaution. Si une pièce est demandée : la strictement
 nécessaire, non conservée au-delà du besoin.
+> Sortie sans texte reçu : « Point à vérifier — vérification d'identité, effet sur le délai, justificatif systématique — RGPD, art. 12.6 ; doctrine CNIL (version à dater) ; lignes directrices du CEPD sur le droit d'accès (non lues) ».
 
 ### 5.7 Demande d'un tiers
 - **Parent / représentant légal d'un mineur** : vérifier la qualité et
@@ -247,6 +265,7 @@ nécessaire, non conservée au-delà du besoin.
 - **Héritier** : pas de droit d'accès général aux données du défunt ;
   régime des directives post-mortem (§5.2 ; loi 78-17, art. 84 et 85) —
   revérifier en session avant toute réponse.
+  > Sortie sans texte reçu : « Point à vérifier — demandes présentées par un parent, un mandataire ou un héritier — RGPD, art. 12 et 15 ; loi 78-17, art. 84 et 85 ; régime de l'autorité parentale et du mandat, à identifier en session ».
 
 ### 5.8 RGPD ≠ CADA
 Ne pas confondre le **droit d'accès RGPD** (la personne accède à **ses**
@@ -256,6 +275,7 @@ régimes **coexistent** : qualifier la demande d'après son objet, orienter
 vers le bon régime — ou traiter les deux si la demande les mêle. En régime
 CRPA, saisir le circuit PRADA/CADA de la collectivité. Dans tous les cas,
 **occulter les données de tiers** dans les documents communiqués.
+> Sortie sans texte reçu : « Point à vérifier — articulation entre droit d'accès RGPD et accès aux documents administratifs — RGPD, art. 15 ; CRPA (accès aux documents administratifs), à identifier en session ».
 
 ### 5.9 Droits en régime Police-Justice
 Pour les traitements relevant du titre III de la loi 78-17 (fichiers à
@@ -272,12 +292,14 @@ exercer ses droits **par l'intermédiaire de la CNIL** (art. 108) et, hors
 le cas où la restriction porte sur les seules informations du II de
 l'art. 104 (art. 107 IV, renvoyant au 1° du II), former un recours
 juridictionnel.
+> Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) ».
 
 Opposition pour motifs légitimes possible en titre III, sauf obligation
 légale ou exclusion par l'acte instaurant le traitement (art. 110).
 Données figurant dans une décision ou un dossier judiciaire pénal : accès,
 rectification et effacement régis par le code de procédure pénale
 (art. 111).
+> Sortie sans texte reçu : « Point à vérifier — opposition et dossiers judiciaires en titre III — loi 78-17, art. 110 et art. 111 ».
 
 Art. 104 à 111 relevés le 2026-12-10 (LEGIARTI000037817684 à
 LEGIARTI000037817698, art. 104 à 111 dans l'ordre) : à relire en session
@@ -288,7 +310,8 @@ Texte propre : CSI, art. **R. 253-6** (LEGIARTI000048476439, en vigueur
 depuis le 30/11/2023, version unique, relevé le 2026-12-10 — à relire en
 session avant usage). Information du public : affiches ou panonceaux avec
 pictogramme caméra, mentionnant au moins l'identité du responsable, les
-finalités et les droits ; le reste par tout autre moyen (R. 253-6 I). Qualifier d'abord le régime
+finalités et les droits ; le reste par tout autre moyen (R. 253-6 I).
+> Sortie sans texte reçu : « Point à vérifier — information du public par un système de vidéoprotection — code de la sécurité intérieure, art. R. 253-6 (LEGIARTI000048476439) ». Qualifier d'abord le régime
 **finalité par finalité** (`analyse-situation.md` §2), puis :
 - **titre II** (RGPD) : accès, rectification, limitation exercés
   **directement** auprès du responsable du système (art. 15, 16, 18 RGPD) ;
@@ -296,6 +319,7 @@ finalités et les droits ; le reste par tout autre moyen (R. 253-6 I). Qualifier
   RGPD : sécurité nationale, menaces pour la sécurité publique), si la
   restriction est prévue par l'acte instaurant le traitement, la personne
   l'exerce auprès de la CNIL (art. 52 loi 78-17, LEGIARTI000037823118) ;
+  > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre II et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52 (LEGIARTI000037823118) ».
 - **titre III** (Police-Justice) : accès, rectification, effacement,
   limitation exercés **directement** auprès du responsable (art. 105 et
   106) ; en cas de restriction (art. 107), exercice via la CNIL (art. 108).
@@ -303,15 +327,19 @@ finalités et les droits ; le reste par tout autre moyen (R. 253-6 I). Qualifier
   restriction en titre III : éviter de gêner des enquêtes et procédures
   administratives ou judiciaires, éviter de nuire à la prévention ou à la
   détection d'infractions pénales, aux enquêtes ou aux poursuites ;
+  > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre III et motifs de restriction — loi 78-17, art. 105 à 108 ; CSI, art. R. 253-6 III ».
 - **titre IV** : droits exercés auprès de la CNIL (art. 118) ;
+  > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre IV — loi 78-17, art. 118 ».
 - **visionnage** : toute personne concernée peut demander au responsable à
   visionner les enregistrements, sans préjudice de la copie (art. 15 RGPD)
   ni de la communication (art. 105). Refus possible pour un motif tenant à
   la sûreté de l'État, à la défense, à la sécurité publique, à des
   procédures juridictionnelles engagées ou à leurs opérations
   préliminaires, ou au droit des tiers ;
+  > Sortie sans texte reçu : « Point à vérifier — visionnage des enregistrements et motifs de refus — RGPD, art. 15 ; loi 78-17, art. 105 ; CSI, art. R. 253-6 ».
 - **opposition** : exclue pour ces traitements (art. 21 RGPD, art. 110 et
   117 loi 78-17) ;
+  > Sortie sans texte reçu : « Point à vérifier — opposition pour les traitements de vidéoprotection — RGPD, art. 21 ; loi 78-17, art. 110 et 117 ».
 - **images déjà détruites** au terme de la durée de conservation : voir
   l'accès au §5.2 (pas de reconstitution).
 Autorisation et doctrine d'emploi du système → skill **dpm-fpt**.
@@ -373,6 +401,7 @@ Vérifier la source officielle avant de conclure sur :
 - Refuser sans **motivation ni voies de recours**.
 - Répondre sur un fichier Police-Justice comme s'il relevait du RGPD.
 - Oublier que le CCAS répond pour ses propres traitements.
+> Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ; `references/secteur-collectivites.md` ».
 
 ---
 
