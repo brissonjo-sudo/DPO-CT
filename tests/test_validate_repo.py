@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import shutil
 import sys
 import tempfile
@@ -13,7 +14,15 @@ sys.path.insert(0, str(REPO / "scripts"))
 
 import validate_repo  # noqa: E402
 
-COPIED = ("SKILL.md", "CHANGELOG.md", "JOURNAL.md", "references", "assets", "vault")
+COPIED = (
+    "SKILL.md",
+    "CHANGELOG.md",
+    "JOURNAL.md",
+    "AGENTS.md",
+    "references",
+    "assets",
+    "vault",
+)
 
 
 class ValidateRepoTests(unittest.TestCase):
@@ -69,7 +78,8 @@ class ValidateRepoTests(unittest.TestCase):
         self.assertTrue(any("ancre" in e for e in self.errors()))
 
     def test_version_desalignee(self) -> None:
-        self.edit("CHANGELOG.md", "## [0.2.5]", "## [0.2.9]")
+        version, _ = validate_repo.changelog_head(self.root)
+        self.edit("CHANGELOG.md", f"## [{version}]", "## [9.9.9]")
         self.assertTrue(any("CHANGELOG" in e for e in self.errors()))
 
     def test_frontiere_non_nommee(self) -> None:
@@ -85,6 +95,49 @@ class ValidateRepoTests(unittest.TestCase):
     def test_lien_local_casse(self) -> None:
         self.edit("references/aipd.md", "`relations-cnil.md`", "`inexistant.md`")
         self.assertTrue(any("introuvable" in e for e in self.errors()))
+
+    def test_section_de_branche_manquante(self) -> None:
+        self.edit("references/violations.md", "## 8. Pièges", "## 8. Divers")
+        self.assertTrue(any("violations.md" in e and "Pièges" in e for e in self.errors()))
+
+    def test_section_skill_dupliquee(self) -> None:
+        self.edit("SKILL.md", "## 9. Apprentissage", "## 8. Apprentissage")
+        self.assertTrue(any("sections `## 1.`" in e for e in self.errors()))
+
+    def test_frontiere_absente_du_paragraphe_1(self) -> None:
+        path = self.root / "SKILL.md"
+        text = path.read_text(encoding="utf-8")
+        start = text.index("**Ne pas activer**")
+        end = text.index("\n---", start)
+        body = text[start:end].replace("dirfi-fpt", "finances")
+        path.write_text(text[:start] + body + text[end:], encoding="utf-8")
+        self.assertTrue(any("§1" in e and "dirfi-fpt" in e for e in self.errors()))
+
+    def test_revue_humaine_retiree_d_un_modele(self) -> None:
+        path = self.root / "assets" / "notification-violation-modele.md"
+        text = path.read_text(encoding="utf-8")
+        path.write_text(text.replace("evue humaine", "electure"), encoding="utf-8")
+        self.assertTrue(any("notification-violation" in e for e in self.errors()))
+
+    def test_date_de_verification_posterieure(self) -> None:
+        path = self.root / "SKILL.md"
+        text = re.sub(
+            r"(date_derniere_verification_sources:\s*)\S+",
+            r"\g<1>2999-01-01",
+            path.read_text(encoding="utf-8"),
+            count=1,
+        )
+        path.write_text(text, encoding="utf-8")
+        self.assertTrue(any("postérieure" in e for e in self.errors()))
+
+    def test_etat_agents_perime(self) -> None:
+        version, _ = validate_repo.changelog_head(self.root)
+        path = self.root / "AGENTS.md"
+        path.write_text(
+            path.read_text(encoding="utf-8").replace(f"v{version}", "v0.0.0"),
+            encoding="utf-8",
+        )
+        self.assertTrue(any("AGENTS.md" in e for e in self.errors()))
 
 
 if __name__ == "__main__":

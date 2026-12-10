@@ -39,6 +39,47 @@ SIBLING_REPO_NAMES = frozenset(
     }
 )
 
+# Branches métier : elles suivent les 12 sections de `_gabarit-branche.md`.
+BRANCH_FILES = (
+    "aipd.md",
+    "droits-personnes.md",
+    "gouvernance-registre.md",
+    "relations-cnil.md",
+    "secteur-collectivites.md",
+    "securite-traitements.md",
+    "sous-traitance-transferts.md",
+    "violations.md",
+)
+TEMPLATE_TITLES = (
+    "Périmètre / Exclusions",
+    "Questions couvertes",
+    "Arbre de traitement",
+    "Variables à lever",
+    "Règles métier",
+    "Procédures et délais",
+    "Déclencheurs de vérification",
+    "Pièges",
+    "Données / références",
+    "Livrables",
+    "Double échelle",
+    "Checklist de branche",
+)
+SKILL_SECTIONS = 9
+
+# Frontières exigées par section de SKILL.md (la description est figée par la
+# surcharge du plugin : on n'y exige que les voisins déjà présents).
+NEIGHBOURS = ("dpm-fpt", "drh-fpt", "dsi-fpt", "dirfi-fpt", "dcp-fpt")
+DESCRIPTION_NEIGHBOURS = ("dpm-fpt", "drh-fpt", "dsi-fpt", "dcp-fpt")
+
+# Générateurs dont le livrable sort de la collectivité (SKILL.md §8).
+EXTERNAL_ASSETS = (
+    "mention-information-modele.md",
+    "notification-violation-modele.md",
+    "reponse-droits-modele.md",
+)
+HUMAN_REVIEW = re.compile(r"revue humaine", re.IGNORECASE)
+ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
 FORBIDDEN_PATTERNS = {
     "renvoi vers un skill encore « futur »": re.compile(
         r"futurs? skills?", re.IGNORECASE
@@ -239,6 +280,133 @@ def validate_links(validation: Validation, root: Path) -> None:
             )
 
 
+def section(text: str, start: str, end: str) -> str:
+    """Texte compris entre deux marqueurs ('' si le début manque)."""
+    begin = text.find(start)
+    if begin < 0:
+        return ""
+    stop = text.find(end, begin + len(start))
+    return text[begin:] if stop < 0 else text[begin:stop]
+
+
+def numbered_headings(text: str) -> list[tuple[int, str]]:
+    """Titres `## N. Intitulé` dans l'ordre du fichier."""
+    return [
+        (int(number), title.strip())
+        for number, title in re.findall(r"(?m)^## (\d+)\. (.+)$", text)
+    ]
+
+
+def validate_structure(validation: Validation, root: Path) -> None:
+    """Sections numérotées du SKILL.md et gabarit des branches."""
+    skill = numbered_headings(read_text(root / "SKILL.md"))
+    validation.require(
+        [number for number, _ in skill] == list(range(1, SKILL_SECTIONS + 1)),
+        f"SKILL.md : sections `## 1.` à `## {SKILL_SECTIONS}.` attendues, uniques et "
+        "dans l'ordre",
+    )
+    for name in BRANCH_FILES:
+        path = root / "references" / name
+        if not path.is_file():
+            continue
+        headings = numbered_headings(read_text(path))
+        expected = list(range(1, len(TEMPLATE_TITLES) + 1))
+        validation.require(
+            [number for number, _ in headings] == expected,
+            f"references/{name} : sections 1 à {len(TEMPLATE_TITLES)} du gabarit "
+            "attendues, uniques et dans l'ordre",
+        )
+        for (number, title), prefix in zip(headings, TEMPLATE_TITLES):
+            validation.require(
+                title.startswith(prefix),
+                f"references/{name} : section {number} « {prefix} » attendue, "
+                f"trouvé « {title} »",
+            )
+
+
+def validate_boundary_sections(validation: Validation, root: Path) -> None:
+    """Les frontières figurent dans chaque section qui les énumère."""
+    text = read_text(root / "SKILL.md")
+    front, _ = split_frontmatter(text)
+    parts = {
+        "§1 « Ne pas activer »": (
+            section(text, "**Ne pas activer**", "\n---"),
+            NEIGHBOURS,
+        ),
+        "§5.4": (section(text, "### 5.4", "### 5.5"), NEIGHBOURS + ("recherche-juridique",)),
+        "§5.5": (section(text, "### 5.5", "\n---"), NEIGHBOURS + ("recherche-juridique",)),
+        "description": (frontmatter_description(front), DESCRIPTION_NEIGHBOURS),
+    }
+    for label, (body, names) in parts.items():
+        validation.require(bool(body), f"SKILL.md : {label} introuvable")
+        for name in names:
+            validation.require(
+                name in body, f"SKILL.md : {label} ne nomme pas `{name}`"
+            )
+
+
+def validate_human_review(validation: Validation, root: Path) -> None:
+    """La revue humaine avant sortie externe est rappelée où elle s'applique."""
+    skill = read_text(root / "SKILL.md")
+    validation.require(
+        HUMAN_REVIEW.search(section(skill, "## 7.", "## 8.")) is not None,
+        "SKILL.md §7 : contrôle « revue humaine » avant sortie externe absent",
+    )
+    for name in EXTERNAL_ASSETS:
+        path = root / "assets" / name
+        validation.require(
+            path.is_file() and HUMAN_REVIEW.search(read_text(path)) is not None,
+            f"assets/{name} : mention « revue humaine » avant envoi absente",
+        )
+
+
+def changelog_head(root: Path) -> tuple[str, str] | None:
+    """(version, date) de l'entrée la plus récente du CHANGELOG."""
+    path = root / "CHANGELOG.md"
+    if not path.is_file():
+        return None
+    match = re.search(r"(?m)^## \[([^\]]+)\] — (\d{4}-\d{2}-\d{2})", read_text(path))
+    return (match.group(1), match.group(2)) if match else None
+
+
+def validate_dates(validation: Validation, root: Path) -> None:
+    """Dates de métadonnées ISO, pas postérieures à la version ; vault daté."""
+    head = changelog_head(root)
+    validation.require(head is not None, "CHANGELOG.md : entrée `## [x.y.z] — AAAA-MM-JJ` attendue")
+    if head is None:
+        return
+    _, release = head
+    front, _ = split_frontmatter(read_text(root / "SKILL.md"))
+    for key in ("date_derniere_revue_methodologique", "date_derniere_verification_sources"):
+        match = re.search(rf"(?m)^[ \t]+{key}:\s*(\S+)\s*$", front)
+        value = match.group(1) if match else ""
+        validation.require(
+            ISO_DATE.match(value) is not None, f"SKILL.md : {key} absente ou non ISO"
+        )
+        validation.require(
+            value <= release,
+            f"SKILL.md : {key} ({value}) postérieure à la version du CHANGELOG ({release})",
+        )
+    index = root / "vault" / "index-dpo-ct.md"
+    if index.is_file():
+        validation.require(
+            re.search(rf"(?m)^date:\s*{release}\s*$", read_text(index)) is not None,
+            f"vault/index-dpo-ct.md : date {release} attendue (entrée CHANGELOG)",
+        )
+
+
+def validate_agents_state(validation: Validation, root: Path, version: str | None) -> None:
+    """L'état du dépôt décrit dans AGENTS.md cite la version courante."""
+    path = root / "AGENTS.md"
+    if version is None or not path.is_file():
+        return
+    state = section(read_text(path), "## État du dépôt", "\n## ")
+    validation.require(
+        f"v{version}" in state,
+        f"AGENTS.md « État du dépôt » : version courante v{version} non citée",
+    )
+
+
 def validate(root: Path = ROOT) -> Validation:
     """Exécute tous les contrôles sur le dépôt `root`."""
     validation = Validation()
@@ -247,6 +415,11 @@ def validate(root: Path = ROOT) -> Validation:
     validate_inventory(validation, root)
     validate_boundaries(validation, root)
     validate_links(validation, root)
+    validate_structure(validation, root)
+    validate_boundary_sections(validation, root)
+    validate_human_review(validation, root)
+    validate_dates(validation, root)
+    validate_agents_state(validation, root, version)
     return validation
 
 
