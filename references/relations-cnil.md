@@ -173,9 +173,10 @@ juridique externe, signaler la limite ; vigueur des textes de procédure →
 - **Amende et astreinte** (art. 20 IV 2° et 7°) : **aucun plafond propre
   aux collectivités**. La loi exclut seulement l'amende quand le traitement
   est mis en œuvre **par l'État**. Une collectivité encourt le plafond de
-  droit commun : 10 M€, porté à 20 M€ dans les cas de l'art. 83.5 et 83.6
-  RGPD (art. 83.4 à 83.7 RGPD, texte lu sur cnil.fr le 2026-12-10 — à
-  relire en session avant usage) ; la formation restreinte applique les
+  droit commun : 10 M€ (art. 83.4), porté à 20 M€ dans les cas de
+  l'art. 83.5 (art. 83.4, 83.5 et 83.7 RGPD, texte lu sur cnil.fr le
+  2026-12-10 — à relire en session avant usage ; art. 83.6 non lu, à
+  confirmer) ; la formation restreinte applique les
   critères de l'art. 83. Astreinte attachée à une injonction : ≤ 100 000 €
   par jour de retard, sauf traitement mis en œuvre par l'État. Procédure
   simplifiée : amende ≤ 20 000 € (art. 22-1). Point à vérifier : lorsque le
