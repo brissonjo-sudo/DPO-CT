@@ -71,6 +71,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **Responsable de traitement réel** : commune, EPCI, CCAS (personne morale
   distincte), État (maire agissant en son nom), responsabilité conjointe —
   point décisif, source de la moitié des erreurs sectorielles.
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS (personne
+  > morale distincte ou non), responsabilité de traitement de la commune, du
+  > CCAS et de l'État — CASF ; RGPD, art. 4 point 7 et art. 26 ».
 - **Régime** : RGPD ou Police-Justice → `analyse-situation.md` §2.
 - **Texte sectoriel applicable** et ce qu'il fixe (durée, publicité,
   destinataires, caractère obligatoire).
@@ -94,6 +97,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - Registres d'état civil : **textes propres** — code civil et IGREC
   (durées, publicité, délivrance), à vérifier en version en vigueur. Le
   RGPD ne les écrase pas (*lex specialis*, socle §1).
+  > Sortie sans texte reçu : « Point à vérifier — rôle du maire (État ou
+  > commune) en état civil et articulation des textes propres aux registres
+  > avec le RGPD — code civil, IGREC ; socle §1 ».
 - **COMEDEC** : dispositif national encadré — vérifier la convention et le
   rôle de la commune. **Recensement citoyen** : traitement imposé, base
   légale et transmission au ministère à situer dans les textes (à vérifier).
@@ -103,6 +109,8 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   les documents se rapportant à un mineur (code du patrimoine, art.
   L. 213-2, I, 4° e et 5°, LEGIARTI000043887707, relevé le 2026-12-10 — à
   relire en session avant usage).
+  > Sortie sans texte reçu : « Point à vérifier — délais de communicabilité
+  > des registres d'état civil — code du patrimoine, art. L. 213-2 ».
 - Vigilances : délivrance d'actes à des tiers (conditions strictes, à
   vérifier), généalogistes (§5.8), sécurité des registres. Accès aux
   actes ≠ droit d'accès RGPD → `droits-personnes.md`.
@@ -117,6 +125,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   LEGIARTI000032964795, relevé le 2026-12-10 — à relire en session avant
   usage). Qualifier les rôles **INSEE / commune** traitement par
   traitement.
+  > Sortie sans texte reçu : « Point à vérifier — rôles INSEE et commune dans
+  > la tenue des listes électorales, délai de transmission des informations —
+  > code électoral, art. L. 16 ».
 - **Communication des listes** (code électoral, art. L. 37,
   LEGIARTI000049715085, relevé le 2026-12-10 — à relire en session avant
   usage) : tout électeur, tout candidat et tout parti ou groupement
@@ -129,10 +140,16 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   - La « finalité électorale » n'est **pas une condition écrite** de
     l'art. L. 37 : ne pas la présenter comme telle sans source.
   - Ce régime spécial prime le raisonnement générique.
+  > Sortie sans texte reçu : « Point à vérifier — bénéficiaires, conditions et
+  > masquage de la communication des listes électorales — code électoral, art.
+  > L. 37 ; code civil, art. 515-11 ».
 - **Frontière stricte fichiers collectivité / usage politique** : les
   fichiers de la collectivité (administrés, GRU, invités) ne servent
   **jamais** la propagande d'un candidat ou d'un élu — **détournement de
   finalité**. Doctrine CNIL élections : à citer **avec sa date de version**.
+  > Sortie sans texte reçu : « Point à vérifier — usage de fichiers de la
+  > collectivité à des fins de propagande électorale — doctrine CNIL élections
+  > (version datée) ».
 - Vigilances : période préélectorale (tracer les demandes de listes) ; la
   prospection par les candidats relève de leur propre conformité.
 
@@ -140,6 +157,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 
 - **Mineurs = personnes vulnérables** : risque relevé d'office ; **AIPD
   fréquente** — vérifier les listes CNIL → `aipd.md`.
+  > Sortie sans texte reçu : « Point à vérifier — caractère obligatoire d'une
+  > AIPD pour un traitement concernant des mineurs — listes CNIL en vigueur (→
+  > `aipd.md`) ».
 - Points de conformité : inscriptions, transports, cantine (régimes
   alimentaires = données révélatrices possibles de convictions ou de
   santé), **portails familles** et **paiement en ligne**
@@ -147,10 +167,18 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **PAI et données de santé** : données sensibles (art. 9 RGPD — à
   confirmer en version consolidée) ; accès limité au personnel habilité,
   pas de diffusion large des protocoles.
+  > Sortie sans texte reçu : « Point à vérifier — catégorie de données d'un
+  > PAI et conditions de traitement — RGPD, art. 9 ».
 - **Photos des enfants** : autorisation parentale distincte par usage ;
   cumul droit à l'image + données personnelles (§5.9, piège §8).
+  > Sortie sans texte reçu : « Point à vérifier — autorisation parentale pour
+  > les photos d'enfants et cumul avec la protection des données — droit à
+  > l'image ; RGPD (§5.9, piège §8) ».
 - **Base élèves / ONDE** : traitement de l'Éducation nationale — la commune
   reste responsable de ses fichiers et de ses transmissions (à vérifier).
+  > Sortie sans texte reçu : « Point à vérifier — répartition des
+  > responsabilités entre Éducation nationale et commune pour ONDE et base
+  > élèves — code de l'éducation ».
 - Renvois : information des familles → `droits-personnes.md` ; durées →
   référentiels CNIL datés + archives §5.11.
 
@@ -159,8 +187,13 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **Le CCAS est une personne morale distincte** : responsable de traitement
   à part entière (registre, mentions propres) ; ne pas le fondre dans la
   commune.
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et
+  > responsabilité de traitement qui en découle — CASF ».
 - **Données sensibles par nature** (santé, précarité, vie familiale) :
   risque élevé par défaut ; AIPD à examiner systématiquement → `aipd.md`.
+  > Sortie sans texte reçu : « Point à vérifier — catégorie des données
+  > d'action sociale au regard de l'art. 9 et caractère obligatoire de l'AIPD
+  > — RGPD, art. 9 ; listes CNIL (→ `aipd.md`) ».
 - **Registre des personnes âgées et handicapées (« canicule »)** : base
   légale propre dans le **CASF**, non dans le CGCT (art. L. 121-6-1,
   LEGIARTI000049391523, relevé le 2026-12-10 — à relire en session avant
@@ -181,6 +214,10 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
     établissement (art. R. 121-5, LEGIARTI000054390460, modifié le
     05/07/2026) — relevés le 2026-12-10, à relire en session avant usage.
   Information et droit d'opposition à organiser.
+  > Sortie sans texte reçu : « Point à vérifier — base légale, finalités,
+  > destinataires, conditions d'opposition et radiation du registre des
+  > personnes âgées et handicapées — CASF, art. L. 121-6-1, R. 121-5 et R.
+  > 121-8 ».
 - **Référentiel CNIL** : un référentiel relatif au suivi social et
   médico-social des personnes âgées, en situation de handicap ou en
   difficulté existe (titre seul vu, non lu, non daté) : à lire et dater.
@@ -193,6 +230,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **Secret professionnel des travailleurs sociaux** : s'ajoute au RGPD ; le
   partage d'informations obéit à ses propres règles (CASF — à vérifier).
   Les deux cadres se cumulent.
+  > Sortie sans texte reçu : « Point à vérifier — cumul du secret
+  > professionnel des travailleurs sociaux et du RGPD, règles de partage
+  > d'informations — CASF ».
 - Renvois : demandes de tiers → `droits-personnes.md` ; logiciels métier
   → `sous-traitance-transferts.md`.
 
@@ -205,9 +245,15 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   conditions des textes, mais la mise en ligne impose l'**occultation des
   données personnelles** non nécessaires (coordonnées, signatures) —
   doctrine CNIL/CADA à dater. Ne jamais publier un dossier brut.
+  > Sortie sans texte reçu : « Point à vérifier — publicité des dossiers
+  > d'urbanisme et occultation des données personnelles avant mise en ligne —
+  > CRPA ; doctrine CNIL/CADA (version datée) ».
 - **Signalements des administrés** : données sur l'auteur ET la personne
   visée ; information des deux à examiner (art. 14 — à confirmer) ; durées
   courtes ; finalité répressive → STOP RÉGIME (`analyse-situation.md` §2).
+  > Sortie sans texte reçu : « Point à vérifier — information de l'auteur et
+  > de la personne visée par un signalement ; qualification du régime d'une
+  > finalité répressive — RGPD, art. 14 ; `analyse-situation.md` §2 ».
 - **GRU et courriers** : minimiser les champs libres (proscrire les
   commentaires subjectifs) ; durées liées à la demande, référentiels CNIL
   datés ; formulaires et hébergement → §5.9.
@@ -228,9 +274,16 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   `droits-personnes.md` §5.10 ; LEGIARTI000048476439, relevé le
   2026-12-10 — à relire en session avant usage) ; **AIPD** (surveillance systématique d'un lieu
   public = risque élevé, listes CNIL à vérifier → `aipd.md`).
+  > Sortie sans texte reçu : « Point à vérifier — information du public,
+  > exercice des droits des personnes filmées et AIPD en vidéoprotection —
+  > CSI, art. R. 253-6 ; doctrine CNIL (version datée) ; listes CNIL (→
+  > `aipd.md`) ».
 - **Caméras-piétons et vidéoverbalisation** : régime **Police-Justice**
   probable → `analyse-situation.md` §2 ; opérationnel → **dpm-fpt**. Un
   même parc peut relever de **deux régimes selon la finalité** : découper.
+  > Sortie sans texte reçu : « Point à vérifier — régime applicable aux
+  > caméras-piétons et à la vidéoverbalisation, découpage par finalité — loi
+  > 78-17, art. 87 (→ `analyse-situation.md` §2) ».
 
 ### 5.7 Ressources humaines
 
@@ -243,6 +296,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   doctrine CNIL à dater) ; **vidéosurveillance des locaux** (pas de
   surveillance permanente des postes) ; **données syndicales** = **données
   sensibles** (art. 9 — à confirmer) — cloisonner, hors dossier de carrière.
+  > Sortie sans texte reçu : « Point à vérifier — finalités admises pour
+  > badgeage, géolocalisation et surveillance des locaux ; catégorie des
+  > données syndicales — doctrine CNIL (version datée) ; RGPD, art. 9 ».
 - Tout dispositif de contrôle **mis en place par l'employeur** :
   **information des personnes concernées** (art. 13.1 RGPD si collecte
   auprès de la personne, art. 14.1 sinon, textes lus sur cnil.fr le
@@ -260,6 +316,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   saisine au cas par cas → **drh-fpt**. **Responsable pressenti** : la
   collectivité employeur (exécutif), à confirmer selon l'organisation.
   Accès de l'agent à son dossier → `droits-personnes.md`.
+  > Sortie sans texte reçu : « Point à vérifier — information des agents et
+  > consultation de l'instance pour un dispositif de contrôle, compétences du
+  > CST — RGPD, art. 13.1 et 14.1 ; CGFP, art. L. 253-5 et R. 253-7 ».
 - **Captation par un agent** (enregistrement audio ou vidéo, objet connecté
   porté en service : lunettes, montre, dictaphone) — distinguer le champ du
   RGPD de la responsabilité. Identifier qui décide des **finalités et moyens**
@@ -268,6 +327,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   art. 26.1 RGPD, textes lus sur cnil.fr le 2026-12-10 — à relire en
   session avant usage). Ni le port par un agent
   ni la propriété de l'appareil ne suffisent à qualifier le responsable.
+  > Sortie sans texte reçu : « Point à vérifier — détermination du responsable
+  > de traitement pour une captation par un agent — RGPD, art. 4 point 7 et
+  > art. 26.1 ».
   - **l'agent, à ses propres fins** : l'art. 2.2.c exclut l'activité
     « strictement personnelle ou domestique » (texte lu sur cnil.fr le
     2026-12-10 — à relire en session avant usage). Cette exception **n'est
@@ -289,6 +351,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
     partiellement l'espace public n'en relève pas — sa transposition au
     travail est une inférence. Ne donner à l'agent aucune assurance que son
     enregistrement échappe au RGPD ;
+    > Sortie sans texte reçu : « Point à vérifier — exception d'activité
+    > personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ;
+    > CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14 ».
   - **la collectivité** : si elle détermine les finalités et moyens d'une
     captation (ex. réunion enregistrée pour établir le compte rendu), examiner
     base légale, minimisation, information, durée, accès et registre. Une
@@ -299,6 +364,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
     opération et sa base légale avant usage, sans en déduire la licéité de
     l'enregistrement initial. Si les rôles restent incertains → DPO et
     `recherche-juridique`.
+    > Sortie sans texte reçu : « Point à vérifier — responsabilité de la
+    > collectivité pour une captation initiée par un agent, base légale et
+    > utilisation ultérieure — RGPD, art. 4 point 7, art. 5.1.c et art. 6 ».
 - **Règle interne** (note encadrant appareils et enregistrements) :
   inférence du dossier — une note qui interdit ou restreint des appareils ne
   crée pas en soi de traitement ; une note qui organise l'enregistrement en
@@ -312,17 +380,28 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   permet des règles nationales plus spécifiques pour les relations de
   travail (⚠️ art. 88 non vérifié : non lu à la source) ; vérifier leur
   existence et leur champ. Informer les personnes
-  et vérifier la saisine de l'instance. **Règle de prudence,
-  non prouvée** : une interdiction générale se motive par les besoins du
-  service et se limite (lieux, moments, fonctions). Auteur, opposabilité,
-  obligations de l'agent, discipline et preuve → **drh-fpt** ; outils
-  d'enregistrement approuvés et terminaux → **dsi-fpt** ; qualification
-  pénale → `recherche-juridique`.
+  et vérifier la saisine de l'instance. Éléments « données » de la note :
+  annonce d'un enregistrement autorisé, finalité, durée de conservation,
+  personnes habilitées. **Aucun conseil de rédaction de la note hors volet
+  données.**
+  **BASCULE vers `drh-fpt`** (disponibilité à indiquer) : motivation,
+  portée et opposabilité d'une interdiction ou d'une note de service ; si
+  absent : limite signalée, fond non traité. Auteur, obligations de
+  l'agent, discipline et preuve → **drh-fpt** ; outils d'enregistrement
+  approuvés et terminaux → **dsi-fpt** ; qualification pénale →
+  `recherche-juridique`.
+  > Sortie sans texte reçu : « Point à vérifier — base légale, minimisation et
+  > intérêt légitime des autorités publiques pour une note organisant un
+  > enregistrement, règles nationales sur les relations de travail — RGPD,
+  > art. 5.1.c, 6.1, 6.3 et 88 ».
 - **Doctrine datée** : CNIL, « Les lunettes connectées : la CNIL appelle à
   la vigilance » (11/05/2026 ; ⚠️ non vérifié en session, à relire) — vise
   les utilisateurs, rien sur l'employeur.
   La fiche CNIL de 2009 sur l'écoute des appels au travail est indiquée
   « obsolète » par la CNIL : ne pas la citer comme doctrine actuelle.
+  > Sortie sans texte reçu : « Point à vérifier — contenu et date de la
+  > doctrine CNIL sur les lunettes connectées, statut de la fiche CNIL de 2009
+  > sur l'écoute des appels au travail — cnil.fr ».
 - **Listes nominatives d'agents** (affichage, diffusion, organigramme) :
   minimisation (art. 5.1.c) : ne diffuser que ce que la finalité exige.
   **Candidatures au CST** : distinguer la liste régulièrement déposée
@@ -334,6 +413,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   commune. Limiter l'affichage aux mentions nécessaires ; ne pas en déduire
   une autorisation de mise en ligne ou de rediffusion plus large. CAP, CCP
   et autres listes : vérifier leurs textes propres. Fond électoral → **drh-fpt**.
+  > Sortie sans texte reçu : « Point à vérifier — mentions et affichage des
+  > listes de candidatures au CST, minimisation des listes nominatives
+  > d'agents — R. 211-58 et R. 211-88 ; RGPD, art. 5.1.c ».
 
 ### 5.8 Cimetières et funéraire
 
@@ -342,29 +424,46 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - Le RGPD protège les **vivants** ; les données des défunts relèvent d'un
   régime particulier (directives post-mortem, loi 78-17 — à vérifier) et
   révèlent souvent des données sur les vivants (filiation).
+  > Sortie sans texte reçu : « Point à vérifier — régime applicable aux
+  > données des personnes décédées — loi 78-17 (directives post-mortem) ».
 - **Généalogistes** : distinguer archives publiques communicables et
   fichiers vivants de gestion. Délai des registres de naissance et de
   mariage : 75 ans à compter de leur clôture, sous réserve du délai plus
   bref de 25 ans après le décès (code du patrimoine, art. L. 213-2, I, 4° e,
   LEGIARTI000043887707, relevé le 2026-12-10 — à relire en session avant
   usage ; §5.1). Tracer les communications.
+  > Sortie sans texte reçu : « Point à vérifier — délai de communicabilité des
+  > registres de naissance et de mariage — code du patrimoine, art. L. 213-2
+  > ».
 
 ### 5.9 Téléservices, site web, communication
 
 - **Cookies et traceurs** : consentement préalable sauf exemptions —
   doctrine CNIL à citer **avec sa date de version** ; auditer le site réel,
   pas la promesse de l'éditeur.
+  > Sortie sans texte reçu : « Point à vérifier — conditions du consentement
+  > et exemptions pour cookies et traceurs — doctrine CNIL (version datée) ».
 - **Formulaires en ligne** : minimisation, mention d'information (art. 13 —
   à confirmer) au point de collecte, champs facultatifs signalés.
 - **Newsletters** : cas où le **consentement est la bonne base légale**
   (exception au socle §4) — inscription libre, pas de pré-cochage.
+  > Sortie sans texte reçu : « Point à vérifier — base légale d'un traitement
+  > facultatif de type newsletter — RGPD, art. 6 ; socle §4 ».
 - **Photos et vidéos d'événements** : **droit à l'image ET protection des
   données cumulés** (piège §8) ; autorisation par support ; mineurs → §5.3.
+  > Sortie sans texte reçu : « Point à vérifier — cumul du droit à l'image et
+  > de la protection des données pour les photos et vidéos d'événements —
+  > droit à l'image ; RGPD (piège §8) ».
 - **Réseaux sociaux de la commune** : la commune répond de ses pages
   (statistiques d'audience — jurisprudence CJUE via `recherche-juridique`) ;
   modérer les commentaires nominatifs ; aucun ciblage depuis les fichiers.
+  > Sortie sans texte reçu : « Point à vérifier — responsabilité de la commune
+  > pour ses pages de réseaux sociaux — jurisprudence CJUE (via
+  > `recherche-juridique`) ».
 - **Bulletin municipal** : publications nominatives à fonder ; la rubrique
   état civil suppose l'accord des intéressés — doctrine à vérifier et dater.
+  > Sortie sans texte reçu : « Point à vérifier — conditions de publication
+  > nominative dans le bulletin municipal — doctrine à dater ».
 - Renvois : hébergeur, éditeur, emailing → `sous-traitance-transferts.md` ;
   sécurité du site → `securite-traitements.md`.
 
@@ -375,6 +474,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   usage) : exclusion des collectivités de moins de 3 500 habitants ; seuil
   d'agents fixé par décret, à vérifier. L'ouverture ne neutralise **jamais**
   la protection des données ; les deux corpus s'articulent.
+  > Sortie sans texte reçu : « Point à vérifier — champ de l'obligation
+  > d'ouverture des données (seuils de population et d'agents) et articulation
+  > avec la protection des données — CRPA, art. L. 312-1-1 ».
 - **Règle d'or avant publication** : sauf disposition législative contraire
   ou accord des personnes, un document comportant des données personnelles
   n'est publié en ligne qu'après un traitement rendant **impossible
@@ -383,9 +485,15 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   après avis CNIL, à vérifier). L'obligation est textuelle, pas seulement
   doctrinale. Anonymisation réelle démontrable : doctrine CNIL/CEPD à
   dater.
+  > Sortie sans texte reçu : « Point à vérifier — condition de publication en
+  > ligne d'un document comportant des données personnelles — CRPA, art. L.
+  > 312-1-2 ; doctrine CNIL/CEPD (version datée) ».
 - **Délibérations et actes en ligne** : occulter les données personnelles
   avant mise en ligne — doctrine CNIL/CADA à dater. La transparence de
   l'acte n'exige pas l'exposition des personnes.
+  > Sortie sans texte reçu : « Point à vérifier — occultation des données
+  > personnelles des actes mis en ligne — doctrine CNIL/CADA (version datée)
+  > ».
 - **Subventions** : publication des données essentielles encadrée par des
   textes propres (à vérifier) ; distinguer personnes morales et physiques.
 - Vigilance : un jeu « pseudonymisé » reste personnel ; la réidentification
@@ -403,6 +511,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   relevés le 2026-12-10, à relire en session avant usage). En pratique,
   l'interlocuteur est le service d'archives départementales (désignation à
   confirmer).
+  > Sortie sans texte reçu : « Point à vérifier — visa préalable à
+  > l'élimination des documents des collectivités et sélection des documents —
+  > code du patrimoine, art. R. 212-51 et L. 212-2 ».
 - Une seule consigne ici : **aucune conclusion « supprimer / purger » sans
   ce croisement**. Une durée d'utilité courante débouche sur un sort final
   (élimination visée ou versement), pas sur une suppression sèche.
@@ -442,6 +553,9 @@ sur :
 - **« Traitement imposé par l'État = commune dispensée »** : faux. La
   commune conserve des obligations sur son périmètre (registre, sécurité,
   information). Déterminer qui fait quoi, jamais « personne ».
+  > Sortie sans texte reçu : « Point à vérifier — partage des obligations
+  > entre commune et État pour un traitement imposé par l'État — RGPD ;
+  > `gouvernance-registre.md` ».
 - **Publier des délibérations ou arrêtés nominatifs sans occultation**
   (§5.10) : transparence de l'acte ≠ exposition des personnes.
 - **Réutiliser un fichier de service pour la communication ou les vœux du
@@ -452,8 +566,12 @@ sur :
   inversement.
 - **Fondre le CCAS dans la commune** (§5.4) : registres, mentions et
   réponses aux personnes erronés en cascade.
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et
+  > conséquences sur registre, mentions et réponses aux personnes — CASF ».
 - **Retenir le consentement pour un service public obligatoire** :
   requalifier (socle §4) ; pertinent pour le seul facultatif.
+  > Sortie sans texte reçu : « Point à vérifier — base légale d'un traitement
+  > relevant d'un service public obligatoire — RGPD, art. 6 ; socle §4 ».
 - **Conclure « supprimer » sans le croisement archives** (§5.11).
 - **Analyser la vidéoverbalisation sous le seul RGPD** : erreur de régime →
   `analyse-situation.md` §2.
@@ -516,8 +634,10 @@ Repères par famille (cf. `SKILL.md` §5.1) :
   vulnérables), données de santé scolaires (PAI), régime mal qualifié.
 - **Élevé** : scolaire et petite enfance (mineurs, grande échelle),
   vidéoprotection, publication non occultée, fichiers en période
-  électorale, données syndicales, captation par un agent (collègues ou
-  usagers enregistrés à leur insu).
+  électorale, données syndicales, captation par un agent (enregistrement
+  allégué ou établi ; clandestinité à établir). Un fait rapporté au
+  conditionnel reste au conditionnel ; l'hypothèse aggravante
+  (clandestinité, usagers enregistrés) est signalée comme telle.
 - **Moyen** : GRU, urbanisme courant, téléservices standard, funéraire.
 - **Faible** : traitements internes sans donnée sensible ni diffusion.
 - **Confiance** : « stable » pour les principes ; « à vérifier » pour toute
