@@ -4,6 +4,15 @@
 > qualifie la situation, identifie le régime et le responsable de traitement,
 > puis oriente vers la branche (couche 2) et le livrable (couche 3). Il ne
 > contient pas le fond des branches : il pointe vers elles.
+>
+> **Ce fichier est le routeur (couche 1)** : il ne suit pas le gabarit des
+> branches (`references/_gabarit-branche.md`). Les frontières avec les autres
+> skills se lisent au `SKILL.md` §5.4.
+>
+> **Références de ce fichier** : repères de travail internes. En sortie, la
+> règle de sortie du `SKILL.md` §5.3 s'applique : une règle, un délai ou un
+> identifiant dont le texte primaire n'a pas été reçu dans la session devient
+> un point à vérifier.
 
 ---
 
@@ -21,15 +30,21 @@ Dérouler dans cet ordre, sans sauter d'étape :
    déterminées, explicites, légitimes. Une finalité floue est le premier
    signal de non-conformité.
 3. **Quel régime ?** — garde-fou §5.2.b du `SKILL.md` :
-   - finalité de prévention, détection, poursuite d'infractions pénales ou
-     d'exécution de sanctions → **régime Police-Justice** (titre III loi
-     78-17 — à confirmer) ;
-   - toute autre finalité → **RGPD** (+ titre II loi 78-17) ;
+   - finalité de prévention et de détection des infractions pénales,
+     d'enquêtes et de poursuites en la matière ou d'exécution de sanctions
+     pénales, **y compris la protection contre les menaces pour la sécurité
+     publique et la prévention de telles menaces**, **et** traitement mis en
+     œuvre par une **autorité compétente** (autorité publique compétente ou
+     organisme à qui l'exercice de l'autorité publique a été confié à ces
+     fins) → **régime Police-Justice** (titre III loi 78-17, art. 87 — lu le
+     10/12/2026 par l'auteur du skill ; à relire en session). Les deux
+     conditions sont **cumulatives** ;
+   - à défaut → **RGPD** (+ titre II loi 78-17) ;
    - dispositif mixte (ex. vidéoprotection tranquillité publique +
      vidéoverbalisation) → **découper par finalité** et traiter chaque volet
      sous son régime. Vidéoprotection : le régime retenu commande aussi
-     l'exercice des droits (CSI, art. R. 253-6 → `droits-personnes.md`
-     §5.10).
+     l'exercice des droits (CSI, art. R. 253-6 — à confirmer en version
+     consolidée → `droits-personnes.md` §5.10).
    Afficher le régime retenu en tête d'analyse dès que la frontière est
    proche. En cas de doute : matrice §2.2 → vérification.
 4. **Qui est responsable de traitement ?** Commune, EPCI, CCAS (personne
@@ -55,7 +70,8 @@ Dérouler dans cet ordre, sans sauter d'étape :
      `sous-traitance-transferts.md` ;
    - **sécurité** proportionnée (art. 32) → `securite-traitements.md` ;
    - formalités sectorielles éventuelles (autorisation CSI, NIR, santé...)
-     → branche sectorielle + skill compétent.
+     → branche sectorielle + skill compétent (frontières : `SKILL.md`
+     §5.4 ; annoncer la BASCULE vers le skill nommé).
 7. **Quel niveau de risque ?** (échelle §5.1) — données sensibles ou
    d'infraction, personnes vulnérables, grande échelle, surveillance,
    croisement de fichiers, décision automatisée → risque élevé ou critique.
@@ -68,12 +84,12 @@ Dérouler dans cet ordre, sans sauter d'étape :
 
 | Dispositif | Régime probable | Vigilance |
 |---|---|---|
-| Vidéoprotection voie publique (tranquillité) | RGPD + CSI | Autorisation préfectorale → `dpm-fpt` ; droits : CSI R. 253-6 |
+| Vidéoprotection voie publique (tranquillité) | RGPD + CSI probable, **sans présumer** | La protection contre les menaces pour la sécurité publique relève du titre III si une autorité compétente la met en œuvre : analyser finalité et autorité (§1, étape 3) ; autorisation préfectorale → `dpm-fpt` ; droits : CSI R. 253-6 (à confirmer) |
 | Vidéoverbalisation | Police-Justice | Découpage par finalité si dispositif mixte |
 | Main courante / rapports PM | Police-Justice | Contenu opérationnel → `dpm-fpt` |
 | Caméras-piétons PM | Police-Justice (texte propre CSI — à vérifier) | Croiser `dpm-fpt` |
 | Contrôle d'accès bâtiments | RGPD | Badgeage agents → volet RH |
-| Stationnement payant (FPS) | RGPD (post-dépénalisation — à vérifier) | Ne pas présumer Police-Justice |
+| Stationnement payant (FPS) | RGPD (post-dépénalisation ; CGCT, art. L. 2333-87, lu le 10/12/2026 par l'auteur du skill — à relire en session) | Ne pas présumer Police-Justice |
 | Fichiers scolaires / périscolaires | RGPD | Mineurs → risque relevé |
 | Action sociale (CCAS) | RGPD | RT = CCAS, pas la commune ; données sensibles |
 
@@ -84,7 +100,8 @@ Tableau indicatif : **toujours vérifier** la qualification en cas d'enjeu
 
 ## 3. Variables à lever avant de trancher
 
-- Régime applicable (§1.3) et responsable de traitement (§1.4).
+- Régime applicable (§1, étape 3) et responsable de traitement (§1,
+  étape 4).
 - Catégories de données (ordinaires / sensibles art. 9 / infractions art. 10
   / NIR) et de personnes (agents, administrés, mineurs, vulnérables).
 - Échelle du traitement et durée envisagée.
@@ -105,11 +122,15 @@ en **conditionnel borné**.
   entier ; livrable naturel : **avis DPO** (`assets/avis-dpo-modele.md`),
   nourri des branches registre + AIPD + sous-traitance + sécurité.
 - **Incident** (« on a perdu / envoyé / exposé des données ») → réflexe
-  immédiat `violations.md` : l'horloge des 72 h court depuis la
-  **connaissance** de la violation. Traiter l'urgence avant la pédagogie.
+  immédiat `violations.md` : l'horloge du délai de notification court depuis la
+  **connaissance** de la violation (« dans les meilleurs délais et, si
+  possible, 72 heures au plus tard » — art. 33.1 RGPD, lu sur cnil.fr le
+  10/12/2026 par l'auteur du skill ; à relire en session). Le plafond de 72 h
+  n'est pas une cible. Traiter l'urgence avant la pédagogie.
 - **Demande d'un administré** (accès, effacement...) → `droits-personnes.md` ;
-  délai d'un mois — à confirmer — qui court dès réception par la
-  collectivité, pas par le DPO.
+  réponse « dans les meilleurs délais et au plus tard dans un mois » (art.
+  12.3 RGPD, lu sur cnil.fr le 10/12/2026 par l'auteur du skill ; à relire en
+  session) à compter de la réception par la collectivité, pas par le DPO.
 - **Contrôle ou courrier CNIL** → `relations-cnil.md` ; risque élevé par
   défaut.
 

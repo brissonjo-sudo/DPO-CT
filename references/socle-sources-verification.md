@@ -31,7 +31,9 @@
    RGPD et la loi 78-17 ensemble** : la loi précise, complète ou déroge dans
    les marges permises.
 5. **Décret n° 2019-536** (application de la loi 78-17) — procédures,
-   modalités d'exercice des droits — à confirmer en version consolidée.
+   modalités d'exercice des droits — à confirmer en version consolidée : une
+   version consolidée du 06/12/2026 existe, **non lue** (voir §8). Ne citer
+   aucun article du décret sans relecture de cette version.
 6. **Textes sectoriels** croisant le droit des données : CGCT, code du
    patrimoine (archives publiques, durées), CSI (vidéoprotection), code
    électoral, code de l'action sociale et des familles, code de l'éducation,
@@ -91,9 +93,9 @@ Ces textes forment le socle de référence du métier. Ils ne dispensent
 |---|---|---|
 | **RGPD** | Régime général : principes (art. 5), bases légales (art. 6), données sensibles (art. 9), droits (art. 12 à 23), responsabilités (art. 24 à 31), sécurité et violations (art. 32 à 34), AIPD (art. 35-36), DPO (art. 37 à 39), transferts (chap. V) | Structure stable ; citer avec « à confirmer en version consolidée » si non vérifié en session |
 | **Loi 78-17** | Marges nationales (mineurs, données sensibles, NIR), titre III Police-Justice | Numérotation remaniée en 2018-2019 : **ne jamais citer un article de mémoire** |
-| **Décret 2019-536** | Modalités procédurales | À confirmer à chaque usage |
+| **Décret 2019-536** | Modalités procédurales | À confirmer à chaque usage ; version consolidée du 06/12/2026 non lue (§8) |
 | **Code du patrimoine** | Archives publiques : le sort final des documents des collectivités relève du régime des archives | Croiser toute question de durée / effacement |
-| **CSI** | Vidéoprotection (voie publique) ; information et droits des personnes filmées (art. R. 253-6) | Volet autorisation → `dpm-fpt` ; volet données ici |
+| **CSI** | Vidéoprotection (voie publique) ; information et droits des personnes filmées (art. R. 253-6 — à confirmer en version consolidée) | Volet autorisation → `dpm-fpt` ; volet données ici |
 | **Référentiels et listes CNIL** | Durées sectorielles, AIPD obligatoire/dispensée | Vérifier la version en ligne, dater la citation |
 
 ---
@@ -101,12 +103,21 @@ Ces textes forment le socle de référence du métier. Ils ne dispensent
 ## 4. Réflexes spécifiques DPO en collectivité
 
 ### Identifier le régime avant le fond
-RGPD (régime général) ou titre III loi 78-17 (finalité pénale : prévention,
-détection, poursuite d'infractions) ? La police municipale et la
-vidéoverbalisation basculent souvent en Police-Justice ; la vidéoprotection
-« tranquillité publique » reste généralement RGPD. Un même dispositif peut
-relever des **deux régimes selon la finalité poursuivie**. En cas de doute :
-vérifier (matrice §2.2), et afficher le STOP RÉGIME (`SKILL.md` §5.2.b).
+RGPD (régime général) ou titre III loi 78-17 ? Le titre III vise la
+prévention et la détection des infractions pénales, les enquêtes et
+poursuites en la matière, l'exécution de sanctions pénales, **y compris la
+protection contre les menaces pour la sécurité publique et la prévention de
+telles menaces**, pour un traitement mis en œuvre par une **autorité
+compétente** (autorité publique compétente ou organisme à qui l'exercice de
+l'autorité publique a été confié à ces fins). Les **deux conditions sont
+cumulatives** (loi 78-17, art. 87 — lu le 10/12/2026 par l'auteur du skill ;
+à relire en session). La police municipale et la vidéoverbalisation
+basculent souvent en Police-Justice. La protection contre les menaces pour
+la sécurité publique entre dans le champ du titre III : la vidéoprotection
+« tranquillité publique » **ne se présume donc pas RGPD** sans analyse de la
+finalité et de l'autorité. Un même dispositif peut relever des **deux
+régimes selon la finalité poursuivie**. En cas de doute : vérifier (matrice
+§2.2), et afficher le STOP RÉGIME (`SKILL.md` §5.2.b).
 
 ### Désigner le responsable de traitement avant de conclure
 Commune, EPCI, CCAS (personne morale distincte !), syndicat, État (maire
@@ -145,9 +156,16 @@ l'échelle de sa population.
 
 ### Croiser avec le régime des archives publiques
 Tout document d'une collectivité est une archive publique : l'effacement
-RGPD s'articule avec le code du patrimoine (visa du directeur des archives
-départementales pour l'élimination — à confirmer). Ne jamais conclure
-« supprimer » sans ce croisement.
+RGPD s'articule avec le code du patrimoine. Aucune élimination sans le
+**visa de la personne chargée du contrôle scientifique et technique de
+l'État sur les archives** (code du patrimoine, art. R. 212-14 et L. 212-2 —
+lus le 10/12/2026 par l'auteur du skill ; à relire en session). Identifier
+localement qui exerce ce contrôle (en pratique les archives
+départementales — à vérifier). Pour les traitements à des fins archivistiques
+dans l'intérêt public, certains droits RGPD peuvent être écartés dans la
+mesure où ils rendent impossible ou entravent sérieusement ces finalités
+(loi 78-17, art. 78 — à relire en session). Ne jamais conclure « supprimer »
+sans ce croisement.
 
 ---
 
@@ -176,6 +194,13 @@ jamais récupéré :
 - est **omis**, ou marqué `⚠️ non vérifié — identifiant non récupéré` ;
 - **interdit** l'usage du gabarit de citation pour acte
   (cf. `recherche-juridique`, règle de provenance).
+
+**Règle de sortie** (`SKILL.md` §5.3) : un identifiant ou une date de
+lecture embarqués dans les références prouvent la **provenance de la carte**,
+pas une **vérification dans la session**. Une règle, un délai, une condition
+ou un identifiant dont le texte primaire n'a pas été reçu en session devient
+un point à vérifier (objet + source à lire), sans que son contenu soit
+affirmé.
 
 Un numéro d'article structurellement stable (ex. « art. 30 RGPD ») peut être
 cité sans appel d'outil **uniquement** assorti de la réserve « à confirmer en
@@ -210,3 +235,20 @@ pas de livrer le reste de l'analyse.
   loi 78-17, art. 22 (version du 01/10/2026, effet de la décision
   n° 2025-1154 QPC) → `relations-cnil.md` §5.4 ; CSI, art. R. 253-6 intégré
   (droits des personnes filmées) → `droits-personnes.md` §5.10.
+
+- **Review du 2026-12-10** : RGPD relu sur cnil.fr (chapitres 1 à 5 et 8 ;
+  articles lus listés dans le support de review : art. 2, 4, 5, 6, 9, 10,
+  12 à 15, 19 à 23, 26, 28, 30, 32 à 38, 44, 46, 49, 83) ; loi 78-17 relue en
+  entier sur Légifrance (version du 01/10/2026) ; codes (CSI, patrimoine,
+  CGCT) relus sur Légifrance. Écarts intégrés : régime titre III (menaces
+  pour la sécurité publique, autorité compétente, conditions cumulatives),
+  visa d'élimination des archives. Points ouverts :
+  - décret n° 2019-536 : version consolidée du 06/12/2026 **non lue**
+    (erreur de l'outil de lecture) ; ne citer aucun article du décret ;
+  - loi n° 2026-403 : non intégrée aux branches (modifie les art. 8, 21 et
+    22-1 de la loi 78-17, en vigueur depuis le 28/05/2026) ;
+  - proposition de modification de l'art. 30.5 RGPD : **non constatée** sur
+    source officielle ;
+  - lignes directrices CEPD : non lues ;
+  - EUR-Lex inaccessible (défi anti-robot) : texte authentique et version
+    consolidée du RGPD non lus.
