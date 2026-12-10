@@ -40,8 +40,21 @@ Sans ce vault, les sources de vérité sont dans le dépôt : `README.md`,
 ## État du dépôt
 
 Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
-(v0.2.1, 2026-07-22). La v0.2.2 (2026-10-07) met les frontières à jour
-(`dsi-fpt`, `dirfi-fpt`, `dcp-fpt`) et ajoute une validation statique
-(`scripts/validate_repo.py`, `tests/`, `validate.yml`). Aucune campagne de
-mesure n'existe pour ce skill. Une mise à jour de version suppose de
-re-épingler le skill dans le plugin : voir `docs/note-plugin-0.2.2.md`.
+(v0.2.1, 2026-07-22). Historique :
+
+- v0.2.2 (2026-10-07) : frontières à jour (`dsi-fpt`, `dirfi-fpt`, `dcp-fpt`)
+  et validation statique (`scripts/validate_repo.py`, `tests/`,
+  `validate.yml`) ;
+- licence EUPL 1.2 (2026-11-01) ;
+- v0.2.3 (2026-11-03) : veille juridique, droits des personnes filmées ;
+- v0.2.4 (2026-12-07) : captation par un agent, listes nominatives ;
+- **v0.2.5 (2026-12-10)** : review complète (`docs/review-2026-12-10.md`),
+  corrections juridiques et de structure, règle de sortie et BASCULE dans le
+  skill, validateur étendu.
+
+Mesure : une banque interne de 12 cas fictifs et sa grille
+(`tests/comportement/`) mesurent le skill **seul**, hors plugin. Aucune
+campagne n'a été rejouée dans le plugin installé. Version déployée dans le
+plugin à la date de la review : 0.2.3. Une mise à jour de version suppose de
+re-épingler le skill dans le plugin : voir `docs/note-plugin-0.2.5.md` (les
+notes antérieures sont historiques).
