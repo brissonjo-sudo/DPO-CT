@@ -146,11 +146,11 @@ notification à la CNIL. Elle est due dans les meilleurs délais (art. 34.1
 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en session avant usage),
 une fois la décision du responsable de traitement prise et la relecture
 humaine faite. Avant de ne pas communiquer, examiner les exceptions de
-l'art. 34.3 (mesures de protection appliquées telles que le chiffrement,
+l'art. 34.3 (à lire en session ; mesures de protection appliquées telles que le chiffrement,
 mesures ultérieures écartant le risque élevé, effort disproportionné — auquel
 cas communication publique ou mesure similaire) et motiver dans la fiche (a).
 La CNIL peut exiger la communication si le responsable de traitement ne l'a
-pas faite (art. 34.4). Langage **clair et simple**, sans jargon (art. 34.2).
+pas faite (art. 34.4 — à lire en session). Langage **clair et simple**, sans jargon (art. 34.2 — à lire en session).
 
 ```
 Objet : information importante concernant vos données personnelles
@@ -182,7 +182,7 @@ violation, point de contact, conséquences probables, mesures) ; cohérence avec
 - **T0** : jamais présumé. Tant que T0 est inconnu, aucune échéance
   calendaire n'est calculée ni affichée ; la question de T0 reste ouverte et
   signalée. Une fois T0 établi, l'échéance peut être calculée à partir de
-  l'art. 33.1.
+  l'art. 33.1 (à lire en session).
 - **Rôle consultatif** : le DPO recommande de notifier ou non ; la **décision
   de notification appartient au responsable de traitement** et se motive dans
   les deux sens (notifier / ne pas notifier). Même règle pour la
