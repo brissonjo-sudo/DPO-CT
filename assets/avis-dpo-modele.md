@@ -67,7 +67,8 @@ Objet : [OBJET DE L'AVIS]
 Demandeur : [SERVICE / PERSONNE] — Échéance : [DATE OU « SANS OBJET »]
 
 1. RAPPEL DU RÔLE DU DPO
-Le DPO informe, conseille et contrôle (art. 39 RGPD). Le présent avis est consultatif : il ne vaut ni autorisation ni
+Le DPO informe, conseille et contrôle (art. 39 RGPD — à lire en session ; sans
+texte reçu, ne pas citer l'article). Le présent avis est consultatif : il ne vaut ni autorisation ni
 refus. La décision appartient au responsable de traitement : [RESPONSABLE DE
 TRAITEMENT — maire / président / autre].
 
@@ -81,9 +82,10 @@ Régime applicable : [RGPD / Police-Justice (titre III loi 78-17 — à confirme
 3.3 Minimisation des données : [ANALYSE]
 3.4 Durées de conservation (avec source) : [ANALYSE]
 3.5 Information et droits des personnes : [ANALYSE]
-3.6 Sous-traitance (art. 28) et transferts hors UE : [ANALYSE — volet
+3.6 Sous-traitance (art. 28 — à lire en session) et transferts hors UE
+    (chap. V — à lire en session) : [ANALYSE — volet
     passation et exécution du marché → skill dcp-fpt, non traité ici]
-3.7 Sécurité (art. 32) : [ANALYSE — volet technique de mise en œuvre → skill
+3.7 Sécurité (art. 32 — à lire en session) : [ANALYSE — volet technique de mise en œuvre → skill
     dsi-fpt, non traité ici]
 3.8 AIPD : [REQUISE / NON REQUISE / À INSTRUIRE — motif, cf. references/aipd.md]
 
@@ -136,6 +138,8 @@ Fait à [LIEU], le [DATE]
       par défaut pour une mission de service public ?
 - [ ] Chaque non-conformité a une criticité ; chaque recommandation est classée,
       sans formulation qui se lise comme une décision ?
+- [ ] Aucun numéro d'article dans un intitulé de rubrique (3.6, 3.7, §1) sans
+      texte reçu en session : sinon « — à lire en session » ou point à vérifier ?
 - [ ] Volets techniques et passation renvoyés à dsi-fpt et dcp-fpt ?
 - [ ] Couple [risque / confiance] indiqué ?
 - [ ] Références citées conformes au socle-sources (réserve ou vérification) ?

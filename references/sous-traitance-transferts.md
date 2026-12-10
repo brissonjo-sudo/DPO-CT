@@ -11,8 +11,11 @@ version consolidée) et le **contenu RGPD** des clauses dans la commande
 publique.
 
 **Exclut** : la sécurité de fond (mesures, habilitations, traçabilité) →
-`securite-traitements.md` ; la violation chez un sous-traitant →
-`violations.md` ; le fond du droit de la commande publique (analyse des
+`securite-traitements.md` ; la mise en œuvre technique de la sécurité de
+l'hébergement → **BASCULE vers `dsi-fpt`**, annoncée avant tout volet
+technique (disponibilité à indiquer ; si absent : limite signalée, fond non
+traité) — un renvoi à un service (« la DSI ») suit la même règle ; la
+violation chez un sous-traitant → `violations.md` ; le fond du droit de la commande publique (analyse des
 offres, passation, exécution, avenant, modification du marché) → skill
 `dcp-fpt` (BASCULE ; s'il n'est pas installé, signaler la limite et
 s'arrêter) ; l'incidence financière ou comptable d'un marché (pénalités,
@@ -48,6 +51,7 @@ Avant de trancher, clarifier :
 - **Qui détermine finalités et moyens** ? Qui exécute sur instructions ?
 - **Responsable de traitement** : commune, EPCI, CCAS (personne morale
   distincte), syndicat, État ? → réflexe `socle-sources-verification.md` §4.
+  > Sortie sans texte reçu : « Point à vérifier — statut juridique du CCAS et des autres entités responsables de traitement — code de l'action sociale et des familles pour le CCAS ; `socle-sources-verification.md` §4 ».
 - **Régime applicable** : RGPD ou Police-Justice (STOP RÉGIME, `SKILL.md`
   §5.2.b) — les règles de sous-traitance et de transfert diffèrent.
 - **Nature de la prestation** : hébergement, édition, maintenance avec
@@ -65,34 +69,45 @@ Avant de trancher, clarifier :
 
 - Applique le critère unique : **qui détermine les finalités et les moyens
   essentiels ?** Celui-là est responsable de traitement.
+  > Sortie sans texte reçu : « Point à vérifier — critère de qualification du responsable de traitement — RGPD, art. 4 point 7 ».
 - Traite comme **sous-traitant** celui qui agit **uniquement sur
   instructions documentées**, pour le compte du responsable de traitement.
+  > Sortie sans texte reçu : « Point à vérifier — critère de qualification du sous-traitant — RGPD, art. 28 — à confirmer en version consolidée ».
 - Qualifie de **responsables conjoints** (art. 26.1 RGPD, texte lu sur
   cnil.fr le 2026-12-10 — à relire en session avant usage) ceux qui
   déterminent conjointement finalités et moyens. Ils définissent de manière
   transparente leurs obligations respectives (exercice des droits,
   information des art. 13 et 14) **par voie d'accord entre eux**, pas par
   un contrat art. 28.
+  > Sortie sans texte reçu : « Point à vérifier — régime des responsables conjoints et accord entre eux — RGPD, art. 26.1 ».
   - **Exception** : pas d'accord requis **si, et dans la mesure où**, leurs
     obligations respectives sont définies par le droit de l'Union ou de
     l'État membre (cas fréquent entre personnes publiques). L'accord couvre
     alors ce que le texte ne règle pas.
+    > Sortie sans texte reçu : « Point à vérifier — cas où un accord entre responsables conjoints est requis — RGPD, art. 26.1 ».
   - L'accord peut désigner un point de contact pour les personnes. Les
     grandes lignes de l'accord sont mises à leur disposition (art. 26.2) ;
     elles peuvent exercer leurs droits à l'égard de et contre chacun des
     responsables (art. 26.3) — mêmes lecture et réserve.
+    > Sortie sans texte reçu : « Point à vérifier — point de contact, mise à disposition de l'accord et exercice des droits auprès de chaque responsable conjoint — RGPD, art. 26.2 et art. 26.3 ».
   - L'absence d'accord n'empêche pas la qualification de responsables
     conjoints : la qualification suit les faits (jurisprudence CJUE non lue,
     à rechercher via `recherche-juridique`).
+    > Sortie sans texte reçu : « Point à vérifier — effet de l'absence d'accord sur la qualification de responsables conjoints — jurisprudence CJUE, à rechercher via `recherche-juridique` ».
 - Qualifie de **destinataire** l'organisme qui reçoit les données pour ses
   propres besoins : pas de contrat art. 28, mais une base juridique de
   transmission et une mention au registre.
+  > Sortie sans texte reçu : « Point à vérifier — qualification de destinataire et conséquences (contrat art. 28, base juridique, registre) — RGPD, art. 28 et art. 30 — à confirmer en version consolidée ».
 - Requalifie d'après les **faits**, pas d'après l'intitulé du contrat : un
   « sous-traitant » qui réutilise les données pour son compte (statistiques,
   amélioration produit, IA) devient responsable pour ces réutilisations.
+  > Sortie sans texte reçu : « Point à vérifier — qualification d'un prestataire d'après les faits ou d'après l'intitulé du contrat — RGPD, art. 4 point 7 et art. 28 ; doctrine CEPD/CNIL non lue ».
+  >
+  > Sortie sans texte reçu : « Point à vérifier — situation d'un sous-traitant qui réutilise les données pour son propre compte — RGPD, art. 28.10 ».
 - Commune et **CCAS** : deux responsables de traitement distincts. Tout
   partage de moyens ou de données s'encadre par convention. Même réflexe
   avec l'EPCI et les syndicats.
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS, de l'EPCI et des syndicats par rapport à la commune, et encadrement de leurs échanges — code de l'action sociale et des familles pour le CCAS ; textes propres à chaque entité, à lire en session ».
 
 ### 5.2 Contrat art. 28 — contenu obligatoire
 
@@ -126,6 +141,7 @@ Avant de trancher, clarifier :
     responsable si une instruction lui paraît violer le RGPD ou d'autres
     dispositions du droit de l'Union ou des États membres sur la
     protection des données.
+    > Sortie sans texte reçu : « Point à vérifier — clauses obligatoires du contrat de sous-traitance (introduction, a à h et dernier alinéa) — RGPD, art. 28.3 — texte à lire en session, y compris pour les transferts hors UE ».
 - **Sous-traitance ultérieure** (art. 28.2 RGPD, même lecture et même
   réserve) : le sous-traitant recrute un autre sous-traitant avec
   l'**autorisation écrite préalable, spécifique ou générale**, du
@@ -133,8 +149,10 @@ Avant de trancher, clarifier :
   changement envisagé (ajout ou remplacement) et le responsable peut
   s'y **opposer**. Exige cette mécanique au contrat, non une simple
   information a posteriori.
+  > Sortie sans texte reçu : « Point à vérifier — conditions de recrutement d'un sous-traitant ultérieur — RGPD, art. 28.2 et art. 28.4 ».
 - Un élément obligatoire manquant = **non-conformité du contrat**, pas une
   simple faiblesse. Dis-le dans l'avis.
+  > Sortie sans texte reçu : « Point à vérifier — conséquence de l'absence d'un élément obligatoire du contrat de sous-traitance — RGPD, art. 28.3 ».
 - Chaîne : exige la **liste à jour** des sous-traitants ultérieurs et la
   répercussion des mêmes obligations ; une chaîne non tracée = risque en soi.
 
@@ -163,6 +181,9 @@ Avant de trancher, clarifier :
   **outil** : décision d'adéquation, clauses contractuelles types (CCT —
   version en vigueur à dater), règles d'entreprise contraignantes,
   dérogations résiduelles ? **3)** l'outil suffit-il en pratique ?
+  > Sortie sans texte reçu : « Point à vérifier — notion de transfert hors UE (stockage, accès depuis un pays tiers) — RGPD, chap. V — à confirmer en version consolidée ».
+  >
+  > Sortie sans texte reçu : « Point à vérifier — outils de transfert (adéquation, CCT, règles d'entreprise contraignantes, dérogations) — RGPD, art. 44 et s. ; art. 46.1 et 46.2 ; art. 49.1 ».
 - Post-**Schrems II** (jurisprudence CJUE — à vérifier en session avant
   citation) : les CCT n'exonèrent pas d'une **évaluation du droit du pays
   tiers** ni, si besoin, de **mesures supplémentaires** (chiffrement à clés
@@ -170,10 +191,12 @@ Avant de trancher, clarifier :
   v2.0 du 18 juin 2021 selon une source indirecte (à confirmer sur
   edpb.europa.eu) ; guide CNIL d'analyse d'impact des transferts, version
   finale 2025 selon une source indirecte (à confirmer).
+  > Sortie sans texte reçu : « Point à vérifier — évaluation du droit du pays tiers et mesures supplémentaires après les CCT — jurisprudence CJUE (Schrems II) et recommandations CEPD 01/2020, à vérifier en session via `recherche-juridique` ».
 - Hébergeur soumis à des **lois extraterritoriales** (éditeurs américains) :
   un stockage « en Europe » ne clôt pas l'analyse si la société reste
   soumise à un droit tiers permettant l'accès. Évalue le risque réel,
   documente-le, propose alternatives ou mesures.
+  > Sortie sans texte reçu : « Point à vérifier — incidence d'une loi extraterritoriale sur un hébergement situé dans l'UE — doctrine CEPD et jurisprudence CJUE sur les transferts, à rechercher via `recherche-juridique` ».
 - Secteur public : l'art. 31 de la loi 2024-449 et le décret 2026-272 du
   14/04/2026 (LEGITEXT000053901914 ; art. 1 à 3 :
   LEGIARTI000053901923, LEGIARTI000053901925, LEGIARTI000053901928 —
@@ -183,6 +206,7 @@ Avant de trancher, clarifier :
   l'état, aux collectivités : pour elles, SecNumCloud et « cloud de
   confiance » restent une **doctrine d'appui**, à dater. Vérifier toute
   extension législative en cours (statut non vérifié).
+  > Sortie sans texte reçu : « Point à vérifier — application aux collectivités des exigences de type SecNumCloud (secteur public) — loi 2024-449, art. 31 ; décret 2026-272 du 14/04/2026 (LEGITEXT000053901914) ».
 - **Art. 49.3 RGPD** (texte lu sur cnil.fr le 2026-12-10 — à relire en
   session avant usage) : les points a), b) et c) du premier alinéa du 49.1
   (consentement explicite, contrat) **et le second alinéa du 49.1**
@@ -192,16 +216,20 @@ Avant de trancher, clarifier :
   ce cadre. Restent à examiner les autres points du 49.1 (d à g, dont les
   motifs importants d'intérêt public — conditions de l'art. 49.4 à
   confirmer), toujours à titre résiduel.
+  > Sortie sans texte reçu : « Point à vérifier — régime des dérogations de l'art. 49 pour une collectivité — RGPD, art. 49.1, 49.3 et 49.4 ».
 - Décisions d'adéquation (dont cadre UE–États-Unis) : **validité à vérifier
   en session** — ne jamais affirmer de mémoire qu'un cadre est en vigueur.
+  > Sortie sans texte reçu : « Point à vérifier — validité d'une décision d'adéquation (dont cadre UE–États-Unis) — décision d'adéquation en vigueur, à dater et vérifier en session ».
 
 ### 5.5 Échanges entre administrations
 
 - Un échange entre administrations (API, dites-le-nous-une-fois, CRPA — à
   vérifier) reste un **traitement à encadrer** : base juridique, finalité,
   minimisation, information des personnes, registre des deux côtés.
+  > Sortie sans texte reçu : « Point à vérifier — encadrement d'un échange entre administrations — RGPD ; CRPA et textes d'application, à vérifier ».
 - Qualifie l'administration destinataire : le plus souvent **responsable de
   traitement** pour son propre traitement, pas sous-traitant.
+  > Sortie sans texte reçu : « Point à vérifier — qualification de l'administration destinataire d'un échange — RGPD, art. 4 point 7 ».
 - Formalise : convention d'échange ou cadre réglementaire de l'API ;
   textes fondant l'échange (CRPA et application) — à vérifier.
 
@@ -235,18 +263,22 @@ administrations ; toute réforme récente du cadre des transferts.
 - Croire qu'un hébergement « **en Europe** » d'une société américaine règle
   la question du transfert : le droit applicable à la société compte autant
   que la localisation des serveurs.
+  > Sortie sans texte reçu : « Point à vérifier — incidence du droit applicable à la société hébergeante sur l'analyse du transfert — RGPD, chap. V ; doctrine CEPD, à vérifier en session ».
 - **Chaîne non tracée** : découvrir un sous-traitant ultérieur hors UE en
   cours d'exécution.
 - **Convention absente entre commune et CCAS** : partage de SI ou d'agents
   entre deux responsables de traitement distincts, sans encadrement.
 - Confondre **destinataire** et sous-traitant : imposer un contrat art. 28
   à un organisme qui traite pour son propre compte.
+  > Sortie sans texte reçu : « Point à vérifier — distinction entre destinataire et sous-traitant — RGPD, art. 28 ».
 - Retenir une dérogation (art. 49 RGPD — à confirmer) comme outil
   **structurel** : les dérogations restent résiduelles, et plusieurs sont
   exclues pour la puissance publique (art. 49.3, §5.4).
+  > Sortie sans texte reçu : « Point à vérifier — caractère résiduel des dérogations de l'art. 49 et exclusions pour la puissance publique — RGPD, art. 49.1 et 49.3 ».
 - Exiger un **accord de responsabilité conjointe** alors qu'un texte
   définit déjà les obligations de chacun : l'exception de l'art. 26.1
   joue (§5.1).
+  > Sortie sans texte reçu : « Point à vérifier — exception à l'accord de responsabilité conjointe lorsqu'un texte définit les obligations — RGPD, art. 26.1 ».
 
 ## 9. Données / références à vérifier
 
