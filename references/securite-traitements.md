@@ -36,14 +36,20 @@ des référentiels ANSSI → doctrine d'appui seulement
    mesures socles (doctrine CNIL datée) → identifier les écarts → formuler
    les **exigences** (pas les solutions) → répartir : le DPO exige et
    contrôle, la DSI met en œuvre.
-4. **Vérification** : matrice §2.2 du `SKILL.md` — art. 32, référentiels
+4. **Vérification** : matrice §2.2 du `SKILL.md` — art. 32 RGPD (à
+   confirmer en version consolidée), référentiels
    CNIL/ANSSI, obligations sectorielles : socle-sources.
 5. **Livrable** : avis DPO (§10) ; projet nouveau à risque → `aipd.md`.
 
 ## 4. Variables à lever
 
 - **Régime applicable** : RGPD ou Police-Justice (STOP RÉGIME, `SKILL.md`
-  §5.2.b) — les exigences de journalisation diffèrent notamment.
+  §5.2.b) — les exigences de journalisation diffèrent notamment. Titre III
+  de la loi 78-17 : journal de chaque traitement automatisé (collecte,
+  modification, consultation, communication, y compris transferts,
+  interconnexion, effacement) — art. 101 (LEGIARTI000037817668) ; mesures
+  de sécurité — art. 99 (LEGIARTI000037817663) ; relevés sur Légifrance le
+  2026-12-10, à relire en session avant usage.
 - **Responsable de traitement** et opérateur technique (DSI interne, EPCI
   mutualisé, prestataire → `sous-traitance-transferts.md`).
 - **Données** : catégories, données sensibles, NIR, données pénales ?
@@ -65,14 +71,33 @@ des référentiels ANSSI → doctrine d'appui seulement
 - Croise vraisemblance et gravité des impacts (accès illégitime,
   modification, disparition des données) : c'est la grille qui fonde
   l'exigence, et celle que la CNIL applique.
-- L'art. 32 impose une **obligation de moyens renforcée et documentée** :
-  état de l'art, coûts, nature du traitement — l'arbitrage se justifie par
-  écrit (accountability).
+- **Texte** (art. 32.1 RGPD, lu sur cnil.fr le 2026-12-10 — à relire en
+  session avant usage) : compte tenu de l'état des connaissances, des
+  coûts de mise en œuvre, de la nature, de la portée, du contexte et des
+  finalités du traitement ainsi que des risques pour les droits et libertés
+  des personnes, le responsable et le sous-traitant mettent en œuvre les
+  mesures techniques et organisationnelles appropriées pour garantir un
+  **niveau de sécurité adapté au risque**, y compris entre autres, selon
+  les besoins :
+  - a) la pseudonymisation et le chiffrement ;
+  - b) des moyens garantissant la confidentialité, l'intégrité, la
+    disponibilité et la résilience constantes des systèmes et services ;
+  - c) des moyens permettant de **rétablir la disponibilité des données et
+    l'accès à celles-ci** dans des délais appropriés en cas d'incident
+    physique ou technique ;
+  - d) une procédure de test, d'analyse et d'évaluation régulière de
+    l'efficacité des mesures.
+- La formule « obligation de moyens renforcée et documentée » est une
+  **qualification doctrinale, non textuelle** : la présenter comme telle,
+  sans la rattacher à l'art. 32 comme si le texte la contenait. Dans tous
+  les cas, l'arbitrage se justifie par écrit (accountability).
 
 ### 5.2 Référentiels d'appui
 
 - **Guide sécurité CNIL** : référence pivot des attentes de conformité —
   **dater la version** citée, vérifier s'il en existe une plus récente.
+  Édition 2024 selon une source indirecte, fichier daté 2026-05 : à
+  confirmer sur cnil.fr.
 - **Référentiels ANSSI** (hygiène informatique, guides sectoriels) : appui
   technique, jamais suffisant seul pour fonder une affirmation normative.
 - **Obligations sectorielles** : téléservices soumis au **RGS** (champ et
@@ -140,14 +165,16 @@ version à préciser), pas comme une liste réglementaire figée :
   restauration des sauvegardes, campagnes de sensibilisation — planifier et
   tracer ces échéances (la preuve compte autant que la mesure).
 - **Incident de sécurité** : atteinte possible à des données personnelles
-  → basculer immédiatement vers `violations.md` (délais propres, dont les
-  72 h de notification — vérifiés dans cette branche).
+  → basculer immédiatement vers `violations.md` (délais propres, dont le
+  plafond de 72 h « si possible » de l'art. 33.1 RGPD, lu sur cnil.fr le
+  2026-12-10 — à relire en session avant usage ; calcul et point de départ
+  traités dans `violations.md`).
 - Aucune valeur chiffrée (mot de passe, journaux) citée de mémoire.
 
 ## 7. Déclencheurs de vérification
 
 Socle-sources obligatoire (matrice §2.2 du `SKILL.md`) pour : contenu et
-portée des art. 25 et 32 RGPD ; version en vigueur du guide sécurité CNIL et
+portée des art. 25 et 32 RGPD (à confirmer en version consolidée) ; version en vigueur du guide sécurité CNIL et
 de toute recommandation chiffrée (mots de passe, journalisation) ;
 applicabilité du RGS à un téléservice ; exigences propres au régime
 Police-Justice ; obligation d'AIPD (→ `aipd.md`) ; toute sanction CNIL
@@ -158,7 +185,10 @@ invoquée comme précédent (→ `relations-cnil.md`).
 - Confondre **conformité RGPD et sécurité informatique** : la sécurité est
   nécessaire mais pas suffisante — un SI sûr peut porter un traitement illicite.
 - **DPO transformé en RSSI de fait** : rédiger la PSSI ou choisir les
-  outils place le DPO en conflit d'intérêts (art. 38.6 RGPD — à confirmer).
+  outils place le DPO en conflit d'intérêts (art. 38.6 RGPD, texte lu sur
+  cnil.fr le 2026-12-10 ; le texte ne définit pas le conflit, le critère
+  « déterminer finalités et moyens » est doctrinal — voir
+  `gouvernance-registre.md` §5.2).
 - **Mot de passe partagé « pour aller vite »** en mairie (compte commun
   d'accueil, session ouverte) : rend toute traçabilité impossible.
 - Accès de la hiérarchie « **parce que chef** » sans besoin d'en connaître :
@@ -172,9 +202,14 @@ invoquée comme précédent (→ `relations-cnil.md`).
 
 ## 9. Données / références à vérifier
 
-- Art. 25 et 32 RGPD — « à confirmer en version consolidée ».
+- Art. 25 et 32 RGPD — « à confirmer en version consolidée ». L'art. 32.1
+  a été lu sur cnil.fr le 2026-12-10 : provenance de la review, non
+  vérification de session — à relire avant usage. L'art. 25 n'a pas été
+  lu.
 - Dispositions correspondantes de la **loi 78-17** (dont Police-Justice,
-  journalisation) — jamais de mémoire, vérification en session obligatoire.
+  journalisation : art. 99 et 101, §4) — relevées le 2026-12-10, à relire
+  en session ; aucune autre de mémoire, vérification en session
+  obligatoire.
 - **Guide sécurité CNIL** — version à dater à chaque citation.
 - **Recommandations CNIL chiffrées** (mots de passe, journaux) — valeur et
   version à vérifier.

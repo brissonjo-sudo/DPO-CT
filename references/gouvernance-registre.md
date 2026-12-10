@@ -57,30 +57,46 @@ d'action, bilan annuel au responsable de traitement).
 
 ### 5.1 Désignation du DPO
 
-- **Obligation** : tout organisme public désigne un DPO (art. 37 RGPD — à
-  confirmer en version consolidée). Aucune commune, aucun EPCI, aucun CCAS
-  n'y échappe, quelle que soit sa taille.
+- **Obligation** : le responsable de traitement et le sous-traitant
+  désignent un DPO lorsque le traitement est effectué par une autorité
+  publique ou un organisme public, sauf les juridictions agissant dans
+  leur fonction juridictionnelle (art. 37.1 a) RGPD, texte lu sur cnil.fr
+  le 2026-12-10 — à relire en session avant usage). Aucune commune, aucun
+  EPCI, aucun CCAS n'y échappe, quelle que soit sa taille.
 - Le DPO peut être **interne, mutualisé ou externe**. La posture de DPO
   mutualisé n'est pas couverte par ce skill (`SKILL.md` §8) ; signaler la
   limite si le cas se présente.
-- **Publier** les coordonnées du DPO (site, mentions) et les **communiquer
-  à la CNIL** via le téléservice de désignation (procédure à vérifier en
-  ligne, version datée).
-- Une même personne peut être DPO de plusieurs personnes morales
-  (commune + CCAS + caisse des écoles) : une **désignation par entité**.
+- **Publier** les **coordonnées** du DPO (site, mentions) et les
+  **communiquer à la CNIL** (art. 37.7 RGPD, texte lu sur cnil.fr le
+  2026-12-10 — à relire en session avant usage). Le texte vise les
+  coordonnées, non le nom. Passer par le téléservice de désignation
+  (procédure à vérifier en ligne, version datée).
+- Un seul DPO peut être désigné pour plusieurs autorités ou organismes
+  publics, compte tenu de leur structure organisationnelle et de leur
+  taille (art. 37.3 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en
+  session avant usage). Une même personne peut donc être DPO de plusieurs
+  personnes morales (commune + CCAS + caisse des écoles) : une
+  **désignation par entité**.
 
 ### 5.2 Positionnement et moyens
 
 - **Indépendance** : le DPO ne reçoit aucune instruction sur l'exercice de
-  ses missions et ne peut être sanctionné pour les avoir exercées
-  (art. 38 RGPD — à confirmer en version consolidée).
-- **Absence de conflit d'intérêts** : le DPO ne détermine ni les finalités
-  ni les moyens des traitements. Écarter les cumuls à risque : DSI
-  décisionnaire, DGS, porteur du projet analysé. La liste des fonctions
-  incompatibles types figure dans les lignes directrices DPO du G29/CEPD
-  (WP243 — dater la version) ; le « responsable du service informatique »
-  y est cité expressément. Signaler tout conflit (garde-fou `SKILL.md`
-  §5.2.a).
+  ses missions et ne peut être relevé de ses fonctions ni pénalisé pour
+  l'exercice de ses missions (art. 38.3 RGPD, texte lu sur cnil.fr le
+  2026-12-10 — à relire en session avant usage).
+- **Absence de conflit d'intérêts** : le texte autorise le DPO à exécuter
+  d'autres missions et tâches, à condition qu'elles n'entraînent pas de
+  conflit d'intérêts (art. 38.6 RGPD, texte lu sur cnil.fr le 2026-12-10 —
+  à relire en session avant usage). Le texte ne définit pas le conflit.
+  Le critère « le DPO ne détermine ni les finalités ni les moyens des
+  traitements » est **doctrinal et jurisprudentiel, non textuel** : le
+  présenter comme tel, et ne pas le citer comme une règle de l'art. 38.
+  Écarter les cumuls à risque : DSI décisionnaire, DGS, porteur du projet
+  analysé. Les exemples de fonctions à risque figurent dans les lignes
+  directrices DPO du G29/CEPD (WP243 — dater la version) et dans la page
+  CNIL « Devenir délégué » : ⚠️ non vérifié, relire et dater ces sources
+  avant de citer une fonction nommée. Signaler tout conflit (garde-fou
+  `SKILL.md` §5.2.a).
 - **Précédents de sanction** : des autorités de contrôle européennes ont
   déjà sanctionné des organismes pour conflit d'intérêts du DPO, et la
   CJUE a précisé les critères d'appréciation du cumul. Quand la question
@@ -89,8 +105,11 @@ d'action, bilan annuel au responsable de traitement).
   jamais citer un numéro de décision ou d'arrêt de mémoire : l'attribution
   erronée d'une jurisprudence est l'erreur la plus dommageable dans un
   avis (règle de provenance, socle §6).
-- **Rattachement** : accès direct au niveau le plus élevé — maire ou
-  président de l'exécutif, responsable de traitement.
+- **Rattachement** : le DPO fait directement rapport au niveau le plus
+  élevé de la direction du responsable de traitement (art. 38.3 RGPD,
+  texte lu sur cnil.fr le 2026-12-10 — à relire en session avant usage).
+  Transposition : maire ou président de l'exécutif, responsable de
+  traitement. Cette transposition est une interprétation, non un texte.
 - **Moyens** : temps dédié, formation, accès aux services et aux données
   nécessaires. L'absence de moyens se documente et se signale au
   responsable de traitement.
@@ -100,19 +119,44 @@ d'action, bilan annuel au responsable de traitement).
 ### 5.3 Registre des activités de traitement
 
 - **Obligation** pour tout responsable de traitement public, y compris les
-  petites communes : la dérogation « moins de 250 employés » ne couvre pas
-  les traitements non occasionnels (art. 30.5 — à confirmer en version
-  consolidée). En pratique : registre requis.
+  petites communes. La dérogation « moins de 250 employés » ne joue pas si
+  le traitement est susceptible de comporter un risque pour les droits et
+  libertés des personnes, s'il n'est pas occasionnel, ou s'il porte
+  notamment sur les catégories particulières de données de l'art. 9.1 ou
+  sur des données de condamnations et d'infractions de l'art. 10
+  (art. 30.5 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en
+  session avant usage). En pratique : registre requis.
+- **Veille — « Omnibus » (art. 30.5)** : une modification de cette
+  dérogation est annoncée par des sources secondaires. Elle n'est **pas en
+  vigueur** et n'est **pas constatée sur source officielle** (JOUE non
+  lu) : point à vérifier au JOUE avant toute modification de cette règle.
+  Ne pas l'appliquer en l'état.
 - **Unité de base : la finalité.** Un traitement = une finalité principale.
   Une fiche par finalité, pas par logiciel : un même logiciel peut porter
   plusieurs traitements ; une même finalité peut mobiliser plusieurs outils.
-- **Contenu obligatoire d'une fiche** (art. 30.1 — à confirmer en version
-  consolidée) : finalités ; catégories de personnes concernées et de
-  données ; destinataires ; durées de conservation ; description générale
-  des mesures de sécurité ; transferts hors UE le cas échéant ; identité du
-  responsable de traitement et coordonnées du DPO.
+- **Contenu obligatoire d'une fiche** (art. 30.1 RGPD, texte lu sur
+  cnil.fr le 2026-12-10 — à relire en session avant usage) :
+  - a) nom et coordonnées du responsable de traitement et, le cas
+    échéant, du **responsable conjoint**, du représentant et du DPO ;
+  - b) finalités ;
+  - c) catégories de personnes concernées et de données ;
+  - d) catégories de destinataires, **y compris dans des pays tiers ou
+    des organisations internationales** ;
+  - e) le cas échéant, transferts vers un pays tiers ou une organisation
+    internationale, avec identification de ce pays ou de cette
+    organisation et, pour les transferts de l'art. 49.1 al. 2, les
+    documents attestant les garanties appropriées ;
+  - f) **dans la mesure du possible**, délais prévus pour l'effacement des
+    catégories de données ;
+  - g) **dans la mesure du possible**, description générale des mesures de
+    sécurité de l'art. 32.1.
+
+  Ne pas présenter f) et g) comme absolus : le texte les assortit de
+  « dans la mesure du possible ». « Représentant » vise le représentant de
+  l'art. 27 (responsable établi hors UE), pas l'exécutif local.
 - **Registre du sous-traitant** : document distinct, contenu propre
-  (art. 30.2 — à confirmer). Le tenir si la collectivité traite pour le
+  (art. 30.2 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en
+  session avant usage). Le tenir si la collectivité traite pour le
   compte d'un tiers.
 - Inclure les traitements **papier** et les traitements Police-Justice
   (avec le régime signalé sur la fiche).
@@ -202,7 +246,16 @@ conclure sur :
 Ne jamais citer de mémoire sans réserve :
 
 - Art. 30, 37, 38, 39, 5.2, 24 RGPD — structure stable, citer avec
-  « à confirmer en version consolidée » sauf vérification en session.
+  « à confirmer en version consolidée » sauf vérification en session. Les
+  art. 30.1, 30.2, 30.5, 37.1, 37.3, 37.7, 38.3 et 38.6 ont été lus sur
+  cnil.fr le 2026-12-10 : provenance de la review, non vérification de
+  session — à relire avant usage. Ces pages reproduisent le texte de 2016
+  et son rectificatif : elles ne permettent pas de constater une
+  modification postérieure.
+- **Veille** : modification de l'art. 30.5 (« Omnibus ») annoncée par des
+  sources secondaires, non en vigueur, non constatée sur source
+  officielle. Vérifier au JOUE le texte final et la portée pour les
+  autorités publiques avant de modifier §5.3.
 - Loi 78-17 : **aucun article de mémoire** (numérotation remaniée) —
   vérifier en session toute disposition nationale invoquée.
 - Lignes directrices CEPD (ex-G29) sur les délégués à la protection des
