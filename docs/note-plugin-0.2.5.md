@@ -11,7 +11,8 @@ de la review.
   **0.2.3**. La 0.2.4 n'a jamais été épinglée. Le passage direct à la 0.2.5
   embarque donc aussi les changements de la 0.2.4.
 - Empreinte SHA-256 du `SKILL.md` 0.2.5 au commit de fusion :
-  `SHA256_SKILL_0_2_5` (à recalculer sur le commit effectivement épinglé).
+  à recalculer sur le commit effectivement épinglé (le fichier a encore évolué
+  après la mesure de la review).
 
 ## Ce qui change côté plugin
 

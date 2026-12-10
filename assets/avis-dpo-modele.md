@@ -50,7 +50,9 @@ responsable de traitement.
    relevée, pas de valeur inventée.
 10. **Quelles mesures de sécurité sont prévues ?** — *Pourquoi* : point de
     contrôle systématique ; description générale seulement, la mise en œuvre
-    technique relève de dsi-fpt. — *Si inconnu* : non-conformité potentielle
+    technique est confiée par **BASCULE vers `dsi-fpt`**, annoncée avant tout
+    volet technique (si `dsi-fpt` n'est pas disponible : le dire et ne pas
+    prescrire). — *Si inconnu* : non-conformité potentielle
     relevée.
 11. **Le DPO est-il impliqué dans le projet analysé ?** — *Pourquoi* :
     détecter un conflit d'intérêts (art. 38.6 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en session avant usage). —

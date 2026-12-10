@@ -141,7 +141,8 @@ version à préciser), pas comme une liste réglementaire figée :
 - Formalise le dialogue : le DPO transmet les exigences et le niveau de
   risque pour les personnes ; la DSI répond par des mesures ; le DPO évalue
   la couverture du risque, pas la qualité technique intrinsèque.
-- Mise en œuvre technique, architecture, PSSI → skill `dsi-fpt`
+- Mise en œuvre technique, architecture, PSSI → **BASCULE vers `dsi-fpt`**,
+  annoncée avant tout volet technique, jamais regroupée en fin de réponse
   (`SKILL.md` §5.4). Dans une AIPD, `dsi-fpt` **fournit les mesures
   techniques** ; le DPO **conduit** l'AIPD et évalue la couverture du risque.
   Si `dsi-fpt` n'est pas installé : signaler la limite, ne pas prescrire de

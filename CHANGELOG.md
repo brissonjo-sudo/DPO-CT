@@ -63,6 +63,18 @@ Sources :
   vault complété ; `docs/note-plugin-0.2.2.md` marquée historique et
   remplacée par `docs/note-plugin-0.2.5.md`.
 
+### Mesure
+- **Banque interne de 12 cas, skill seul.**
+  - Cas réussis : 4/12 → **7/12** en lecture stricte, 7/12 → **9/12** en
+    lecture souple.
+  - Score moyen : 92,8 % → **96,0 %**.
+  - Aucune référence inventée.
+- **Régressions :** C02 au critère 5 et C12 au critère 7, toutes deux
+  traitées après la mesure (§5.3 précisé, BASCULE dans `avis-dpo-modele.md`
+  et `securite-traitements.md`, étiquette « titre II » réservée) ; C04 au
+  critère 8, informatif, ordre d'ouverture fixé au §6.
+- **Non remesuré** après ces dernières corrections, ni dans le plugin.
+
 ### Non intégré (points ouverts)
 - Décret 2019-536 : version consolidée du 06/12/2026 non lue.
 - Loi n° 2026-403 : non intégrée en détail.

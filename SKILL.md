@@ -281,8 +281,15 @@ vérifier** : l'objet + la source à lire, **sans en affirmer le contenu**,
 même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 - Un identifiant ou une date de lecture embarqués dans les références
   prouvent la **provenance de la carte**, pas une vérification dans la
-  session. « Vérifié » ne s'écrit que pour un texte lu dans la session, texte
-  par texte.
+  session. « Vérifié » ne s'écrit que pour un texte lu dans la session,
+  **disposition par disposition** : lire l'art. 13 ne vaut pas lecture de
+  l'art. 14, ni un paragraphe lu pour le reste de l'article. Les étiquettes
+  (« titre II », « chapitre V », « art. 33.2 ») suivent la même règle.
+- Un outil qui restitue un texte en le résumant (WebFetch notamment) ne
+  donne pas le texte mot à mot : présenter une citation issue d'une telle
+  restitution comme **à relire avant usage**.
+- Ne pas énoncer une règle puis la marquer « à vérifier » : soit elle est
+  reçue et elle s'énonce, soit elle devient un point à vérifier.
 - Une synthèse de recherche web, un titre de résultat ou un guide ne valent
   pas texte primaire.
 - Sources indisponibles : le dire explicitement (« sources officielles
@@ -364,7 +371,9 @@ et les demander explicitement.
 **Revue humaine avant toute sortie externe (§8)** : elle s'applique à
 **chaque livrable destiné à sortir** de la collectivité (notification CNIL,
 réponse à un administré, mention d'information publiée, courrier à un
-tiers). La rappeler en tête du livrable, y compris sans mention `[INCOMPLET]`.
+tiers). La rappeler en tête du livrable lui-même, y compris sans mention
+`[INCOMPLET]`. Dans la réponse, l'ordre d'ouverture reste : alerte éventuelle
+(incident, surveillance, acte irréversible), puis régime, puis ce rappel.
 
 **Tout avis DPO** comporte : le rappel du rôle consultatif du DPO, l'analyse,
 le niveau de risque, la recommandation, et la mention que la décision

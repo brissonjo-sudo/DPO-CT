@@ -39,7 +39,8 @@ Dérouler dans cet ordre, sans sauter d'étape :
      fins) → **régime Police-Justice** (titre III loi 78-17, art. 87 — lu le
      10/12/2026 par l'auteur du skill ; à relire en session). Les deux
      conditions sont **cumulatives** ;
-   - à défaut → **RGPD** (+ titre II loi 78-17) ;
+   - à défaut → **RGPD**, complété par les dispositions nationales de la
+     loi 78-17 (titre à confirmer en version consolidée) ;
    - dispositif mixte (ex. vidéoprotection tranquillité publique +
      vidéoverbalisation) → **découper par finalité** et traiter chaque volet
      sous son régime. Vidéoprotection : le régime retenu commande aussi
