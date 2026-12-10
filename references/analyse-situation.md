@@ -52,9 +52,11 @@ Dérouler dans cet ordre, sans sauter d'étape :
    Afficher le régime retenu en tête d'analyse dès que la frontière est
    proche. En cas de doute : matrice §2.2 → vérification.
    > Sortie sans texte reçu : « Point à vérifier — critère de rattachement au
-   > titre III (finalité et autorité compétente), régime d'un dispositif
-   > mixte, exercice des droits en vidéoprotection — loi 78-17, art. 87 ; CSI,
-   > art. R. 253-6 ».
+   > titre III — loi 78-17, art. 87 » ; « Point à vérifier — exercice des
+   > droits en vidéoprotection selon le régime — CSI, art. R. 253-6 ». En
+   > sortie, le régime s'affiche par la **seule question de finalité** :
+   > aucun autre critère (autorité, cumul) n'est mentionné sans texte reçu,
+   > même pour conclure par la négative.
 4. **Qui est responsable de traitement ?** Commune, EPCI, CCAS (personne
    morale distincte), syndicat mixte, État (état civil, élections : le maire
    agit au nom de l'État — rôles à vérifier au cas par cas), responsabilité
@@ -77,8 +79,8 @@ Dérouler dans cet ordre, sans sauter d'étape :
    > une collectivité, disponibilité de l'intérêt légitime pour les missions
    > de service public, exception de l'art. 9 — RGPD, art. 6 et art. 9 ».
 6. **Quelles obligations déclenchées ?**
-   - inscription au **registre** (toujours) → `gouvernance-registre.md` ;
-   - **information** des personnes (art. 13/14) → `droits-personnes.md` ;
+   - **registre** des activités de traitement → `gouvernance-registre.md` ;
+   - **information** des personnes → `droits-personnes.md` ;
    - **AIPD** si risque élevé probable (listes CNIL, critères CEPD) →
      `aipd.md` ;
    - **encadrement de la sous-traitance** / transferts → 
@@ -102,7 +104,7 @@ Dérouler dans cet ordre, sans sauter d'étape :
 
 | Dispositif | Régime probable | Vigilance |
 |---|---|---|
-| Vidéoprotection voie publique (tranquillité) | RGPD + CSI probable, **sans présumer** | La protection contre les menaces pour la sécurité publique relève du titre III si une autorité compétente la met en œuvre : analyser finalité et autorité (§1, étape 3) ; autorisation préfectorale → `dpm-fpt` ; droits : CSI R. 253-6 (à confirmer) |
+| Vidéoprotection voie publique (tranquillité) | RGPD + CSI probable, **sans présumer** | Rattachement possible au titre III : analyser selon §1, étape 3 (sortie : point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87) ; autorisation préfectorale → `dpm-fpt` ; droits : CSI R. 253-6 (à confirmer) |
 | Vidéoverbalisation | Police-Justice | Découpage par finalité si dispositif mixte |
 | Main courante / rapports PM | Police-Justice | Contenu opérationnel → `dpm-fpt` |
 | Caméras-piétons PM | Police-Justice (texte propre CSI — à vérifier) | Croiser `dpm-fpt` |

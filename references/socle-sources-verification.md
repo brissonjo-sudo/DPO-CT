@@ -131,8 +131,8 @@ finalité et de l'autorité. Un même dispositif peut relever des **deux
 régimes selon la finalité poursuivie**. En cas de doute : vérifier (matrice
 §2.2), et afficher le STOP RÉGIME (`SKILL.md` §5.2.b).
 > Sortie sans texte reçu : « Point à vérifier — critère de rattachement au
-> titre III (finalité et autorité compétente) et régime de la vidéoprotection
-> et de la vidéoverbalisation — loi 78-17, art. 87 ».
+> titre III — loi 78-17, art. 87 » ; « Point à vérifier — régime de la
+> vidéoprotection et de la vidéoverbalisation — loi 78-17, art. 87 ; CSI ».
 
 ### Désigner le responsable de traitement avant de conclure
 Commune, EPCI, CCAS (personne morale distincte !), syndicat, État (maire

@@ -370,7 +370,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **Règle interne** (note encadrant appareils et enregistrements) :
   inférence du dossier — une note qui interdit ou restreint des appareils ne
   crée pas en soi de traitement ; une note qui organise l'enregistrement en
-  crée un (volet traité ici). Vérifier finalité, minimisation (art. 5.1.c)
+  crée un (volet traité ici).
+  > Sortie sans texte reçu : « Point à vérifier — effet d'une note de service
+  > sur l'existence d'un traitement — RGPD, art. 4 point 2 ». Vérifier finalité, minimisation (art. 5.1.c)
   et base légale. Pour une mission d'intérêt public, rattacher la nécessité
   du traitement à une mission fondée en droit (art. 6.1.e et 6.3) ; l'intérêt
   légitime de l'art. 6.1.f est exclu pour les autorités publiques **dans

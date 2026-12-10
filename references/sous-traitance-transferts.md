@@ -141,7 +141,7 @@ Avant de trancher, clarifier :
     responsable si une instruction lui paraît violer le RGPD ou d'autres
     dispositions du droit de l'Union ou des États membres sur la
     protection des données.
-    > Sortie sans texte reçu : « Point à vérifier — clauses obligatoires du contrat de sous-traitance (introduction, a à h et dernier alinéa) — RGPD, art. 28.3 — texte à lire en session, y compris pour les transferts hors UE ».
+    > Sortie sans texte reçu : « Point à vérifier — clauses obligatoires du contrat de sous-traitance (introduction, a à h et dernier alinéa) — RGPD, art. 28.3 — texte à lire en session ».
 - **Sous-traitance ultérieure** (art. 28.2 RGPD, même lecture et même
   réserve) : le sous-traitant recrute un autre sous-traitant avec
   l'**autorisation écrite préalable, spécifique ou générale**, du

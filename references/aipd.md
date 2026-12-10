@@ -230,6 +230,8 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
 5. **Validation** : décision du responsable de traitement (accepter les
    risques résiduels, renforcer, renoncer).
 6. **Si risque résiduel élevé** : consultation préalable CNIL (§5.5).
+   (Sortie sans texte reçu : « Point à vérifier — déclencheur de la
+   consultation préalable de la CNIL — RGPD, art. 36.1 ».)
 7. **Vie du traitement** : révision sur évolution ; lien registre
    (→ `gouvernance-registre.md`) et sécurité (→ `securite-traitements.md`).
 

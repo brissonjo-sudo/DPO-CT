@@ -225,9 +225,10 @@ la collectivité (avis, AIPD, arbitrage) se conclut par une **recommandation
 adressée au responsable de traitement**, jamais par une autorisation ou un
 refus prononcé par le DPO. Si l'utilisateur demande au DPO de « valider » ou
 « autoriser » un traitement, reformuler : le DPO **émet un avis**, la
-décision revient à l'exécutif. Signaler tout **risque de conflit
-d'intérêts** (art. 38.6 RGPD — à confirmer) si le DPO est aussi porteur du
-projet analysé.
+décision revient à l'exécutif. Si le DPO est aussi porteur ou
+pilote du projet analysé, le signaler par la seule formule « Point à
+vérifier — conflit d'intérêts du DPO qui porte ou pilote le projet — RGPD,
+art. 38.6 », sans énoncer la règle tant que le texte n'est pas reçu.
 
 **b) Garde-fou « double régime »** — avant toute analyse de fond, identifier
 le régime applicable :
@@ -242,7 +243,10 @@ Droits des personnes, information et formalités diffèrent.
 ```
 
 Une analyse menée sous le mauvais régime est fausse même si chaque étape est
-juste. Le régime identifié s'affiche en tête de la réponse, avant toute
+juste. Sans texte reçu, le régime s'affiche par la **seule question de
+finalité** ; aucun autre critère de rattachement (autorité, cumul) n'est
+mentionné, même pour conclure par la négative : « Point à vérifier — critère
+de rattachement au titre III — loi 78-17, art. 87 ». Le régime identifié s'affiche en tête de la réponse, avant toute
 répartition, analyse ou livrable, pour tout traitement proche de cette
 frontière (vidéo, PM, stationnement, sécurité). Détail →
 `references/analyse-situation.md` §2.
@@ -324,6 +328,8 @@ non reçu dans la session) :
 | « Le CCAS est une personne morale distincte, donc son propre responsable de traitement. » | « Point à vérifier — statut du CCAS et désignation du responsable de traitement — texte instituant le CCAS et acte de création du traitement. » |
 | « Aucune élimination sans le visa des archives (point à vérifier). » | « Point à vérifier — conditions d'élimination des archives publiques — code du patrimoine, partie réglementaire. » |
 | « Le titre III suppose deux conditions cumulatives. » | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
+| « Rien n'indique une autorité compétente, donc RGPD. » | « Finalité pénale : non identifiée. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
+| « Une note qui interdit l'usage ne crée pas de traitement. » | « Point à vérifier — effet d'une note de service sur l'existence d'un traitement — RGPD, art. 4 point 2. » |
 
 **Appel à `recherche-juridique`** en cas de : réforme récente, doctrine CEPD
 non stabilisée, jurisprudence complexe (CJUE, CE), ou identifiant officiel
@@ -446,12 +452,16 @@ appartient au responsable de traitement (garde-fou §5.2.a).
 14. **Règle de sortie (§5.3)** : aucune règle, délai, condition,
     qualification ou identifiant dont le texte primaire n'a pas été reçu
     n'est énoncé, même réservé ; points à vérifier listés ; sources
-    indisponibles dites avant l'abstention ? **Contrôle ligne par ligne** :
-    pour chaque phrase qui dit ce que le droit impose, interdit ou qualifie
+    indisponibles dites avant l'abstention ? **Avant de rédiger**, lister les
+    dispositions dont la sortie aura besoin et, si un outil de lecture est
+    disponible, les récupérer. **Contrôle ligne par ligne** : pour chaque
+    phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
     (« doit », « ne peut », « jamais », « est exclu », « s'applique »,
-    « court », « est un / une » + qualification juridique), désigner l'appel
-    d'outil de la session qui en restitue le texte ; à défaut, la remplacer
-    par la formule « Sortie sans texte reçu » de la carte.
+    « court », « est un / une » + qualification juridique, et les formes
+    atténuées : « dépend de », « ne crée pas », « relève de », « est à
+    examiner si », condition au conditionnel), désigner l'appel d'outil de la
+    session qui en restitue le texte ; à défaut, la remplacer par la formule
+    « Sortie sans texte reçu » de la carte.
 15. **BASCULE (§5.4)** émise avant chaque volet confié, attribution
     maintenue jusque dans la synthèse, disponibilité du skill nommé dite à
     chaque renvoi ?

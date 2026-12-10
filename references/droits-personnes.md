@@ -40,6 +40,8 @@ le 2026-12-10 : à relire en session avant usage.
    demande CADA/CRPA, ou les deux (§5.8) ?
 2. DATER LA RÉCEPTION — le délai d'un mois court dès réception de la
    demande par la collectivité, quel que soit le service destinataire.
+   (Sortie sans texte reçu : « Point à vérifier — notion de réception de la
+   demande et point de départ du délai — RGPD, art. 12.3 ».)
 3. IDENTIFIER — régime applicable (RGPD / Police-Justice), responsable
    de traitement concerné, traitements visés.
 4. VÉRIFIER L'IDENTITÉ — de façon proportionnée (§5.6) ; tiers → §5.7.
@@ -382,6 +384,8 @@ Vérifier la source officielle avant de conclure sur :
   proportionnalité (doctrine CNIL — à dater).
 - **Laisser courir le délai** parce que « c'est le DPO qui gère » : le délai
   engage la collectivité dès réception, par n'importe quel service.
+  > Sortie sans texte reçu : « Point à vérifier — notion de réception de la
+  > demande et point de départ du délai — RGPD, art. 12.3 ».
 - **Présenter la demande de justificatif d'identité comme suspensive** du
   délai : l'art. 12.6 ne le prévoit pas.
 - **Effacer des archives publiques sans le visa** du contrôle scientifique
