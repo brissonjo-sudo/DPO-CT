@@ -45,8 +45,10 @@ consolidée).
   (LEGIARTI000037817631, relevé le 2026-12-10 — à relire en session avant
   usage ; détail §5.5) : ne pas dérouler l'AIPD RGPD sans ce contrôle
   (STOP RÉGIME, `SKILL.md` §5.2.b).
+  > Sortie sans texte reçu : « Point à vérifier — régime d'analyse d'impact et de consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631) ».
 - **Responsable de traitement** : commune, EPCI, CCAS ? L'AIPD est **sa**
   responsabilité, pas celle du DPO ni du sous-traitant.
+  > Sortie sans texte reçu : « Point à vérifier — responsabilité de la réalisation de l'AIPD — RGPD, art. 35.1 et art. 35.2 ».
 - **État du projet** : pas encore déployé (situation nominale) ou déjà en
   production (AIPD de régularisation, à signaler comme telle) ?
 - **Critères de risque** présents : données sensibles, mineurs ou personnes
@@ -66,11 +68,13 @@ consolidée).
   lu sur cnil.fr le 2026-12-10 — à relire en session avant usage). Une
   seule analyse peut couvrir des opérations similaires à risques élevés
   similaires.
+  > Sortie sans texte reçu : « Point à vérifier — condition de l'obligation d'AIPD et moment de sa réalisation — RGPD, art. 35.1 ».
 - L'art. 35.3 RGPD cite des cas où l'AIPD est « en particulier » requise
   (même lecture, même réserve) : décisions fondées sur une évaluation
   automatisée systématique et approfondie ; traitement à grande échelle de
   données de l'art. 9.1 ou de l'art. 10 ; surveillance systématique à
   grande échelle d'une zone accessible au public.
+  > Sortie sans texte reçu : « Point à vérifier — cas où l'AIPD est requise en particulier — RGPD, art. 35.3 ».
 - Ordre d'analyse : **liste CNIL « AIPD obligatoire »** (dispense de
   raisonner) → **liste CNIL « AIPD non requise »** (dispense inverse) →
   **critères G29/CEPD** hors listes. Les deux listes se vérifient en ligne
@@ -86,8 +90,10 @@ consolidée).
     avant toute conclusion fondée sur le nombre de types.
   - Aucune modification ultérieure n'a été constatée sur les pages lues ;
     cela ne la démontre pas : vérifier.
+    > Sortie sans texte reçu : « Point à vérifier — contenu, nombre de types et ordre d'application des listes CNIL (AIPD requise / non requise) — délibérations CNIL n° 2018-327 et n° 2019-118, à consulter sur cnil.fr, version datée ».
 - Dans le doute, la CNIL recommande de mener l'AIPD : bonne pratique à
   distinguer de l'obligation.
+  > Sortie sans texte reçu : « Point à vérifier — portée de la recommandation de la CNIL en cas de doute — doctrine CNIL, à consulter sur cnil.fr ».
 
 ### 5.2 Les 9 critères G29/CEPD — règle des 2 critères
 
@@ -107,11 +113,13 @@ sont repris de la page CNIL « Ce qu'il faut savoir sur l'analyse d'impact »
 7. personnes vulnérables (patients, personnes âgées, enfants, etc.) ;
 8. usage innovant (utilisation d'une nouvelle technologie) ;
 9. exclusion du bénéfice d'un droit ou d'un contrat.
+> Sortie sans texte reçu : « Point à vérifier — libellé des neuf critères d'évaluation du risque — page CNIL « Ce qu'il faut savoir sur l'analyse d'impact » ; lignes directrices G29/CEPD (WP248), version à confirmer ».
 
 **Règle des 2 critères** (même page CNIL) : au moins deux critères
 remplis, ou un critère mais un risque élevé apprécié par le responsable de
 traitement → AIPD requise. L'appréciation se motive, dans un sens comme
 dans l'autre. Les libellés du texte du G29 lui-même restent à confirmer.
+> Sortie sans texte reçu : « Point à vérifier — règle des deux critères et appréciation du risque élevé — page CNIL « Ce qu'il faut savoir sur l'analyse d'impact » ; lignes directrices G29/CEPD (WP248) ».
 
 ### 5.3 Cas fréquents en collectivité qui déclenchent
 
@@ -125,6 +133,7 @@ dans l'autre. Les libellés du texte du G29 lui-même restent à confirmer.
   portails familles, biométrie de cantine — régime spécifique à vérifier).
 - **Géolocalisation** (véhicules, agents, applications) : surveillance
   systématique probable ; volet RH → frontière `drh-fpt`.
+  > Sortie sans texte reçu : « Point à vérifier — niveau de risque et critères atteints par les cas types de collectivité — listes CNIL en vigueur (délibérations n° 2018-327 et n° 2019-118) et critères G29/CEPD ».
 
 Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
 
@@ -148,11 +157,14 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
   gravité) ; validation (décision du responsable de traitement). Le
   contenu de l'art. 35.7 se range dans ces parties ; vérifier que a) à d)
   y figurent.
+  > Sortie sans texte reçu : « Point à vérifier — quatre parties de l'AIPD et rattachement du contenu de l'art. 35.7 — méthode CNIL (PIA), page cnil.fr à consulter ; RGPD, art. 35.7 ».
 - **Outil PIA de la CNIL** : logiciel libre recommandé, non obligatoire.
   Version à dater si citée.
+  > Sortie sans texte reçu : « Point à vérifier — statut de l'outil PIA de la CNIL (recommandé ou non) — guide et outil PIA de la CNIL, version à dater ».
 - L'AIPD se mène **AVANT la mise en œuvre** du traitement. Projet déjà
   déployé : AIPD de régularisation, l'écart se signale au responsable de
   traitement.
+  > Sortie sans texte reçu : « Point à vérifier — moment de réalisation de l'AIPD et AIPD de régularisation — RGPD, art. 35.1 ».
 - **Conseil du DPO** : le responsable de traitement demande conseil au
   DPO, si un DPO est désigné (art. 35.2 RGPD, texte lu sur cnil.fr le
   2026-12-10 — à relire en session avant usage). Le texte ne parle pas
@@ -160,12 +172,14 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
   pratique de traçabilité. Le DPO conseille ; il ne rédige pas l'AIPD à la
   place du responsable de traitement et ne la « valide » pas (garde-fou
   `SKILL.md` §5.2.a).
+  > Sortie sans texte reçu : « Point à vérifier — rôle du DPO dans l'AIPD (conseil, rédaction, validation) et formalisation de son avis — RGPD, art. 35.2 et art. 39 ; doctrine CNIL ».
 - Mesures de sécurité évaluées ici, définies ailleurs →
   `securite-traitements.md`.
 - **Révision** : à chaque évolution substantielle du traitement (finalité,
   périmètre, technologie, sous-traitant) et à échéance régulière (bonne
   pratique : revue périodique, à intégrer au plan d'action →
   `gouvernance-registre.md`).
+  > Sortie sans texte reçu : « Point à vérifier — obligation de révision de l'AIPD en cas d'évolution du traitement — RGPD, art. 35 — à confirmer en version consolidée ».
 
 ### 5.5 Consultation préalable de la CNIL (art. 36 RGPD — à confirmer)
 
@@ -174,16 +188,20 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
   pour l'atténuer (art. 36.1 RGPD, texte lu sur cnil.fr le 2026-12-10 — à
   relire en session avant usage). « Risque résiduel élevé » en est une
   paraphrase fidèle.
+  > Sortie sans texte reçu : « Point à vérifier — déclencheur de la consultation préalable de la CNIL — RGPD, art. 36.1 ».
 - **Délais** (art. 36.2, même lecture et même réserve) : avis écrit de la
   CNIL dans un délai maximum de huit semaines à compter de la réception de
   la demande, prolongeable de six semaines selon la complexité ; le
   responsable est informé de la prolongation et de ses motifs dans le
   mois ; délais suspendus jusqu'à obtention des informations demandées.
+  > Sortie sans texte reçu : « Point à vérifier — délais de réponse de la CNIL à la consultation préalable — RGPD, art. 36.2 ».
 - **Dossier** (art. 36.3, même lecture et même réserve) : responsabilités
   respectives (responsable, responsables conjoints, sous-traitants) ;
   finalités et moyens ; mesures et garanties prévues ; coordonnées du DPO
   le cas échéant ; l'AIPD ; toute autre information demandée par la CNIL.
+  > Sortie sans texte reçu : « Point à vérifier — contenu du dossier de consultation préalable — RGPD, art. 36.3 ».
 - La consultation précède la mise en œuvre ; le traitement attend.
+  > Sortie sans texte reçu : « Point à vérifier — effet de la consultation préalable sur la mise en œuvre du traitement — RGPD, art. 36 ».
 - **Régime Police-Justice** : analyse d'impact et consultation préalable
   relèvent de l'art. 90 de la loi 78-17 (LEGIARTI000037817631, relevé le
   2026-12-10 — à relire en session avant usage). Traitement pour le compte
@@ -195,6 +213,7 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
   procédures) ; délais de l'art. 34 de la loi. Ce déclencheur diffère de
   l'art. 36 RGPD : ne pas transposer la logique RGPD. Sécurité et
   journalisation du titre III : `securite-traitements.md`.
+  > Sortie sans texte reçu : « Point à vérifier — consultation préalable et analyse d'impact en Police-Justice (déclencheurs, délais, destinataire) — loi 78-17, art. 90 (LEGIARTI000037817631), art. 33 et art. 34 ».
 - Alternative à instruire d'abord : renforcer les mesures pour ramener le
   risque résiduel à un niveau acceptable.
 
@@ -244,15 +263,18 @@ conclure sur :
 - **« On a toujours fait comme ça »** : l'ancienneté d'un traitement ne
   dispense de rien ; les traitements antérieurs à 2018 restent soumis à
   l'obligation si le risque est élevé.
+  > Sortie sans texte reçu : « Point à vérifier — application de l'obligation d'AIPD aux traitements antérieurs à 2018 — RGPD, art. 35.1 ».
 - **AIPD générique du sous-traitant** : un document éditeur non
   contextualisé ne vaut pas AIPD du responsable de traitement. Il sert
   d'intrant ; l'analyse se refait sur le traitement réel de la
   collectivité.
+  > Sortie sans texte reçu : « Point à vérifier — valeur d'une AIPD fournie par le sous-traitant — RGPD, art. 35.1 ; doctrine CNIL ».
 - **Oublier le régime Police-Justice** : analyse d'impact et consultation
   préalable propres au titre III (art. 90 de la loi 78-17, §5.5) — ne pas
   plaquer la trame ni le déclencheur RGPD.
 - **DPO rédacteur-valideur** : cumul à écarter ; le DPO conseille et rend
   un avis, le responsable de traitement porte et valide (§5.2.a).
+  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO et responsable de traitement dans l'AIPD — RGPD, art. 35.2 et art. 38.6 ».
 - **« Pas d'AIPD » sans trace écrite** : l'absence d'AIPD se motive et se
   documente.
 
