@@ -1,5 +1,11 @@
 # Générateur — Fiche de registre des activités de traitement (art. 30)
 
+> Consignes internes : les numéros d'article et les références de ce modèle
+> sont des repères de travail. Sans texte primaire reçu en session, ne pas les
+> reprendre dans la sortie (rubriques et étiquettes entre parenthèses
+> comprises) : les remplacer par un point à vérifier (objet + source,
+> `SKILL.md` §5.3).
+
 ## 1. Objet et cas d'usage
 
 Créer ou mettre à jour une **fiche du registre des activités de traitement**
