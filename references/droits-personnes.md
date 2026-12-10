@@ -4,12 +4,14 @@
 
 ## 1. Périmètre / Exclusions
 
-**Couvre** : l'information des personnes (art. 13 et 14 RGPD — à confirmer
-en version consolidée), les droits d'accès, de rectification, d'effacement,
-de limitation, d'opposition et de portabilité, les directives post-mortem
-(loi 78-17 — à vérifier en session), l'encadrement des décisions
-individuelles automatisées (art. 22 — à confirmer) et l'instruction des
-demandes d'exercice de droits reçues par la collectivité.
+**Couvre** : l'information des personnes (art. 13 et 14 RGPD), les droits
+d'accès, de rectification, d'effacement, de limitation, d'opposition et de
+portabilité, la notification aux destinataires (art. 19), les directives
+post-mortem (loi 78-17, art. 84 et 85), le droit de ne pas faire l'objet
+d'une décision fondée exclusivement sur un traitement automatisé (art. 22)
+et l'instruction des demandes d'exercice de droits reçues par la
+collectivité. Les articles RGPD sont cités d'après le texte lu sur cnil.fr
+le 2026-12-10 : à relire en session avant usage.
 
 **Exclut** :
 - la plainte d'une personne auprès de la CNIL et ses suites →
@@ -36,8 +38,8 @@ demandes d'exercice de droits reçues par la collectivité.
 ```
 1. QUALIFIER LA DEMANDE — quel(s) droit(s) invoqué(s) ? Demande RGPD,
    demande CADA/CRPA, ou les deux (§5.8) ?
-2. DATER LA RÉCEPTION — le délai d'un mois court dès réception par la
-   collectivité, quel que soit le service destinataire.
+2. DATER LA RÉCEPTION — le délai d'un mois court dès réception de la
+   demande par la collectivité, quel que soit le service destinataire.
 3. IDENTIFIER — régime applicable (RGPD / Police-Justice), responsable
    de traitement concerné, traitements visés.
 4. VÉRIFIER L'IDENTITÉ — de façon proportionnée (§5.6) ; tiers → §5.7.
@@ -47,7 +49,9 @@ demandes d'exercice de droits reçues par la collectivité.
    recours). Décision du responsable de traitement ; le DPO instruit
    et recommande.
 7. RÉPONDRE — dans le délai, sans divulguer de données de tiers →
-   assets/reponse-droits-modele.md.
+   assets/reponse-droits-modele.md. Revue humaine avant envoi (`SKILL.md`
+   §8). Rectification, effacement ou limitation : notifier les
+   destinataires (§5.2).
 8. TRACER — registre des demandes, RETEX si lacune d'information.
 ```
 
@@ -60,8 +64,8 @@ demandes d'exercice de droits reçues par la collectivité.
 - **Régime** : RGPD ou Police-Justice (fichier PM, vidéoverbalisation) ?
   Sous le titre III de la loi 78-17, l'accès s'exerce **directement** auprès
   du responsable ; la voie **indirecte** (via la CNIL) n'est ouverte qu'en
-  cas de restriction (§5.9). Vidéoprotection : §5.10. Vérifier en session,
-  jamais de mémoire (STOP RÉGIME).
+  cas de restriction (§5.9). Vidéoprotection : §5.10. Revérifier en session
+  (STOP RÉGIME).
 - **Responsable de traitement** : commune, CCAS, EPCI, État (état civil,
   élections) ? La réponse en dépend.
 - **Date de réception** par la collectivité (tout canal, tout service).
@@ -69,67 +73,166 @@ demandes d'exercice de droits reçues par la collectivité.
   héritier ?
 - **Traitement visé** : base légale (conditionne opposition et
   portabilité), statut d'archive publique (conditionne l'effacement).
-- Demande **manifestement infondée ou excessive** (répétitive) ?
+- Demande **manifestement infondée ou excessive** (répétitive) ? En
+  titre III, « manifestement infondée ou abusive » (art. 109 loi 78-17).
 
 ---
 
 ## 5. Règles métier
 
-### 5.1 Information à deux niveaux (art. 13/14 — à confirmer)
-Informer **au moment de la collecte** (art. 13) ou dans un délai raisonnable
-si collecte indirecte (art. 14). Pratiquer l'information **à deux niveaux** :
-mention courte sur le support de collecte (finalité, responsable, droits,
-renvoi) + notice complète accessible (site, affichage, document remis).
-Contenus obligatoires : vérifier la liste des articles en version
-consolidée. Générateur → `assets/mention-information-modele.md`.
+### 5.1 Information à deux niveaux (art. 12 à 14 RGPD)
+Informer **au moment de la collecte** (art. 13) ou, si collecte indirecte,
+dans un délai raisonnable, un mois au plus après l'obtention des données
+(art. 14.3) (textes lus sur cnil.fr le 2026-12-10 — à relire en session
+avant usage). Pratiquer l'information **à deux niveaux** : mention courte
+sur le support de collecte (finalité, responsable, droits, renvoi) + notice
+complète accessible (site, affichage, document remis).
+
+Contenus à ne pas omettre (art. 13.1, 13.2, 14.1, 14.2) : identité et
+coordonnées du responsable et du DPO, finalités et base légale, catégories
+de données (collecte indirecte), source des données dont, le cas échéant,
+les sources accessibles au public (collecte indirecte), destinataires,
+transferts et moyens d'en obtenir copie des garanties, durée ou critères de
+durée, droits, droit de retirer le consentement si la base est le
+consentement, droit de réclamation auprès de la CNIL, décision automatisée
+et profilage. La mention d'intérêts légitimes est sans objet pour les
+missions des autorités publiques (art. 6.1 al. 2 : le point f) ne s'applique
+pas à elles).
+
+**Ne pas taire un droit** : l'art. 13.2 b) vise l'existence des droits
+d'accès, de rectification, d'effacement, de limitation, d'opposition et de
+portabilité, sans filtre « applicable ». Lister chaque droit ou dire
+expressément qu'il est exclu (portabilité : art. 20.3 ; opposition limitée
+à l'art. 6.1 e) ou f) : art. 21.1).
+
+Mentions nationales (loi 78-17, art. 48, LEGIARTI000043887431, relevé le
+2026-12-10 — à relire en session avant usage) : droit de définir des
+directives post-mortem (art. 85) ; information du mineur de moins de 15 ans
+en langage clair et facilement accessible. Exceptions pour les traitements
+de l'État intéressant la sécurité publique (collecte indirecte) et les
+administrations de contrôle ou de recouvrement, si l'acte instaurant le
+traitement le prévoit.
+
+Générateur → `assets/mention-information-modele.md`.
 
 ### 5.2 Chaque droit avec ses limites en contexte public
 - **Accès** : confirmation du traitement + copie des données + informations
   associées. Ne pas confondre avec la communication de documents (§5.8).
-  L'art. 15 n'implique ni l'accès à des données inexistantes ou non
-  conservées, ni leur reconstitution (CE, 20/10/2026, n° 511156, inédit au
-  recueil Lebon — décision d'espèce ; elle ne traite pas d'une destruction
-  postérieure à la demande).
+  Informations associées (art. 15.1 a) à h), 15.2, 15.3) : finalités,
+  catégories de données, destinataires, durée ou critères, existence des
+  droits, droit de réclamation, source, décision automatisée et profilage,
+  garanties en cas de transfert, copie. L'art. 15 n'implique ni l'accès à
+  des données inexistantes ou non conservées, ni leur reconstitution (CE,
+  20/10/2026, n° 511156, CETATEXT000055005485, relevé le 2026-12-10 — à
+  relire en session avant usage ; inédit au recueil Lebon — décision
+  d'espèce portant sur un employeur privé (géolocalisation), non sur une
+  collectivité ; elle ne traite pas d'une destruction postérieure à la
+  demande). En cas de risque de dissimulation ou de disparition des
+  données, le juge peut ordonner toute mesure pour l'éviter, y compris en
+  référé (loi 78-17, art. 49 al. 1, LEGIARTI000043887429, relevé le
+  2026-12-10) : geler les données visées dès réception d'une demande
+  d'accès.
 - **Rectification** : données inexactes ou incomplètes. Attention aux actes
   authentiques (état civil) : procédures sectorielles propres — vérifier.
 - **Effacement** : cède devant l'**obligation légale** et l'**archivage
   public**. Tout document de la collectivité est une archive publique :
-  aucune élimination sans croisement avec le code du patrimoine et le visa
-  du directeur des archives départementales — à vérifier (renvoi
-  `references/socle-sources-verification.md` §4).
+  aucune élimination sans le visa de la personne chargée du contrôle
+  scientifique et technique de l'État sur les archives (code du patrimoine,
+  art. R. 212-14, LEGIARTI000042982389 : « Toute élimination est interdite
+  sans ce visa » ; liste fixée par accord avec l'administration des
+  archives, art. L. 212-2, LEGIARTI000019202835 — relevés le 2026-12-10, à
+  relire en session avant usage). Identifier localement qui exerce ce
+  contrôle (en pratique les archives départementales — à vérifier).
+  Pour les traitements à des fins archivistiques dans l'intérêt public, les
+  droits des art. 15, 16 et 18 à 21 RGPD ne s'appliquent pas dans la mesure
+  où ils rendent impossible ou entravent sérieusement ces finalités (loi
+  78-17, art. 78, LEGIARTI000037813966, relevé le 2026-12-10). Renvoi
+  `references/socle-sources-verification.md` §4.
 - **Limitation** : gel temporaire, notamment pendant la vérification d'une
   contestation d'exactitude.
+- **Notification aux destinataires** (art. 19) : en cas de rectification,
+  d'effacement **ou de limitation**, notifier chaque destinataire auquel les
+  données ont été communiquées, sauf impossibilité ou efforts
+  disproportionnés ; informer la personne de ces destinataires si elle le
+  demande (texte lu sur cnil.fr le 2026-12-10 — à relire en session avant
+  usage).
 - **Opposition** : suppose des « raisons tenant à la situation
-  particulière » et **ne s'applique pas aux traitements obligatoires**
-  (obligation légale). Pour les traitements en mission d'intérêt public,
-  elle s'examine — elle ne s'accorde pas d'office.
+  particulière » (art. 21.1, limité aux traitements fondés sur l'art. 6.1 e)
+  ou f)) et **ne s'applique pas aux traitements obligatoires** (obligation
+  légale), ni lorsqu'une disposition expresse de l'acte instaurant le
+  traitement l'écarte dans les conditions de l'art. 23 RGPD (loi 78-17,
+  art. 56, LEGIARTI000037823103, relevé le 2026-12-10 — à relire en session
+  avant usage). Pour les traitements en mission d'intérêt public, elle
+  s'examine — elle ne s'accorde pas d'office.
 - **Portabilité** : vise les bases **consentement** et **contrat**, avec
-  traitement automatisé — **rare en collectivité**, où la base dominante est
-  la mission d'intérêt public. Ne pas la promettre par défaut.
-- **Directives post-mortem** et droits des héritiers : régime propre à la
-  loi 78-17 — **à vérifier en session**, jamais de mémoire.
-- **Décision individuelle automatisée** (art. 22 — à confirmer) : interdiction
-  de principe avec exceptions ; garanties (intervention humaine) à vérifier
-  avant tout téléservice à décision automatique.
+  traitement automatisé (art. 20.1 a) et b)). **Exclue** pour le traitement
+  nécessaire à l'exécution d'une mission d'intérêt public ou relevant de
+  l'exercice de l'autorité publique dont est investi le responsable
+  (art. 20.3, texte lu sur cnil.fr le 2026-12-10 — à relire en session
+  avant usage) : exclusion centrale pour une collectivité, où la base
+  dominante est la mission d'intérêt public. Ne pas la promettre par
+  défaut ; la variante portabilité du gabarit de réponse sera le plus
+  souvent sans objet.
+- **Directives post-mortem** et droits des héritiers : les droits
+  s'éteignent au décès (loi 78-17, art. 84). Ils peuvent être exercés selon
+  les directives générales ou particulières du défunt (art. 85 I) ; à
+  défaut, les héritiers ne les exercent que dans la mesure nécessaire à
+  l'organisation et au règlement de la succession, ou à la prise en compte
+  du décès (art. 85 II) ; le respect des directives est sans préjudice du
+  régime des archives publiques (LEGIARTI000037813984 et
+  LEGIARTI000039280582, relevés le 2026-12-10 — à relire en session avant
+  usage).
+- **Décision individuelle automatisée** (art. 22 RGPD) : la personne a le
+  **droit** de ne pas faire l'objet d'une décision fondée exclusivement sur
+  un traitement automatisé produisant des effets juridiques ou l'affectant
+  de manière significative. Exceptions (art. 22.2) : contrat, droit de
+  l'Union ou de l'État membre avec mesures appropriées, consentement
+  explicite. Garanties (art. 22.3) : intervention humaine, expression du
+  point de vue, contestation ; limites pour les données sensibles
+  (art. 22.4) (texte lu sur cnil.fr le 2026-12-10 — à relire en session
+  avant usage). La qualification d'« interdiction de principe » relève de la
+  jurisprudence, non lue : ne pas l'affirmer sans la citer.
 
 ### 5.3 Délais
-Réponse dans **un mois** à compter de la réception par la collectivité,
-**prolongeable de deux mois** en cas de complexité ou de nombre de demandes
-— à confirmer en version consolidée. La prolongation s'annonce au demandeur
-**dans le premier mois**, motivée. Le délai court même si la demande arrive
+Art. 12.3 RGPD (texte lu sur cnil.fr le 2026-12-10 — à relire en session
+avant usage) : réponse « dans les meilleurs délais et en tout état de cause
+dans un délai d'un mois à compter de la réception de la demande », délai
+**prolongeable de deux mois** compte tenu de la complexité et du nombre de
+demandes ; la personne est informée de la prolongation et des motifs du
+report **dans le premier mois**. Le délai court même si la demande arrive
 au mauvais service : organiser le circuit interne de remontée au DPO.
+Rappel à l'ordre d'une commune par la CNIL sur ce fondement : CE,
+31/12/2025, n° 497866 (CETATEXT000053277545, relevé le 2026-12-10 — à
+relire en session avant usage).
 
 ### 5.4 Gratuité
-Réponse **gratuite**. Facturation ou refus possibles uniquement pour les
-demandes **manifestement infondées ou excessives** (notamment répétitives) —
-charge de la démonstration côté collectivité, à documenter.
+Réponse **gratuite** (art. 12.5 RGPD, texte lu sur cnil.fr le 2026-12-10 —
+à relire en session avant usage). Facturation de frais raisonnables ou
+refus possibles uniquement pour les demandes **manifestement infondées ou
+excessives** (notamment répétitives) ; il incombe au responsable de
+démontrer ce caractère : charge de la démonstration côté collectivité, à
+documenter. En titre III : « manifestement infondée ou **abusive** » (loi
+78-17, art. 109, LEGIARTI000037817694, relevé le 2026-12-10).
 
 ### 5.5 Refus
 Tout refus (total ou partiel) est **motivé** et mentionne les **voies de
-recours** : réclamation auprès de la CNIL et recours juridictionnel. Le
-refus est une décision du **responsable de traitement**, sur avis du DPO.
+recours** : réclamation auprès de la CNIL et recours juridictionnel. Il est
+notifié sans tarder et au plus tard dans le délai d'un mois à compter de la
+réception de la demande (art. 12.4 RGPD, texte lu sur cnil.fr le
+2026-12-10 — à relire en session avant usage). Le refus est une décision du
+**responsable de traitement**, sur avis du DPO.
 
 ### 5.6 Vérification d'identité proportionnée
+Art. 12.6 RGPD (texte lu sur cnil.fr le 2026-12-10 — à relire en session
+avant usage) : en cas de **doutes raisonnables** quant à l'identité, le
+responsable peut demander les informations supplémentaires nécessaires pour
+la confirmer. Le texte ne prévoit **aucune suspension du délai** de l'art. 12
+du fait de cette demande : ne pas présenter « la demande de justificatif
+suspend le délai » comme règle textuelle. L'effet sur le délai n'est pas
+établi (lignes directrices CEPD sur le droit d'accès non lues) : traiter le
+délai comme courant, demander le justificatif sans attendre, et signaler le
+point au responsable de traitement.
+
 Pas de pièce d'identité **systématique** — doctrine CNIL, **à dater lors de
 la citation**. Proportionner au doute raisonnable et à la sensibilité des
 données : un usager connu répondant depuis son compte de téléservice n'a
@@ -142,8 +245,8 @@ nécessaire, non conservée au-delà du besoin.
   l'autorité parentale ; attention aux situations familiales conflictuelles.
 - **Avocat / mandataire** : exiger un mandat exprès de la personne.
 - **Héritier** : pas de droit d'accès général aux données du défunt ;
-  régime des directives post-mortem et exceptions loi 78-17 — à vérifier
-  en session avant toute réponse.
+  régime des directives post-mortem (§5.2 ; loi 78-17, art. 84 et 85) —
+  revérifier en session avant toute réponse.
 
 ### 5.8 RGPD ≠ CADA
 Ne pas confondre le **droit d'accès RGPD** (la personne accède à **ses**
@@ -166,23 +269,40 @@ Le refus ou la limitation d'accès est notifié et motivé, sauf si cette
 information compromet ces objectifs ; les motifs sont consignés et tenus à
 la disposition de la CNIL. La personne est alors informée qu'elle peut
 exercer ses droits **par l'intermédiaire de la CNIL** (art. 108) et, hors
-la seule restriction de l'information de l'art. 104, former un recours
+le cas où la restriction porte sur les seules informations du II de
+l'art. 104 (art. 107 IV, renvoyant au 1° du II), former un recours
 juridictionnel.
-Art. 105, 107 et 108 lus le 03/11/2026 : **revérifier en session** avant
-citation. Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
+
+Opposition pour motifs légitimes possible en titre III, sauf obligation
+légale ou exclusion par l'acte instaurant le traitement (art. 110).
+Données figurant dans une décision ou un dossier judiciaire pénal : accès,
+rectification et effacement régis par le code de procédure pénale
+(art. 111).
+
+Art. 104 à 111 relevés le 2026-12-10 (LEGIARTI000037817684 à
+LEGIARTI000037817698, art. 104 à 111 dans l'ordre) : à relire en session
+avant citation. Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
 
 ### 5.10 Personnes filmées par un système de vidéoprotection
-Texte propre : CSI, art. **R. 253-6** (en vigueur depuis le 30/11/2023, lu
-le 03/11/2026 — revérifier avant citation). Qualifier d'abord le régime
+Texte propre : CSI, art. **R. 253-6** (LEGIARTI000048476439, en vigueur
+depuis le 30/11/2023, version unique, relevé le 2026-12-10 — à relire en
+session avant usage). Information du public : affiches ou panonceaux avec
+pictogramme caméra, mentionnant au moins l'identité du responsable, les
+finalités et les droits ; le reste par tout autre moyen (R. 253-6 I). Qualifier d'abord le régime
 **finalité par finalité** (`analyse-situation.md` §2), puis :
 - **titre II** (RGPD) : accès, rectification, limitation exercés
   **directement** auprès du responsable du système (art. 15, 16, 18 RGPD) ;
   effacement le cas échéant (art. 17). Si l'accès est restreint (art. 23
-  RGPD : sécurité nationale, menaces pour la sécurité publique), la personne
-  l'exerce auprès de la CNIL (art. 52 loi 78-17) ;
+  RGPD : sécurité nationale, menaces pour la sécurité publique), si la
+  restriction est prévue par l'acte instaurant le traitement, la personne
+  l'exerce auprès de la CNIL (art. 52 loi 78-17, LEGIARTI000037823118) ;
 - **titre III** (Police-Justice) : accès, rectification, effacement,
   limitation exercés **directement** auprès du responsable (art. 105 et
-  106) ; en cas de restriction (art. 107), exercice via la CNIL (art. 108) ;
+  106) ; en cas de restriction (art. 107), exercice via la CNIL (art. 108).
+  Pour la vidéoprotection, R. 253-6 III ne retient que deux motifs de
+  restriction en titre III : éviter de gêner des enquêtes et procédures
+  administratives ou judiciaires, éviter de nuire à la prévention ou à la
+  détection d'infractions pénales, aux enquêtes ou aux poursuites ;
 - **titre IV** : droits exercés auprès de la CNIL (art. 118) ;
 - **visionnage** : toute personne concernée peut demander au responsable à
   visionner les enregistrements, sans préjudice de la copie (art. 15 RGPD)
@@ -203,10 +323,11 @@ Autorisation et doctrine d'emploi du système → skill **dpm-fpt**.
 | Étape | Acteur | Échéance | Point de contrôle |
 |---|---|---|---|
 | Réception + horodatage | Tout service → DPO | Immédiat | Circuit interne formalisé |
-| Vérification d'identité / mandat | DPO | Sans retarder l'instruction | Proportionnée (§5.6) |
+| Vérification d'identité / mandat | DPO | Sans retarder l'instruction ; le délai n'est pas textuellement suspendu | Proportionnée (§5.6) |
 | Instruction | DPO + service métier | Dans le mois | Limites du droit en contexte public |
-| Prolongation éventuelle | Responsable de traitement | Annoncée dans le 1er mois | Motivée — à confirmer |
-| Réponse | Responsable de traitement | 1 mois (+2 si complexité — à confirmer) | Pas de données de tiers ; refus motivé + recours |
+| Prolongation éventuelle | Responsable de traitement | Annoncée dans le 1er mois (art. 12.3) | Motivée |
+| Réponse | Responsable de traitement | Dans les meilleurs délais, 1 mois au plus (+2 si complexité, art. 12.3) | Pas de données de tiers ; refus motivé + recours ; revue humaine avant envoi |
+| Notification aux destinataires | DPO + service métier | Après rectification, effacement ou limitation (art. 19) | Sauf impossibilité ou efforts disproportionnés |
 | Traçage | DPO | Au fil de l'eau | Registre des demandes |
 
 ---
@@ -215,9 +336,10 @@ Autorisation et doctrine d'emploi du système → skill **dpm-fpt**.
 
 Vérifier la source officielle avant de conclure sur :
 - le contenu obligatoire des mentions d'information (art. 13/14) ;
-- le délai exact et les conditions de prolongation ;
-- les directives post-mortem et droits des héritiers (loi 78-17 — jamais
-  de mémoire) ;
+- les effets d'une demande de justificatif d'identité sur le délai
+  (art. 12.6 : aucune suspension textuelle) ;
+- les directives post-mortem et droits des héritiers (loi 78-17, art. 84
+  et 85 — revérifier en session) ;
 - l'exercice des droits en régime Police-Justice (titre III) ;
 - les droits des personnes filmées (CSI, art. R. 253-6) ;
 - la procédure d'élimination d'archives publiques (code du patrimoine) ;
@@ -232,14 +354,22 @@ Vérifier la source officielle avant de conclure sur :
   proportionnalité (doctrine CNIL — à dater).
 - **Laisser courir le délai** parce que « c'est le DPO qui gère » : le délai
   engage la collectivité dès réception, par n'importe quel service.
-- **Effacer des archives publiques sans visa** des archives
-  départementales : l'effacement RGPD ne prime pas le code du patrimoine.
+- **Présenter la demande de justificatif d'identité comme suspensive** du
+  délai : l'art. 12.6 ne le prévoit pas.
+- **Effacer des archives publiques sans le visa** du contrôle scientifique
+  et technique de l'État (en pratique les archives départementales — à
+  vérifier) : l'effacement RGPD ne prime pas le code du patrimoine.
+- **Oublier de notifier les destinataires** après rectification, effacement
+  ou limitation (art. 19).
 - **Confondre CADA et RGPD** — ou répondre sous un seul régime à une demande
   qui relève des deux.
 - **Divulguer des données de tiers** dans les documents communiqués :
   occulter avant remise.
 - Promettre la **portabilité** pour un traitement en mission d'intérêt
-  public, ou accorder l'**opposition** contre un traitement obligatoire.
+  public (art. 20.3 l'exclut), ou accorder l'**opposition** contre un
+  traitement obligatoire.
+- Présenter l'art. 22 comme une « interdiction de principe » sans source :
+  le texte formule un droit.
 - Refuser sans **motivation ni voies de recours**.
 - Répondre sur un fichier Police-Justice comme s'il relevait du RGPD.
 - Oublier que le CCAS répond pour ses propres traitements.
@@ -248,11 +378,15 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 9. Données / références à vérifier
 
-- Art. 13, 14, 15 à 22 RGPD : citables avec la réserve « à confirmer en
-  version consolidée ».
-- Loi 78-17 (post-mortem, titre III, modalités nationales) : **jamais de
-  mémoire** — vérification en session obligatoire.
-- Décret 2019-536 (modalités d'exercice des droits) : à confirmer.
+- Art. 12 à 22 RGPD : texte lu sur cnil.fr le 2026-12-10 (rectificatif
+  JOUE du 23/05/2018 ; vigueur d'une modification ultérieure non
+  constatable par cette source) — à relire en session avant usage.
+- Loi 78-17 (post-mortem, titre III, modalités nationales) : articles
+  relevés le 2026-12-10 (identifiants au fil des §) — revérifier en session
+  avant citation.
+- Décret 2019-536 (modalités d'exercice des droits ; LEGITEXT000038567662) :
+  nouvelle version consolidée datée du 06/12/2026, contenu non lu — ne
+  citer aucun article sans relecture de cette version.
 - Code du patrimoine (élimination, visa) et CRPA (CADA) : à vérifier au
   cas d'espèce.
 - Doctrine CNIL (vérification d'identité, droit d'accès, modèles de
@@ -267,9 +401,10 @@ Vérifier la source officielle avant de conclure sur :
   `assets/reponse-droits-modele.md`. Éléments obligatoires : rappel de la
   demande et de sa date de réception, droit(s) instruit(s), réponse
   motivée, occultation des tiers, voies de recours (CNIL, juge) en cas de
-  refus, signature du responsable de traitement.
+  refus, signature du responsable de traitement. Sortie externe : revue
+  humaine obligatoire avant envoi (`SKILL.md` §8).
 - **Mention d'information** (deux niveaux) →
-  `assets/mention-information-modele.md`.
+  `assets/mention-information-modele.md`. Revue humaine avant publication.
 
 ---
 
@@ -284,7 +419,7 @@ Vérifier la source officielle avant de conclure sur :
   confirmer » sinon.
 - Fichier Police-Justice, dossier social, mineur en contexte familial
   conflictuel : risque **critique** — abstention si doute persistant,
-  vérification en session de la loi 78-17.
+  revérification en session de la loi 78-17.
 
 ---
 
@@ -302,7 +437,9 @@ Vérifier la source officielle avant de conclure sur :
 8. Refus motivé + voies de recours mentionnées ?
 9. Décision formellement portée par le responsable de traitement
    (garde-fou §5.2.a) ?
-10. Références loi 78-17 vérifiées en session (jamais de mémoire) ;
-    doctrine CNIL datée ?
-11. Livrable produit via le bon générateur (ou brouillon `[INCOMPLET]`) ?
+10. Références loi 78-17 revérifiées en session ; doctrine CNIL datée ?
+    Demande de justificatif non présentée comme suspensive du délai ?
+    Destinataires notifiés (art. 19) ?
+11. Livrable produit via le bon générateur (ou brouillon `[INCOMPLET]`),
+    revue humaine rappelée avant envoi ?
 12. Cas significatif → entrée `JOURNAL.md` proposée ?
