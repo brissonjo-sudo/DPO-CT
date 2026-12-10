@@ -119,6 +119,22 @@ class ValidateRepoTests(unittest.TestCase):
         path.write_text(text.replace("evue humaine", "electure"), encoding="utf-8")
         self.assertTrue(any("notification-violation" in e for e in self.errors()))
 
+    def test_formule_de_sortie_retiree_d_une_carte(self) -> None:
+        path = self.root / "references" / "violations.md"
+        path.write_text(
+            path.read_text(encoding="utf-8").replace(validate_repo.EXIT_MARK, "Sortie"),
+            encoding="utf-8",
+        )
+        self.assertTrue(any("violations.md" in e and "formule" in e for e in self.errors()))
+
+    def test_formule_de_sortie_dans_un_modele(self) -> None:
+        path = self.root / "assets" / "avis-dpo-modele.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + f"\n> {validate_repo.EXIT_MARK} : x\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("modèle de livrable" in e for e in self.errors()))
+
     def test_date_de_verification_posterieure(self) -> None:
         path = self.root / "SKILL.md"
         text = re.sub(

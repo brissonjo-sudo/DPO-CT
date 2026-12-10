@@ -78,6 +78,10 @@ EXTERNAL_ASSETS = (
     "reponse-droits-modele.md",
 )
 HUMAN_REVIEW = re.compile(r"revue humaine", re.IGNORECASE)
+# Règle de sortie : formule prête à l'emploi dans les cartes, jamais dans un modèle.
+EXIT_MARK = "Sortie sans texte reçu"
+EXIT_CARDS = BRANCH_FILES + ("analyse-situation.md", "socle-sources-verification.md")
+EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples")
 ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 FORBIDDEN_PATTERNS = {
@@ -360,6 +364,24 @@ def validate_human_review(validation: Validation, root: Path) -> None:
         )
 
 
+def validate_exit_rule(validation: Validation, root: Path) -> None:
+    """Règle de sortie : §5.3 outillé, formules dans les cartes, aucune dans les modèles."""
+    rule = section(read_text(root / "SKILL.md"), "### 5.3", "### 5.4")
+    for marker in EXIT_RULE_MARKERS:
+        validation.require(marker in rule, f"SKILL.md §5.3 : « {marker} » absent")
+    for name in EXIT_CARDS:
+        path = root / "references" / name
+        validation.require(
+            path.is_file() and EXIT_MARK in read_text(path),
+            f"references/{name} : aucune formule « {EXIT_MARK} »",
+        )
+    for path in sorted((root / "assets").glob("*.md")):
+        validation.require(
+            EXIT_MARK not in read_text(path),
+            f"assets/{path.name} : formule « {EXIT_MARK} » dans un modèle de livrable",
+        )
+
+
 def changelog_head(root: Path) -> tuple[str, str] | None:
     """(version, date) de l'entrée la plus récente du CHANGELOG."""
     path = root / "CHANGELOG.md"
@@ -418,6 +440,7 @@ def validate(root: Path = ROOT) -> Validation:
     validate_structure(validation, root)
     validate_boundary_sections(validation, root)
     validate_human_review(validation, root)
+    validate_exit_rule(validation, root)
     validate_dates(validation, root)
     validate_agents_state(validation, root, version)
     return validation

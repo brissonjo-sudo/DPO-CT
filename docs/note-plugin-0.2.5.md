@@ -14,6 +14,15 @@ de la review.
   à recalculer sur le commit effectivement épinglé (le fichier a encore évolué
   après la mesure de la review).
 
+## Préalable : qualification
+
+Ne pas épingler une révision de la 0.2.5 tant que la remesure interne sur la
+révision visée n'a pas réussi, règle de sortie comprise (grille
+`tests/comportement/grille.md`, révision 2). La tête `b365226` ne l'est pas
+(1/12, `tests/comportement/resultats-b365226.md`). Le commit à épingler, son
+empreinte et la date de fusion ne sont fixés qu'après cette qualification et
+la relecture du DPO humain.
+
 ## Ce qui change côté plugin
 
 1. **Épinglage** de `dpo-ct` : commit de `main` après fusion de la PR #7,
