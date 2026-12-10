@@ -25,11 +25,16 @@
 3. **Directive (UE) 2016/680 « Police-Justice »** — traitements à finalité
    pénale, transposée en droit interne (voir 4). Ne s'applique jamais
    directement à un traitement communal : passer par la loi de transposition.
+   > Sortie sans texte reçu : « Point à vérifier — application de la directive
+   > 2016/680 à un traitement communal — directive (UE) 2016/680 ; loi 78-17,
+   > titre III ».
 4. **Loi n° 78-17 « Informatique et Libertés »** (version consolidée) —
    marges de manœuvre nationales du RGPD (titre II), transposition
    Police-Justice (titre III), dispositions particulières. **Toujours lire le
    RGPD et la loi 78-17 ensemble** : la loi précise, complète ou déroge dans
    les marges permises.
+   > Sortie sans texte reçu : « Point à vérifier — articulation entre le RGPD
+   > et la loi 78-17 — loi 78-17 (version consolidée) ; RGPD ».
 5. **Décret n° 2019-536** (application de la loi 78-17) — procédures,
    modalités d'exercice des droits — à confirmer en version consolidée : une
    version consolidée du 06/12/2026 existe, **non lue** (voir §8). Ne citer
@@ -42,6 +47,8 @@
    qui s'impose au raisonnement RGPD.
 7. **Jurisprudence CJUE** — interprétation authentique du RGPD (transferts,
    responsabilité conjointe, notion de traitement). Prime sur toute doctrine.
+   > Sortie sans texte reçu : « Point à vérifier — portée de la jurisprudence
+   > CJUE sur l'interprétation du RGPD — Curia ».
 8. **Jurisprudence CE / juridictions françaises** — légalité des actes,
    contentieux CNIL, application aux personnes publiques.
 9. **Décisions et sanctions CNIL (formation restreinte)** — portée
@@ -50,6 +57,9 @@
     listes AIPD, FAQ) et **lignes directrices CEPD/EDPB** — non créatrices de
     droit mais structurantes en pratique : s'en écarter s'argumente. **Toujours
     dater la version.**
+   > Sortie sans texte reçu : « Point à vérifier — valeur de la doctrine CNIL
+   > et des lignes directrices CEPD — référentiels et lignes directrices datés
+   > ».
 11. **Doctrine institutionnelle** (ANSSI, DINUM, AATF, associations de DPO,
     CNFPT) — utile pour la pratique, **jamais** suffisante pour fonder seule
     une affirmation normative.
@@ -59,6 +69,8 @@ prime (*lex specialis* — ex. une durée fixée par le code du patrimoine prime
 un raisonnement générique de minimisation) ; à défaut, texte le plus récent.
 La doctrine ne prime jamais un texte ou la CJUE. **Signaler explicitement**
 tout conflit détecté plutôt que de le masquer.
+> Sortie sans texte reçu : « Point à vérifier — règle de conflit entre normes
+> et place de la doctrine — hiérarchie des sources (§1) ; *lex specialis* ».
 
 ---
 
@@ -118,12 +130,18 @@ la sécurité publique entre dans le champ du titre III : la vidéoprotection
 finalité et de l'autorité. Un même dispositif peut relever des **deux
 régimes selon la finalité poursuivie**. En cas de doute : vérifier (matrice
 §2.2), et afficher le STOP RÉGIME (`SKILL.md` §5.2.b).
+> Sortie sans texte reçu : « Point à vérifier — critère de rattachement au
+> titre III (finalité et autorité compétente) et régime de la vidéoprotection
+> et de la vidéoverbalisation — loi 78-17, art. 87 ».
 
 ### Désigner le responsable de traitement avant de conclure
 Commune, EPCI, CCAS (personne morale distincte !), syndicat, État (maire
 agissant au nom de l'État : état civil, élections — la répartition des rôles
 diffère) : ne jamais analyser un traitement sans avoir nommé son responsable.
 Les obligations, le registre et les réponses aux personnes en dépendent.
+> Sortie sans texte reçu : « Point à vérifier — statut du CCAS et répartition
+> des rôles en état civil et en élections — CASF ; textes sur l'état civil et
+> les élections ».
 
 ### Ne jamais retenir le consentement par défaut
 Pour une personne publique, la base légale naturelle est la **mission
@@ -131,17 +149,24 @@ d'intérêt public** ou l'**obligation légale** (art. 6 RGPD — à confirmer).
 Le consentement, rarement libre vis-à-vis d'une administration, ne se retient
 que pour des traitements réellement facultatifs (newsletter, photos...).
 Requalifier systématiquement un « consentement » annoncé.
+> Sortie sans texte reçu : « Point à vérifier — base légale d'une personne
+> publique et place du consentement — RGPD, art. 6 ».
 
 ### Suivre le renvoi jusqu'à la source qui contient la règle
 Le RGPD renvoie à la loi nationale, la loi au décret, la CNIL à ses
 référentiels. Une durée de conservation opposable vient d'un texte sectoriel,
 d'un référentiel CNIL daté ou d'une décision locale documentée — pas d'une
 intuition.
+> Sortie sans texte reçu : « Point à vérifier — source d'une durée de
+> conservation opposable — texte sectoriel ; référentiels CNIL (version datée)
+> ».
 
 ### Distinguer obligation et bonne pratique
 Beaucoup de mesures recommandées par la CNIL sont des bonnes pratiques, pas
 des obligations. Ne jamais présenter l'une pour l'autre : la recommandation
 s'argumente, l'obligation se cite.
+> Sortie sans texte reçu : « Point à vérifier — caractère obligatoire ou
+> recommandé d'une mesure — texte cité ; doctrine CNIL (version datée) ».
 
 ### Toujours dater la doctrine
 Les référentiels CNIL et lignes directrices CEPD sont révisés régulièrement.
@@ -153,6 +178,9 @@ Mineurs (scolaire, périscolaire), bénéficiaires de l'action sociale, personne
 âgées : la vulnérabilité des personnes élève le risque (échelle §5.1) et pèse
 sur l'obligation d'AIPD. Une commune traite vite « à grande échelle » à
 l'échelle de sa population.
+> Sortie sans texte reçu : « Point à vérifier — incidence de la vulnérabilité
+> des personnes et de la grande échelle sur l'obligation d'AIPD — listes AIPD
+> CNIL ; critères CEPD (version datée) ».
 
 ### Croiser avec le régime des archives publiques
 Tout document d'une collectivité est une archive publique : l'effacement
@@ -166,6 +194,10 @@ dans l'intérêt public, certains droits RGPD peuvent être écartés dans la
 mesure où ils rendent impossible ou entravent sérieusement ces finalités
 (loi 78-17, art. 78 — à relire en session). Ne jamais conclure « supprimer »
 sans ce croisement.
+> Sortie sans texte reçu : « Point à vérifier — formalité préalable à
+> l'élimination des archives publiques d'une collectivité, personne chargée du
+> contrôle de l'État, écartement de droits RGPD pour finalité archivistique —
+> code du patrimoine, art. R. 212-14 et L. 212-2 ; loi 78-17, art. 78 ».
 
 ---
 

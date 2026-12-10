@@ -25,6 +25,9 @@ Dérouler dans cet ordre, sans sauter d'étape :
    confirmer). Pseudonymisé = personnel. Vraiment anonymisé = hors champ,
    mais l'anonymisation se démontre (doctrine CNIL/CEPD à vérifier).
    → Si non : le skill se désactive sur ce point ; le signaler.
+   > Sortie sans texte reçu : « Point à vérifier — notion de donnée
+   > personnelle, pseudonymisation et anonymisation — RGPD, art. 4.1 ;
+   > doctrine CNIL/CEPD (version datée) ».
 2. **Quel traitement, quelle finalité ?** Décrire l'opération (collecte,
    enregistrement, diffusion, croisement...) et sa ou ses finalités
    déterminées, explicites, légitimes. Une finalité floue est le premier
@@ -48,6 +51,10 @@ Dérouler dans cet ordre, sans sauter d'étape :
      consolidée → `droits-personnes.md` §5.10).
    Afficher le régime retenu en tête d'analyse dès que la frontière est
    proche. En cas de doute : matrice §2.2 → vérification.
+   > Sortie sans texte reçu : « Point à vérifier — critère de rattachement au
+   > titre III (finalité et autorité compétente), régime d'un dispositif
+   > mixte, exercice des droits en vidéoprotection — loi 78-17, art. 87 ; CSI,
+   > art. R. 253-6 ».
 4. **Qui est responsable de traitement ?** Commune, EPCI, CCAS (personne
    morale distincte), syndicat mixte, État (état civil, élections : le maire
    agit au nom de l'État — rôles à vérifier au cas par cas), responsabilité
@@ -56,12 +63,19 @@ Dérouler dans cet ordre, sans sauter d'étape :
    (enregistrement, objet connecté) : distinguer l'exception domestique et
    qui décide des finalités et moyens, opération par opération →
    `secteur-collectivites.md` §5.7.
+   > Sortie sans texte reçu : « Point à vérifier — statut du CCAS, rôle de
+   > l'État, responsabilité conjointe, qualification du sous-traitant,
+   > exception domestique pour une captation par un agent — CASF ; RGPD, art.
+   > 26, art. 28 et art. 2.2.c ».
 5. **Quelle base légale ?** Pour une collectivité, dans l'ordre de
    probabilité : obligation légale, mission d'intérêt public ; par exception
    contrat, intérêt légitime (indisponible pour les missions de service
    public — à confirmer), consentement (réflexe anti-consentement du socle
    §4). Données sensibles → exception art. 9 en plus. Régime Police-Justice
    → logique propre (nécessité, texte).
+   > Sortie sans texte reçu : « Point à vérifier — bases légales ouvertes à
+   > une collectivité, disponibilité de l'intérêt légitime pour les missions
+   > de service public, exception de l'art. 9 — RGPD, art. 6 et art. 9 ».
 6. **Quelles obligations déclenchées ?**
    - inscription au **registre** (toujours) → `gouvernance-registre.md` ;
    - **information** des personnes (art. 13/14) → `droits-personnes.md` ;
@@ -73,6 +87,9 @@ Dérouler dans cet ordre, sans sauter d'étape :
    - formalités sectorielles éventuelles (autorisation CSI, NIR, santé...)
      → branche sectorielle + skill compétent (frontières : `SKILL.md`
      §5.4 ; annoncer la BASCULE vers le skill nommé).
+   > Sortie sans texte reçu : « Point à vérifier — obligations déclenchées par
+   > un traitement (registre, information, AIPD, sécurité, formalités
+   > sectorielles) — RGPD, art. 30, 13-14, 32 et 35 ; listes CNIL ».
 7. **Quel niveau de risque ?** (échelle §5.1) — données sensibles ou
    d'infraction, personnes vulnérables, grande échelle, surveillance,
    croisement de fichiers, décision automatisée → risque élevé ou critique.
@@ -96,6 +113,10 @@ Dérouler dans cet ordre, sans sauter d'étape :
 
 Tableau indicatif : **toujours vérifier** la qualification en cas d'enjeu
 (matrice §2.2).
+> Sortie sans texte reçu : « Point à vérifier — qualification de régime de
+> chaque dispositif du tableau (vidéoprotection, vidéoverbalisation, main
+> courante, caméras-piétons, stationnement payant, action sociale) — loi
+> 78-17, art. 87 ; CSI, art. R. 253-6 ; CGCT, art. L. 2333-87 ; CASF ».
 
 ---
 
@@ -128,10 +149,16 @@ en **conditionnel borné**.
   possible, 72 heures au plus tard » — art. 33.1 RGPD, lu sur cnil.fr le
   10/12/2026 par l'auteur du skill ; à relire en session). Le plafond de 72 h
   n'est pas une cible. Traiter l'urgence avant la pédagogie.
+  > Sortie sans texte reçu : « Point à vérifier — point de départ et durée du
+  > délai de notification d'une violation à la CNIL — RGPD, art. 33.1 ;
+  > `violations.md` ».
 - **Demande d'un administré** (accès, effacement...) → `droits-personnes.md` ;
   réponse « dans les meilleurs délais et au plus tard dans un mois » (art.
   12.3 RGPD, lu sur cnil.fr le 10/12/2026 par l'auteur du skill ; à relire en
   session) à compter de la réception par la collectivité, pas par le DPO.
+  > Sortie sans texte reçu : « Point à vérifier — délai de réponse à une
+  > demande d'exercice de droits et son point de départ — RGPD, art. 12.3 ;
+  > `droits-personnes.md` ».
 - **Contrôle ou courrier CNIL** → `relations-cnil.md` ; risque élevé par
   défaut.
 

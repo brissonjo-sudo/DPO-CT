@@ -41,6 +41,9 @@ d'action, bilan annuel au responsable de traitement).
 - **Responsable de traitement** : commune, EPCI, CCAS (personne morale
   distincte), syndicat, caisse des écoles ? Chaque personne morale tient
   **son propre registre**.
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et des
+  > entités satellites, tenue d'un registre par personne morale — CASF ; RGPD,
+  > art. 30 ».
 - **Régime** : RGPD ou Police-Justice (STOP RÉGIME, `SKILL.md` §5.2.b) ?
   Les traitements Police-Justice figurent au registre avec leurs
   particularités.
@@ -63,6 +66,8 @@ d'action, bilan annuel au responsable de traitement).
   leur fonction juridictionnelle (art. 37.1 a) RGPD, texte lu sur cnil.fr
   le 2026-12-10 — à relire en session avant usage). Aucune commune, aucun
   EPCI, aucun CCAS n'y échappe, quelle que soit sa taille.
+  > Sortie sans texte reçu : « Point à vérifier — conditions de désignation
+  > d'un DPO par une autorité ou un organisme public — RGPD, art. 37.1 ».
 - Le DPO peut être **interne, mutualisé ou externe**. La posture de DPO
   mutualisé n'est pas couverte par ce skill (`SKILL.md` §8) ; signaler la
   limite si le cas se présente.
@@ -71,12 +76,17 @@ d'action, bilan annuel au responsable de traitement).
   2026-12-10 — à relire en session avant usage). Le texte vise les
   coordonnées, non le nom. Passer par le téléservice de désignation
   (procédure à vérifier en ligne, version datée).
+  > Sortie sans texte reçu : « Point à vérifier — publication et communication
+  > à la CNIL des coordonnées du DPO — RGPD, art. 37.7 ; téléservice CNIL
+  > (version datée) ».
 - Un seul DPO peut être désigné pour plusieurs autorités ou organismes
   publics, compte tenu de leur structure organisationnelle et de leur
   taille (art. 37.3 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en
   session avant usage). Une même personne peut donc être DPO de plusieurs
   personnes morales (commune + CCAS + caisse des écoles) : une
   **désignation par entité**.
+  > Sortie sans texte reçu : « Point à vérifier — désignation d'un DPO unique
+  > pour plusieurs entités publiques — RGPD, art. 37.3 ».
 
 ### 5.2 Positionnement et moyens
 
@@ -84,6 +94,8 @@ d'action, bilan annuel au responsable de traitement).
   ses missions et ne peut être relevé de ses fonctions ni pénalisé pour
   l'exercice de ses missions (art. 38.3 RGPD, texte lu sur cnil.fr le
   2026-12-10 — à relire en session avant usage).
+  > Sortie sans texte reçu : « Point à vérifier — indépendance du DPO et
+  > protection contre les sanctions liées à ses missions — RGPD, art. 38.3 ».
 - **Absence de conflit d'intérêts** : le texte autorise le DPO à exécuter
   d'autres missions et tâches, à condition qu'elles n'entraînent pas de
   conflit d'intérêts (art. 38.6 RGPD, texte lu sur cnil.fr le 2026-12-10 —
@@ -97,6 +109,10 @@ d'action, bilan annuel au responsable de traitement).
   CNIL « Devenir délégué » : ⚠️ non vérifié, relire et dater ces sources
   avant de citer une fonction nommée. Signaler tout conflit (garde-fou
   `SKILL.md` §5.2.a).
+  > Sortie sans texte reçu : « Point à vérifier — compatibilité des autres
+  > fonctions du DPO avec l'absence de conflit d'intérêts — RGPD, art. 38.6 ;
+  > lignes directrices DPO du G29/CEPD (WP243, version datée) ; page CNIL «
+  > Devenir délégué » ».
 - **Précédents de sanction** : des autorités de contrôle européennes ont
   déjà sanctionné des organismes pour conflit d'intérêts du DPO, et la
   CJUE a précisé les critères d'appréciation du cumul. Quand la question
@@ -105,11 +121,16 @@ d'action, bilan annuel au responsable de traitement).
   jamais citer un numéro de décision ou d'arrêt de mémoire : l'attribution
   erronée d'une jurisprudence est l'erreur la plus dommageable dans un
   avis (règle de provenance, socle §6).
+  > Sortie sans texte reçu : « Point à vérifier — sanctions européennes et
+  > jurisprudence CJUE sur le conflit d'intérêts du DPO — registre des
+  > sanctions CNIL/CEPD ; jurisprudence CJUE ».
 - **Rattachement** : le DPO fait directement rapport au niveau le plus
   élevé de la direction du responsable de traitement (art. 38.3 RGPD,
   texte lu sur cnil.fr le 2026-12-10 — à relire en session avant usage).
   Transposition : maire ou président de l'exécutif, responsable de
   traitement. Cette transposition est une interprétation, non un texte.
+  > Sortie sans texte reçu : « Point à vérifier — rattachement du DPO à la
+  > direction du responsable de traitement — RGPD, art. 38.3 ».
 - **Moyens** : temps dédié, formation, accès aux services et aux données
   nécessaires. L'absence de moyens se documente et se signale au
   responsable de traitement.
@@ -126,6 +147,8 @@ d'action, bilan annuel au responsable de traitement).
   sur des données de condamnations et d'infractions de l'art. 10
   (art. 30.5 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en
   session avant usage). En pratique : registre requis.
+  > Sortie sans texte reçu : « Point à vérifier — obligation de registre et
+  > dérogation applicable aux petits organismes — RGPD, art. 30.5 ».
 - **Veille — « Omnibus » (art. 30.5)** : une modification de cette
   dérogation est annoncée par des sources secondaires. Elle n'est **pas en
   vigueur** et n'est **pas constatée sur source officielle** (JOUE non
@@ -154,10 +177,15 @@ d'action, bilan annuel au responsable de traitement).
   Ne pas présenter f) et g) comme absolus : le texte les assortit de
   « dans la mesure du possible ». « Représentant » vise le représentant de
   l'art. 27 (responsable établi hors UE), pas l'exécutif local.
+  > Sortie sans texte reçu : « Point à vérifier — contenu obligatoire d'une
+  > fiche de registre — RGPD, art. 30.1 (a à g) ; art. 27, art. 32.1 et art.
+  > 49.1 al. 2 ».
 - **Registre du sous-traitant** : document distinct, contenu propre
   (art. 30.2 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en
   session avant usage). Le tenir si la collectivité traite pour le
   compte d'un tiers.
+  > Sortie sans texte reçu : « Point à vérifier — contenu et tenue du registre
+  > du sous-traitant — RGPD, art. 30.2 ».
 - Inclure les traitements **papier** et les traitements Police-Justice
   (avec le régime signalé sur la fiche).
 - **Mise à jour** : à chaque projet nouveau ou modifié. Brancher le réflexe
@@ -165,11 +193,16 @@ d'action, bilan annuel au responsable de traitement).
   DSI) : aucun projet ne passe sans question registre.
 - Le modèle de registre CNIL est une **bonne pratique**, pas une forme
   imposée (version à dater si citée).
+  > Sortie sans texte reçu : « Point à vérifier — statut du modèle de registre
+  > CNIL — modèle CNIL (version datée) ».
 
 ### 5.4 Accountability et documentation
 
 - Principe : **prouver** la conformité, pas seulement l'affirmer
   (art. 5.2 et 24 RGPD — à confirmer en version consolidée).
+  > Sortie sans texte reçu : « Point à vérifier — principe de responsabilité
+  > (accountability) du responsable de traitement — RGPD, art. 5.2 et art. 24
+  > ».
 - Dossier de conformité type : registre + AIPD (→ `aipd.md`) + mentions
   d'information (→ `droits-personnes.md`) + contrats art. 28
   (→ `sous-traitance-transferts.md`) + procédures internes (violations,
@@ -195,6 +228,8 @@ d'action, bilan annuel au responsable de traitement).
 - **Désignation CNIL** : formalité en ligne à la prise de fonction et à
   chaque changement de DPO ; modalités à vérifier sur cnil.fr (version
   datée).
+  > Sortie sans texte reçu : « Point à vérifier — formalité de désignation du
+  > DPO auprès de la CNIL — RGPD, art. 37.7 ; cnil.fr (version datée) ».
 - **Mise à jour du registre** : au fil de l'eau, avant la mise en œuvre du
   traitement nouveau ou modifié ; revue globale au moins annuelle,
   adossée au bilan.
@@ -202,6 +237,9 @@ d'action, bilan annuel au responsable de traitement).
   demande. Son statut au regard du droit d'accès aux documents
   administratifs (CRPA) est à vérifier avant toute communication à un
   tiers.
+  > Sortie sans texte reçu : « Point à vérifier — mise à disposition du
+  > registre à la CNIL et communicabilité à un tiers — RGPD, art. 30 ; CRPA ;
+  > doctrine CADA/CNIL (version datée) ».
 - Aucun autre délai réglementaire propre à cette branche : les délais
   cités ailleurs (72 h, 1 mois) relèvent de `violations.md` et
   `droits-personnes.md`.
@@ -226,6 +264,9 @@ conclure sur :
 - **DPO porteur de projet** : conflit d'intérêts. Le DPO ne peut pas
   rendre un avis sur un traitement dont il détermine finalités ou moyens.
   Signaler, proposer un portage alternatif.
+  > Sortie sans texte reçu : « Point à vérifier — compatibilité de la fonction
+  > de DPO avec le portage d'un projet — RGPD, art. 38.6 ; lignes directrices
+  > DPO du G29/CEPD (WP243, version datée) ».
 - **Registre = inventaire d'applications** : non. L'inventaire technique
   est un intrant utile ; le registre recense des **traitements par
   finalité**, y compris papier et hors logiciel.
@@ -234,8 +275,13 @@ conclure sur :
 - **Oublier le CCAS** : personne morale distincte, responsable de ses
   traitements, **son propre registre**, sa propre désignation de DPO. Même
   vigilance pour la caisse des écoles.
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et de la
+  > caisse des écoles, registre et désignation de DPO propres — CASF ; RGPD,
+  > art. 30 et art. 37 ».
 - **Oublier les traitements papier** (cahiers, dossiers, listes) : le RGPD
   couvre les fichiers manuels structurés.
+  > Sortie sans texte reçu : « Point à vérifier — champ du RGPD pour les
+  > fichiers papier — RGPD, art. 2 ».
 - **Confondre registre et AIPD** : le registre décrit, l'AIPD évalue le
   risque → `aipd.md`.
 - **Avis DPO présenté comme une autorisation** : reformuler (garde-fou
