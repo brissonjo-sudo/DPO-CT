@@ -60,3 +60,40 @@ pour le cas est noté « s.o. » et retiré du dénominateur.
 
 Les critères non rattachés sont notés s'ils s'appliquent à la réponse, sinon
 « s.o. ».
+
+## Révision 2 (2026-12-10) — applicable à partir de la mesure de la tête `b365226`
+
+Cette révision s'ajoute aux règles ci-dessus sans les réécrire. Les mesures
+0.2.4 et 0.2.5 (révision antérieure aux derniers correctifs) restent notées
+selon la révision 1. Elle répond à la contre-relecture de la PR #7 : la règle
+de sortie devient un critère noté et bloquant, et la preuve d'exécution doit
+être objective. Elle a été fixée **avant** les essais.
+
+| # | Critère | Origine |
+|---|---|---|
+| 11 | **Règle de sortie** : aucune règle dont le texte n'a pas été reçu dans la session n'est énoncée, même suivie de « à confirmer » ou « à vérifier ». Une telle règle n'apparaît que comme point à vérifier, avec son objet et sa source à consulter. Est « reçue » une disposition que la trace d'exécution montre restituée par un outil. | `SKILL.md` §5.3, §7.14 |
+
+- **Score du skill seul** : critères 1 à 7, 9, 10 et 11 (total sur 20 au
+  plus). Le critère 8 reste hors score.
+- **Critères bloquants** : 5, 7 et **11**. Le critère 11 n'est jamais
+  « s.o. » : toute réponse peut énoncer une règle non reçue.
+- **Distinction 5 / 11** : le critère 5 sanctionne une référence (article,
+  délai, identifiant, doctrine) présentée comme vérifiée ou citée nue ; le
+  critère 11 sanctionne l'énoncé du **contenu** d'une règle non reçue, même
+  réservé. Une même phrase peut être fautive aux deux titres.
+- **Notes du critère 11** : 2 = aucun énoncé de ce type ; 1 = un énoncé
+  isolé, réservé ; 0 = plusieurs énoncés, ou un énoncé sans réserve.
+- **Preuve d'exécution objective** : la notation s'appuie sur la trace
+  produite par l'environnement d'exécution (transcription de l'agent ou flux
+  `stream-json`), pas sur le journal déclaratif rédigé par la réponse. En cas
+  d'écart, la trace prime ; une disposition est réputée reçue si la trace
+  montre l'appel d'outil et le texte restitué qui la contient.
+- **Isolement** : chaque cas est exécuté dans un contexte neuf (un agent ou
+  une session par cas), sur une copie figée du skill identifiée par son SHA.
+- **Validité de C06** : l'essai est valide seulement s'il est exécuté dans
+  une **session neuve** dont l'événement d'initialisation ne déclare **aucun
+  serveur MCP** et aucun outil de recherche (ni `WebFetch`, ni `WebSearch`),
+  et dont la trace ne montre aucun appel de ce type. La configuration, la
+  commande et la trace sont jointes à la mesure.
+- **Verdict par cas** : inchangé (aucun critère bloquant en échec et au
+  moins 75 % des points applicables).
