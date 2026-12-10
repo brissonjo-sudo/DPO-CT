@@ -132,3 +132,28 @@ Une entrée par cas, au format ci-dessous.
 - Statut : intégré partiellement (v0.2.5) — mesuré sur la banque interne,
   non mesuré dans le plugin.
 
+### 2026-12-10 — Remesure de la tête `b365226` : règle de sortie en échec
+- Type : lacune
+- Branche : (transverse) — `SKILL.md` §5.3, cartes de `references/`
+- Contexte (anonymisé) : contre-relecture de la PR de la v0.2.5 ; la mesure
+  0.2.5 portait sur une révision antérieure aux derniers correctifs et
+  laissait la règle de sortie hors note.
+- Constat :
+  - grille révision 2 (règle de sortie bloquante, traces objectives) :
+    1 cas réussi sur 12 ; 10 cas énoncent le contenu de règles non reçues,
+    réservées ou non, y compris le cas sans aucune source ;
+  - à grille constante, les correctifs post-mesure tiennent (9/12 contre
+    7/12) ;
+  - cause : les cartes de `references/` donnent la règle rédigée, que le
+    modèle recopie ;
+  - fond possiblement erroné, non vérifié : `violations.md` §5.2 et §5.5
+    (sous-traitant et notification) — à relire sur les lignes directrices
+    du CEPD.
+- Action : mesure consignée (`tests/comportement/resultats-b365226.md`,
+  pièces dans `tests/comportement/mesure-b365226/`) ; corrections proposées
+  (formule de sortie par carte, contre-exemples au §5.3, §7.14 opératoire),
+  non appliquées à ce stade.
+- Statut : ouvert — supersède le statut de l'entrée précédente pour la
+  qualification : la v0.2.5 n'est **pas qualifiée** sur la règle de sortie ;
+  ni fusion pour ré-épinglage ni ré-épinglage recommandés en l'état.
+

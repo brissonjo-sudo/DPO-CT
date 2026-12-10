@@ -74,6 +74,15 @@ Sources :
   et `securite-traitements.md`, étiquette « titre II » réservée) ; C04 au
   critère 8, informatif, ordre d'ouverture fixé au §6.
 - **Non remesuré** après ces dernières corrections, ni dans le plugin.
+- **Remesure de la tête `b365226`** (supersède la ligne précédente pour la
+  banque interne) : grille révision 2, règle de sortie bloquante (critère
+  11), traces objectives, C06 en session neuve sans outil juridique.
+  - Révision 2 : **1/12** (C04 seul) ; 183/206 (88,8 %). Le critère 11
+    échoue dans 10 cas : les cartes de `references/` fournissent la règle
+    rédigée, que le modèle recopie.
+  - Révision 1, pour comparaison : 9/12 ; 178/182 (97,8 %).
+  - **Version non qualifiée** sur la règle de sortie. Détail :
+    `tests/comportement/resultats-b365226.md`.
 
 ### Non intégré (points ouverts)
 - Décret 2019-536 : version consolidée du 06/12/2026 non lue.

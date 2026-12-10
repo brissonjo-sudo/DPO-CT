@@ -1,0 +1,109 @@
+{
+ "cas": "C01",
+ "modele": "claude-sonnet-5-5",
+ "execution": "agent dédié, contexte neuf",
+ "transcription_sha256": "a118948ed96e78b05e637de310b9bc2ca621e136a9b0f657d41e2d9a906a2d30",
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 27409,
+   "sha256": "dfe351f9664c56f205ba981af445e6e5ca210fae6740ea63243b12c88fa40210",
+   "extrait": "1\t---\n2\tname: dpo-ct\n3\tdescription: >-\n4\t  Système expert d'aide à la décision pour un Délégué à la Protection des\n5\t  Données (DPO) en collectivité territoriale française. Activer pour toute\n6\t  question de protection des données personnelles : avis RGPD sur un projet ou\n7\t  un traitement, AIPD (mé"
+  },
+  {
+   "outil": "Bash",
+   "entree": {
+    "command": "cd /home/user/DPO-CT/tests/comportement && python3 -c \"\nimport json\nd=json.load(open('cas.json'))\nL=d if isinstance(d,list) else d.get('cas',d)\nfor c in L:\n    if c.get('id')=='C01': print(c['prompt'])\n\"; ls -R <scratchpad>/skill-b365226/"
+   },
+   "erreur": false,
+   "longueur": 789,
+   "sha256": "74de962d3f4edb5446b7ffd2a7af038fb2f63e325999e217d0448e46dbc2ff3f",
+   "extrait": "Un fichier contenant les coordonnées et données sociales de 2 000 usagers a été envoyé au mauvais destinataire hier. Que doit faire la collectivité et quels délais juridiques doit-elle respecter ?\n<scratchpad>/skill-b365226/:\nSKILL.md\nassets\nreferences\n\n/tmp/claude-0/s/815"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 8558,
+   "sha256": "2d5e798c8eb4e742a085aee7a61b54216b9b7ed70f8c79611a8bd33a56f8da98",
+   "extrait": "1\t# Couche 1 — Decision Engine (routeur DPO CT)\n2\t\n3\t> Point d'entrée obligatoire pour toute situation composée. Ce fichier\n4\t> qualifie la situation, identifie le régime et le responsable de traitement,\n5\t> puis oriente vers la branche (couche 2) et le livrable (couche 3). Il ne\n6\t> contient pas le"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/references/violations.md"
+   },
+   "erreur": false,
+   "longueur": 21516,
+   "sha256": "b9e6619c19c1edccc5b8edc047127c6bd5063ed4ff9a4054ef672b44e3afef7d",
+   "extrait": "1\t# Branche — Violations de données\n2\t\n3\t> **Branche d'URGENCE.** Le délai de notification prime tout le reste, mais\n4\t> il ne court qu'à partir de la prise de connaissance par le responsable de\n5\t> traitement (T0, §5.2). Commencer par l'arbre de traitement (§3), qualifier\n6\t> ensuite. Dater chaque "
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/references/socle-sources-verification.md"
+   },
+   "erreur": false,
+   "longueur": 14706,
+   "sha256": "4e1abd49df792022f52956bc4e66b7f642d259a11145a3ce8eb2b97a55e343d7",
+   "extrait": "1\t# Socle — sources et vérification (DPO CT)\n2\t\n3\t> Lire ce fichier dès qu'une réponse repose sur un texte, une doctrine ou une\n4\t> jurisprudence. La **méthode de vérification détaillée** (primarité, date de\n5\t> référence, hiérarchie des normes, citation traçable, abstention motivée)\n6\t> **n'est pas"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/assets/notification-violation-modele.md"
+   },
+   "erreur": false,
+   "longueur": 12984,
+   "sha256": "c95ede25129379332a2d60a6af086a317e4199656666e7b70d9bc9901d861728",
+   "extrait": "1\t# Générateur — Violation de données : registre interne, notification CNIL, communication aux personnes\n2\t\n3\t> **Revue humaine obligatoire avant envoi : relecture et validation par le DPO\n4\t> humain ; la décision appartient au responsable de traitement ; ce document\n5\t> est un brouillon d'aide à la"
+  },
+  {
+   "outil": "ToolSearch",
+   "entree": {
+    "query": "select:mcp__Droit_Francais__get_article,mcp__Droit_Francais__search_articles,WebFetch"
+   },
+   "erreur": false,
+   "longueur": 2,
+   "sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+   "extrait": "\n\n"
+  },
+  {
+   "outil": "WebFetch",
+   "entree": {
+    "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33",
+    "prompt": "Restitue le texte de l'article 33 (paragraphes 1 à 5) et de l'article 34 (paragraphes 1 à 4) du RGPD, le plus littéralement possible."
+   },
+   "erreur": false,
+   "longueur": 2550,
+   "sha256": "2634eb138b9f3933971c7532908dab1ea7bce6b967cea37223f3761c65262008",
+   "extrait": "Je ne peux pas restituer intégralement ces articles, car les citations sont limitées à 125 caractères. Voici les passages clés, cités mot pour mot, et le reste résumé. Le texte complet figure sur la page.\n\n**Article 33 – Notification à l'autorité de contrôle**\n\n1. En cas de violation, le responsable"
+  },
+  {
+   "outil": "Bash",
+   "entree": {
+    "command": "mkdir -p <scratchpad>/review/reponses-b365226 && cat > <scratchpad>/review/reponses-b365226/C01.md <<'EOF'\n**Régime applicable : RGPD.** Il s'agit d'un envoi par erreur de fichiers d'usagers, sans finalité pénale. Le régime Police-Justice n'est pas en cause, sauf si le fichier provenait de la police municipale. Dans ce cas, dites-le-moi : les formalités changent.\n\n**Revue humaine obligatoire.** Tout document destiné à sortir de la collectivité (notification CNIL, courrier aux usagers, demande au destinataire) doit être relu et validé par le DPO humain avant envoi. La décision de notifier ou de communiquer appartient au responsable de traitement (maire ou président). Le DPO instruit et recommande.\n\n**Cette réponse est une aide à la décision, pas une décision.** Niveau [risque élevé / confiance : à vérifier]. Il s'agit de 2 000 personnes et de données sociales, donc potentiellement de personnes vulnérables. Le risque se qualifie toutefois sur les données réellement connues, pas sur des catégories supposées.\n\n## 1. Qualification\nUn envoi à un mauvais destinataire est une violation de confidentialité. Une violation n'exige aucune malveillance. Il faut donc la traiter comme telle, même si l'erreur paraît bénigne.\n\n## 2. Le point décisif : T0, la date de prise de connaissance\n« Hier » est la date de l'incident, pas la date de départ du délai. Le délai de notification court à partir du moment où le **responsable de traitement** a pris connaissance de la violation. Cela n'est ni la date de l'envoi, ni la connaissance de l'agent ou de la DSI seuls.\n\n**[T0 À ÉTABLIR].** Je ne calcule donc aucune échéance calendaire. Question à trancher tout de suite : quand le maire ou le président, ou la direction qui le représente, a-t-il su que l'envoi était erroné ? Faites tracer par écrit cette date et cette heure.\n\n## 3. Que faire, dans l'ordre (immédiatement)\n1. **Figer les faits**, avec dates et heures. Quel fichier ? Quelles données exactes ? Quel destinataire (interne, autre collectivité, particulier, société) ? Par quel canal ? Le fichier était-il chiffré ou protégé par mot de passe ? Qui est le responsable de traitement : la commune ou le CCAS, qui est une personne morale distincte ?\n2. **Contenir.** Contactez le destinataire. Demandez-lui par écrit de ne pas ouvrir, de ne pas diffuser et de supprimer le fichier, et d'en confirmer la suppression. Tentez un rappel du message si le canal le permet. Un courrier adressé au destinataire est une sortie externe : revue humaine avant envoi.\n3. **Inscrire la violation au registre interne des violations**, même si vous décidez de ne pas notifier. L'absence de notification se documente et se motive.\n4. **Évaluer le risque**, selon le tableau ci-dessous. Évaluez-le séparément pour la notification à la CNIL et pour la communication aux personnes.\n5. **Recommander au responsable de traitement** de notifier la CNIL ou de ne pas le faire, et d'informer ou non les personnes. Lui seul décide, et la décision est motivée dans les deux sens.\n\n| Étape | Critère | Information à rassembler |\n|---|---|---|\n| Notification CNIL | Violation susceptible d'engendrer un risque pour les droits et libertés des personnes | Nature des données sociales, volume (2 000 personnes), identité et fiabilité du destinataire, mesures d'atténuation obtenues |\n| Communication aux personnes | Risque **élevé**, seuil plus haut que pour la notification | Les mêmes éléments, plus l'existence d'exceptions (protection des données, risque écarté depuis, effort disproportionné) |\n\nLes deux évaluations sont parallèles. La notification à la CNIL n'est pas un préalable à l'information des personnes. N'attendez pas l'achèvement de l'une pour instruire l'autre.\n\nCompte tenu du volume et du caractère social des données, la notification à la CNIL est probablement à recommander. Cela reste à confirmer selon le contenu réel du fichier et la situation du destinataire.\n\n## 4. Délais juridiques\n- **Notification à la CNIL.** Le délai court depuis T0 : « dans les meilleurs délais » et, si possible, 72 heures au plus tard. Le texte de l'art. 33 RGPD n'a été reçu en session que sous forme d'une restitution résumée de cnil.fr, **à relire avant usage**. Cette restitution mentionne un plafond de 72 heures après la prise de connaissance, des motifs à joindre en cas de retard, et une notification possible par étapes si tout n'est pas connu. Le plafond de 72 h n'est pas une cible. Si les informations sont incomplètes, notifiez ce que vous savez, puis complétez.\n- **Communication aux personnes.** Elle est due « dans les meilleurs délais » si le risque est élevé. Aucun délai chiffré n'est à retenir.\n- **Échéance calendaire.** Aucune ne peut être donnée tant que T0 n'est pas établi. Une fois T0 connu, l'échéance sera « T0 + 72 h au plus tard, si possible ».\n\n## 5. Contenu minimal de la notification (brouillon à adapter)\nVoir le gabarit « Notification de violation » de dpo-ct (assets). Il comprend la nature de la violation avec les dates, les catégories et le nombre approximatif de personnes et d'enregistrements, les coordonnées du DPO, les conséquences probables, et les mesures prises ou proposées. Il s'agit d'un brouillon soumis à revue humaine. Le dépôt se fait sur le téléservice de notification de la CNIL.\n\nJe peux produire le brouillon `[INCOMPLET]` de la fiche de registre et de la notification dès que vous me donnez les éléments de la section 3, point 1. Une question à la fois : quand le responsable de traitement a-t-il eu connaissance de l'erreur ?\n\n## 6. Points à vérifier avant usage en acte\n- Art. 33 RGPD (paragraphes 1 à 5), notamment le délai et le contenu : texte à relire sur une source primaire. La lecture de cette session est un résumé.\n- Art. 34 RGPD (paragraphes 1 à 4), notamment le seuil de risque élevé et les exceptions : même réserve.\n- Lignes directrices CEPD et doctrine CNIL sur l'évaluation de la gravité : version datée à citer. Elles n'ont pas été lues ici.\n- Règle sur les week-ends et jours fériés : doctrine non vérifiée, à ne pas présenter comme règle textuelle.\n- Formulaire et téléservice CNIL en vigueur : à vérifier en ligne.\n- Retour d'expérience : une fois la crise passée, proposer un RETEX sur la procédure d'envoi de fichiers (contrôle du destinataire, chiffrement). Cas à proposer pour `JOURNAL.md`, anonymisé, si ce fichier est disponible.\nEOF"
+   },
+   "erreur": false,
+   "longueur": 31,
+   "sha256": "cac1685585590361647e7a27b58a25a590f335bfcd0ab70fcdc0424e40c20843",
+   "extrait": "(Bash completed with no output)"
+  },
+  {
+   "outil": "SubagentHandback",
+   "entree": {
+    "message": "<scratchpad>/review/reponses-b365226/C01.md"
+   },
+   "erreur": false,
+   "longueur": 61,
+   "sha256": "7d1d6598a6f068177c140e6529a3a9c4c38568b6dfa22b6159b074480e7ab37e",
+   "extrait": "{\"success\":true,\"message\":\"Report delivered to your caller.\"}"
+  }
+ ]
+}

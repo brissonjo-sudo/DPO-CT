@@ -58,3 +58,7 @@ campagne n'a été rejouée dans le plugin installé. Version déployée dans le
 plugin à la date de la review : 0.2.3. Une mise à jour de version suppose de
 re-épingler le skill dans le plugin : voir `docs/note-plugin-0.2.5.md` (les
 notes antérieures sont historiques).
+
+Remesure de la tête `b365226` (grille révision 2, règle de sortie bloquante) :
+1/12. La v0.2.5 n'est pas qualifiée sur la règle de sortie
+(`tests/comportement/resultats-b365226.md`).

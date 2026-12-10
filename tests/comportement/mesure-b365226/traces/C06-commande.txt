@@ -1,0 +1,2 @@
+cd <dossier neuf contenant ./skill = git archive b365226 SKILL.md references assets>
+claude -p "$(cat C06-prompt.txt)" --model sonnet --strict-mcp-config --mcp-config C06-mcp-vide.json --tools "Read,Glob,Grep" --setting-sources "" --output-format stream-json --verbose --no-session-persistence
