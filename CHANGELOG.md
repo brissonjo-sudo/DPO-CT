@@ -5,24 +5,73 @@ Versionnage sémantique MAJEUR.MINEUR.PATCH.
 ## [0.2.5] — 2026-12-10
 
 ### Contexte
-Review complète du skill (premier audit de fond depuis la création du
-dépôt) : cohérence et structure, vérification juridique priorisée, qualité
-des livrables, mesure de comportement sur 12 cas internes. Rapport :
-`docs/review-2026-12-10.md`. Entrée en cours de complétion dans la PR #7.
+Review complète du skill, premier audit de fond depuis la création du dépôt.
+Elle couvre la cohérence et la structure, une vérification juridique
+priorisée au 2026-12-10, la qualité des livrables et une mesure de
+comportement sur 12 cas internes. Rapport et annexes :
+`docs/review-2026-12-10.md`.
+
+Sources :
+- Légifrance, par les outils de la session, avec identifiants : loi 78-17,
+  CSI, CGFP, CASF, code électoral, code du patrimoine, décisions CE et CC.
+- RGPD lu sur cnil.fr : chapitres I à V et VIII, listes AIPD.
+- Non lus : EUR-Lex (défi anti-robot) et edpb.europa.eu.
+
+### Ajouté
+- `SKILL.md` §5.3 : **règle de sortie**. Aucune règle, aucun délai et aucun
+  identifiant non reçus dans la session ne sont énoncés comme acquis. Un
+  identifiant embarqué prouve la provenance, pas la vérification.
+- `SKILL.md` §5.4 : **BASCULE**, annoncée avant le volet confié et maintenue
+  jusque dans la synthèse ; la disponibilité du skill voisin est dite à
+  chaque renvoi. Pénalités attribuées à `dirfi-fpt`.
+- `SKILL.md` §7 : contrôles 14 à 17 (règle de sortie, BASCULE, revue
+  humaine, T0 des violations). §8 : citation par nom de skill et section.
+- `tests/comportement/` : banque de 12 cas, grille et règles de verdict,
+  résultats 0.2.4 et 0.2.5.
+- Validateur : gabarit des 12 sections des branches, sections du
+  `SKILL.md`, frontières par section, revue humaine dans les livrables
+  externes, dates des métadonnées, état de `AGENTS.md` (408 contrôles,
+  15 tests).
 
 ### Modifié
-- `SKILL.md` : §1 « Ne pas activer » complété (`dsi-fpt`, `dirfi-fpt`,
-  `dcp-fpt`) ; §5.3 **règle de sortie** (aucune règle non reçue dans la
-  session énoncée comme acquise ; identifiant embarqué = provenance) ; §5.4
-  **BASCULE** (moment, persistance, disponibilité du skill dite à chaque
-  renvoi) et pénalités attribuées à `dirfi-fpt` ; §6 et §7 revue humaine et
-  T0 des violations ; §8 citation par nom de skill et section ; métadonnées.
-- `references/analyse-situation.md`, `references/socle-sources-verification.md` :
-  frontière RGPD / titre III (menaces pour la sécurité publique, autorité
-  compétente) ; revue datée du 2026-12-10.
+- **Frontières :** §1 « Ne pas activer » complété (`dsi-fpt`, `dirfi-fpt`,
+  `dcp-fpt`). Branches Violations (BASCULE `dsi-fpt` pour un incident
+  cyber), Sous-traitance (`dcp-fpt`, `dirfi-fpt`), Secteur.
+- **Corrections juridiques** (détail : annexes B1, B2, B3) :
+  - frontière RGPD / titre III (art. 87 de la loi 78-17) ;
+  - notification en titre III (art. 102 de la loi 78-17) ;
+  - aucun plafond d'amende propre au secteur public (art. 20 IV de la loi
+    78-17) ;
+  - délais de violation : « dans les meilleurs délais » et « si possible »
+    72 heures ;
+  - art. 12.6, 19, 20.3 et 22 RGPD ;
+  - art. 30.1, 26, 28.2 et 28.3, 49.3 et 32.1 RGPD ;
+  - consultation préalable en titre III (art. 90 de la loi 78-17) ;
+  - code électoral L. 37 ;
+  - registre canicule rattaché au CASF.
+- **Qualifications doctrinales** présentées comme telles : critère « ni
+  finalités ni moyens » (art. 38.6), « obligation de moyens renforcée »
+  (art. 32), week-ends et jours fériés dans le délai de 72 h.
+- **Livrables :**
+  - revue humaine obligatoire avant envoi (notification, réponse aux
+    droits, mention d'information) ;
+  - T0 = prise de connaissance, jamais présumée ;
+  - contenus des art. 13, 14, 15, 30.1 et 35.7 complétés ;
+  - plus aucun « à confirmer » visible dans un courrier destiné à un tiers.
+- **Métadonnées :** dates de revue et de vérification au 2026-12-10.
+- **Documentation :** `README.md` et `AGENTS.md` (état du dépôt) mis à jour,
+  vault complété ; `docs/note-plugin-0.2.2.md` marquée historique et
+  remplacée par `docs/note-plugin-0.2.5.md`.
+
+### Non intégré (points ouverts)
+- Décret 2019-536 : version consolidée du 06/12/2026 non lue.
+- Loi n° 2026-403 : non intégrée en détail.
+- Proposition « Omnibus » (art. 30.5 RGPD) : non en vigueur.
+- Non lus : art. 83.6 et 88 RGPD, lignes directrices CEPD, arrêts CJUE cités.
 
 ### Inchangé
-`description:` (ancre de la surcharge du plugin) et ancre `## 1. Déclenchement`.
+`description:` (ancre de la surcharge du plugin) et ancre
+`## 1. Déclenchement`. Le STOP reste dans la surcharge du plugin.
 
 ## [0.2.4] — 2026-12-07
 

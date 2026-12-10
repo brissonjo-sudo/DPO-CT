@@ -93,3 +93,42 @@ Une entrée par cas, au format ci-dessous.
   plugin installé et ré-épinglage. La lecture des articles n'équivaut pas
   à une qualification comportementale du skill.
 - Statut : intégré (v0.2.4) — non mesuré.
+
+### 2026-12-10 — Review complète du skill (v0.2.5)
+- Type : erreur | lacune
+- Branche : (transverse) — toutes les branches, générateurs, `SKILL.md`
+- Contexte (anonymisé) : premier audit de fond, annoncé comme « chantier
+  distinct » dans l'entrée du 2026-09-17. Il porte sur la cohérence, une
+  vérification juridique priorisée, les livrables et une mesure de
+  comportement sur 12 cas fictifs (`tests/comportement/`).
+- Constat :
+  - aucune référence inventée ;
+  - mais des qualifications juridiques inexactes : frontière titre III,
+    notification en titre III, plafond d'amende « secteur public »,
+    registre canicule, liste électorale ;
+  - des garde-fous mal propagés : revue humaine absente des modèles, T0
+    présumé, pas de BASCULE vers `dsi-fpt` en cas d'incident cyber ;
+  - en 0.2.4, 7 cas sur 12 citent en sortie des articles sans source reçue,
+    et 4 cas renvoient à un skill voisin sans dire qu'il est absent.
+- Action :
+  - corrections sourcées et règle de sortie (§5.3) ;
+  - BASCULE (§5.4) ;
+  - revue humaine dans les modèles ;
+  - validateur étendu.
+  Rapport : `docs/review-2026-12-10.md`.
+- Relecture : chaque correction juridique de la 0.2.5 doit être relue par
+  le DPO humain avant le ré-épinglage.
+- Restent à traiter :
+  - décret 2019-536 (version du 06/12/2026) ;
+  - loi n° 2026-403 ;
+  - art. 83.6 et 88 RGPD ;
+  - lignes directrices CEPD ;
+  - arrêts CJUE cités ;
+  - liste AIPD « non requise » à recompter ;
+  - A-06 et A-15 ;
+  - les points ouverts du 2026-12-07 ;
+  - campagne dans le plugin installé et ré-épinglage
+    (`docs/note-plugin-0.2.5.md`).
+- Statut : intégré partiellement (v0.2.5) — mesuré sur la banque interne,
+  non mesuré dans le plugin.
+
