@@ -2,6 +2,28 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.5] — 2026-12-10
+
+### Contexte
+Review complète du skill (premier audit de fond depuis la création du
+dépôt) : cohérence et structure, vérification juridique priorisée, qualité
+des livrables, mesure de comportement sur 12 cas internes. Rapport :
+`docs/review-2026-12-10.md`. Entrée en cours de complétion dans la PR #7.
+
+### Modifié
+- `SKILL.md` : §1 « Ne pas activer » complété (`dsi-fpt`, `dirfi-fpt`,
+  `dcp-fpt`) ; §5.3 **règle de sortie** (aucune règle non reçue dans la
+  session énoncée comme acquise ; identifiant embarqué = provenance) ; §5.4
+  **BASCULE** (moment, persistance, disponibilité du skill dite à chaque
+  renvoi) et pénalités attribuées à `dirfi-fpt` ; §6 et §7 revue humaine et
+  T0 des violations ; §8 citation par nom de skill et section ; métadonnées.
+- `references/analyse-situation.md`, `references/socle-sources-verification.md` :
+  frontière RGPD / titre III (menaces pour la sécurité publique, autorité
+  compétente) ; revue datée du 2026-12-10.
+
+### Inchangé
+`description:` (ancre de la surcharge du plugin) et ancre `## 1. Déclenchement`.
+
 ## [0.2.4] — 2026-12-07
 
 ### Contexte
