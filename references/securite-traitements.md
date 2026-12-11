@@ -9,7 +9,7 @@ techniques attendues côté conformité, habilitations, traçabilité, sécurit�
 dès la conception et par défaut, prévention des violations.
 
 **Exclut** : la **mise en œuvre technique** (architecture, PSSI, choix
-d'outils, paramétrage) → skill `dsi-fpt` — cette branche fixe les
+d'outils, paramétrage) → **BASCULE vers le skill `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) — cette branche fixe les
 **exigences** de conformité, pas les solutions techniques ; la gestion d'une
 violation avérée → `violations.md` ; les clauses de sécurité contractuelles
 et la chaîne de sous-traitance → `sous-traitance-transferts.md` ; le fond
@@ -34,8 +34,8 @@ des référentiels ANSSI → doctrine d'appui seulement
    existant sécurité, acteurs (DSI, RSSI, prestataires).
 3. **Décision** : évaluer le risque pour les personnes → confronter aux
    mesures socles (doctrine CNIL datée) → identifier les écarts → formuler
-   les **exigences** (pas les solutions) → répartir : le DPO exige et
-   contrôle, la DSI met en œuvre.
+   les **exigences** (pas les solutions) → répartir les rôles (§5.5) ;
+   mise en œuvre technique → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
 4. **Vérification** : matrice §2.2 du `SKILL.md` — art. 32 RGPD (à
    confirmer en version consolidée), référentiels
    CNIL/ANSSI, obligations sectorielles : socle-sources.
@@ -95,8 +95,8 @@ des référentiels ANSSI → doctrine d'appui seulement
   > physique ou technique ;
   > - d) une procédure de test, d'analyse et d'évaluation régulière de
   > l'efficacité des mesures.
-- **Nature de l'obligation de sécurité** — RGPD, art. 32.1.
-  > Sortie sans texte reçu : « Point à vérifier — nature de l'obligation de sécurité (qualification) — qualification doctrinale, à rechercher via `recherche-juridique` ; RGPD, art. 32.1 ».
+- **Nature de l'obligation de sécurité** — RGPD, art. 32.1 ; qualification doctrinale → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+  > Sortie sans texte reçu : « Point à vérifier — nature de l'obligation de sécurité (qualification) — qualification doctrinale, à rechercher en session ; RGPD, art. 32.1 ».
   > **Carte interne — ne pas restituer sans texte reçu** : La formule « obligation de moyens renforcée et documentée » est une
   > **qualification doctrinale, non textuelle** : la présenter comme telle,
   > sans la rattacher à l'art. 32 comme si le texte la contenait. Dans tous
@@ -157,7 +157,7 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
   > que sa fonction est élevée, mais parce que sa mission l'exige — y compris
   > la hiérarchie et les élus.
   > - Impose une **revue périodique** des habilitations ; documente-la.
-- **Départs et mobilités d'agents** — circuit RH (fond statutaire → `drh-fpt`).
+- **Départs et mobilités d'agents** — circuit RH (fond statutaire → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité)).
   > Sortie sans texte reçu : « Point à vérifier — traitement des comptes lors des départs et mobilités d'agents — guide sécurité CNIL, version à dater ».
   > **Carte interne — ne pas restituer sans texte reçu** : **Départs et mobilités d'agents** : désactivation des comptes sans
   > délai ; intègre ce point au circuit RH (fond statutaire → `drh-fpt`).
@@ -167,17 +167,20 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
   > journalisation exploitable et contrôlée, pas seulement activée. Durées de
   > conservation des journaux : recommandation CNIL en vigueur, à dater.
 
-### 5.5 Rôles : le DPO exige, la DSI met en œuvre
+### 5.5 Rôles du DPO et mise en œuvre technique
 
-- **Répartition des rôles entre DPO, RSSI et DSI** — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a.
-  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO, RSSI et DSI — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a ».
+- **Répartition des rôles entre DPO, RSSI et mise en œuvre technique** — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a ; mise en œuvre technique → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO, RSSI et mise en œuvre technique — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a ».
   > **Carte interne — ne pas restituer sans texte reçu** : Le DPO **conseille et contrôle** le niveau de sécurité ; le RSSI et la
   > DSI **choisissent et déploient** les solutions. Coopération obligatoire,
   > rôles distincts : jamais d'avis DPO prescrivant un outil.
-- Formalise le dialogue : le DPO transmet les exigences et le niveau de
-  risque pour les personnes ; la DSI répond par des mesures ; le DPO évalue
-  la couverture du risque, pas la qualité technique intrinsèque.
-- Mise en œuvre technique, architecture, PSSI → **BASCULE vers `dsi-fpt`**,
+- **Dialogue entre le DPO et la mise en œuvre technique** — RGPD, art. 39 et art. 38.6 ; → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO, RSSI et mise en œuvre technique — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Formalise le dialogue : le DPO transmet les exigences et le niveau de
+  > risque pour les personnes ; la DSI répond par des mesures ; le DPO évalue
+  > la couverture du risque, pas la qualité technique intrinsèque.
+- Mise en œuvre technique, architecture, PSSI → **BASCULE vers `dsi-fpt`**
+  (disponibilité à indiquer ; si absent : limite signalée, fond non traité),
   annoncée avant tout volet technique, jamais regroupée en fin de réponse
   (`SKILL.md` §5.4). Dans une AIPD, `dsi-fpt` **fournit les mesures
   techniques** ; le DPO **conduit** l'AIPD et évalue la couverture du risque.
@@ -223,30 +226,34 @@ invoquée comme précédent (→ `relations-cnil.md`).
 
 ## 8. Pièges & confusions fréquentes
 
-- Confondre **conformité RGPD et sécurité informatique**.
+- **Rapport entre conformité RGPD et sécurité informatique** — RGPD, art. 32.
   > Sortie sans texte reçu : « Point à vérifier — rapport entre conformité RGPD et sécurité informatique — RGPD, art. 32 ».
   > **Carte interne — ne pas restituer sans texte reçu** : Confondre **conformité RGPD et sécurité informatique** : la sécurité est
   > nécessaire mais pas suffisante — un SI sûr peut porter un traitement illicite.
-- **DPO transformé en RSSI de fait** : rédiger la PSSI ou choisir les outils.
+- **Rôle du DPO face au choix des outils et à la PSSI** — RGPD, art. 38.6.
   > Sortie sans texte reçu : « Point à vérifier — conflit d'intérêts du DPO qui choisit les outils ou rédige la PSSI — RGPD, art. 38.6 ; `gouvernance-registre.md` §5.2 ».
   > **Carte interne — ne pas restituer sans texte reçu** : **DPO transformé en RSSI de fait** : rédiger la PSSI ou choisir les
   > outils place le DPO en conflit d'intérêts (art. 38.6 RGPD, texte lu sur
   > cnil.fr le 2026-12-10 ; le texte ne définit pas le conflit, le critère
   > « déterminer finalités et moyens » est doctrinal — voir
   > `gouvernance-registre.md` §5.2).
-- **Mot de passe partagé « pour aller vite »** en mairie (compte commun
-  d'accueil, session ouverte) : rend toute traçabilité impossible.
-- Accès de la hiérarchie « **parce que chef** » sans besoin d'en connaître.
+- **Comptes partagés en mairie (compte commun d'accueil, session ouverte)** — RGPD, art. 32.1 ; guide sécurité CNIL, version à dater.
+  > Sortie sans texte reçu : « Point à vérifier — comptes partagés et traçabilité — RGPD, art. 32.1 ; guide sécurité CNIL, version à dater ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Mot de passe partagé « pour aller vite »** en mairie (compte commun
+  > d'accueil, session ouverte) : rend toute traçabilité impossible.
+- **Accès de la hiérarchie et besoin d'en connaître** — RGPD, art. 32.1 ; guide sécurité CNIL, version à dater.
   > Sortie sans texte reçu : « Point à vérifier — accès de la hiérarchie sans besoin d'en connaître — RGPD, art. 32.1 ; guide sécurité CNIL, version à dater ».
   > **Carte interne — ne pas restituer sans texte reçu** : Accès de la hiérarchie « **parce que chef** » sans besoin d'en connaître :
   > le grade n'est pas une habilitation.
-- **Oublier le papier** : armoires ouvertes, parapheurs en circulation,
-  dossiers sociaux en libre accès.
-- Présenter les mesures socles CNIL comme des **obligations réglementaires figées**.
+- **Fichiers papier en mairie** — RGPD, champ d'application matériel.
+  > Sortie sans texte reçu : « Point à vérifier — application du RGPD aux fichiers papier structurés — RGPD, champ d'application matériel — article à lire en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Oublier le papier** : armoires ouvertes, parapheurs en circulation,
+  > dossiers sociaux en libre accès.
+- **Valeur normative des mesures socles CNIL** — guide sécurité CNIL, version à dater ; RGPD, art. 32.1.
   > Sortie sans texte reçu : « Point à vérifier — valeur normative des mesures socles de la CNIL — guide sécurité CNIL, version à dater ; RGPD, art. 32.1 ».
   > **Carte interne — ne pas restituer sans texte reçu** : Présenter les mesures socles CNIL comme des **obligations réglementaires
   > figées** : doctrine datée, à distinguer de l'exigence de proportionnalité.
-- Croire la sécurité réglée parce qu'un prestataire est « **certifié** » (→ `sous-traitance-transferts.md`).
+- **Certification d'un prestataire** — RGPD, art. 28 et art. 32 ; pointeur → `sous-traitance-transferts.md`.
   > Sortie sans texte reçu : « Point à vérifier — effet de la certification d'un prestataire sur la responsabilité du responsable de traitement — RGPD, art. 28 et art. 32 ».
   > **Carte interne — ne pas restituer sans texte reçu** : Croire la sécurité réglée parce qu'un prestataire est « certifié » : la
   > conformité du responsable reste entière (→ `sous-traitance-transferts.md`).
@@ -281,29 +288,36 @@ invoquée comme précédent (→ `relations-cnil.md`).
 
 ## 11. Double échelle [risque / confiance]
 
-- **Risque critique** : données sensibles ou personnes vulnérables sans
-  mesure socle (accès non tracés aux dossiers sociaux, poste nomade non
-  chiffré) → citation obligatoire, abstention si doute.
-- **Risque élevé** : téléservice sans authentification robuste, comptes
-  partagés sur un SI métier, absence de sauvegarde testée.
-- **Risque moyen** : écart ponctuel sur un traitement peu sensible, revue
-  d'habilitations en retard.
+- **Niveau de risque critique** — questions à poser : données sensibles ou personnes vulnérables sans mesure socle ? Niveau et conduite à fixer d'après le texte lu en session.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Risque critique** : données sensibles ou personnes vulnérables sans
+  > mesure socle (accès non tracés aux dossiers sociaux, poste nomade non
+  > chiffré) → citation obligatoire, abstention si doute.
+- **Niveau de risque élevé** — questions à poser : téléservice, comptes partagés sur un SI métier, sauvegarde testée ? Niveau à fixer d'après le texte lu en session.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Risque élevé** : téléservice sans authentification robuste, comptes
+  > partagés sur un SI métier, absence de sauvegarde testée.
+- **Niveau de risque moyen** — questions à poser : écart ponctuel, traitement peu sensible, revue d'habilitations ?
+  > **Carte interne — ne pas restituer sans texte reçu** : **Risque moyen** : écart ponctuel sur un traitement peu sensible, revue
+  > d'habilitations en retard.
 - **Confiance** : « stable » sur la proportionnalité ; « à vérifier » sur
   toute valeur chiffrée ou version de référentiel ; « jurisprudentiel » sur
   l'appréciation du « niveau adapté » en sanction.
 
 ## 12. Checklist de branche
 
-1. Risque évalué pour les **personnes**, pas seulement pour le SI ?
+1. Base d'évaluation du risque (texte lu en session) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Risque évalué pour les **personnes**, pas seulement pour le SI ?
 2. STOP RÉGIME appliqué si finalité pénale possible (`SKILL.md` §5.2.b) ?
 3. Responsable de traitement et opérateur technique identifiés ?
-4. Mesures socles présentées comme **doctrine datée**, version du guide CNIL
-   précisée ou marquée « à vérifier » ?
+4. Statut des mesures socles et version du guide CNIL (datée ou « à vérifier ») ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Mesures socles présentées comme **doctrine datée**, version du guide CNIL
+   > précisée ou marquée « à vérifier » ?
 5. Aucune valeur chiffrée citée de mémoire ?
 6. Habilitations : besoin d'en connaître, revue, départs traités ?
 7. Le **papier** a-t-il été couvert ?
-8. Frontière DPO / DSI respectée : exigences formulées, aucune solution
-   technique prescrite (§5.4 du `SKILL.md`) ?
+8. Frontière avec la mise en œuvre technique : **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) (§5.4 du `SKILL.md`) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Frontière DPO / DSI respectée : exigences formulées, aucune solution
+   > technique prescrite (§5.4 du `SKILL.md`) ?
 9. Violation possible → `violations.md` ? AIPD requise → `aipd.md` ?
-10. Avis conclu par une **recommandation** au responsable de traitement
-    (garde-fou §5.2.a) ?
+10. Forme de la conclusion de l'avis (garde-fou §5.2.a) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Avis conclu par une **recommandation** au responsable de traitement
+    > (garde-fou §5.2.a) ?

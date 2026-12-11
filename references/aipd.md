@@ -129,13 +129,13 @@ sont repris de la page CNIL « Ce qu'il faut savoir sur l'analyse d'impact »
 > traitement → AIPD requise. L'appréciation se motive, dans un sens comme
 > dans l'autre. Les libellés du texte du G29 lui-même restent à confirmer.
 
-### 5.3 Cas fréquents en collectivité qui déclenchent
+### 5.3 Cas types en collectivité
 
-- **Vidéoprotection étendue** — volet autorisation → `dpm-fpt`.
+- **Vidéoprotection étendue** — volet autorisation → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
 - **Téléservices avec comptes ou profils** d'usagers.
 - **Action sociale** (CCAS).
 - **Dispositifs scolaires et périscolaires** (ENT, portails familles, biométrie de cantine — régime spécifique à vérifier).
-- **Géolocalisation** (véhicules, agents, applications) ; volet RH → frontière `drh-fpt`.
+- **Géolocalisation** (véhicules, agents, applications) ; volet RH → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — niveau de risque et critères atteints par les cas types de collectivité — listes CNIL en vigueur (délibérations n° 2018-327 et n° 2019-118) et critères G29/CEPD ».
   > **Carte interne — ne pas restituer sans texte reçu** : - **Vidéoprotection étendue** (surveillance systématique de la voie
   > publique, souvent grande échelle) — volet autorisation → `dpm-fpt`.
@@ -239,8 +239,10 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
   > procédures) ; délais de l'art. 34 de la loi. Ce déclencheur diffère de
   > l'art. 36 RGPD : ne pas transposer la logique RGPD. Sécurité et
   > journalisation du titre III : `securite-traitements.md`.
-- Alternative à instruire d'abord : renforcer les mesures pour ramener le
-  risque résiduel à un niveau acceptable.
+- **Alternatives à la consultation préalable** — RGPD, art. 36.1.
+  > Sortie sans texte reçu : « Point à vérifier — déclencheur de la consultation préalable de la CNIL — RGPD, art. 36.1 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Alternative à instruire d'abord : renforcer les mesures pour ramener le
+  > risque résiduel à un niveau acceptable.
 
 ## 6. Procédures et délais
 
@@ -282,11 +284,13 @@ conclure sur :
 
 ## 8. Pièges & confusions fréquentes
 
-- **AIPD faite après le déploiement** — RGPD, art. 35. Régulariser, le dire, et corriger le circuit projet pour la suite.
+- **Moment de réalisation de l'AIPD par rapport au déploiement** — RGPD, art. 35.
   > Sortie sans texte reçu : « Point à vérifier — AIPD réalisée après le déploiement — RGPD, art. 35.1 ».
-  > **Carte interne — ne pas restituer sans texte reçu** : contraire à la logique de l'art. 35.
-- **AIPD confondue avec la fiche de registre** : la fiche décrit, l'AIPD
-  évalue les risques → `gouvernance-registre.md`.
+  > **Carte interne — ne pas restituer sans texte reçu** : **AIPD faite après le déploiement** — Régulariser, le dire, et corriger le circuit projet pour la suite. Contraire à la logique de l'art. 35.
+- **AIPD et fiche de registre** — RGPD, art. 35.7 ; pointeur → `gouvernance-registre.md`.
+  > Sortie sans texte reçu : « Point à vérifier — contenu minimal de l'AIPD par rapport à la fiche de registre — RGPD, art. 35.7 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **AIPD confondue avec la fiche de registre** : la fiche décrit, l'AIPD
+  > évalue les risques → `gouvernance-registre.md`.
 - **« On a toujours fait comme ça »** — traitements antérieurs à 2018 et obligation d'AIPD — RGPD, art. 35.1.
   > Sortie sans texte reçu : « Point à vérifier — application de l'obligation d'AIPD aux traitements antérieurs à 2018 — RGPD, art. 35.1 ».
   > **Carte interne — ne pas restituer sans texte reçu** : **« On a toujours fait comme ça »** : l'ancienneté d'un traitement ne
@@ -298,7 +302,7 @@ conclure sur :
   > contextualisé ne vaut pas AIPD du responsable de traitement. Il sert
   > d'intrant ; l'analyse se refait sur le traitement réel de la
   > collectivité.
-- **Oublier le régime Police-Justice** : ne pas plaquer la trame ni le déclencheur RGPD (art. 90 de la loi 78-17, §5.5).
+- **Régime Police-Justice et trame RGPD** — loi 78-17, art. 90 (LEGIARTI000037817631), §5.5.
   > Sortie sans texte reçu : « Point à vérifier — analyse d'impact et consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631) ».
   > **Carte interne — ne pas restituer sans texte reçu** : **Oublier le régime Police-Justice** : analyse d'impact et consultation
   > préalable propres au titre III (art. 90 de la loi 78-17, §5.5) — ne pas
@@ -307,8 +311,10 @@ conclure sur :
   > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO et responsable de traitement dans l'AIPD — RGPD, art. 35.2 et art. 38.6 ».
   > **Carte interne — ne pas restituer sans texte reçu** : **DPO rédacteur-valideur** : cumul à écarter ; le DPO conseille et rend
   > un avis, le responsable de traitement porte et valide (§5.2.a).
-- **« Pas d'AIPD » sans trace écrite** : l'absence d'AIPD se motive et se
-  documente.
+- **Absence d'AIPD et traçabilité de la conclusion** — RGPD, art. 35.1.
+  > Sortie sans texte reçu : « Point à vérifier — condition de l'obligation d'AIPD et moment de sa réalisation — RGPD, art. 35.1 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **« Pas d'AIPD » sans trace écrite** : l'absence d'AIPD se motive et se
+  > documente.
 
 ## 9. Données / références à vérifier
 
@@ -351,35 +357,44 @@ Ne jamais citer de mémoire sans réserve :
 
 ## 11. Double échelle [risque / confiance]
 
-- **Pédagogie de la méthode, outil PIA** : risque faible, confiance
-  stable → réponse directe.
-- **Opportunité d'une AIPD** : risque moyen à élevé (une AIPD manquante
-  expose à sanction), confiance « à vérifier » → listes CNIL vérifiées et
-  datées avant conclusion.
-- **AIPD sur données sensibles, mineurs, action sociale, surveillance** :
-  risque élevé → citation de source, réserve « à confirmer ».
-- **Consultation préalable, frontière Police-Justice** : risque critique →
-  double vérification ; abstention si le doute persiste ; croiser
-  `relations-cnil.md` et `recherche-juridique`.
+- **Pédagogie de la méthode, outil PIA** — niveaux de risque et de confiance à fixer d'après le texte lu en session.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Pédagogie de la méthode, outil PIA** : risque faible, confiance
+  > stable → réponse directe.
+- **Opportunité d'une AIPD** — niveaux de risque et de confiance à fixer d'après les listes CNIL lues et datées en session.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Opportunité d'une AIPD** : risque moyen à élevé (une AIPD manquante
+  > expose à sanction), confiance « à vérifier » → listes CNIL vérifiées et
+  > datées avant conclusion.
+- **AIPD sur données sensibles, mineurs, action sociale, surveillance** — niveaux de risque et de confiance à fixer d'après le texte lu en session.
+  > **Carte interne — ne pas restituer sans texte reçu** : **AIPD sur données sensibles, mineurs, action sociale, surveillance** :
+  > risque élevé → citation de source, réserve « à confirmer ».
+- **Consultation préalable, frontière Police-Justice** — niveaux de risque et de confiance à fixer d'après le texte lu en session ; croiser `relations-cnil.md` ; → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+  > **Carte interne — ne pas restituer sans texte reçu** : **Consultation préalable, frontière Police-Justice** : risque critique →
+  > double vérification ; abstention si le doute persiste ; croiser
+  > `relations-cnil.md` et `recherche-juridique`.
 
 
 ## 12. Checklist de branche
 
 1. Régime identifié — analyse d'impact Police-Justice envisagée si finalité
    pénale (STOP RÉGIME) ?
-2. Responsable de traitement désigné — l'AIPD portée par lui, pas par le
-   DPO ni le sous-traitant ?
+2. Responsable de traitement et porteur de l'AIPD (texte lu en session) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Responsable de traitement désigné — l'AIPD portée par lui, pas par le
+   > DPO ni le sous-traitant ?
 3. Listes CNIL consultées et **datées** avant conclusion d'opportunité ?
 4. Critères CEPD comptés, version des lignes directrices datée ?
 5. Conclusion d'opportunité **tracée**, y compris négative ?
-6. AIPD menée (ou replanifiée) **avant** mise en œuvre — régularisation
-   signalée sinon ?
-7. Avis du DPO formalisé, distinct de la validation (garde-fou §5.2.a) ?
-8. Risque résiduel élevé → consultation préalable envisagée (art. 36
-   RGPD, ou art. 90 de la loi 78-17 en Police-Justice), modalités à
-   vérifier ?
-9. Personnes vulnérables ou données sensibles → niveau de risque relevé
-   (échelle §5.1) ?
+6. Moment de réalisation de l'AIPD par rapport à la mise en œuvre (texte lu en session) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : AIPD menée (ou replanifiée) **avant** mise en œuvre — régularisation
+   > signalée sinon ?
+7. Rôle du DPO et forme de son avis (garde-fou §5.2.a) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Avis du DPO formalisé, distinct de la validation (garde-fou §5.2.a) ?
+8. Risque résiduel et consultation préalable : texte applicable lu en session (art. 36 RGPD ; art. 90 de la loi 78-17 en Police-Justice) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Risque résiduel élevé → consultation préalable envisagée (art. 36
+   > RGPD, ou art. 90 de la loi 78-17 en Police-Justice), modalités à
+   > vérifier ?
+9. Personnes vulnérables ou données sensibles : niveau de risque (échelle §5.1) ?
+   > **Carte interne — ne pas restituer sans texte reçu** : Personnes vulnérables ou données sensibles → niveau de risque relevé
+   > (échelle §5.1) ?
 10. Renvois registre / sécurité / sous-traitance faits par pointeur ;
     références avec réserve « à confirmer en version consolidée » ou
     « à relire en session avant usage » ; délibérations CNIL citées avec
