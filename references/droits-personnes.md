@@ -316,8 +316,8 @@ Vérifier la source officielle avant de conclure sur :
 
 1. Demande qualifiée (droit(s) réellement visé(s), RGPD / CADA / les deux) ?
 2. Régime identifié — STOP RÉGIME affiché si fichier PM ou finalité pénale ?
-3. Responsable de traitement correctement désigné (commune / CCAS / EPCI /
-   État) ?
+3. Responsable de traitement désigné d'après les faits, sinon « à désigner »
+   (jamais une désignation probable ou « à confirmer ») ?
 4. Date de réception tracée, délai calculé, prolongation motivée si besoin ?
 5. Identité / mandat : vérification et proportionnalité lues en session (§5.6) ?
 6. Limites du droit invoqué en contexte public lues en session (§5.2) ?

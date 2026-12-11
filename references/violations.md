@@ -55,7 +55,7 @@ de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
    (disponibilité à indiquer) pour le confinement, la remédiation et
    l'investigation technique — annoncée avant toute phrase qui traite ce
    volet. Le DPO ne remédie pas : il qualifie la violation, conseille le
-   responsable de traitement et documente. Si `dsi-fpt` n'est pas
+   responsable de traitement. Si `dsi-fpt` n'est pas
    disponible : le dire et s'arrêter sur ce fond technique.
 1. FIGER LES FAITS — que s'est-il passé, quand, sur quelles données,
    qui sait quoi ? Point de départ du délai de notification (T0) : RGPD,
@@ -70,7 +70,7 @@ de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
 7. FAIRE REMÉDIER ET COORDONNER — la remédiation technique : BASCULE vers
    `dsi-fpt` (disponibilité à indiquer ; si absent : limite signalée, fond
    non traité) et responsable de traitement ; le DPO coordonne les
-   articulations ANSSI / plainte / assurance (§5.6) et documente.
+   articulations ANSSI / plainte / assurance (§5.6).
 8. RETEX — retour d'expérience, mise à jour des mesures (renvoi
    securite-traitements.md), entrée JOURNAL.md.
 ```
@@ -221,7 +221,7 @@ Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
 |---|---|---|---|
 | Connaissance datée | Acteur : art. 33.1 | Point de départ du délai (art. 33.1) | Trace de la connaissance (§5.2) |
 | Incident cyber : confinement, remédiation | **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Le DPO ne remédie pas |
-| Qualification + évaluation | DPO ; volet technique : **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Grille §5.4 documentée, sur données connues |
+| Qualification + évaluation | DPO ; volet technique : **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Grille §5.4 appliquée aux données connues ; documentation : point à vérifier (RGPD, art. 33.5) |
 | Registre interne | DPO | Échéance : art. 33.5 | Documentation des violations (art. 33.5) |
 | Notification CNIL | Acteur : art. 33.1 | Délai de notification (art. 33.1) | Canal et modalités (art. 33.1 et 33.4) |
 | Informations après la notification initiale | Acteur : art. 33.4 | Échéance : art. 33.4 | Modalités : art. 33.4 |
@@ -336,7 +336,8 @@ Vérifier la source officielle avant de conclure sur :
    ou `[T0 À ÉTABLIR]` et aucune échéance calendaire ?
 2. Régime identifié (RGPD / Police-Justice) — STOP RÉGIME affiché si
    frontière proche ?
-3. Responsable de traitement correctement désigné (commune / CCAS / EPCI) ?
+3. Responsable de traitement désigné d'après les faits, sinon « à désigner »
+   (jamais une désignation probable ou « à confirmer ») ?
 4. Registre interne : portée de l'obligation lue en session (RGPD, art. 33.5) ou point à vérifier ?
 5. Seuils de notification et de communication : articulation lue en session
    (RGPD, art. 33 et art. 34) ? Risque qualifié sur les données

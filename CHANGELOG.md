@@ -156,6 +156,19 @@ l'auteur le 2026-12-11.
   consignation de la décision de notifier) : ré-épinglage non autorisé.
   Détail : `tests/comportement/resultats-3b6cc1f.md`.
 
+### Modifié après la mesure de `3b6cc1f` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **AA1** `assets/notification-violation-modele.md` : évaluation du risque
+  « — faits retenus » au lieu de « — motifs ». `references/violations.md` :
+  plus de « et documente » (§3) ; grille §5.4 « appliquée aux données
+  connues ; documentation : point à vérifier (RGPD, art. 33.5) » (§6).
+  `SKILL.md` §5.3 : contre-exemples « La décision doit être tracée. »,
+  « Elle doit être consignée avec ses motifs. », « Il est préférable de tracer
+  cette appréciation. ».
+- **AA2** listes de contrôle de `references/violations.md`,
+  `references/droits-personnes.md` et `assets/fiche-registre-modele.md` :
+  responsable de traitement désigné d'après les faits, sinon « à désigner ».
+  `SKILL.md` §5.3 : contre-exemple « à désigner », suivi d'une désignation.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

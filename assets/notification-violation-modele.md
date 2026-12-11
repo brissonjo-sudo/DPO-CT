@@ -100,7 +100,7 @@ Données concernées : [CATÉGORIES, dont sensibles : OUI/NON]
 Personnes concernées : [CATÉGORIES — VOLUME APPROXIMATIF]
 Conséquences probables : [ANALYSE sur données connues]
 Mesures prises : [LISTE + DATES] — Mesures proposées : [LISTE]
-Évaluation du risque pour les personnes : [ABSENT / RISQUE / RISQUE ÉLEVÉ — motifs]
+Évaluation du risque pour les personnes : [ABSENT / RISQUE / RISQUE ÉLEVÉ — faits retenus]
 Décision du responsable de traitement : [À COMPLÉTER — contenu d'après les
   art. 33 et 34 RGPD lus en session, sinon points à vérifier]
 Avis du DPO : [RECOMMANDATION] — Clôture de la fiche : [DATE]
