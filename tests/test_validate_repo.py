@@ -135,6 +135,14 @@ class ValidateRepoTests(unittest.TestCase):
         )
         self.assertTrue(any("modèle de livrable" in e for e in self.errors()))
 
+    def test_recherche_sans_exclusion_de_interne(self) -> None:
+        path = self.root / "SKILL.md"
+        path.write_text(
+            path.read_text(encoding="utf-8").replace("exclut `references/interne/`", "parcourt `references/`"),
+            encoding="utf-8",
+        )
+        self.assertTrue(any("§5.3" in e and "interne" in e for e in self.errors()))
+
     def test_carte_interne_absente(self) -> None:
         (self.root / "references" / "interne" / "aipd.md").unlink()
         self.assertTrue(any("interne/aipd.md" in e for e in self.errors()))

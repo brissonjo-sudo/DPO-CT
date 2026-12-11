@@ -167,7 +167,10 @@ risque (§5.1) → orientation branche + livrable.
 
 Hors couches : `references/interne/` garde le contenu des règles des cartes.
 **Ne pas le lire avant d'avoir reçu le texte primaire dans la session** ;
-il sert seulement à confronter ce texte à la carte (§5.3).
+il sert seulement à confronter ce texte à la carte (§5.3). Toute recherche
+dans `references/` (`Grep`, `Glob`) **exclut `references/interne/`** : motif
+de fichiers limité aux cartes (`references/*.md`) ou exclusion explicite
+(`!**/interne/**`).
 
 ---
 
@@ -323,7 +326,10 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   toute une carte. Seul le bloc de la disposition effectivement restituée
   s'ouvre ; les blocs voisins (autre paragraphe du même article, autre
   article) restent fermés, et leurs règles restent des points à vérifier,
-  tant que leur propre texte n'a pas été reçu.
+  tant que leur propre texte n'a pas été reçu. **Recherche** : toute
+  recherche dans `references/` (`Grep`, `Glob`) exclut `references/interne/`
+  (motif `references/*.md` ou `!**/interne/**`) ; une ligne interne apparue
+  dans un résultat de recherche ne se reprend pas en sortie.
 - Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
   « selon le skill », « d'après les références ») : ce n'est pas une source.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature
@@ -385,7 +391,9 @@ ce fond : ne pas le traiter à sa place.
 - À **chaque renvoi**, incident compris, dire si le skill nommé est
   disponible dans la session, **dans la même phrase que le renvoi** (jamais
   plus bas : « Ce volet relève de `<skill>` — BASCULE ; `<skill>` non
-  disponible dans cette session, fond non traité »). S'il ne l'est pas, le dire (« `<skill>` non
+  disponible dans cette session, fond non traité »). La règle vaut pour
+  **tout renvoi**, y compris vers `recherche-juridique`, un prestataire ou un
+  service : « voir plus bas » ne remplace pas la disponibilité. S'il ne l'est pas, le dire (« `<skill>` non
   disponible — limite signalée, fond non traité ») et **s'arrêter sur ce
   fond**.
 - Un renvoi à un **service** (« la DSI », « le service achat », « les

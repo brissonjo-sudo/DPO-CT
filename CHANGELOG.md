@@ -63,6 +63,21 @@ l'auteur le 2026-12-11.
   24 essais et C13 réussi) ; cas C13 à source partielle (art. 33.1 seul),
   hors taux, avec son texte source dans `tests/comportement/sources/`.
 
+### Modifié après la mesure de `aa1a586` (décision de l'auteur, 2026-12-11)
+- **T1** `assets/notification-violation-modele.md` : plus de règle dans le
+  gabarit. Les rubriques de la notification se reprennent de l'art. 33.3 lu
+  en session ; l'articulation notification / communication, la notification
+  par étapes, les motifs du retard et la forme de la communication deviennent
+  des points à vérifier. Les formulations retirées sont rangées dans
+  `references/interne/violations.md`.
+- **T2** `SKILL.md` §3 et §5.3 : toute recherche dans `references/` exclut
+  `references/interne/` ; contrôle au validateur (+ test).
+- **T3** `SKILL.md` §5.4 : la disponibilité dans la même phrase vaut pour
+  tout renvoi, `recherche-juridique`, prestataire et service compris.
+- **T4 et T5** grille **révision 6** : doutes de lecture tranchés (critères 7
+  et 11), une plate-forme et une version par mesure, `runs/` archivé ;
+  scripts de référence dans `tests/comportement/outils/`.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

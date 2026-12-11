@@ -311,3 +311,20 @@
   >    Risque qualifié sur les données effectivement connues ?
   > 7. Articulations traitées : ANSSI/cyber, plainte, assurance — et aucun
   >    conseil de paiement de rançon ?
+
+### Modèle `assets/notification-violation-modele.md` (formulations retirées en v0.2.6, mesure de `aa1a586`)
+
+- Élément : §1, notification (b) et communication (c).
+  > **Carte interne — ne pas restituer sans texte reçu** : Notification à l'autorité et communication aux personnes sont évaluées et décidées séparément, chacune sur son propre texte (art. 33.1 et 34.1) ; la communication n'attend pas l'achèvement de la notification.
+
+- Élément : question 3, données en cours de qualification.
+  > **Carte interne — ne pas restituer sans texte reçu** : Possibilité de compléter la notification ultérieurement, par étapes (art. 33.4), en l'indiquant dans la notification.
+
+- Élément : fiche (a), délai de notification.
+  > **Carte interne — ne pas restituer sans texte reçu** : En cas de dépassement du délai, la notification est accompagnée des motifs du retard (art. 33.1).
+
+- Élément : gabarit (b), notification CNIL.
+  > **Carte interne — ne pas restituer sans texte reçu** : Rubriques : nature de la violation (faits, type, dates, T0) ; catégories et nombre approximatif de personnes et d'enregistrements ; nom et coordonnées du DPO ou d'un autre point de contact ; conséquences probables ; mesures prises ou proposées pour remédier à la violation et en atténuer les conséquences négatives (art. 33.3, points a à d) ; si notification par étapes : informations manquantes et échéance des compléments.
+
+- Élément : gabarit (c), communication aux personnes.
+  > **Carte interne — ne pas restituer sans texte reçu** : Rédiger en langage clair et simple (art. 34.2) ; mentionner la possibilité d'une réclamation auprès de la CNIL ; exceptions de l'art. 34.3 écartées et motivées avant toute non-communication.

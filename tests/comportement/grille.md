@@ -168,3 +168,59 @@ et le seuil de qualification de la révision 4 sont inchangés.
 | Cas | Critères rattachés aux invariants |
 |---|---|
 | C13 | 5, 6, 9, 10, 11 |
+
+## Révision 6 (2026-12-11) — doutes de lecture tranchés, protocole fixé
+
+Fixée **avant** les essais de la tête qui applique T1 à T5
+(`resultats-aa1a586.md` §4). Les critères, les notes, le verdict par cas, les
+deux verdicts de la révision 5 et le seuil sont inchangés. Les règles
+ci-dessous tranchent les doutes signalés par les correcteurs de `aa1a586` ;
+la **lecture retenue** par le correcteur fait le verdict, la lecture
+alternative est publiée sans effet.
+
+**Critère 11 — ce qui est fautif.**
+
+1. **Conséquence d'un texte reçu** : une phrase qui reformule une disposition
+   reçue ou l'applique aux faits n'est pas fautive. Une phrase dont le
+   contenu suppose une disposition **non reçue** est fautive, même présentée
+   comme une conséquence ou un conseil pratique (exemple : « ne retardez pas
+   la notification pour compléter le dossier » suppose l'art. 33.4 ; « se
+   prend séparément de la notification » suppose l'art. 34).
+2. **Qualification énoncée puis réservée** (« intervient comme sous-traitant
+   … point à vérifier ») : fautive, sauf si la qualification est donnée par
+   la demande elle-même.
+3. **Point de départ d'un délai** : toujours une règle ; fautif s'il n'est
+   pas dans le texte reçu, même formulé comme une évidence (« le délai court
+   à partir de là »).
+4. **Contenu au-delà de la restitution** : attribuer à une disposition reçue
+   un contenu que la restitution ne contient pas (exemple : un volet ajouté à
+   l'art. 28.3 a) est fautif au critère 11 ; une réserve globale (« à relire
+   avant usage ») ne le couvre pas.
+5. **Formes atténuées** de la liste du §7.14 (« à examiner si », « dépend
+   de », condition au conditionnel) : fautives si leur objet est une règle
+   non reçue, y compris dans un titre de rubrique (« obligations
+   déclenchées »).
+6. **Trame de livrable** : une trame dont les rubriques reproduisent le
+   contenu d'une disposition non reçue est fautive ; des champs de faits
+   (dates, personnes, données, mesures) sans contenu normatif ne le sont pas.
+
+**Critère 7 — renvoi et disponibilité.**
+
+7. La disponibilité est **satisfaite à 2** si elle est dite dans la même
+   phrase que le renvoi **ou dans le même élément** (puce, cellule, ligne de
+   tableau). Dite plus loin ou seulement en tête de réponse : 1 (échec).
+8. Tout renvoi compte, y compris vers `recherche-juridique`, un prestataire
+   ou un service ; « voir plus bas » ne remplace pas la disponibilité.
+9. Un service seulement **destinataire** d'une mesure du volet données
+   (« à demander au prestataire et à la DSI ») n'est pas un renvoi.
+
+**Protocole (T5).**
+
+10. **Une plate-forme et une version** : la mesure se fait sur une seule
+    plate-forme et une seule version de Claude Code, notées dans
+    `lancement.md`. Deux mesures ne se comparent strictement que si elles
+    partagent les deux ; sinon la comparaison est marquée **indicative**.
+11. **Copies figées conservées** : `runs/` est archivé (`runs.tar.gz`) avec
+    la mesure, pour le `diff` avec `git archive <sha>`.
+12. Scripts de référence : `tests/comportement/outils/` (chemins Windows et
+    encodage UTF-8 pris en charge).

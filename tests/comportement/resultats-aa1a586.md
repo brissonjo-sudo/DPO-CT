@@ -63,3 +63,7 @@
 | T5 | Plate-forme | `mesure-*/lancement.md` | Mesurer sur une seule plate-forme et une seule version, et conserver `runs/` pour le `diff` |
 
 Ces corrections relèvent de la décision de l'auteur.
+
+**Suite (2026-12-11)** : l'auteur a décidé d'appliquer T1 à T5 (`CHANGELOG.md`,
+[0.2.6], « Modifié après la mesure de `aa1a586` ») ; la mesure suivante suit la
+grille révision 6.

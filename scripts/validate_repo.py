@@ -84,7 +84,7 @@ INTERNAL_MARK = "Carte interne — ne pas restituer sans texte reçu"
 NEIGHBOUR_SKILL = re.compile(r"`(recherche-juridique|dsi-fpt|drh-fpt|dpm-fpt|dirfi-fpt|dcp-fpt)`")
 SERVICE_NAME = re.compile(r"\bla DSI\b|service informatique|fonction informatique", re.IGNORECASE)
 EXIT_CARDS = BRANCH_FILES + ("analyse-situation.md", "socle-sources-verification.md")
-EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples")
+EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples", "exclut `references/interne/`")
 ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 FORBIDDEN_PATTERNS = {
