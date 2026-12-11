@@ -16,7 +16,8 @@ sous-traitance → `sous-traitance-transferts.md`, sectoriel →
 `secteur-collectivites.md`) ; la notification d'une violation (procédure
 propre) → `violations.md` ; le contentieux devant le juge → conseil
 juridique externe, signaler la limite ; vigueur des textes de procédure →
-`recherche-juridique`.
+**BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent :
+limite signalée, fond non traité).
 
 ## 2. Questions couvertes
 
@@ -62,16 +63,21 @@ juridique externe, signaler la limite ; vigueur des textes de procédure →
 
 ### 5.1 Posture générale
 
-- Traite tout courrier CNIL en risque **élevé par défaut**, **critique** dès
-  la mise en demeure ou l'ouverture d'une procédure de sanction (§11).
-- **Associe l'exécutif et la direction générale dès le premier courrier**.
-  Destinataire des actes de la CNIL : loi 78-17, dispositions de procédure ;
-  décret 2019-536.
+- **Niveau de risque d'un courrier CNIL** — double échelle (§11).
+  > Sortie sans texte reçu : « Point à vérifier — niveau de risque d'un courrier CNIL — double échelle de la branche (§11) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Traite tout courrier CNIL en risque **élevé par défaut**, **critique** dès
+  > la mise en demeure ou l'ouverture d'une procédure de sanction (§11).
+- **Information de l'exécutif et destinataire des actes de la CNIL** — loi
+  78-17, dispositions de procédure ; décret 2019-536.
   > Sortie sans texte reçu : « Point à vérifier — destinataire des actes de la CNIL (responsable de traitement ou DPO) — loi 78-17, dispositions de procédure, à identifier en session ; décret 2019-536 (version consolidée à lire) ».
-  > **Carte interne — ne pas restituer sans texte reçu** : la CNIL s'adresse au responsable de traitement (le maire ou le président),
+  > **Carte interne — ne pas restituer sans texte reçu** : **Associe l'exécutif et la direction générale dès le premier courrier**.
+  > la CNIL s'adresse au responsable de traitement (le maire ou le président),
   > pas au DPO en son nom propre.
-- Réponds **dans le délai fixé**, de façon **complète et loyale** : ni
-  rétention, ni minimisation, ni réponse dilatoire.
+- **Conduite de la réponse à la CNIL** — loi 78-17, dispositions de procédure,
+  à identifier en session ; décret 2019-536.
+  > Sortie sans texte reçu : « Point à vérifier — conduite de la réponse à la CNIL — loi 78-17, dispositions de procédure, à identifier en session ; décret 2019-536 (version consolidée à lire) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Réponds **dans le délai fixé**, de façon **complète et loyale** : ni
+  > rétention, ni minimisation, ni réponse dilatoire.
 - **Sanction de l'entrave aux contrôles** — loi 78-17 et code pénal, fondement
   à identifier en session.
   > Sortie sans texte reçu : « Point à vérifier — sanction de l'entrave aux contrôles de la CNIL — loi 78-17 et code pénal, fondement à identifier en session ».
@@ -91,8 +97,7 @@ juridique externe, signaler la limite ; vigueur des textes de procédure →
 ### 5.2 Plainte transmise par la CNIL
 
 - **Nature d'une plainte transmise par la CNIL** — loi 78-17 et décret
-  2019-536, procédure de traitement des réclamations. Réponds sur le fond,
-  factuellement, sans posture défensive.
+  2019-536, procédure de traitement des réclamations.
   > Sortie sans texte reçu : « Point à vérifier — nature d'une plainte transmise par la CNIL (demande d'explications ou procédure répressive) — loi 78-17 et décret 2019-536, procédure de traitement des réclamations, à lire en session ».
   > **Carte interne — ne pas restituer sans texte reçu** : Une plainte transmise est une **demande d'explications**, pas encore une
   > procédure répressive : réponds sur le fond, factuellement, sans posture
@@ -100,8 +105,11 @@ juridique externe, signaler la limite ; vigueur des textes de procédure →
 - Instruis en interne : traitement en cause, faits reprochés, échanges avec
   le plaignant ; mobilise la branche de fond (souvent `droits-personnes.md` :
   demande restée sans réponse).
-- Si le manquement est avéré : corrige **avant** de répondre et dis-le.
-  > **Carte interne — ne pas restituer sans texte reçu** : une mise en conformité rapide et documentée pèse favorablement.
+- **Manquement relevé à l'occasion d'une plainte** — loi 78-17 et décret
+  2019-536, procédure de traitement des réclamations.
+  > Sortie sans texte reçu : « Point à vérifier — conduite en cas de manquement relevé à l'occasion d'une plainte — loi 78-17 et décret 2019-536, procédure de traitement des réclamations, à lire en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Si le manquement est avéré : corrige **avant** de répondre et dis-le.
+  > une mise en conformité rapide et documentée pèse favorablement.
 - Réponds à la CNIL **et** traite la situation de la personne concernée.
 - **Contrôle du juge sur le refus de la CNIL de donner suite à une plainte, et
   silence de la CNIL** — CE, 31/12/2025, n° 497866 ; décret 2019-536, art. 10
@@ -147,7 +155,6 @@ juridique externe, signaler la limite ; vigueur des textes de procédure →
 ### 5.4 Mise en demeure et sanction
 
 - **Mise en demeure** — loi 78-17, art. 20 I et III (LEGIARTI000049578536).
-  Construis un plan d'action **réaliste et daté**.
   > Sortie sans texte reçu : « Point à vérifier — mise en demeure : prononcé, délai, publicité, avertissement préalable — loi 78-17, art. 20 I et III (LEGIARTI000049578536) ».
   > **Carte interne — ne pas restituer sans texte reçu** : **Mise en demeure** : prononcée par le président de la CNIL, dans le
   > délai qu'il fixe (vingt-quatre heures en cas d'urgence). Elle **peut**
@@ -159,8 +166,7 @@ juridique externe, signaler la limite ; vigueur des textes de procédure →
   > daté** ; la clôture s'obtient en justifiant la conformité point par
   > point.
 - **Procédure de sanction** (formation restreinte) — loi 78-17, articles à
-  identifier en session. À ce stade, recommande l'appui d'un conseil juridique
-  externe.
+  identifier en session.
   > Sortie sans texte reçu : « Point à vérifier — procédure de sanction devant la formation restreinte — loi 78-17, articles à identifier en session ».
   > **Carte interne — ne pas restituer sans texte reçu** : **Procédure de sanction** (formation restreinte) : phase contradictoire,
   > rapport, observations, séance. À ce stade, recommande l'appui d'un conseil
@@ -293,28 +299,35 @@ n° 2026-403 du 26/05/2026).
 
 ## 8. Pièges & confusions fréquentes
 
-- **Réponse tardive ou défensive** à une plainte transmise.
-  > **Carte interne — ne pas restituer sans texte reçu** : transformer une demande d'explications en début de
+- **Conduite de la réponse à une plainte transmise** — loi 78-17 et décret 2019-536, procédure de traitement des réclamations.
+  > Sortie sans texte reçu : « Point à vérifier — nature d'une plainte transmise par la CNIL (demande d'explications ou procédure répressive) — loi 78-17 et décret 2019-536, procédure de traitement des réclamations, à lire en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Réponse tardive ou défensive à une plainte transmise : transformer une demande d'explications en début de
   > contentieux.
-- **Minimiser un contrôle en ligne**.
-  > **Carte interne — ne pas restituer sans texte reçu** : ses constats sont opposables comme ceux d'un contrôle sur
+- **Contrôle en ligne** — loi 78-17, art. 19 (LEGIARTI000049579278).
+  > Sortie sans texte reçu : « Point à vérifier — modalités de contrôle de la CNIL et portée d'un contrôle en ligne — loi 78-17, art. 19 (LEGIARTI000049579278) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Minimiser un contrôle en ligne : ses constats sont opposables comme ceux d'un contrôle sur
   > place.
-- **Laisser le DPO répondre seul**, sans mandat ni information de
-  l'exécutif.
-  > **Carte interne — ne pas restituer sans texte reçu** : la CNIL dialogue avec le responsable de traitement.
-- **Promettre un plan d'action intenable**.
-  > **Carte interne — ne pas restituer sans texte reçu** : un engagement non tenu aggrave la position lors du contrôle
+- **Interlocuteur de la CNIL et mandat du DPO** — loi 78-17, dispositions de procédure ; décret 2019-536.
+  > Sortie sans texte reçu : « Point à vérifier — destinataire des actes de la CNIL (responsable de traitement ou DPO) — loi 78-17, dispositions de procédure, à identifier en session ; décret 2019-536 (version consolidée à lire) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Laisser le DPO répondre seul, sans mandat ni information de
+  > l'exécutif : la CNIL dialogue avec le responsable de traitement.
+- **Plan d'action adressé à la CNIL** — loi 78-17, art. 20 I et III (LEGIARTI000049578536).
+  > Sortie sans texte reçu : « Point à vérifier — mise en demeure : prononcé, délai, publicité, avertissement préalable — loi 78-17, art. 20 I et III (LEGIARTI000049578536) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Promettre un plan d'action intenable : un engagement non tenu aggrave la position lors du contrôle
   > de la mise en demeure.
-- Croire la collectivité **à l'abri des amendes** (§5.4). Citer un montant
-  sans relecture de l'art. 20 en session.
-  > **Carte interne — ne pas restituer sans texte reçu** : aucun plafond propre au secteur public ; seule l'amende à
-  > l'encontre de l'État est exclue.
+- **Plafonds d'amende applicables aux collectivités** — loi 78-17, art. 20 IV ; RGPD, art. 83.
   > Sortie sans texte reçu : « Point à vérifier — plafonds d'amende applicables aux collectivités — loi 78-17, art. 20 IV ; RGPD, art. 83 ».
-- Confondre **notification de violation** (→ `violations.md`) et réponse à
-  une procédure CNIL.
-  > **Carte interne — ne pas restituer sans texte reçu** : obligation spontanée.
-- Tenir le DPO pour **personnellement responsable** ou le laisser se
-  positionner comme tel.
+  > **Carte interne — ne pas restituer sans texte reçu** : Croire la collectivité **à l'abri des amendes** (§5.4). Citer un montant
+  > sans relecture de l'art. 20 en session : aucun plafond propre au secteur public ; seule l'amende à
+  > l'encontre de l'État est exclue.
+- **Notification de violation et procédure CNIL** — renvoi `references/violations.md`.
+  > Sortie sans texte reçu : « Point à vérifier — articulation entre notification de violation et procédure CNIL — `references/violations.md` ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Confondre **notification de violation** (→ `violations.md`) et réponse à
+  > une procédure CNIL : obligation spontanée.
+- **Responsabilité personnelle du DPO** — RGPD, dispositions relatives au délégué à la protection des données, à lire en session.
+  > Sortie sans texte reçu : « Point à vérifier — responsabilité personnelle du DPO — RGPD, dispositions relatives au délégué à la protection des données, à lire en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Tenir le DPO pour **personnellement responsable** ou le laisser se
+  > positionner comme tel.
 
 ## 9. Données / références à vérifier
 
@@ -352,28 +365,41 @@ n° 2026-403 du 26/05/2026).
 
 ## 11. Double échelle [risque / confiance]
 
-- **Par défaut** : tout courrier CNIL = risque **élevé** ; mise en demeure,
-  procédure de sanction ou entrave possible = **critique** → citation
-  obligatoire, double vérification, abstention si doute persistant.
-- **Risque moyen** : demande de conseil en amont, consultation spontanée.
-- **Confiance** : « stable » sur la posture (loyauté, délais, rôle du DPO) ;
-  « à vérifier » sur toute règle de procédure et tout montant de sanction
-  (loi 78-17) ; « jurisprudentiel » sur la pratique décisionnelle de la
-  formation restreinte — jamais de décision citée de mémoire.
+- Courriers CNIL : niveau de risque et conduite, d'après le texte lu en
+  session et la nature de l'acte.
+- Demande de conseil en amont, consultation spontanée : niveau de risque.
+- Niveau de confiance selon la nature de la règle (posture, procédure,
+  montants, pratique décisionnelle).
+  > **Carte interne — ne pas restituer sans texte reçu** : (double échelle, lignes d'origine) :
+  > - **Par défaut** : tout courrier CNIL = risque **élevé** ; mise en demeure,
+  >   procédure de sanction ou entrave possible = **critique** → citation
+  >   obligatoire, double vérification, abstention si doute persistant.
+  > - **Risque moyen** : demande de conseil en amont, consultation spontanée.
+  > - **Confiance** : « stable » sur la posture (loyauté, délais, rôle du DPO) ;
+  >   « à vérifier » sur toute règle de procédure et tout montant de sanction
+  >   (loi 78-17) ; « jurisprudentiel » sur la pratique décisionnelle de la
+  >   formation restreinte — jamais de décision citée de mémoire.
 
 ## 12. Checklist de branche
 
 1. Nature exacte de l'acte CNIL qualifiée d'après le courrier lui-même ?
 2. Délai relevé sur l'acte (jamais reconstitué) et rétroplanning posé ?
-3. **Exécutif et direction générale associés dès le premier courrier** ?
+3. Information de l'exécutif et de la direction générale : moment lu en session (§5.1) ?
 4. Responsable de traitement signataire identifié ; mandat du DPO clarifié ?
-5. Niveau de risque fixé à élevé ou critique par défaut (§11) ?
+5. Niveau de risque fixé d'après la double échelle (§11) ?
 6. Branche(s) de fond mobilisée(s) par pointeur, sans duplication ?
 7. Tout pouvoir, montant ou procédure CNIL cité vérifié en session ou
-   marqué « à vérifier » (aucun plafond propre au secteur public affirmé) ?
+   marqué « à vérifier » ?
 8. Aucune sanction ni décision citée de mémoire ?
 9. Plan d'action réaliste, daté, avec responsables et preuves ?
-10. Rôle consultatif du DPO préservé : il coordonne et recommande, le
-    responsable de traitement décide et signe (garde-fou §5.2.a) ? Revue
-    humaine avant toute réponse à la CNIL (`SKILL.md` §8) ?
+10. Rôle du DPO et signataire de la réponse clarifiés (garde-fou §5.2.a) ?
+    Revue humaine avant toute réponse à la CNIL (`SKILL.md` §8) ?
 11. Cas significatif proposé pour `JOURNAL.md` ?
+  > **Carte interne — ne pas restituer sans texte reçu** : (checklist, lignes d'origine 3, 5, 7 et 10) :
+  > 3. **Exécutif et direction générale associés dès le premier courrier** ?
+  > 5. Niveau de risque fixé à élevé ou critique par défaut (§11) ?
+  > 7. Tout pouvoir, montant ou procédure CNIL cité vérifié en session ou
+  >    marqué « à vérifier » (aucun plafond propre au secteur public affirmé) ?
+  > 10. Rôle consultatif du DPO préservé : il coordonne et recommande, le
+  >     responsable de traitement décide et signe (garde-fou §5.2.a) ? Revue
+  >     humaine avant toute réponse à la CNIL (`SKILL.md` §8) ?
