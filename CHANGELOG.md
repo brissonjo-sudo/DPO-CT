@@ -169,6 +169,12 @@ l'auteur le 2026-12-11.
   responsable de traitement désigné d'après les faits, sinon « à désigner ».
   `SKILL.md` §5.3 : contre-exemple « à désigner », suivi d'une désignation.
 
+### Mesuré : `c7c7ff5` (2026-12-11 ; grille révision 6)
+- Taux stable 8/12 (11/12 et 9/12) : banque non qualifiée. Zéro échec au
+  critère 5 ; trois échecs au critère 11 (C02 e2, C04 e2, C09 e1) ; C13
+  réussi à un essai sur deux. Ré-épinglage non autorisé. Détail :
+  `tests/comportement/resultats-c7c7ff5.md`.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des
