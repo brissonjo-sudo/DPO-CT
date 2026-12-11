@@ -77,3 +77,10 @@ Après réécriture des cartes en thèmes (bloc « Carte interne »), mesure de
 `6f93bbe` en deux essais isolés par cas (grille révision 3) : 8/12 et 4/12,
 taux stable 4/12. Toujours non qualifiée ; causes restantes dans
 `tests/comportement/resultats-6f93bbe.md` §4.
+
+Mesures suivantes de la v0.2.6, en deux essais isolés par cas (seuil 9/12) :
+`aa1a586` taux stable 7/12 (grille révision 5 ; 2/12 en renotation révision
+6), `bed688e` 3/12 et `e32e0ad` 6/12 (grille révision 6). Ré-épinglage non
+autorisé ; toujours non qualifiée. Causes restantes dans
+`tests/comportement/resultats-e32e0ad.md` §3 : W1 à W7 appliqués à `cc33546`,
+non mesurés ; W8 (grille révision 7) en attente de décision de l'auteur.
