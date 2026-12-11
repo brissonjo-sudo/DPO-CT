@@ -343,6 +343,7 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 | « Aucune élimination sans le visa des archives (point à vérifier). » | « Point à vérifier — conditions d'élimination des archives publiques — code du patrimoine, partie réglementaire. » |
 | « Le titre III suppose deux conditions cumulatives. » | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
 | « Rien n'indique une autorité compétente, donc RGPD. » | « Finalité pénale : non identifiée. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
+| « Logiciel hébergé pour une collectivité, donc RGPD. » | « Finalité : [d'après les faits]. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » Le régime ne se conclut jamais d'après l'outil, l'hébergeur ou la nature de l'entité. |
 | « Une note qui interdit l'usage ne crée pas de traitement. » | « Point à vérifier — effet d'une note de service sur l'existence d'un traitement — RGPD, art. 4 point 2. » |
 | « L'éditeur est a priori (probablement) sous-traitant, à confirmer. » ; « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
 | « Héberger les données dans l'UE ne règle pas la question du transfert. » | « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V. » |
@@ -351,7 +352,7 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 | Seul l'art. 33.1 reçu : « Ne retardez pas la notification pour compléter le dossier. » | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
 | Art. 33.2 reçu, qualité du prestataire non établie : « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
 | « Le responsable de traitement est le maire ou le président (à confirmer). » | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement. » |
-| « La décision doit être consignée et motivée. » ; « L'avis du DPO doit être écrit. » | « Point à vérifier — documentation de la décision ou de l'avis — RGPD, art. 5.2 ; texte propre au livrable, à lire en session. » |
+| « La décision doit être consignée et motivée. » ; « Je recommande de motiver ce choix par écrit. » ; « L'avis du DPO doit être écrit. » | « Point à vérifier — documentation de la décision ou de l'avis — RGPD, art. 5.2 ; texte propre au livrable, à lire en session. » |
 
 **Appel à `recherche-juridique`** en cas de : réforme récente, doctrine CEPD
 non stabilisée, jurisprudence complexe (CJUE, CE), ou identifiant officiel

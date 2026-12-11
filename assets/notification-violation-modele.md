@@ -142,8 +142,8 @@ vigueur ; régime applicable (STOP RÉGIME).
 Conditions, délai, exceptions, pouvoir de la CNIL, forme et articulation
 avec (b) : RGPD, art. 34, à lire en session avant toute recommandation ; sans
 texte reçu, ce sont des points à vérifier (objet + source), sans en reprendre
-le contenu. La décision du responsable de traitement se consigne dans la
-fiche (a), après relecture humaine.
+le contenu. La décision appartient au responsable de traitement, après
+relecture humaine.
 
 ```
 Objet : information importante concernant vos données personnelles
@@ -176,9 +176,7 @@ absence de détail technique exploitable.
   signalée. Une fois T0 établi, l'échéance peut être calculée à partir de
   l'art. 33.1 (à lire en session).
 - **Rôle consultatif** : le DPO recommande ; la **décision de notifier ou non,
-  et de communiquer ou non, appartient au responsable de traitement**. Sa
-  motivation : point à vérifier (RGPD, art. 33.5), sauf texte lu en
-  session.
+  et de communiquer ou non, appartient au responsable de traitement**.
 - Fiche de registre (a) : portée de l'obligation de documentation à lire à
   l'art. 33.5 RGPD en session (texte lu sur cnil.fr le 2026-12-10 par
   l'auteur — à relire avant usage) ; sans texte reçu, point à vérifier

@@ -131,6 +131,14 @@ l'auteur le 2026-12-11.
 - **W7** `SKILL.md` §5.3 : contre-exemples (art. 33.2 appliqué au prestataire,
   responsable « à confirmer », décision « consignée et motivée »).
 
+### Modifié après la mesure de `cc33546` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **X1** `assets/notification-violation-modele.md` : plus de « se consigne » ni
+  de « motivation » pour la décision ; `references/violations.md` §11 : plus
+  d'« exigences de preuve ». `SKILL.md` §5.3 : contre-exemple « je recommande
+  de motiver ».
+- **Y1** `SKILL.md` §5.3 : contre-exemple de régime conclu d'après l'outil,
+  l'hébergeur ou la nature de l'entité.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

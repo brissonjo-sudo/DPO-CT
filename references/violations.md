@@ -321,7 +321,7 @@ Vérifier la source officielle avant de conclure sur :
 ## 11. Double échelle [risque / confiance]
 
 - Qualification « violation ou non » : niveau de risque et conduite en cas de doute, d'après le texte lu en session.
-- Décision de notifier / ne pas notifier : niveau de risque et exigences de preuve, d'après le texte lu en session.
+- Décision de notifier / ne pas notifier : niveau de risque, d'après le texte lu en session.
 - Notification CNIL en cas de doute sur le risque : niveau de risque et conduite, d'après le texte lu en session.
 - Communication aux personnes : niveau de risque et conduite en cas de doute, d'après le texte lu en session.
 - Régime Police-Justice : niveau de confiance.
