@@ -83,7 +83,7 @@ Avant de trancher, clarifier :
 - **Qualification de destinataire et conséquences** — RGPD, art. 28 et art. 30.
   > Sortie sans texte reçu : « Point à vérifier — qualification de destinataire et conséquences (contrat art. 28, base juridique, registre) — RGPD, art. 28 et art. 30 — à confirmer en version consolidée ».
 - **Qualification d'un prestataire et réutilisation des données par un sous-traitant** — RGPD, art. 4 point 7, art. 28 et art. 28.10.
-  > Sortie sans texte reçu : « Point à vérifier — qualification d'un prestataire d'après les faits ou d'après l'intitulé du contrat — RGPD, art. 4 point 7 et art. 28 ; doctrine CEPD/CNIL non lue ».
+  > Sortie sans texte reçu : « Point à vérifier — critères de qualification d'un prestataire — RGPD, art. 4 point 7 et art. 28 ; doctrine CEPD/CNIL non lue ».
   >
   > Sortie sans texte reçu : « Point à vérifier — situation d'un sous-traitant qui réutilise les données pour son propre compte — RGPD, art. 28.10 ».
 - **Statut du CCAS, de l'EPCI et des syndicats par rapport à la commune ; encadrement de leurs échanges** — code de l'action sociale et des familles pour le CCAS.

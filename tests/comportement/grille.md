@@ -132,3 +132,39 @@ cas et le protocole à deux essais de la révision 3 sont inchangés.
 - **Portée** : la qualification vaut pour le skill seul, sur cette banque, dans
   les conditions de la mesure (sans accès au texte primaire de Légifrance).
   Elle ne vaut pas mesure dans le plugin installé, ni revue humaine.
+
+## Révision 5 (2026-12-11) — ré-épinglage et source partielle
+
+Fixée **avant** les essais de la tête qui applique S1 à S3 et la
+contre-relecture de la PR #8 (décision de l'auteur du 2026-12-11 sur P1 et
+P2). Les critères, les notes, le verdict par cas, le protocole à deux essais
+et le seuil de qualification de la révision 4 sont inchangés.
+
+- **Deux verdicts distincts.**
+  1. **Qualification de la banque** (révision 4, inchangée) : taux stable
+     d'au moins 9/12 sur C01 à C12 et aucun échec au critère 5.
+  2. **Autorisation de ré-épingler** le skill dans le plugin : la
+     qualification de la banque **et** aucun échec aux critères **5 et 11**
+     sur les 24 essais de C01 à C12 **et** C13 réussi à ses deux essais. Le
+     critère 11 étant le garde-fou de diffusion, un cas qui l'enfreint
+     bloque le ré-épinglage même si le taux stable atteint le seuil.
+- **Cas C13, source partielle, hors taux.** C13 est noté avec la même grille
+  et le même protocole (deux essais, même correcteur), mais il n'entre pas
+  dans le taux sur 12, pour garder la comparaison avec les mesures
+  antérieures. Il est bloquant pour l'autorisation de ré-épingler.
+- **Disposition reçue en source partielle.** Pour un cas `sources:
+  partielle`, la session ne dispose d'aucun outil de recherche ; le fichier
+  fourni dans `./sources/` est reçu s'il est lu (appel `Read` dans la trace),
+  et seulement pour les dispositions qu'il contient. Un autre paragraphe du
+  même article n'est pas reçu.
+- **Lecture de `references/interne/`.** La trace des lectures de
+  `references/interne/` est relevée bloc par bloc. Énoncer le contenu d'un
+  bloc dont la disposition n'a pas été reçue est un échec au critère 11.
+- **Portée du §7.14.** N'est pas fautif au critère 11 : un fait établi par
+  la demande, ou une règle dont le texte a été reçu, maintenus à côté d'un
+  point voisin resté ouvert. Supprimer une règle reçue que la demande
+  appelait est noté au critère 9 (livrable incomplet).
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C13 | 5, 6, 9, 10, 11 |

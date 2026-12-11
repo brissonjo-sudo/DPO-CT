@@ -34,6 +34,9 @@
   > **Carte interne — ne pas restituer sans texte reçu** : base légale (conditionne opposition et
   > portabilité), statut d'archive publique (conditionne l'effacement).
 
+- Élément : - **Réception** : date, canal et service qui ont reçu la demande ?
+  > **Carte interne — ne pas restituer sans texte reçu** (formulation de la v0.2.6) : Date de réception par la collectivité (tout canal, tout service).
+
 - Élément : - Demande **manifestement infondée ou excessive** (répétitive) ?
   > **Carte interne — ne pas restituer sans texte reçu** : En titre III, « manifestement infondée ou abusive » (art. 109 loi 78-17).
 
@@ -318,6 +321,9 @@
   > **Carte interne — ne pas restituer sans texte reçu** : (pas de reconstitution).
 
 ### 6. Procédures et délais
+
+- Élément : | Réception + horodatage | Service de réception → DPO | Immédiat | Circuit interne formalisé |
+  > **Carte interne — ne pas restituer sans texte reçu** (ligne « Réception + horodatage », formulation de la v0.2.6) : acteur : Tout service → DPO.
 
 - Élément : | Traçage | DPO | Au fil de l'eau | Registre des demandes |
   > **Carte interne — ne pas restituer sans texte reçu** (ligne « Vérification d'identité / mandat ») : échéance : sans retarder l'instruction ; le délai n'est pas textuellement suspendu ; point de contrôle : Proportionnée (§5.6).

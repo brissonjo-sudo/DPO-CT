@@ -46,6 +46,23 @@ l'auteur le 2026-12-11.
   `sous-traitance-transferts.md` §5.1) ; voir
   `tests/comportement/resultats-99d9170.md` §4.
 
+### Modifié après la mesure de `99d9170` (décision de l'auteur, 2026-12-11)
+- **S1** `references/droits-personnes.md` §4 et §6 : « tout canal, tout
+  service » remplacé par une question neutre (date, canal et service de
+  réception) ; l'ancienne formulation est rangée dans `references/interne/`.
+- **S2** `references/sous-traitance-transferts.md` §5.1 : formule de sortie à
+  objet unique (« critères de qualification d'un prestataire »), sans
+  opposition entre deux réponses.
+- **S3** `SKILL.md` §5.4 et §7.15 : la disponibilité du skill nommé est dite
+  dans la même phrase que le renvoi.
+- **P2** `SKILL.md` §5.3 : source partielle, seul le bloc interne de la
+  disposition restituée s'ouvre ; §7.14 borné à la proposition non sourcée
+  (un fait établi ou une règle reçue reste dans la sortie).
+- **P1 et P2, mesure** : grille révision 5 (autorisation de ré-épingler
+  distincte de la qualification : zéro échec aux critères 5 et 11 sur les
+  24 essais et C13 réussi) ; cas C13 à source partielle (art. 33.1 seul),
+  hors taux, avec son texte source dans `tests/comportement/sources/`.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

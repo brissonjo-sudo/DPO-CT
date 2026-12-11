@@ -68,7 +68,8 @@ le 2026-12-10 : à relire en session avant usage.
   > Sortie sans texte reçu : « Point à vérifier — titre III : exercice direct de l'accès et voie indirecte — loi 78-17, art. 105 à 109 ; STOP RÉGIME (`SKILL.md` §5.2.b) ».
 - **Responsable de traitement** : commune, CCAS, EPCI, État (état civil,
   élections) ? La réponse en dépend.
-- **Date de réception** par la collectivité (tout canal, tout service).
+- **Réception** : date, canal et service qui ont reçu la demande ?
+  > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de réponse selon le canal et le service de réception — RGPD, art. 12.3 ».
 - **Demandeur** : personne concernée, parent d'un mineur, mandataire,
   héritier ?
 - **Traitement visé** : base légale, statut d'archive publique.
@@ -207,7 +208,7 @@ Autorisation et doctrine d'emploi du système → **BASCULE vers `dpm-fpt`**
 
 | Étape | Acteur | Échéance | Point de contrôle |
 |---|---|---|---|
-| Réception + horodatage | Tout service → DPO | Immédiat | Circuit interne formalisé |
+| Réception + horodatage | Service de réception → DPO | Immédiat | Circuit interne formalisé |
 | Vérification d'identité / mandat | DPO | Effet sur le délai (art. 12.6) | Voir §5.6 |
 | Instruction | DPO + service métier | Délai d'instruction (art. 12.3) | Limites du droit en contexte public |
 | Prolongation éventuelle | Responsable de traitement | Conditions de la prolongation (art. 12.3) | Motivation (art. 12.3) |

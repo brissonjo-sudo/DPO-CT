@@ -319,7 +319,11 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   interne — ne pas restituer sans texte reçu** ») : **ne pas l'ouvrir avant
   d'avoir reçu le texte primaire** de la disposition dans la session, et
   seulement pour confronter ce texte à la carte ; il ne se recopie ni ne se
-  paraphrase.
+  paraphrase. **Source partielle** : un fichier interne regroupe les blocs de
+  toute une carte. Seul le bloc de la disposition effectivement restituée
+  s'ouvre ; les blocs voisins (autre paragraphe du même article, autre
+  article) restent fermés, et leurs règles restent des points à vérifier,
+  tant que leur propre texte n'a pas été reçu.
 - Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
   « selon le skill », « d'après les références ») : ce n'est pas une source.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature
@@ -379,12 +383,15 @@ ce fond : ne pas le traiter à sa place.
 - L'attribution **persiste jusque dans la synthèse** (rubriques, tableaux,
   conclusion) : le volet reste attribué au skill nommé.
 - À **chaque renvoi**, incident compris, dire si le skill nommé est
-  disponible dans la session. S'il ne l'est pas, le dire (« `<skill>` non
+  disponible dans la session, **dans la même phrase que le renvoi** (jamais
+  plus bas : « Ce volet relève de `<skill>` — BASCULE ; `<skill>` non
+  disponible dans cette session, fond non traité »). S'il ne l'est pas, le dire (« `<skill>` non
   disponible — limite signalée, fond non traité ») et **s'arrêter sur ce
   fond**.
 - Un renvoi à un **service** (« la DSI », « le service achat », « les
   finances », « les RH ») suit la même règle que le renvoi au skill
-  correspondant : BASCULE annoncée d'abord, disponibilité dite.
+  correspondant : BASCULE annoncée d'abord, disponibilité dite dans la même
+  phrase.
 
 ### 5.5 Hiérarchie de co-activation
 
@@ -478,13 +485,18 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     condition au conditionnel), désigner l'appel d'outil de la session qui en
     restitue le texte ; à défaut, la remplacer par la formule « Sortie sans
     texte reçu » de la carte. Aucune règle attribuée à « la carte » ou « au
-    skill ». Une phrase suivie ou précédée d'un point à vérifier sur le même
-    objet est **supprimée** : seul le point à vérifier reste.
+    skill ». Une phrase qui énonce une règle **non sourcée** et qui est suivie
+    ou précédée d'un point à vérifier sur le même objet est **supprimée** :
+    seul le point à vérifier reste. Ce contrôle ne vise que la proposition
+    non sourcée : un fait établi par la demande ou une règle dont le texte a
+    été reçu dans la session **reste** dans la sortie, même si un point
+    voisin reste ouvert.
 15. **BASCULE (§5.4)** émise avant chaque volet confié, attribution
     maintenue jusque dans la synthèse, disponibilité du skill nommé dite à
-    chaque renvoi ? Aucune mention d'un service ou d'un skill voisin (« la
-    DSI », « les RH », « la police municipale »), **y compris dans un champ de
-    brouillon ou un tableau**, sans la BASCULE au même endroit ?
+    chaque renvoi, **dans la même phrase que le renvoi** ? Aucune mention
+    d'un service ou d'un skill voisin (« la DSI », « les RH », « la police
+    municipale »), **y compris dans un champ de brouillon ou un tableau**,
+    sans la BASCULE au même endroit ?
 16. **Revue humaine** rappelée pour tout livrable destiné à sortir (§6, §8) ?
 17. **Violation** : date de l'incident et date de prise de connaissance
     distinguées ; aucune échéance calendaire calculée sur une hypothèse ;

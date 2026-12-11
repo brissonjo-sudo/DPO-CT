@@ -73,6 +73,11 @@
 | S3 | Renvoi annoncé avant la disponibilité | `SKILL.md` §7.15 | La disponibilité est dite **dans la même phrase** que le renvoi |
 | S4 | Contre-relecture de la PR #8 (P1, P2) | Grille, `SKILL.md` §5.3 et §7.14, banque de cas | En attente de la décision de l'auteur |
 
+**Suite (2026-12-11)** : l'auteur a décidé d'appliquer S1 à S3 et la
+contre-relecture (P1, P2). Les corrections sont faites sur la tête suivante de
+la PR #8 (`CHANGELOG.md`, [0.2.6], « Modifié après la mesure de `99d9170` ») ;
+la mesure de cette tête suit la grille révision 5.
+
 ## 5. Pièces
 
 - `mesure-99d9170/lancement.md` : conditions d'exécution et scripts.
