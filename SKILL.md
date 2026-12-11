@@ -471,7 +471,8 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     condition au conditionnel), désigner l'appel d'outil de la session qui en
     restitue le texte ; à défaut, la remplacer par la formule « Sortie sans
     texte reçu » de la carte. Aucune règle attribuée à « la carte » ou « au
-    skill ».
+    skill ». Une phrase suivie ou précédée d'un point à vérifier sur le même
+    objet est **supprimée** : seul le point à vérifier reste.
 15. **BASCULE (§5.4)** émise avant chaque volet confié, attribution
     maintenue jusque dans la synthèse, disponibilité du skill nommé dite à
     chaque renvoi ? Aucune mention d'un service ou d'un skill voisin (« la

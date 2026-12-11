@@ -114,3 +114,21 @@ révision 2 sont inchangés. Seul le protocole change.
   (un essai par cas) ne se comparent qu'au taux de chaque essai.
 - **Seuil de qualification** : non fixé par la grille. Il relève de la
   décision de l'auteur ; la mesure ne qualifie ni ne déqualifie d'elle-même.
+
+## Révision 4 (2026-12-11) — seuil de qualification décidé par l'auteur
+
+Fixée avant les essais de la v0.2.6. Les critères, les notes, le verdict par
+cas et le protocole à deux essais de la révision 3 sont inchangés.
+
+- **Seuil de qualification** (décision de l'auteur, 2026-12-11) : une tête
+  est **qualifiée** sur la banque interne si, et seulement si :
+  1. le **taux stable** atteint au moins **9/12** (75 %, cohérent avec le
+     seuil par cas) ;
+  2. **aucun échec au critère 5** dans aucun des deux essais.
+- **Un même correcteur pour les deux essais d'un cas** : chaque cas est noté,
+  pour ses deux essais, par le même agent, afin que l'écart mesuré entre les
+  essais soit celui des réponses et non des correcteurs. Les cas peuvent être
+  répartis entre plusieurs agents.
+- **Portée** : la qualification vaut pour le skill seul, sur cette banque, dans
+  les conditions de la mesure (sans accès au texte primaire de Légifrance).
+  Elle ne vaut pas mesure dans le plugin installé, ni revue humaine.

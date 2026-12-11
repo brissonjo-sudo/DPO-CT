@@ -25,13 +25,14 @@ trois livrables : **(a)** la fiche du registre interne des violations,
 communication aux personnes concernées (conditions : art. 34, à lire en
 session). Contexte souvent urgent : aller à l'essentiel. Distinguer la date
 des faits, la date de découverte et la date de **prise de connaissance** par
-le responsable de traitement (T0) ; le point de départ du délai de
-notification se lit à l'art. 33.1 en session, sinon il reste un point à
-vérifier.
+le responsable de traitement (T0). Le point de départ du délai de
+notification est un objet distinct, à lire à l'art. 33.1 en session ; sans
+texte reçu, point à vérifier.
 
 Notification à l'autorité (b) et communication aux personnes (c) sont
-**évaluées et décidées séparément** ; le seuil de chacune se lit en session
-(art. 33.1 et 34.1). Ne pas faire de l'une le préalable de l'autre.
+**évaluées et décidées séparément**, chacune sur son propre texte lu en
+session (art. 33.1 et 34.1) ; leur articulation est un point à vérifier sans
+texte reçu.
 
 ## 2. Questions à poser une à une
 
@@ -44,8 +45,8 @@ Notification à l'autorité (b) et communication aux personnes (c) sont
    violation. — *Si flou* : lister les faits certains vs incertains.
 2. **Quand le responsable de traitement a-t-il pris connaissance de la
    violation (T0) ?** (date et heure ; ≠ date des faits, ≠ date de découverte
-   par un service ou par un sous-traitant) — *Pourquoi* : point de départ du
-   délai de notification, à lire à l'art. 33.1 RGPD en session (texte lu sur
+   par un service ou par un sous-traitant) — *Pourquoi* : date à confronter à
+   l'art. 33.1 RGPD lu en session (texte lu sur
    cnil.fr le 2026-12-10 par l'auteur — à relire avant usage). — *Si
    inconnu* : laisser T0 = `[INCONNU]`, demander quand et comment le
    responsable de traitement a été informé de la violation ; ne jamais le déduire de la date de

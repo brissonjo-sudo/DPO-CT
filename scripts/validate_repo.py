@@ -81,6 +81,8 @@ HUMAN_REVIEW = re.compile(r"revue humaine", re.IGNORECASE)
 # Règle de sortie : formule prête à l'emploi dans les cartes, jamais dans un modèle.
 EXIT_MARK = "Sortie sans texte reçu"
 INTERNAL_MARK = "Carte interne — ne pas restituer sans texte reçu"
+NEIGHBOUR_SKILL = re.compile(r"`(recherche-juridique|dsi-fpt|drh-fpt|dpm-fpt|dirfi-fpt|dcp-fpt)`")
+SERVICE_NAME = re.compile(r"\bla DSI\b|service informatique|fonction informatique", re.IGNORECASE)
 EXIT_CARDS = BRANCH_FILES + ("analyse-situation.md", "socle-sources-verification.md")
 EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples")
 ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -391,6 +393,56 @@ def validate_exit_rule(validation: Validation, root: Path) -> None:
         )
 
 
+def card_units(text: str) -> list[str]:
+    """Éléments d'une carte : puce (avec ses lignes de continuation), ligne de
+    tableau, titre, formule de sortie, bloc interne ou paragraphe."""
+    units: list[list[str]] = []
+    current: list[str] = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        starts = (
+            not stripped
+            or re.match(r"^\s*([-*]|\d+\.)\s", line)
+            or stripped.startswith(("|", "#"))
+            or re.match(r"^\s*>\s*(Sortie|\*\*Carte interne)", line)
+        )
+        if starts and current:
+            units.append(current)
+            current = []
+        if stripped:
+            current.append(stripped)
+        if stripped.startswith(("|", "#")):
+            units.append(current)
+            current = []
+    if current:
+        units.append(current)
+    return [" ".join(unit) for unit in units if unit]
+
+
+def validate_referrals(validation: Validation, root: Path) -> None:
+    """Renvois : un skill voisin ou un service n'est nommé qu'avec la BASCULE et
+    sa disponibilité ; aucune formule de sortie ne nomme un skill."""
+    for name in EXIT_CARDS:
+        path = root / "references" / name
+        if not path.is_file():
+            continue
+        for unit in card_units(read_text(path)):
+            if unit.startswith("#") or INTERNAL_MARK in unit:
+                continue
+            label = unit[:70]
+            if EXIT_MARK in unit:
+                validation.require(
+                    NEIGHBOUR_SKILL.search(unit) is None,
+                    f"references/{name} : formule de sortie qui nomme un skill : « {label} »",
+                )
+                continue
+            if NEIGHBOUR_SKILL.search(unit) or SERVICE_NAME.search(unit):
+                validation.require(
+                    "BASCULE" in unit and "disponibilité" in unit,
+                    f"references/{name} : renvoi sans BASCULE ni disponibilité : « {label} »",
+                )
+
+
 def changelog_head(root: Path) -> tuple[str, str] | None:
     """(version, date) de l'entrée la plus récente du CHANGELOG."""
     path = root / "CHANGELOG.md"
@@ -450,6 +502,7 @@ def validate(root: Path = ROOT) -> Validation:
     validate_boundary_sections(validation, root)
     validate_human_review(validation, root)
     validate_exit_rule(validation, root)
+    validate_referrals(validation, root)
     validate_dates(validation, root)
     validate_agents_state(validation, root, version)
     return validation

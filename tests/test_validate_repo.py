@@ -151,6 +151,31 @@ class ValidateRepoTests(unittest.TestCase):
         )
         self.assertTrue(any("aipd-modele.md" in e and "bloc" in e for e in self.errors()))
 
+    def test_renvoi_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Volet technique → `dsi-fpt`.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_nomme_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Mesures confiées à la DSI.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_formule_de_sortie_qui_nomme_un_skill(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + f"\n  > {validate_repo.EXIT_MARK} : « Point à vérifier — x — via `recherche-juridique` ».\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "nomme un skill" in e for e in self.errors()))
+
     def test_date_de_verification_posterieure(self) -> None:
         path = self.root / "SKILL.md"
         text = re.sub(
