@@ -3,7 +3,8 @@
 > Lire ce fichier dès qu'une réponse repose sur un texte, une doctrine ou une
 > jurisprudence. La **méthode de vérification détaillée** (primarité, date de
 > référence, hiérarchie des normes, citation traçable, abstention motivée)
-> **n'est pas redéfinie ici** : elle relève du skill `recherche-juridique`. Ce
+> **n'est pas redéfinie ici** : elle relève d'une **BASCULE vers `recherche-juridique`** (disponibilité à
+> indiquer ; si absent : limite signalée, fond non traité). Ce
 > fichier fournit la **carte des sources propres à la protection des données**
 > et les **réflexes spécifiques** au métier de DPO en collectivité.
 >
@@ -121,11 +122,12 @@ Ces textes forment le socle de référence du métier. Ils ne dispensent
 | **RGPD** | Régime général : principes (art. 5), bases légales (art. 6), données sensibles (art. 9), droits (art. 12 à 23), responsabilités (art. 24 à 31), sécurité et violations (art. 32 à 34), AIPD (art. 35-36), DPO (art. 37 à 39), transferts (chap. V) | Structure stable ; citer avec « à confirmer en version consolidée » si non vérifié en session |
 | **Loi 78-17** | Marges nationales (mineurs, données sensibles, NIR), titre III Police-Justice | Numérotation remaniée en 2018-2019 : **ne jamais citer un article de mémoire** |
 | **Décret 2019-536** | Modalités procédurales | À confirmer à chaque usage ; version consolidée du 06/12/2026 non lue (§8) |
-| **Code du patrimoine** | Archives publiques (sort final des documents des collectivités) | Croiser toute question de durée / effacement |
-| **CSI** | Vidéoprotection (voie publique) ; information et droits des personnes filmées (art. R. 253-6 — à confirmer en version consolidée) | Volet autorisation → `dpm-fpt` ; volet données ici |
+| **Code du patrimoine** | Archives publiques (sort final des documents des collectivités) | Durées et effacement |
+| **CSI** | Vidéoprotection (voie publique) ; information et droits des personnes filmées (art. R. 253-6 — à confirmer en version consolidée) | Volet autorisation → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) ; volet données ici |
 | **Référentiels et listes CNIL** | Durées sectorielles, AIPD obligatoire/dispensée | Vérifier la version en ligne, dater la citation |
 
 > Sortie sans texte reçu : « Point à vérifier — régime applicable au sort final des documents des collectivités — code du patrimoine ».
+> **Carte interne — ne pas restituer sans texte reçu** (ligne « Code du patrimoine », réflexe) : Croiser toute question de durée / effacement
 > **Carte interne — ne pas restituer sans texte reçu** (ligne « Code du patrimoine ») : Archives publiques : le sort final des documents des collectivités relève du régime des archives
 
 ---
@@ -165,10 +167,9 @@ Ne jamais analyser un traitement sans avoir nommé son responsable. Les obligati
 
 ### Base légale d'une personne publique et place du consentement
 **Base légale d'une personne publique et place du consentement** — RGPD, art. 6.
-Requalifier systématiquement un « consentement » annoncé.
 > Sortie sans texte reçu : « Point à vérifier — base légale d'une personne
 > publique et place du consentement — RGPD, art. 6 ».
-> **Carte interne — ne pas restituer sans texte reçu** : Pour une personne publique, la base légale naturelle est la **mission
+> **Carte interne — ne pas restituer sans texte reçu** : Requalifier systématiquement un « consentement » annoncé. Pour une personne publique, la base légale naturelle est la **mission
 > d'intérêt public** ou l'**obligation légale** (art. 6 RGPD — à confirmer).
 > Le consentement, rarement libre vis-à-vis d'une administration, ne se retient
 > que pour des traitements réellement facultatifs (newsletter, photos...).
@@ -208,12 +209,11 @@ qu'une version postérieure peut exister.
 
 ### Croiser avec le régime des archives publiques
 **Formalité préalable à l'élimination des archives publiques d'une collectivité** — code du patrimoine, art. R. 212-14 et L. 212-2 ; loi 78-17, art. 78.
-Ne jamais conclure « supprimer » sans ce croisement.
 > Sortie sans texte reçu : « Point à vérifier — formalité préalable à
 > l'élimination des archives publiques d'une collectivité, personne chargée du
 > contrôle de l'État, écartement de droits RGPD pour finalité archivistique —
 > code du patrimoine, art. R. 212-14 et L. 212-2 ; loi 78-17, art. 78 ».
-> **Carte interne — ne pas restituer sans texte reçu** : Tout document d'une collectivité est une archive publique : l'effacement
+> **Carte interne — ne pas restituer sans texte reçu** : Ne jamais conclure « supprimer » sans ce croisement. Tout document d'une collectivité est une archive publique : l'effacement
 > RGPD s'articule avec le code du patrimoine. Aucune élimination sans le
 > **visa de la personne chargée du contrôle scientifique et technique de
 > l'État sur les archives** (code du patrimoine, art. R. 212-14 et L. 212-2 —
@@ -227,6 +227,9 @@ Ne jamais conclure « supprimer » sans ce croisement.
 ---
 
 ## 5. Quand appeler `recherche-juridique`
+
+Déclencheurs d'une **BASCULE vers `recherche-juridique`** (disponibilité à
+indiquer ; si absent : limite signalée, fond non traité) :
 
 - **Réforme récente** touchant la loi 78-17, le décret d'application ou un
   texte sectoriel.
@@ -250,7 +253,8 @@ jamais récupéré :
 - **ne se reconstitue jamais de mémoire** ;
 - est **omis**, ou marqué `⚠️ non vérifié — identifiant non récupéré` ;
 - **interdit** l'usage du gabarit de citation pour acte
-  (cf. `recherche-juridique`, règle de provenance).
+  (cf. **BASCULE vers `recherche-juridique`**, règle de provenance —
+  disponibilité à indiquer ; si absent : limite signalée, fond non traité).
 
 **Règle de sortie** (`SKILL.md` §5.3) : un identifiant ou une date de
 lecture embarqués dans les références prouvent la **provenance de la carte**,
@@ -278,7 +282,8 @@ règle.
   (texte sectoriel ? référentiel CNIL ? décision locale documentée ?) sans
   inventer de valeur.
 - Doctrine CNIL et texte en tension apparente → signaler la tension, ne pas
-  arbitrer seul ; suggérer `recherche-juridique`.
+  arbitrer seul ; **BASCULE vers `recherche-juridique`** (disponibilité à
+  indiquer ; si absent : limite signalée, fond non traité).
 
 L'abstention est **ciblée** : elle porte sur le point incertain et n'empêche
 pas de livrer le reste de l'analyse.
