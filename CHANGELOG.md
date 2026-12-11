@@ -93,6 +93,20 @@ Sources :
     **5/12** ; révision 1 : 11/12 ; aucun échec au critère 5.
   - **Toujours non qualifiée.** Les règles rédigées au-dessus de leur formule
     passent encore en sortie ; voir `tests/comportement/resultats-836b87b.md`.
+- **Réécriture des cartes en thèmes** (supersède la ligne précédente pour
+  l'état de la banque interne) : chaque règle normative des dix cartes
+  devient thème + source, formule de sortie et bloc « Carte interne — ne pas
+  restituer sans texte reçu » (texte déplacé à l'identique) ; `SKILL.md` §5.3
+  « Lire avant d'énoncer » en tête et ligne « Dispositions récupérées / non
+  récupérées », §7.14 et §7.15 étendus ; modèle de notification sans règle
+  énoncée ; validateur : bloc interne exigé dans chaque carte, interdit dans
+  les modèles ; grille révision 3 (deux essais par cas, taux stable).
+  - `6f93bbe` : essai 1 **8/12**, essai 2 **4/12**, **taux stable 4/12**
+    (C04, C06, C08, C11) ; énoncés non reçus 9 et 10 (16 à `836b87b`) ;
+    aucun échec au critère 5 ; critère 7 en échec dans 1 et 4 cas.
+  - **Toujours non qualifiée.** Causes restantes (intitulés et pièges hors
+    bloc, skills nommés sans disponibilité, blocs repris puis « à
+    vérifier ») : `tests/comportement/resultats-6f93bbe.md` §4.
 
 ### Non intégré (points ouverts)
 - Décret 2019-536 : version consolidée du 06/12/2026 non lue.

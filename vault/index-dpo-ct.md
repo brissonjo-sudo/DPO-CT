@@ -46,5 +46,6 @@ Dossier `../assets/` (six modèles de livrables).
 | Dernière review complète (constats, scores, réserves) | `../docs/review-2026-12-10.md` |
 | Banque de cas et grille de notation | `../tests/comportement/` |
 | Mesure `b365226` (grille révision 2 : 1/12) | `../tests/comportement/resultats-b365226.md` |
-| Dernière mesure isolée (`836b87b` : 5/12) | `../tests/comportement/resultats-836b87b.md` |
+| Mesure isolée `836b87b` (un essai : 5/12) | `../tests/comportement/resultats-836b87b.md` |
+| Dernière mesure isolée (`6f93bbe`, deux essais : 8/12 et 4/12, stable 4/12) | `../tests/comportement/resultats-6f93bbe.md` |
 | Ré-épinglage dans le plugin | `../docs/note-plugin-0.2.5.md` |

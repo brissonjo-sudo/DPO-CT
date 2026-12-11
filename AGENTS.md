@@ -66,3 +66,8 @@ Remesure de la tête `b365226` (grille révision 2, règle de sortie bloquante) 
 Après corrections, mesure isolée de `836b87b` (une session neuve par cas,
 hors dépôt) : 5/12. Toujours non qualifiée ; détail et corrections restantes
 dans `tests/comportement/resultats-836b87b.md`.
+
+Après réécriture des cartes en thèmes (bloc « Carte interne »), mesure de
+`6f93bbe` en deux essais isolés par cas (grille révision 3) : 8/12 et 4/12,
+taux stable 4/12. Toujours non qualifiée ; causes restantes dans
+`tests/comportement/resultats-6f93bbe.md` §4.

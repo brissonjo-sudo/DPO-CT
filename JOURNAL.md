@@ -177,3 +177,22 @@ Une entrée par cas, au format ci-dessous.
 - Statut : ouvert — supersède le statut de l'entrée du 2026-12-10 sur la
   remesure : la v0.2.5 reste **non qualifiée** sur la règle de sortie.
 
+### 2026-12-11 — Réécriture des cartes en thèmes : taux stable 4/12, non qualifié
+- Type : lacune
+- Branche : (transverse) — dix cartes `references/`, `SKILL.md` §5.3, §7.14,
+  §7.15, `assets/notification-violation-modele.md`
+- Contexte (anonymisé) : à la demande de l'auteur, réécriture de toutes les
+  règles normatives des cartes en thèmes, contenu conservé dans un bloc
+  « Carte interne — ne pas restituer sans texte reçu » ; mesure en deux
+  essais isolés par cas (grille révision 3).
+- Constat :
+  - `6f93bbe` : essai 1 8/12, essai 2 4/12, **taux stable 4/12** ;
+  - énoncés non reçus 9 et 10 (16 auparavant) ; aucun échec au critère 5 ;
+  - persistent : intitulés de thème et pièges hors bloc normatifs, skills
+    nommés sans disponibilité (critère 7), blocs repris puis « à vérifier ».
+- Action : mesure consignée (`tests/comportement/resultats-6f93bbe.md`,
+  `mesure-6f93bbe/`) ; corrections restantes proposées (§4), non appliquées.
+- Relecture : le DPO humain relit la réécriture des cartes, le titre renommé
+  du socle §4 et l'incohérence R. 212-14 / R. 212-51 (visa d'élimination).
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.5
+  reste **non qualifiée** ; le seuil de qualification relève de l'auteur.
