@@ -104,11 +104,11 @@ Conséquences probables : [ANALYSE sur données connues]
 Mesures prises : [LISTE + DATES] — Mesures proposées : [LISTE]
 Évaluation du risque pour les personnes : [ABSENT / RISQUE / RISQUE ÉLEVÉ — motifs]
 DÉCISION (responsable de traitement, sur avis du DPO), deux décisions distinctes :
-  - Notification CNIL : [OUI le [DATE] / NON] — MOTIVATION : [MOTIFS —
-    obligatoire aussi en cas de non-notification]
+  - Notification CNIL : [OUI le [DATE] / NON] — MOTIVATION : [d'après les
+    textes lus en session]
   - Communication aux personnes : [OUI / NON / NON NÉCESSAIRE — exception
     invoquée : [À REPRENDRE de l'art. 34.3 RGPD lu en session]] —
-    MOTIVATION : [MOTIFS]
+    MOTIVATION : [d'après les textes lus en session]
 Avis du DPO : [RECOMMANDATION] — Clôture de la fiche : [DATE]
 ```
 
@@ -146,8 +146,8 @@ vigueur ; régime applicable (STOP RÉGIME).
 Conditions, délai, exceptions, pouvoir de la CNIL, forme et articulation
 avec (b) : RGPD, art. 34, à lire en session avant toute recommandation ; sans
 texte reçu, ce sont des points à vérifier (objet + source), sans en reprendre
-le contenu. La décision du responsable de traitement et sa motivation se
-consignent dans la fiche (a), après relecture humaine.
+le contenu. La décision du responsable de traitement se consigne dans la
+fiche (a), après relecture humaine.
 
 ```
 Objet : information importante concernant vos données personnelles
@@ -180,10 +180,10 @@ absence de détail technique exploitable.
   calendaire n'est calculée ni affichée ; la question de T0 reste ouverte et
   signalée. Une fois T0 établi, l'échéance peut être calculée à partir de
   l'art. 33.1 (à lire en session).
-- **Rôle consultatif** : le DPO recommande de notifier ou non ; la **décision
-  de notification appartient au responsable de traitement** et se motive dans
-  les deux sens (notifier / ne pas notifier). Même règle pour la
-  communication aux personnes.
+- **Rôle consultatif** : le DPO recommande ; la **décision de notifier ou non,
+  et de communiquer ou non, appartient au responsable de traitement**. Sa
+  motivation : point à vérifier (RGPD, art. 33.5), sauf texte lu en
+  session.
 - Fiche de registre (a) : portée de l'obligation de documentation à lire à
   l'art. 33.5 RGPD en session (texte lu sur cnil.fr le 2026-12-10 par
   l'auteur — à relire avant usage) ; sans texte reçu, point à vérifier
@@ -203,7 +203,7 @@ absence de détail technique exploitable.
       seulement si T0 est établi ?
 - [ ] Livrables nécessaires identifiés d'après les art. 33, 33.5 et 34 lus
       en session (sinon points à vérifier), examinés un par un ?
-- [ ] Décision de notifier / ne pas notifier motivée, attribuée au
+- [ ] Décision de notifier / ne pas notifier attribuée au
       responsable de traitement, distincte de l'avis du DPO ?
 - [ ] Art. 33.4 lu en session, ou listé en point à vérifier ?
 - [ ] Dépassement du délai traité d'après l'art. 33.1 lu en session ?

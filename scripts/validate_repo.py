@@ -84,7 +84,7 @@ INTERNAL_MARK = "Carte interne — ne pas restituer sans texte reçu"
 NEIGHBOUR_SKILL = re.compile(r"`(recherche-juridique|dsi-fpt|drh-fpt|dpm-fpt|dirfi-fpt|dcp-fpt)`")
 SERVICE_NAME = re.compile(r"\bla DSI\b|service informatique|fonction informatique", re.IGNORECASE)
 EXIT_CARDS = BRANCH_FILES + ("analyse-situation.md", "socle-sources-verification.md")
-EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples", "exclut `references/interne/`")
+EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples", "n'est pas embarqué")
 ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 FORBIDDEN_PATTERNS = {
@@ -368,7 +368,7 @@ def validate_human_review(validation: Validation, root: Path) -> None:
 
 
 def validate_exit_rule(validation: Validation, root: Path) -> None:
-    """Règle de sortie : §5.3 outillé, formules dans les cartes, blocs internes rangés dans references/interne/, aucun dans les modèles."""
+    """Règle de sortie : §5.3 outillé, formules dans les cartes, blocs internes rangés dans docs/interne/ hors de la copie déployée, aucun dans les modèles."""
     rule = section(read_text(root / "SKILL.md"), "### 5.3", "### 5.4")
     for marker in EXIT_RULE_MARKERS:
         validation.require(marker in rule, f"SKILL.md §5.3 : « {marker} » absent")
@@ -380,13 +380,17 @@ def validate_exit_rule(validation: Validation, root: Path) -> None:
         )
         validation.require(
             not path.is_file() or INTERNAL_MARK not in read_text(path),
-            f"references/{name} : bloc « {INTERNAL_MARK} » dans la carte (à ranger dans references/interne/)",
+            f"references/{name} : bloc « {INTERNAL_MARK} » dans la carte (à ranger dans docs/interne/)",
         )
-        internal = root / "references" / "interne" / name
+        internal = root / "docs" / "interne" / name
         validation.require(
             internal.is_file() and INTERNAL_MARK in read_text(internal),
-            f"references/interne/{name} : carte interne absente ou sans bloc « {INTERNAL_MARK} »",
+            f"docs/interne/{name} : carte interne absente ou sans bloc « {INTERNAL_MARK} »",
         )
+    validation.require(
+        not (root / "references" / "interne").exists(),
+        "references/interne/ : contenu interne dans la copie déployée (à ranger dans docs/interne/)",
+    )
     for path in sorted((root / "assets").glob("*.md")):
         validation.require(
             EXIT_MARK not in read_text(path),

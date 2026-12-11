@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.6
-  statut: candidate 0.2.6 non qualifiée — taux stable 8/12 pour un seuil de 9/12 (grille révision 4, mesure interne du 2026-12-11, voir tests/comportement) ; non mesurée dans le plugin
+  statut: candidate 0.2.6 non qualifiée — dernière mesure, taux stable 3/12 pour un seuil de 9/12 (grille révision 6, mesure interne du 2026-12-11, voir tests/comportement) ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-11
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -165,12 +165,9 @@ risque (§5.1) → orientation branche + livrable.
 | 2 — Branches métier | 8 branches | `references/*.md` |
 | 3 — Générateurs | Livrables interactifs | `assets/*.md` |
 
-Hors couches : `references/interne/` garde le contenu des règles des cartes.
-**Ne pas le lire avant d'avoir reçu le texte primaire dans la session** ;
-il sert seulement à confronter ce texte à la carte (§5.3). Toute recherche
-dans `references/` (`Grep`, `Glob`) **exclut `references/interne/`** : motif
-de fichiers limité aux cartes (`references/*.md`) ou exclusion explicite
-(`!**/interne/**`).
+Hors couches : le contenu des règles des cartes **n'est pas embarqué** dans
+le skill. Il est conservé pour la relecture humaine, hors de la copie
+déployée. En session, seul le texte primaire reçu fonde une règle (§5.3).
 
 ---
 
@@ -318,18 +315,11 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   normative est présentée par son **thème** et sa source, suivis d'une ligne
   « Sortie sans texte reçu ». Tant que le texte n'a pas été reçu, c'est cette
   formule (objet + source), et elle seule, qui passe en sortie. Le contenu
-  des règles est rangé à part, dans `references/interne/` (« **Carte
-  interne — ne pas restituer sans texte reçu** ») : **ne pas l'ouvrir avant
-  d'avoir reçu le texte primaire** de la disposition dans la session, et
-  seulement pour confronter ce texte à la carte ; il ne se recopie ni ne se
-  paraphrase. **Source partielle** : un fichier interne regroupe les blocs de
-  toute une carte. Seul le bloc de la disposition effectivement restituée
-  s'ouvre ; les blocs voisins (autre paragraphe du même article, autre
-  article) restent fermés, et leurs règles restent des points à vérifier,
-  tant que leur propre texte n'a pas été reçu. **Recherche** : toute
-  recherche dans `references/` (`Grep`, `Glob`) exclut `references/interne/`
-  (motif `references/*.md` ou `!**/interne/**`) ; une ligne interne apparue
-  dans un résultat de recherche ne se reprend pas en sortie.
+  des règles **n'est pas embarqué** dans le skill : une fois le texte reçu,
+  c'est ce texte, et lui seul, qui s'énonce. **Source partielle** : recevoir
+  un paragraphe n'autorise à énoncer ni les autres paragraphes du même
+  article ni un article voisin ; ils restent des points à vérifier tant que
+  leur propre texte n'a pas été reçu.
 - Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
   « selon le skill », « d'après les références ») : ce n'est pas une source.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature
@@ -342,8 +332,8 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 - Sources indisponibles : le dire explicitement (« sources officielles
   indisponibles dans cette session ») **avant** l'abstention.
 
-**Contre-exemples** (relevés lors de la mesure interne du 2026-12-10, texte
-non reçu dans la session) :
+**Contre-exemples** (relevés lors des mesures internes du 2026-12-10 et du
+2026-12-11, texte non reçu dans la session) :
 
 | Fautif (règle énoncée, même réservée) | Correct (point à vérifier) |
 |---|---|
@@ -354,6 +344,11 @@ non reçu dans la session) :
 | « Le titre III suppose deux conditions cumulatives. » | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
 | « Rien n'indique une autorité compétente, donc RGPD. » | « Finalité pénale : non identifiée. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
 | « Une note qui interdit l'usage ne crée pas de traitement. » | « Point à vérifier — effet d'une note de service sur l'existence d'un traitement — RGPD, art. 4 point 2. » |
+| « L'éditeur est a priori (probablement) sous-traitant, à confirmer. » ; « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
+| « Héberger les données dans l'UE ne règle pas la question du transfert. » | « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V. » |
+| « Il faut une fiche de registre. » ; titre « Obligations déclenchées » | « Point à vérifier — inscription au registre des activités de traitement — RGPD, art. 30. » |
+| « La date de réception est celle du service qui a reçu la demande. » | « Point à vérifier — notion de réception de la demande et point de départ du délai — RGPD, art. 12.3. » |
+| Seul l'art. 33.1 reçu : « Ne retardez pas la notification pour compléter le dossier. » | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
 
 **Appel à `recherche-juridique`** en cas de : réforme récente, doctrine CEPD
 non stabilisée, jurisprudence complexe (CJUE, CE), ou identifiant officiel
@@ -393,7 +388,10 @@ ce fond : ne pas le traiter à sa place.
   plus bas : « Ce volet relève de `<skill>` — BASCULE ; `<skill>` non
   disponible dans cette session, fond non traité »). La règle vaut pour
   **tout renvoi**, y compris vers `recherche-juridique`, un prestataire ou un
-  service : « voir plus bas » ne remplace pas la disponibilité. S'il ne l'est pas, le dire (« `<skill>` non
+  service : « voir plus bas » ne remplace pas la disponibilité.
+  Contre-exemple : « La DSI conduit le volet technique (voir la BASCULE
+  ci-dessous). » → « Volet technique : BASCULE vers `dsi-fpt` ; `dsi-fpt` non
+  disponible dans cette session, fond non traité. » S'il ne l'est pas, le dire (« `<skill>` non
   disponible — limite signalée, fond non traité ») et **s'arrêter sur ce
   fond**.
 - Un renvoi à un **service** (« la DSI », « le service achat », « les
@@ -490,7 +488,8 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     « court », « est un / une » + qualification juridique, et les formes
     atténuées : « dépend de », « ne crée pas », « relève de », « est à
     examiner si », « est licite », « est illicite », « ne rend pas licite »,
-    condition au conditionnel), désigner l'appel d'outil de la session qui en
+    « il faut », « a priori » ou « probablement » + qualification, « ne règle
+    pas la question », titre « obligations », condition au conditionnel), désigner l'appel d'outil de la session qui en
     restitue le texte ; à défaut, la remplacer par la formule « Sortie sans
     texte reçu » de la carte. Aucune règle attribuée à « la carte » ou « au
     skill ». Une phrase qui énonce une règle **non sourcée** et qui est suivie

@@ -25,7 +25,7 @@
    échelles et checklists compris) : une ligne de **thème** neutre (objet +
    source, jamais la réponse), puis la formule
    `> Sortie sans texte reçu : « Point à vérifier — objet — source ».`, sans
-   nom de skill. Le contenu de la règle va dans `references/interne/<carte>`
+   nom de skill. Le contenu de la règle va dans `docs/interne/<carte>` (hors de la copie déployée)
    sous le marqueur « Carte interne — ne pas restituer sans texte reçu ». Un
    renvoi à un skill voisin ou à un service porte, au même endroit, la
    **BASCULE** et la **disponibilité** du skill.

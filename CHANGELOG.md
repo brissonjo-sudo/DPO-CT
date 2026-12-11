@@ -78,6 +78,22 @@ l'auteur le 2026-12-11.
   et 11), une plate-forme et une version par mesure, `runs/` archivé ;
   scripts de référence dans `tests/comportement/outils/`.
 
+### Modifié après la mesure de `bed688e` (décision de l'auteur, 2026-12-11)
+- **V1** : le contenu des règles quitte la copie déployée. `references/interne/`
+  devient `docs/interne/` (relecture humaine), hors de `SKILL.md`,
+  `references/` et `assets/`. `SKILL.md` §3 et §5.3 réécrits (contenu non
+  embarqué ; source partielle). La consigne de recherche de T2 devient sans
+  objet. Validateur : aucun `references/interne/` (+ test).
+- **V2** : intitulés et gabarits neutralisés : art. 33.4 dans
+  `references/violations.md` (§3, §6, §7, §9) ; motivation de la décision dans
+  `assets/notification-violation-modele.md` ; documentation de la conclusion
+  d'opportunité dans `references/aipd.md`.
+- **V3** `SKILL.md` §5.3 : contre-exemples ajoutés (qualification « a
+  priori », hébergement dans l'UE, « il faut » un registre, date de
+  réception, notification complétée) ; §5.4 : contre-exemple de renvoi à un
+  service ; §7.14 : formes « il faut », « a priori », « probablement »,
+  « ne règle pas la question » et titre « obligations ».
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

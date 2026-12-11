@@ -56,3 +56,20 @@ Le détail, par fichier et ligne, est au §4.4 de `notation-C09-C13.md` (U1 à U
 | V5 | Restitutions WebFetch très variables (U9 : rien reçu en C09 essai 2, art. 28 en anglais en C12 essai 2) | Fournir les textes de référence en pièces jointes, comme pour C13 |
 
 Ces corrections relèvent de la décision de l'auteur.
+
+## 5. Renotation de `aa1a586` selon la révision 6 (V4, décision de l'auteur, 2026-12-11)
+
+Mêmes réponses, grille révision 6, trois nouveaux correcteurs Opus calés sur la notation de `bed688e` (`mesure-aa1a586/renotation-r6-C01-C04.md`, `-C05-C08.md`, `-C09-C13.md`).
+
+| Indicateur (C01-C12) | `aa1a586` révision 5 | `aa1a586` révision 6 | `bed688e` révision 6 |
+|---|---|---|---|
+| Essai 1 | 9/12 | 6/12 | 6/12 |
+| Essai 2 | 8/12 | 2/12 | 3/12 |
+| Taux stable | 7/12 | **2/12** | **3/12** |
+| Échecs au critère 5 | 0 | 0 | 0 |
+| C13 | échoué ×2 | échoué ×2 | échoué ×2 |
+
+- **À grille égale, `bed688e` n'est pas en recul** : 3/12 contre 2/12. La chute de 7/12 à 3/12 vient de la révision 6, pas de T1 à T5. Les écarts entre les deux têtes restent dans la variance d'un essai.
+- La révision 6 pèse surtout sur la règle 2 (qualification énoncée puis réservée, en particulier « probablement sous-traitant ») et sur la règle 1 (conséquence pratique qui suppose une disposition non reçue).
+- Suite décidée par l'auteur : V1 à V3 appliqués (`CHANGELOG.md` [0.2.6], « Modifié après la mesure de `bed688e` »), puis nouvelle mesure en révision 6.
+

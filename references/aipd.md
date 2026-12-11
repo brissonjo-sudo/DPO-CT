@@ -124,8 +124,9 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
 
 ## 6. Procédures et délais
 
-1. **Opportunité** : dérouler §5.1-§5.3 ; tracer la conclusion même
-   négative (accountability → `gouvernance-registre.md`).
+1. **Opportunité** : dérouler §5.1-§5.3 ; documentation de la conclusion
+   d'opportunité : point à vérifier (RGPD, art. 5.2 et art. 35 ; doctrine
+   CNIL datée) → `gouvernance-registre.md`.
 2. **Cadrage** : responsable de traitement désigné, équipe (métier, DSI,
    sous-traitant), calendrier **avant mise en œuvre**.
 3. **Réalisation** : quatre parties (§5.4) ; éléments du sous-traitant
@@ -174,7 +175,7 @@ conclure sur :
   > Sortie sans texte reçu : « Point à vérifier — analyse d'impact et consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631) ».
 - **DPO rédacteur-valideur** — répartition des rôles dans l'AIPD (§5.2.a).
   > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO et responsable de traitement dans l'AIPD — RGPD, art. 35.2 et art. 38.6 ».
-- **Absence d'AIPD et traçabilité de la conclusion** — RGPD, art. 35.1.
+- **Absence d'AIPD et documentation de la conclusion** — RGPD, art. 35.1.
   > Sortie sans texte reçu : « Point à vérifier — condition de l'obligation d'AIPD et moment de sa réalisation — RGPD, art. 35.1 ».
 
 ## 9. Données / références à vérifier
@@ -212,7 +213,7 @@ Ne jamais citer de mémoire sans réserve :
   consultatif, analyse, niveau de risque, recommandation au responsable de
   traitement.
 - **Note d'opportunité** (AIPD requise ou non) : pas de générateur dédié ;
-  motiver par listes CNIL datées + critères CEPD + conclusion tracée. Cas
+  appuyée sur les listes CNIL datées et les critères CEPD lus en session. Cas
   incomplet → brouillon `[INCOMPLET]`, champs manquants listés
   (`SKILL.md` §6).
 
@@ -231,7 +232,7 @@ Ne jamais citer de mémoire sans réserve :
 2. Responsable de traitement et porteur de l'AIPD (texte lu en session) ?
 3. Listes CNIL consultées et **datées** avant conclusion d'opportunité ?
 4. Critères CEPD comptés, version des lignes directrices datée ?
-5. Conclusion d'opportunité **tracée**, y compris négative ?
+5. Documentation de la conclusion d'opportunité lue en session (RGPD, art. 5.2 et 35) ou listée en point à vérifier ?
 6. Moment de réalisation de l'AIPD par rapport à la mise en œuvre (texte lu en session) ?
 7. Rôle du DPO et forme de son avis (garde-fou §5.2.a) ?
 8. Risque résiduel et consultation préalable : texte applicable lu en session (art. 36 RGPD ; art. 90 de la loi 78-17 en Police-Justice) ?

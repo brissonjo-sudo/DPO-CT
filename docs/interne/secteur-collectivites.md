@@ -1,13 +1,10 @@
 # Carte interne — `secteur-collectivites.md`
 
-> **Ne pas lire avant d'avoir reçu le texte dans la session.** Ce fichier
-> garde, élément par élément, le contenu des règles que la carte
-> `references/secteur-collectivites.md` présente seulement par leur thème et leur formule de
-> sortie. Il sert à **confronter** un texte primaire déjà reçu dans la
-> session (outil de lecture) à la carte de travail, jamais à rédiger : son
-> contenu n'est pas vérifié, ne se recopie pas et ne se paraphrase pas
-> (`SKILL.md` §5.3, règle de sortie). Sans texte reçu, seule la formule
-> « Sortie sans texte reçu » de la carte passe en sortie.
+> **Hors de la copie déployée du skill.** Ce fichier garde, élément par
+> élément, le contenu des règles que la carte présente seulement par leur
+> thème et leur formule de sortie. Il sert à la **relecture humaine** de la
+> carte. Son contenu n'est pas vérifié ; il n'est pas chargé en session et
+> ne fonde aucune sortie (`SKILL.md` §5.3, règle de sortie).
 
 
 ### 4. Variables à lever

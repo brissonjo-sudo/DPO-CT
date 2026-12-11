@@ -52,7 +52,8 @@ Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
   corrections juridiques et de structure, règle de sortie et BASCULE dans le
   skill, validateur étendu ;
 - **v0.2.6 (2026-12-11)** : contenu des règles rangé dans
-  `references/interne/`, cartes réduites au thème et à la formule de sortie,
+  `references/interne/` (puis `docs/interne/`, hors de la copie déployée),
+  cartes réduites au thème et à la formule de sortie,
   renvois contrôlés ; seuil de qualification fixé (grille révision 4).
   Mesure de `99d9170` : 9/12 et 9/12, taux stable 8/12 pour un seuil de
   9/12 ; non qualifiée (`tests/comportement/resultats-99d9170.md`).

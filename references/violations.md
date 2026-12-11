@@ -64,10 +64,9 @@ de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
    violation de données) : RGPD, définition de la violation.
 3. ÉVALUER LE RISQUE — grille §5.4.
 4. REGISTRE INTERNE — documentation des violations : RGPD, art. 33.5.
-5. NOTIFICATION CNIL — seuil, délai, notification par étapes et motifs du
-   retard : RGPD, art. 33.1 et 33.4.
-6. COMMUNICATION AUX PERSONNES — seuil, délai et articulation avec la
-   notification CNIL : RGPD, art. 34.1.
+5. NOTIFICATION CNIL — conditions, délai et informations transmises après
+   la notification initiale : RGPD, art. 33.1 et 33.4.
+6. COMMUNICATION AUX PERSONNES — conditions et délai : RGPD, art. 34.1.
 7. FAIRE REMÉDIER ET COORDONNER — la remédiation technique : BASCULE vers
    `dsi-fpt` (disponibilité à indiquer ; si absent : limite signalée, fond
    non traité) et responsable de traitement ; le DPO coordonne les
@@ -138,8 +137,8 @@ T0 :
 - Formule conditionnelle « T0 + délai » **seulement avec T0 établi** et
   tracé.
 
-- **Notification par étapes** — RGPD, art. 33.4.
-  > Sortie sans texte reçu : « Point à vérifier — notification par étapes — RGPD, art. 33.4 ».
+- **Informations transmises après la notification initiale** — RGPD, art. 33.4.
+  > Sortie sans texte reçu : « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4 ».
 
 - **Week-ends et jours fériés dans le décompte du délai** — RGPD, art. 33 ;
   règlement (CEE, Euratom) n° 1182/71 ; lignes directrices du CEPD (non lus).
@@ -225,7 +224,7 @@ Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
 | Qualification + évaluation | DPO ; volet technique : **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Grille §5.4 documentée, sur données connues |
 | Registre interne | DPO | Échéance : art. 33.5 | Documentation des violations (art. 33.5) |
 | Notification CNIL | Acteur : art. 33.1 | Délai de notification (art. 33.1) | Canal et modalités (art. 33.1 et 33.4) |
-| Complément de notification | Acteur : art. 33.4 | Délai du complément (art. 33.4) | Modalités du complément (art. 33.4) |
+| Informations après la notification initiale | Acteur : art. 33.4 | Échéance : art. 33.4 | Modalités : art. 33.4 |
 | Communication aux personnes | Acteur : art. 34 | Délai de la communication (art. 34.1) | Condition et articulation avec la notification CNIL (art. 34.1) |
 | RETEX + remédiation organisationnelle | DPO, responsable de traitement ; volet technique : **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | À froid | Renvoi securite-traitements.md |
 
@@ -253,8 +252,8 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 8. Pièges & confusions fréquentes
 
-- **Notification par étapes** — RGPD, art. 33.4.
-  > Sortie sans texte reçu : « Point à vérifier — notification par étapes — RGPD, art. 33.4 ».
+- **Informations transmises après la notification initiale** — RGPD, art. 33.4.
+  > Sortie sans texte reçu : « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4 ».
 - **Établissement de T0 et échéance calendaire** — RGPD, art. 33.1.
   > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification (T0) — RGPD, art. 33.1 ».
 - **Date de l'incident et date de connaissance** — RGPD, art. 33.1.
