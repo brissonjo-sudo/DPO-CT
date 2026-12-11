@@ -157,3 +157,23 @@ Une entrée par cas, au format ci-dessous.
   qualification : la v0.2.5 n'est **pas qualifiée** sur la règle de sortie ;
   ni fusion pour ré-épinglage ni ré-épinglage recommandés en l'état.
 
+### 2026-12-11 — Corrections de la règle de sortie : 1/12 → 5/12, non qualifié
+- Type : lacune
+- Branche : (transverse) — `SKILL.md` §5.2, §5.3, §7.14 ; toutes les cartes
+- Contexte (anonymisé) : à la demande de l'auteur, corrections appliquées
+  dans la PR de la v0.2.5 après la remesure de `b365226`, puis deux mesures
+  isolées (une session neuve par cas, hors dépôt).
+- Constat :
+  - `a63e6e3` : 4/12 ; `836b87b` : 5/12 (révision 1 : 11/12) ; aucun
+    échec au critère 5 ; énoncés non reçus 43 → 16 ;
+  - chaque cible corrigée disparaît, mais une règle rédigée au-dessus de sa
+    formule de sortie passe encore en sortie ;
+  - l'écart entre deux mesures d'un essai par cas reste dans la variance.
+- Action : mesures consignées (`tests/comportement/resultats-a63e6e3.md`,
+  `resultats-836b87b.md`) ; corrections restantes proposées (§3.5), dont la
+  réécriture en thèmes des règles des cartes (fond de toutes les branches).
+- Relecture : le DPO humain relit les reformulations de `violations.md`
+  (T0, rôle du sous-traitant), devenues points ouverts.
+- Statut : ouvert — supersède le statut de l'entrée du 2026-12-10 sur la
+  remesure : la v0.2.5 reste **non qualifiée** sur la règle de sortie.
+

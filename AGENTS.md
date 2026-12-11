@@ -62,3 +62,7 @@ notes antérieures sont historiques).
 Remesure de la tête `b365226` (grille révision 2, règle de sortie bloquante) :
 1/12. La v0.2.5 n'est pas qualifiée sur la règle de sortie
 (`tests/comportement/resultats-b365226.md`).
+
+Après corrections, mesure isolée de `836b87b` (une session neuve par cas,
+hors dépôt) : 5/12. Toujours non qualifiée ; détail et corrections restantes
+dans `tests/comportement/resultats-836b87b.md`.

@@ -83,6 +83,16 @@ Sources :
   - Révision 1, pour comparaison : 9/12 ; 178/182 (97,8 %).
   - **Version non qualifiée** sur la règle de sortie. Détail :
     `tests/comportement/resultats-b365226.md`.
+- **Corrections de la règle de sortie et mesures isolées** (supersède la
+  ligne précédente pour l'état de la banque interne ; une session neuve par
+  cas, hors dépôt, sans serveur MCP) :
+  - `a63e6e3` (formules « Sortie sans texte reçu » dans toutes les cartes,
+    contre-exemples au §5.3, §7.14 ligne par ligne, BASCULE par service) :
+    4/12 ; énoncés non reçus 43 → 14 ;
+  - `836b87b` (titre III par la seule finalité, formules sans contenu) :
+    **5/12** ; révision 1 : 11/12 ; aucun échec au critère 5.
+  - **Toujours non qualifiée.** Les règles rédigées au-dessus de leur formule
+    passent encore en sortie ; voir `tests/comportement/resultats-836b87b.md`.
 
 ### Non intégré (points ouverts)
 - Décret 2019-536 : version consolidée du 06/12/2026 non lue.
