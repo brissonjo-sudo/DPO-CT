@@ -15,7 +15,11 @@ Données** de collectivité territoriale française (commune, EPCI).
 - Sécurité des traitements (art. 32) — exigences de conformité.
 - Traitements sectoriels : état civil, élections, scolaire, action sociale,
   vidéoprotection (volet données), téléservices, open data, archives.
+- Captation et diffusion entre agents (volet données) : enregistrement de
+  réunions, objets connectés, listes nominatives d'agents.
 - Relations CNIL : plainte, contrôle, mise en demeure.
+- Gouvernance : désignation et positionnement du DPO, pilotage de la
+  conformité.
 
 ## Architecture
 
@@ -27,7 +31,13 @@ dpo-ct/
 │   ├── _gabarit-branche.md   Gabarit de conception des branches
 │   ├── socle-sources-verification.md
 │   └── <8 branches métier>   Couche 2
-└── assets/                   Couche 3 — générateurs interactifs de livrables
+├── assets/                   Couche 3 — six générateurs interactifs de livrables
+├── docs/                     Rapports de review, notes de ré-épinglage
+├── scripts/validate_repo.py  Validation statique
+├── tests/                    Tests du validateur ; tests/comportement/ (cas, grille)
+├── vault/                    Index de navigation (non packagé)
+├── AGENTS.md · CHANGELOG.md · JOURNAL.md
+└── LICENSE · LICENCE.fr.txt
 ```
 
 ## Écosystème
@@ -46,19 +56,23 @@ Voir `SKILL.md` §9 (JOURNAL, CHANGELOG, revue de rentrée du 1er septembre).
 ## Validation
 
 ```
-python3 scripts/validate_repo.py
-python3 -m unittest discover -s tests
+python scripts/validate_repo.py
+python -m unittest discover -s tests
 ```
 
-Contrôles statiques (frontmatter, version alignée, inventaire, liens,
-frontières nommées, ancre unique). Exécutés en CI (`validate.yml`). Ils ne
-mesurent pas la qualité des réponses du skill.
+Contrôles statiques (frontmatter, version et dates alignées, inventaire,
+liens, frontières par section, ancre unique, sections du gabarit, revue
+humaine dans les livrables externes, état de `AGENTS.md`). Exécutés en CI
+(`validate.yml`). Ils ne mesurent pas la qualité des réponses du skill :
+celle-ci relève de la banque de cas `tests/comportement/` (dernière mesure :
+`tests/comportement/resultats-6f93bbe.md`, deux essais par cas, synthèse
+dans `docs/review-2026-12-10.md` §4.3).
 
 ## Licence
 
 Copyright (c) 2026 Jonathan BRISSON (@brissonjo-sudo)
 Licensed under the EUPL
 
-À compter de cette version, ce dépôt est diffusé sous licence publique de l'Union européenne (EUPL) 1.2 : texte anglais dans `LICENSE`, texte français dans `LICENCE.fr.txt`. Toutes les versions linguistiques de l'EUPL approuvées par la Commission européenne ont la même valeur (article 13 de la licence).
+Depuis le 2026-11-01 (entre les versions 0.2.2 et 0.2.3), ce dépôt est diffusé sous licence publique de l'Union européenne (EUPL) 1.2 : texte anglais dans `LICENSE`, texte français dans `LICENCE.fr.txt`. Toutes les versions linguistiques de l'EUPL approuvées par la Commission européenne ont la même valeur (article 13 de la licence).
 
 Les versions antérieures de ce dépôt ne comportaient pas de licence déclarée ; leur contenu a été diffusé dans le plugin collectivite-territoriale, versions 1.4.0 et antérieures, sous CC-BY-SA-4.0.

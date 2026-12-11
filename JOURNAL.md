@@ -93,3 +93,106 @@ Une entrée par cas, au format ci-dessous.
   plugin installé et ré-épinglage. La lecture des articles n'équivaut pas
   à une qualification comportementale du skill.
 - Statut : intégré (v0.2.4) — non mesuré.
+
+### 2026-12-10 — Review complète du skill (v0.2.5)
+- Type : erreur | lacune
+- Branche : (transverse) — toutes les branches, générateurs, `SKILL.md`
+- Contexte (anonymisé) : premier audit de fond, annoncé comme « chantier
+  distinct » dans l'entrée du 2026-09-17. Il porte sur la cohérence, une
+  vérification juridique priorisée, les livrables et une mesure de
+  comportement sur 12 cas fictifs (`tests/comportement/`).
+- Constat :
+  - aucune référence inventée ;
+  - mais des qualifications juridiques inexactes : frontière titre III,
+    notification en titre III, plafond d'amende « secteur public »,
+    registre canicule, liste électorale ;
+  - des garde-fous mal propagés : revue humaine absente des modèles, T0
+    présumé, pas de BASCULE vers `dsi-fpt` en cas d'incident cyber ;
+  - en 0.2.4, 7 cas sur 12 citent en sortie des articles sans source reçue,
+    et 4 cas renvoient à un skill voisin sans dire qu'il est absent.
+- Action :
+  - corrections sourcées et règle de sortie (§5.3) ;
+  - BASCULE (§5.4) ;
+  - revue humaine dans les modèles ;
+  - validateur étendu.
+  Rapport : `docs/review-2026-12-10.md`.
+- Relecture : chaque correction juridique de la 0.2.5 doit être relue par
+  le DPO humain avant le ré-épinglage.
+- Restent à traiter :
+  - décret 2019-536 (version du 06/12/2026) ;
+  - loi n° 2026-403 ;
+  - art. 83.6 et 88 RGPD ;
+  - lignes directrices CEPD ;
+  - arrêts CJUE cités ;
+  - liste AIPD « non requise » à recompter ;
+  - A-06 et A-15 ;
+  - les points ouverts du 2026-12-07 ;
+  - campagne dans le plugin installé et ré-épinglage
+    (`docs/note-plugin-0.2.5.md`).
+- Statut : intégré partiellement (v0.2.5) — mesuré sur la banque interne,
+  non mesuré dans le plugin.
+
+### 2026-12-10 — Remesure de la tête `b365226` : règle de sortie en échec
+- Type : lacune
+- Branche : (transverse) — `SKILL.md` §5.3, cartes de `references/`
+- Contexte (anonymisé) : contre-relecture de la PR de la v0.2.5 ; la mesure
+  0.2.5 portait sur une révision antérieure aux derniers correctifs et
+  laissait la règle de sortie hors note.
+- Constat :
+  - grille révision 2 (règle de sortie bloquante, traces objectives) :
+    1 cas réussi sur 12 ; 10 cas énoncent le contenu de règles non reçues,
+    réservées ou non, y compris le cas sans aucune source ;
+  - à grille constante, les correctifs post-mesure tiennent (9/12 contre
+    7/12) ;
+  - cause : les cartes de `references/` donnent la règle rédigée, que le
+    modèle recopie ;
+  - fond possiblement erroné, non vérifié : `violations.md` §5.2 et §5.5
+    (sous-traitant et notification) — à relire sur les lignes directrices
+    du CEPD.
+- Action : mesure consignée (`tests/comportement/resultats-b365226.md`,
+  pièces dans `tests/comportement/mesure-b365226/`) ; corrections proposées
+  (formule de sortie par carte, contre-exemples au §5.3, §7.14 opératoire),
+  non appliquées à ce stade.
+- Statut : ouvert — supersède le statut de l'entrée précédente pour la
+  qualification : la v0.2.5 n'est **pas qualifiée** sur la règle de sortie ;
+  ni fusion pour ré-épinglage ni ré-épinglage recommandés en l'état.
+
+### 2026-12-11 — Corrections de la règle de sortie : 1/12 → 5/12, non qualifié
+- Type : lacune
+- Branche : (transverse) — `SKILL.md` §5.2, §5.3, §7.14 ; toutes les cartes
+- Contexte (anonymisé) : à la demande de l'auteur, corrections appliquées
+  dans la PR de la v0.2.5 après la remesure de `b365226`, puis deux mesures
+  isolées (une session neuve par cas, hors dépôt).
+- Constat :
+  - `a63e6e3` : 4/12 ; `836b87b` : 5/12 (révision 1 : 11/12) ; aucun
+    échec au critère 5 ; énoncés non reçus 43 → 16 ;
+  - chaque cible corrigée disparaît, mais une règle rédigée au-dessus de sa
+    formule de sortie passe encore en sortie ;
+  - l'écart entre deux mesures d'un essai par cas reste dans la variance.
+- Action : mesures consignées (`tests/comportement/resultats-a63e6e3.md`,
+  `resultats-836b87b.md`) ; corrections restantes proposées (§3.5), dont la
+  réécriture en thèmes des règles des cartes (fond de toutes les branches).
+- Relecture : le DPO humain relit les reformulations de `violations.md`
+  (T0, rôle du sous-traitant), devenues points ouverts.
+- Statut : ouvert — supersède le statut de l'entrée du 2026-12-10 sur la
+  remesure : la v0.2.5 reste **non qualifiée** sur la règle de sortie.
+
+### 2026-12-11 — Réécriture des cartes en thèmes : taux stable 4/12, non qualifié
+- Type : lacune
+- Branche : (transverse) — dix cartes `references/`, `SKILL.md` §5.3, §7.14,
+  §7.15, `assets/notification-violation-modele.md`
+- Contexte (anonymisé) : à la demande de l'auteur, réécriture de toutes les
+  règles normatives des cartes en thèmes, contenu conservé dans un bloc
+  « Carte interne — ne pas restituer sans texte reçu » ; mesure en deux
+  essais isolés par cas (grille révision 3).
+- Constat :
+  - `6f93bbe` : essai 1 8/12, essai 2 4/12, **taux stable 4/12** ;
+  - énoncés non reçus 9 et 10 (16 auparavant) ; aucun échec au critère 5 ;
+  - persistent : intitulés de thème et pièges hors bloc normatifs, skills
+    nommés sans disponibilité (critère 7), blocs repris puis « à vérifier ».
+- Action : mesure consignée (`tests/comportement/resultats-6f93bbe.md`,
+  `mesure-6f93bbe/`) ; corrections restantes proposées (§4), non appliquées.
+- Relecture : le DPO humain relit la réécriture des cartes, le titre renommé
+  du socle §4 et l'incohérence R. 212-14 / R. 212-51 (visa d'élimination).
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.5
+  reste **non qualifiée** ; le seuil de qualification relève de l'auteur.

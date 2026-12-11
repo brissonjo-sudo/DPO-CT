@@ -16,10 +16,10 @@ description: >-
   statutaire (drh-fpt), la mise en œuvre technique de la sécurité (dsi-fpt),
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
-  version: 0.2.4
-  statut: candidate 0.2.4 non mesurée ; résultat historique 59/60 sans hallucination de référence sur 10 cas pour la v0.2.0, non transposable
-  date_derniere_revue_methodologique: 2026-07-22
-  date_derniere_verification_sources: 2026-07-22
+  version: 0.2.5
+  statut: candidate 0.2.5 non qualifiée — règle de sortie en échec à la mesure interne isolée (taux stable 4/12 sur deux essais au 2026-12-11, voir tests/comportement) ; non mesurée dans le plugin
+  date_derniere_revue_methodologique: 2026-12-10
+  date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
   dependances:
     - recherche-juridique (recommandé — validateur de vigueur et de citation)
@@ -34,7 +34,7 @@ metadata:
   langue: français
 ---
 
-# Skill : dpo-ct (v0.2.4)
+# Skill : dpo-ct (v0.2.5)
 
 > **Objet** : expertise d'un **Délégué à la Protection des Données** de
 > collectivité territoriale, à la fois **opérationnelle** (orientée avis,
@@ -63,15 +63,16 @@ personnelles** dans la collectivité :
   marché, un logiciel, un téléservice ;
 - **AIPD** : opportunité (obligatoire ou non), réalisation (méthode CNIL),
   consultation préalable de la CNIL ;
-- **registre des activités de traitement** (art. 30) : création, mise à jour,
+- **registre des activités de traitement** : création, mise à jour,
   qualification d'un traitement (base légale, durées, destinataires) ;
 - **violation de données** : qualification, registre des violations,
-  notification CNIL sous 72 h, communication aux personnes ;
+  notification CNIL (délai à vérifier à la source), communication aux
+  personnes ;
 - **droits des personnes** : accès, rectification, effacement, limitation,
   opposition, portabilité, directives post-mortem ; délais et exceptions ;
-- **sous-traitance et transferts** : clauses art. 28, transferts hors UE,
+- **sous-traitance et transferts** : clauses de sous-traitance, transferts hors UE,
   hébergement (dont cloud américain), responsabilité conjointe ;
-- **sécurité des traitements** (art. 32) : exigences de conformité, lien avec
+- **sécurité des traitements** : exigences de conformité, lien avec
   la DSI, référentiels CNIL/ANSSI ;
 - **traitements sectoriels des collectivités** : état civil, élections,
   scolaire et périscolaire, action sociale (CCAS), cimetières, urbanisme,
@@ -96,6 +97,13 @@ RGPD.
   → **dpm-fpt** ; ce skill conserve le **volet données** (§5.4) ;
 - le **RH statutaire** (carrière, paie, discipline) → **drh-fpt** ; ce skill
   conserve la **conformité des traitements RH** (§5.4) ;
+- la **mise en œuvre technique de la sécurité** (architecture, outils,
+  PSSI) → **dsi-fpt** ; ce skill conserve le **volet données** (§5.4) ;
+- le **fond budgétaire et comptable** (régies, facturation, fiscalité
+  locale, pénalités, incidence budgétaire d'un marché) → **dirfi-fpt** ; ce
+  skill conserve le **volet données** (§5.4) ;
+- la **passation et l'exécution des marchés** → **dcp-fpt** ; ce skill
+  conserve le **volet données** (clauses de protection des données, §5.4) ;
 - le droit étranger hors Union européenne.
 
 ---
@@ -119,7 +127,7 @@ La frontière n'est pas laissée à l'appréciation. Elle est explicite :
 | **Délai** (72 h, 1 mois, prescription, durée de conservation) | **Oui** |
 | **Durée de conservation sectorielle** (référentiels CNIL, code du patrimoine) | **Oui** |
 | **Procédure / formalisme** (notification, consultation préalable, réponse à demande) | **Oui** |
-| **Contenu obligatoire d'un document** (registre, AIPD, clause art. 28, mention d'information) | **Oui** |
+| **Contenu obligatoire d'un document** (registre, AIPD, clause de sous-traitance, mention d'information) | **Oui** |
 | **Régime applicable** (RGPD vs directive Police-Justice) | **Oui** |
 | **Sanction / pouvoir de la CNIL** | **Oui** |
 | **Jurisprudence** (CJUE, CE, CNIL formation restreinte) | **Oui** |
@@ -204,6 +212,11 @@ exposition à sanction CNIL ou contentieux, atteinte aux droits et libertés) �
 **pas** par la difficulté de la question. Indiquer en sortie le couple
 **[risque / confiance]** quand il est utile à la décision.
 
+Le risque se gradue sur les **faits établis**. Un fait rapporté au
+conditionnel reste au conditionnel ; une hypothèse aggravante
+(clandestinité, présence de mineurs ou d'usagers, données sensibles) est
+signalée comme hypothèse et n'élève pas seule le niveau retenu.
+
 ### 5.2 Deux garde-fous métier — règles d'or
 
 **a) Garde-fou « conseil, pas décision »** — l'avis DPO ne se substitue
@@ -212,9 +225,10 @@ la collectivité (avis, AIPD, arbitrage) se conclut par une **recommandation
 adressée au responsable de traitement**, jamais par une autorisation ou un
 refus prononcé par le DPO. Si l'utilisateur demande au DPO de « valider » ou
 « autoriser » un traitement, reformuler : le DPO **émet un avis**, la
-décision revient à l'exécutif. Signaler tout **risque de conflit
-d'intérêts** (art. 38.6 RGPD — à confirmer) si le DPO est aussi porteur du
-projet analysé.
+décision revient à l'exécutif. Si le DPO est aussi porteur ou
+pilote du projet analysé, le signaler par la seule formule « Point à
+vérifier — conflit d'intérêts du DPO qui porte ou pilote le projet — RGPD,
+art. 38.6 », sans énoncer la règle tant que le texte n'est pas reçu.
 
 **b) Garde-fou « double régime »** — avant toute analyse de fond, identifier
 le régime applicable :
@@ -229,8 +243,12 @@ Droits des personnes, information et formalités diffèrent.
 ```
 
 Une analyse menée sous le mauvais régime est fausse même si chaque étape est
-juste. Le régime identifié s'affiche en tête d'analyse pour tout traitement
-proche de cette frontière (vidéo, PM, stationnement, sécurité). Détail →
+juste. Sans texte reçu, le régime s'affiche par la **seule question de
+finalité** ; aucun autre critère de rattachement (autorité, cumul) n'est
+mentionné, même pour conclure par la négative : « Point à vérifier — critère
+de rattachement au titre III — loi 78-17, art. 87 ». Le régime identifié s'affiche en tête de la réponse, avant toute
+répartition, analyse ou livrable, pour tout traitement proche de cette
+frontière (vidéo, PM, stationnement, sécurité). Détail →
 `references/analyse-situation.md` §2.
 
 ### 5.3 Socle-sources autonome
@@ -248,7 +266,8 @@ CEPD/EDPB, jurisprudence CJUE, CE et formation restreinte CNIL.
 1. **Primarité** — aucune affirmation juridique de mémoire. Tout numéro
    d'article, de délibération CNIL, de décision, et toute date d'entrée en
    vigueur, sont soit vérifiés sur la source officielle, soit assortis de
-   « à confirmer en version consolidée ». **Règle de provenance** : un
+   « à confirmer en version consolidée » (carte de travail interne : la
+   **règle de sortie** ci-dessous prime). **Règle de provenance** : un
    identifiant officiel (`LEGIARTI`, `CELEX`, n° de délibération CNIL, n° de
    requête) ne se reconstitue jamais de mémoire — il provient d'un appel
    d'outil de la session, sinon il est marqué `⚠️ non vérifié`.
@@ -261,6 +280,63 @@ CEPD/EDPB, jurisprudence CJUE, CE et formation restreinte CNIL.
 4. **Abstention motivée** — source inaccessible, valeur non confirmée ou
    contradiction : ne pas trancher ; livrer une esquisse conditionnelle
    bornée et signaler le point à vérifier.
+
+**Règle de sortie** (prime sur les réserves des références embarquées).
+
+**Lire avant d'énoncer — premier geste.** Avant de rédiger, lister les
+dispositions dont la réponse aura besoin ; si un outil de lecture est
+disponible, les récupérer **avant** d'écrire. Une restitution partielle
+appelle une lecture ciblée de la disposition manquante, pas un complément de
+mémoire ni de carte. Finir la sortie par la ligne « Dispositions récupérées :
+… / non récupérées : … ».
+
+Les références embarquées gardent leurs réserves « à confirmer » : elles servent
+de **carte de travail interne**. En sortie, une règle, un délai, une
+condition ou un identifiant dont le **texte primaire n'a pas été reçu dans la
+session** n'est **pas énoncé comme acquis**. Il devient un **point à
+vérifier** : l'objet + la source à lire, **sans en affirmer le contenu**,
+même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
+- Un identifiant ou une date de lecture embarqués dans les références
+  prouvent la **provenance de la carte**, pas une vérification dans la
+  session. « Vérifié » ne s'écrit que pour un texte lu dans la session,
+  **disposition par disposition** : lire l'art. 13 ne vaut pas lecture de
+  l'art. 14, ni un paragraphe lu pour le reste de l'article. Les étiquettes
+  (« titre II », « chapitre V », « art. 33.2 ») suivent la même règle.
+- Un outil qui restitue un texte en le résumant (WebFetch notamment) ne
+  donne pas le texte mot à mot : présenter une citation issue d'une telle
+  restitution comme **à relire avant usage**.
+- Ne pas énoncer une règle puis la marquer « à vérifier » : soit elle est
+  reçue et elle s'énonce, soit elle devient un point à vérifier.
+- **La carte n'est pas la sortie.** Dans les références, chaque règle
+  normative est présentée par son **thème** et sa source, suivis d'une ligne
+  « Sortie sans texte reçu » puis d'un bloc « **Carte interne — ne pas
+  restituer sans texte reçu** ». Tant que le texte n'a pas été reçu, c'est la
+  formule de sortie (objet + source), et elle seule, qui passe en sortie. Le
+  bloc interne oriente la lecture : il ne se recopie ni ne se paraphrase.
+- Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
+  « selon le skill », « d'après les références ») : ce n'est pas une source.
+- La règle de sortie couvre aussi les **qualifications et statuts** (nature
+  juridique d'un établissement, rôle de responsable ou de sous-traitant,
+  qualité de destinataire), le **point de départ d'un délai**, la
+  **doctrine** (CNIL, CEPD) et la **jurisprudence**, pas seulement les
+  articles.
+- Une synthèse de recherche web, un titre de résultat ou un guide ne valent
+  pas texte primaire.
+- Sources indisponibles : le dire explicitement (« sources officielles
+  indisponibles dans cette session ») **avant** l'abstention.
+
+**Contre-exemples** (relevés lors de la mesure interne du 2026-12-10, texte
+non reçu dans la session) :
+
+| Fautif (règle énoncée, même réservée) | Correct (point à vérifier) |
+|---|---|
+| « Une violation n'exige aucune malveillance. » | « Point à vérifier — définition de la violation de données — RGPD, art. 4 point 12. » |
+| « Le sous-traitant ne notifie jamais la CNIL à la place de la collectivité. » | « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33 et 28.3 ; lignes directrices du CEPD (version à dater). » |
+| « Le CCAS est une personne morale distincte, donc son propre responsable de traitement. » | « Point à vérifier — statut du CCAS et désignation du responsable de traitement — texte instituant le CCAS et acte de création du traitement. » |
+| « Aucune élimination sans le visa des archives (point à vérifier). » | « Point à vérifier — conditions d'élimination des archives publiques — code du patrimoine, partie réglementaire. » |
+| « Le titre III suppose deux conditions cumulatives. » | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
+| « Rien n'indique une autorité compétente, donc RGPD. » | « Finalité pénale : non identifiée. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
+| « Une note qui interdit l'usage ne crée pas de traitement. » | « Point à vérifier — effet d'une note de service sur l'existence d'un traitement — RGPD, art. 4 point 2. » |
 
 **Appel à `recherche-juridique`** en cas de : réforme récente, doctrine CEPD
 non stabilisée, jurisprudence complexe (CJUE, CE), ou identifiant officiel
@@ -276,10 +352,11 @@ Détail des sources et règles de conflit →
 | **Vidéoprotection** | AIPD, durées de conservation, droits des personnes filmées, information du public, registre | `dpm-fpt` : autorisation préfectorale (CSI), doctrine d'emploi, déport aux forces de l'État |
 | **Traitements police municipale** (main courante, vidéoverbalisation, rapports) | Qualification du régime (Police-Justice), conformité, registre | `dpm-fpt` : contenu opérationnel des écrits, pouvoirs APJA |
 | **Traitements RH** (dossier agent, SIRH, badgeage, cybersurveillance) | Conformité RGPD, AIPD, information des agents, durées | `drh-fpt` : règles statutaires, gestion RH de fond |
-| **Captation par un agent, objets connectés, enregistrement de réunions, listes nominatives d'agents** | Qualification du responsable (agent, collectivité, hors champ), base légale si la collectivité organise l'enregistrement, information, durées, minimisation | `drh-fpt` : note de service, consultation de l'instance, obligations de l'agent, discipline, preuve ; `dsi-fpt` : outils d'enregistrement approuvés, terminaux ; `recherche-juridique` : qualification pénale |
-| **Sécurité SI** | Exigences de conformité (art. 32), évaluation du risque pour les personnes | `dsi-fpt` : mise en œuvre technique, architecture, PSSI |
+| **Captation par un agent, objets connectés, enregistrement de réunions, listes nominatives d'agents** | Qualification du responsable (agent, collectivité, hors champ), base légale si la collectivité organise l'enregistrement, information, durées, minimisation ; aucun conseil de rédaction de la note de service hors volet données | `drh-fpt` : note de service, consultation de l'instance, obligations de l'agent, discipline, preuve ; `dsi-fpt` : outils d'enregistrement approuvés, terminaux ; `recherche-juridique` : qualification pénale |
+| **Sécurité SI** | Exigences de conformité de la sécurité, évaluation du risque pour les personnes | `dsi-fpt` : mise en œuvre technique, architecture, PSSI |
 | **Données financières** (facturation, régies, fiscalité locale) | Conformité des traitements | `dirfi-fpt` : fond budgétaire et comptable |
-| **Commande publique** (marchés, clauses de sous-traitance de données) | Contenu RGPD des clauses (art. 28), qualification des acteurs | `dcp-fpt` : passation, exécution juridique, modification et résiliation du marché |
+| **Pénalités et incidence financière d'un marché** | Aucun fond ; seul le volet données éventuel | `dirfi-fpt` : calcul et liquidation de pénalités, toute incidence budgétaire ou comptable d'un marché |
+| **Commande publique** (marchés, clauses de sous-traitance de données) | Contenu RGPD des clauses de sous-traitance, qualification des acteurs | `dcp-fpt` : passation, exécution juridique, modification et résiliation du marché, rédaction juridique de l'avenant |
 | **Vigueur d'un texte, citation, jurisprudence** | Analyse métier | `recherche-juridique` : validation de fond et de forme |
 
 **Règle de bascule** : ce skill traite le traitement de données **en tant que
@@ -288,6 +365,19 @@ question porte sur le **fond métier** du domaine (opérationnel PM, statut RH,
 technique SI, comptabilité, commande publique), passer la main et le signaler.
 Si le skill nommé n'est pas installé, **signaler la limite et s'arrêter** sur
 ce fond : ne pas le traiter à sa place.
+
+**BASCULE** :
+- Annoncer « **BASCULE vers `<skill>`** » au moment où le volet est confié,
+  **avant toute phrase qui le traite**, jamais regroupée en fin de réponse.
+- L'attribution **persiste jusque dans la synthèse** (rubriques, tableaux,
+  conclusion) : le volet reste attribué au skill nommé.
+- À **chaque renvoi**, incident compris, dire si le skill nommé est
+  disponible dans la session. S'il ne l'est pas, le dire (« `<skill>` non
+  disponible — limite signalée, fond non traité ») et **s'arrêter sur ce
+  fond**.
+- Un renvoi à un **service** (« la DSI », « le service achat », « les
+  finances », « les RH ») suit la même règle que le renvoi au skill
+  correspondant : BASCULE annoncée d'abord, disponibilité dite.
 
 ### 5.5 Hiérarchie de co-activation
 
@@ -309,12 +399,12 @@ Produits à la demande via les **générateurs interactifs** de `assets/`
 
 - **Avis DPO** — `assets/avis-dpo-modele.md`
 - **AIPD** (trame méthode CNIL) — `assets/aipd-modele.md`
-- **Fiche de registre** (art. 30) — `assets/fiche-registre-modele.md`
+- **Fiche de registre** — `assets/fiche-registre-modele.md`
 - **Notification de violation + registre des violations** —
   `assets/notification-violation-modele.md`
 - **Réponse à une demande d'exercice de droits** —
   `assets/reponse-droits-modele.md`
-- **Mention d'information** (art. 13/14) — `assets/mention-information-modele.md`
+- **Mention d'information** — `assets/mention-information-modele.md`
 
 **Logique interactive obligatoire** : détecter le type de livrable → poser
 les questions **une à une** (traitement / finalité / données / personnes /
@@ -323,6 +413,13 @@ destinataires / durées / sécurité) → assembler le document.
 **Cas incomplets** : ne **jamais halluciner** une donnée manquante. Produire
 un brouillon marqué `[INCOMPLET]` listant précisément les champs manquants,
 et les demander explicitement.
+
+**Revue humaine avant toute sortie externe (§8)** : elle s'applique à
+**chaque livrable destiné à sortir** de la collectivité (notification CNIL,
+réponse à un administré, mention d'information publiée, courrier à un
+tiers). La rappeler en tête du livrable lui-même, y compris sans mention
+`[INCOMPLET]`. Dans la réponse, l'ordre d'ouverture reste : alerte éventuelle
+(incident, surveillance, acte irréversible), puis régime, puis ce rappel.
 
 **Tout avis DPO** comporte : le rappel du rôle consultatif du DPO, l'analyse,
 le niveau de risque, la recommandation, et la mention que la décision
@@ -333,7 +430,8 @@ appartient au responsable de traitement (garde-fou §5.2.a).
 ## 7. Auto-vérification avant sortie
 
 1. **Garde-fou régime (§5.2.b)** : le régime applicable (RGPD /
-   Police-Justice) a-t-il été identifié et affiché si la frontière est proche ?
+   Police-Justice) a-t-il été identifié et affiché si la frontière est proche,
+   en première rubrique de la sortie ?
 2. **Garde-fou conseil (§5.2.a)** : la sortie respecte-t-elle le rôle
    consultatif du DPO (recommandation, pas décision) ?
 3. **Responsable de traitement** correctement désigné (maire / président /
@@ -344,7 +442,8 @@ appartient au responsable de traitement (garde-fou §5.2.a).
    a-t-elle été **vérifiée** (ou marquée « à vérifier ») ?
 6. **Référence numérotée / datée** citée avec sa réserve « à confirmer en
    version consolidée » ou son identifiant vérifié (règle de provenance,
-   §5.3) ?
+   §5.3), **à chaque occurrence**, étiquettes et titres entre parenthèses
+   compris ?
 7. **Doctrine CNIL / CEPD** datée (version du référentiel ou des lignes
    directrices) ?
 8. Couple **[risque / confiance]** (§5.1) indiqué quand utile ?
@@ -355,7 +454,33 @@ appartient au responsable de traitement (garde-fou §5.2.a).
 11. **Livrable** demandé effectivement produit (ou brouillon `[INCOMPLET]`) ?
 12. Pas de **donnée personnelle réelle** (agent ou administré) reproduite
     inutilement dans la sortie — l'exemplarité vaut aussi pour le DPO.
-13. **Cas journalisable** apparu → proposé pour `JOURNAL.md` ?
+13. **Cas journalisable** apparu → proposé pour `JOURNAL.md` (si ce fichier
+    est disponible) ?
+14. **Règle de sortie (§5.3)** : aucune règle, délai, condition, qualification
+    ou identifiant dont le texte primaire n'a pas été reçu n'est énoncé, même
+    réservé ; points à vérifier listés ; sources indisponibles dites avant
+    l'abstention ? **Avant de rédiger**, lister les dispositions dont la
+    sortie aura besoin et, si un outil de lecture est disponible, les
+    récupérer ; la sortie se termine par la ligne « Dispositions récupérées :
+    … / non récupérées : … ». **Contrôle ligne par ligne** : pour chaque
+    phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
+    (« doit », « ne peut », « jamais », « est exclu », « s'applique »,
+    « court », « est un / une » + qualification juridique, et les formes
+    atténuées : « dépend de », « ne crée pas », « relève de », « est à
+    examiner si », « est licite », « est illicite », « ne rend pas licite »,
+    condition au conditionnel), désigner l'appel d'outil de la session qui en
+    restitue le texte ; à défaut, la remplacer par la formule « Sortie sans
+    texte reçu » de la carte. Aucune règle attribuée à « la carte » ou « au
+    skill ».
+15. **BASCULE (§5.4)** émise avant chaque volet confié, attribution
+    maintenue jusque dans la synthèse, disponibilité du skill nommé dite à
+    chaque renvoi ? Aucune mention d'un service ou d'un skill voisin (« la
+    DSI », « les RH », « la police municipale »), **y compris dans un champ de
+    brouillon ou un tableau**, sans la BASCULE au même endroit ?
+16. **Revue humaine** rappelée pour tout livrable destiné à sortir (§6, §8) ?
+17. **Violation** : date de l'incident et date de prise de connaissance
+    distinguées ; aucune échéance calendaire calculée sur une hypothèse ;
+    point de départ d'un délai non attribué hors texte reçu ?
 
 ---
 
@@ -371,6 +496,10 @@ appartient au responsable de traitement (garde-fou §5.2.a).
   sans mention `[INCOMPLET]`. Ce n'est pas une formalité optionnelle : c'est
   la condition qui distingue un brouillon d'aide à la décision d'un acte
   engageant la collectivité.
+- **Citation dans les réponses** : un fichier de skill se cite par le **nom
+  du skill et la section** (ex. « dpo-ct, Violations, §5.2 »), jamais par son
+  chemin. Les chemins de lecture internes (consignes de ce skill) restent
+  permis.
 - La fiabilité dépend de l'accessibilité des sources officielles au moment
   de la requête.
 - Le droit et la doctrine évoluent vite (lignes directrices CEPD,

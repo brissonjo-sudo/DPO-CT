@@ -40,8 +40,34 @@ Sans ce vault, les sources de vérité sont dans le dépôt : `README.md`,
 ## État du dépôt
 
 Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
-(v0.2.1, 2026-07-22). La v0.2.2 (2026-10-07) met les frontières à jour
-(`dsi-fpt`, `dirfi-fpt`, `dcp-fpt`) et ajoute une validation statique
-(`scripts/validate_repo.py`, `tests/`, `validate.yml`). Aucune campagne de
-mesure n'existe pour ce skill. Une mise à jour de version suppose de
-re-épingler le skill dans le plugin : voir `docs/note-plugin-0.2.2.md`.
+(v0.2.1, 2026-07-22). Historique :
+
+- v0.2.2 (2026-10-07) : frontières à jour (`dsi-fpt`, `dirfi-fpt`, `dcp-fpt`)
+  et validation statique (`scripts/validate_repo.py`, `tests/`,
+  `validate.yml`) ;
+- licence EUPL 1.2 (2026-11-01) ;
+- v0.2.3 (2026-11-03) : veille juridique, droits des personnes filmées ;
+- v0.2.4 (2026-12-07) : captation par un agent, listes nominatives ;
+- **v0.2.5 (2026-12-10)** : review complète (`docs/review-2026-12-10.md`),
+  corrections juridiques et de structure, règle de sortie et BASCULE dans le
+  skill, validateur étendu.
+
+Mesure : une banque interne de 12 cas fictifs et sa grille
+(`tests/comportement/`) mesurent le skill **seul**, hors plugin. Aucune
+campagne n'a été rejouée dans le plugin installé. Version déployée dans le
+plugin à la date de la review : 0.2.3. Une mise à jour de version suppose de
+re-épingler le skill dans le plugin : voir `docs/note-plugin-0.2.5.md` (les
+notes antérieures sont historiques).
+
+Remesure de la tête `b365226` (grille révision 2, règle de sortie bloquante) :
+1/12. La v0.2.5 n'est pas qualifiée sur la règle de sortie
+(`tests/comportement/resultats-b365226.md`).
+
+Après corrections, mesure isolée de `836b87b` (une session neuve par cas,
+hors dépôt) : 5/12. Toujours non qualifiée ; détail et corrections restantes
+dans `tests/comportement/resultats-836b87b.md`.
+
+Après réécriture des cartes en thèmes (bloc « Carte interne »), mesure de
+`6f93bbe` en deux essais isolés par cas (grille révision 3) : 8/12 et 4/12,
+taux stable 4/12. Toujours non qualifiée ; causes restantes dans
+`tests/comportement/resultats-6f93bbe.md` §4.

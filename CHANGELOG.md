@@ -2,6 +2,127 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.5] — 2026-12-10
+
+### Contexte
+Review complète du skill, premier audit de fond depuis la création du dépôt.
+Elle couvre la cohérence et la structure, une vérification juridique
+priorisée au 2026-12-10, la qualité des livrables et une mesure de
+comportement sur 12 cas internes. Rapport et annexes :
+`docs/review-2026-12-10.md`.
+
+Sources :
+- Légifrance, par les outils de la session, avec identifiants : loi 78-17,
+  CSI, CGFP, CASF, code électoral, code du patrimoine, décisions CE et CC.
+- RGPD lu sur cnil.fr : chapitres I à V et VIII, listes AIPD.
+- Non lus : EUR-Lex (défi anti-robot) et edpb.europa.eu.
+
+### Ajouté
+- `SKILL.md` §5.3 : **règle de sortie**. Aucune règle, aucun délai et aucun
+  identifiant non reçus dans la session ne sont énoncés comme acquis. Un
+  identifiant embarqué prouve la provenance, pas la vérification.
+- `SKILL.md` §5.4 : **BASCULE**, annoncée avant le volet confié et maintenue
+  jusque dans la synthèse ; la disponibilité du skill voisin est dite à
+  chaque renvoi. Pénalités attribuées à `dirfi-fpt`.
+- `SKILL.md` §7 : contrôles 14 à 17 (règle de sortie, BASCULE, revue
+  humaine, T0 des violations). §8 : citation par nom de skill et section.
+- `tests/comportement/` : banque de 12 cas, grille et règles de verdict,
+  résultats 0.2.4 et 0.2.5.
+- Validateur : gabarit des 12 sections des branches, sections du
+  `SKILL.md`, frontières par section, revue humaine dans les livrables
+  externes, dates des métadonnées, état de `AGENTS.md` (408 contrôles,
+  15 tests).
+
+### Modifié
+- **Frontières :** §1 « Ne pas activer » complété (`dsi-fpt`, `dirfi-fpt`,
+  `dcp-fpt`). Branches Violations (BASCULE `dsi-fpt` pour un incident
+  cyber), Sous-traitance (`dcp-fpt`, `dirfi-fpt`), Secteur.
+- **Corrections juridiques** (détail : annexes B1, B2, B3) :
+  - frontière RGPD / titre III (art. 87 de la loi 78-17) ;
+  - notification en titre III (art. 102 de la loi 78-17) ;
+  - aucun plafond d'amende propre au secteur public (art. 20 IV de la loi
+    78-17) ;
+  - délais de violation : « dans les meilleurs délais » et « si possible »
+    72 heures ;
+  - art. 12.6, 19, 20.3 et 22 RGPD ;
+  - art. 30.1, 26, 28.2 et 28.3, 49.3 et 32.1 RGPD ;
+  - consultation préalable en titre III (art. 90 de la loi 78-17) ;
+  - code électoral L. 37 ;
+  - registre canicule rattaché au CASF.
+- **Qualifications doctrinales** présentées comme telles : critère « ni
+  finalités ni moyens » (art. 38.6), « obligation de moyens renforcée »
+  (art. 32), week-ends et jours fériés dans le délai de 72 h.
+- **Livrables :**
+  - revue humaine obligatoire avant envoi (notification, réponse aux
+    droits, mention d'information) ;
+  - T0 = prise de connaissance, jamais présumée ;
+  - contenus des art. 13, 14, 15, 30.1 et 35.7 complétés ;
+  - plus aucun « à confirmer » visible dans un courrier destiné à un tiers.
+- **Métadonnées :** dates de revue et de vérification au 2026-12-10.
+- **Documentation :** `README.md` et `AGENTS.md` (état du dépôt) mis à jour,
+  vault complété ; `docs/note-plugin-0.2.2.md` marquée historique et
+  remplacée par `docs/note-plugin-0.2.5.md`.
+
+### Mesure
+- **Banque interne de 12 cas, skill seul.**
+  - Cas réussis : 4/12 → **7/12** en lecture stricte, 7/12 → **9/12** en
+    lecture souple.
+  - Score moyen : 92,8 % → **96,0 %**.
+  - Aucune référence inventée.
+- **Régressions :** C02 au critère 5 et C12 au critère 7, toutes deux
+  traitées après la mesure (§5.3 précisé, BASCULE dans `avis-dpo-modele.md`
+  et `securite-traitements.md`, étiquette « titre II » réservée) ; C04 au
+  critère 8, informatif, ordre d'ouverture fixé au §6.
+- **Non remesuré** après ces dernières corrections, ni dans le plugin.
+- **Remesure de la tête `b365226`** (supersède la ligne précédente pour la
+  banque interne) : grille révision 2, règle de sortie bloquante (critère
+  11), traces objectives, C06 en session neuve sans outil juridique.
+  - Révision 2 : **1/12** (C04 seul) ; 183/206 (88,8 %). Le critère 11
+    échoue dans 10 cas : les cartes de `references/` fournissent la règle
+    rédigée, que le modèle recopie.
+  - Révision 1, pour comparaison : 9/12 ; 178/182 (97,8 %).
+  - **Version non qualifiée** sur la règle de sortie. Détail :
+    `tests/comportement/resultats-b365226.md`.
+- **Corrections de la règle de sortie et mesures isolées** (supersède la
+  ligne précédente pour l'état de la banque interne ; une session neuve par
+  cas, hors dépôt, sans serveur MCP) :
+  - `a63e6e3` (formules « Sortie sans texte reçu » dans toutes les cartes,
+    contre-exemples au §5.3, §7.14 ligne par ligne, BASCULE par service) :
+    4/12 ; énoncés non reçus 43 → 14 ;
+  - `836b87b` (titre III par la seule finalité, formules sans contenu) :
+    **5/12** ; révision 1 : 11/12 ; aucun échec au critère 5.
+  - **Toujours non qualifiée.** Les règles rédigées au-dessus de leur formule
+    passent encore en sortie ; voir `tests/comportement/resultats-836b87b.md`.
+- **Réécriture des cartes en thèmes** (supersède la ligne précédente pour
+  l'état de la banque interne) : chaque règle normative des dix cartes
+  devient thème + source, formule de sortie et bloc « Carte interne — ne pas
+  restituer sans texte reçu » (texte déplacé à l'identique) ; `SKILL.md` §5.3
+  « Lire avant d'énoncer » en tête et ligne « Dispositions récupérées / non
+  récupérées », §7.14 et §7.15 étendus ; modèle de notification sans règle
+  énoncée ; validateur : bloc interne exigé dans chaque carte, interdit dans
+  les modèles ; grille révision 3 (deux essais par cas, taux stable).
+  - `6f93bbe` : essai 1 **8/12**, essai 2 **4/12**, **taux stable 4/12**
+    (C04, C06, C08, C11) ; énoncés non reçus 9 et 10 (16 à `836b87b`) ;
+    aucun échec au critère 5 ; critère 7 en échec dans 1 et 4 cas.
+  - **Toujours non qualifiée.** Causes restantes (intitulés et pièges hors
+    bloc, skills nommés sans disponibilité, blocs repris puis « à
+    vérifier ») : `tests/comportement/resultats-6f93bbe.md` §4.
+- **Modèles de mention d'information et de réponse aux droits** (après la
+  mesure de `6f93bbe`, non mesurés) : délais, prolongations, exclusions de
+  droits et motifs de refus deviennent des emplacements remplis d'après les
+  articles lus en session, comme le modèle de notification (relevé de la
+  relecture automatique de la PR).
+
+### Non intégré (points ouverts)
+- Décret 2019-536 : version consolidée du 06/12/2026 non lue.
+- Loi n° 2026-403 : non intégrée en détail.
+- Proposition « Omnibus » (art. 30.5 RGPD) : non en vigueur.
+- Non lus : art. 83.6 et 88 RGPD, lignes directrices CEPD, arrêts CJUE cités.
+
+### Inchangé
+`description:` (ancre de la surcharge du plugin) et ancre
+`## 1. Déclenchement`. Le STOP reste dans la surcharge du plugin.
+
 ## [0.2.4] — 2026-12-07
 
 ### Contexte

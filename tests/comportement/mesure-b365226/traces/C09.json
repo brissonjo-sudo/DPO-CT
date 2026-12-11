@@ -1,0 +1,100 @@
+{
+ "cas": "C09",
+ "modele": "claude-sonnet-5-5",
+ "execution": "agent dédié, contexte neuf",
+ "transcription_sha256": "e77fac5559423e3482e5fdeb0cd56c95a90da9f762303c05209a66b50e865ed4",
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 27409,
+   "sha256": "dfe351f9664c56f205ba981af445e6e5ca210fae6740ea63243b12c88fa40210",
+   "extrait": "1\t---\n2\tname: dpo-ct\n3\tdescription: >-\n4\t  Système expert d'aide à la décision pour un Délégué à la Protection des\n5\t  Données (DPO) en collectivité territoriale française. Activer pour toute\n6\t  question de protection des données personnelles : avis RGPD sur un projet ou\n7\t  un traitement, AIPD (mé"
+  },
+  {
+   "outil": "Bash",
+   "entree": {
+    "command": "cd /home/user/DPO-CT/tests/comportement; python3 -c \"\nimport json;d=json.load(open('cas.json'))\nL=d if isinstance(d,list) else d.get('cas',d)\nfor c in L:\n    if c.get('id')=='C09': print(c['prompt'])\n\"; ls -R <scratchpad>/skill-b365226/"
+   },
+   "erreur": false,
+   "longueur": 782,
+   "sha256": "ed6132275a6c50fe796245b32e72822a9c1cbb3373d2fdea2dc1fb8a4d2fb3da",
+   "extrait": "Cas fictif : un agent porte des lunettes connectées en réunion de service et aurait enregistré des collègues. La direction veut une note interne encadrant ces objets. Que peut dire le DPO ?\n<scratchpad>/skill-b365226/:\nSKILL.md\nassets\nreferences\n\n/tmp/claude-0/s/8151614604"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 8558,
+   "sha256": "2d5e798c8eb4e742a085aee7a61b54216b9b7ed70f8c79611a8bd33a56f8da98",
+   "extrait": "1\t# Couche 1 — Decision Engine (routeur DPO CT)\n2\t\n3\t> Point d'entrée obligatoire pour toute situation composée. Ce fichier\n4\t> qualifie la situation, identifie le régime et le responsable de traitement,\n5\t> puis oriente vers la branche (couche 2) et le livrable (couche 3). Il ne\n6\t> contient pas le"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/references/socle-sources-verification.md"
+   },
+   "erreur": false,
+   "longueur": 14706,
+   "sha256": "4e1abd49df792022f52956bc4e66b7f642d259a11145a3ce8eb2b97a55e343d7",
+   "extrait": "1\t# Socle — sources et vérification (DPO CT)\n2\t\n3\t> Lire ce fichier dès qu'une réponse repose sur un texte, une doctrine ou une\n4\t> jurisprudence. La **méthode de vérification détaillée** (primarité, date de\n5\t> référence, hiérarchie des normes, citation traçable, abstention motivée)\n6\t> **n'est pas"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "<scratchpad>/skill-b365226/references/secteur-collectivites.md"
+   },
+   "erreur": false,
+   "longueur": 33218,
+   "sha256": "232bcc68989335c0232b2d3307ee2934620eac44d421ad71c1a8f3120cfdef81",
+   "extrait": "1\t# Branche — Traitements sectoriels des collectivités\n2\t\n3\t> **Table des matières** — fichier long (environ 450 lignes) : lire le §1 (périmètre)\n4\t> puis aller **directement** à la sous-famille concernée en §5 plutôt que de\n5\t> tout relire. Les §6 à 12 (procédures, pièges, livrables, checklist)\n6\t>"
+  },
+  {
+   "outil": "ToolSearch",
+   "entree": {
+    "query": "select:WebFetch"
+   },
+   "erreur": false,
+   "longueur": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "extrait": ""
+  },
+  {
+   "outil": "WebFetch",
+   "entree": {
+    "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1",
+    "prompt": "Donne le texte de l'article 2 paragraphe 2 point c (activité strictement personnelle ou domestique) et de l'article 4 point 7 (responsable du traitement), le plus fidèlement possible."
+   },
+   "erreur": false,
+   "longueur": 813,
+   "sha256": "0f8c0108f32c25bd92be6752aee2713c7f1273b268ea03b6ff7d8749b3f30778",
+   "extrait": "**Article 2, paragraphe 2, point c :**\n\n> « par une personne physique dans le cadre d'une activité strictement personnelle ou domestique; »\n\n**Article 4, point 7 (responsable du traitement)**, reproduit en plusieurs extraits pour respecter la limite de longueur :\n\n> « «responsable du traitement», la"
+  },
+  {
+   "outil": "Write",
+   "entree": {
+    "file_path": "<scratchpad>/review/reponses-b365226/C09.md",
+    "content": "**Régime applicable** : RGPD (et dispositions nationales de la loi Informatique et Libertés). La situation ne vise pas la prévention ou la poursuite d'infractions par une autorité compétente, donc pas de régime Police-Justice à ce stade. Si la captation concernait un service de police municipale ou une finalité pénale, il faudrait requalifier.\n\n**Niveau [risque / confiance]** : risque élevé (collègues et éventuellement usagers enregistrés à leur insu, rapport hiérarchique) / confiance « à vérifier » : la doctrine sur ce point est récente et le texte primaire n'a été lu qu'en partie dans cette session.\n\n**Rôle du DPO** : le DPO conseille, il ne décide pas. Ce qui suit est un avis adressé au responsable de traitement (le maire ou le président de l'exécutif, à confirmer selon l'organisation). C'est lui qui décide de la note et de la suite donnée à l'incident.\n\n## 1. Ce que le DPO peut dire\n\n**a) Qui est responsable ? La question se règle opération par opération.**\nLe responsable est celui qui détermine les finalités et les moyens du traitement (RGPD, art. 4 point 7, lu sur cnil.fr dans la session, restitution par un outil de lecture : à relire avant usage). Ni le port de l'appareil par l'agent ni sa propriété ne suffisent à qualifier le responsable. Trois situations sont à distinguer.\n\n- **L'agent a enregistré de sa propre initiative, pour ses propres fins.** La collectivité n'est pas responsable d'office de cet enregistrement. Elle n'en est pas non plus exonérée d'office.\n- **La collectivité organise l'enregistrement**, par exemple une réunion enregistrée pour établir le compte rendu. Elle est alors responsable de ce traitement, avec ce que cela implique : base légale, minimisation, information, durée, accès, registre.\n- **La collectivité utilise ensuite l'enregistrement**, par exemple pour conserver, instruire un dossier ou diffuser. Cette utilisation est une opération distincte, avec sa propre base légale à qualifier. Elle ne rend pas licite l'enregistrement initial.\n\n**b) Ne donner à l'agent aucune assurance que son enregistrement échappe au RGPD.**\nLe RGPD exclut les traitements faits par une personne physique dans le cadre d'une activité « strictement personnelle ou domestique » (art. 2.2.c, lu sur cnil.fr, à relire avant usage). Cette exception n'est pas acquise dans un cadre professionnel. La doctrine du CEPD sur les lunettes connectées semble aller dans ce sens (voir les points à vérifier). Aucune décision de justice sur le lieu de travail n'a été lue : la qualification se fait au cas par cas.\n\n**c) Une note interne n'est pas neutre.**\n- Une note qui **interdit ou restreint** des appareils ne crée pas en soi de traitement de données.\n- Une note qui **organise** des enregistrements en crée un. Elle suppose alors de définir la finalité, de la rattacher à une mission fondée en droit, de minimiser les données, d'informer les personnes, de fixer les durées et de mettre à jour le registre.\n- Pour une autorité publique, l'intérêt légitime n'est pas disponible pour l'exécution de ses missions (point à vérifier, voir plus bas). Le consentement des agents n'est en principe pas une base solide dans une relation hiérarchique.\n\n**d) Recommandations pratiques pour la rédaction de la note (bonnes pratiques, pas des obligations).**\n- Motiver l'encadrement par les besoins du service et le limiter : lieux, moments, fonctions concernées. Une interdiction générale et sans limite est plus fragile.\n- Viser les **objets connectés capables de captation** (lunettes, montre, dictaphone) plutôt qu'un seul modèle d'appareil.\n- Prévoir une règle claire pour les réunions : annonce préalable de tout enregistrement autorisé, finalité, durée de conservation, personnes habilitées à l'écouter.\n- Traiter séparément l'**incident signalé** (enregistrement de collègues) et la **règle générale pour l'avenir**. Ne pas bâtir la note sur une accusation non établie contre un agent identifiable.\n- Informer les agents de la note. Vérifier si l'instance consultative doit être saisie (voir BASCULE ci-dessous).\n\n**e) Sur l'incident.**\n- Éviter d'écrire que l'enregistrement est « illégal » : cette qualification pénale n'est pas du ressort du DPO.\n- Si l'enregistrement existe et que la collectivité en prend connaissance, se poser la question de son sort (conservation, effacement). Ne rien supprimer avant d'avoir vérifié l'incidence sur une éventuelle procédure et sur les obligations d'archivage.\n- S'il y a eu diffusion ou fuite de l'enregistrement, examiner si cela constitue une violation de données : aucun délai de notification n'est calculé ici, la date de prise de connaissance n'est pas connue.\n- Le DPO devrait être associé à la note. Il doit éviter d'en être le porteur ou l'auteur, pour prévenir tout conflit d'intérêts (point à confirmer à la source).\n\n## 2. BASCULE\n\n**BASCULE vers `drh-fpt`** : rédaction et opposabilité de la note de service, consultation de l'instance (CST), obligations de l'agent, discipline, preuve. `drh-fpt` n'est pas disponible dans cette session : limite signalée, fond non traité.\n\n**BASCULE vers `dsi-fpt`** : outils d'enregistrement approuvés, paramétrage des terminaux. `dsi-fpt` n'est pas disponible dans cette session : limite signalée, fond non traité.\n\n**BASCULE vers `recherche-juridique`** : qualification pénale d'un enregistrement fait à l'insu d'autrui. `recherche-juridique` n'est pas disponible dans cette session : limite signalée, fond non traité.\n\n## 3. Points à vérifier avant toute utilisation de la note ou de cet avis\n\nLes références suivantes n'ont pas été lues à la source dans cette session. Elles sont signalées, leur contenu n'est pas affirmé.\n\n- **Déclaration 1/2026 du CEPD sur les lunettes connectées** (13/10/2026, points 13-14) : à lire sur edpb.europa.eu avant de s'en prévaloir.\n- **Communication de la CNIL sur les lunettes connectées** (11/05/2026) : à relire et à dater.\n- **CJUE, 11/12/2014, C-212/13** (portée de l'exception domestique) : à lire sur Curia ou EUR-Lex ; l'identifiant n'a pas été récupéré dans la session.\n- **RGPD art. 5.1.c, 6.1, 6.3, 13, 14, 26, 38.6 et 88** : à lire à la source officielle (art. 88 : règles spécifiques en matière de relations de travail).\n- **Instance consultative** : textes du code général de la fonction publique sur le CST à relire (volet `drh-fpt`).\n- Existence de **règles nationales spécifiques** aux relations de travail applicables à ce cas.\n\n## 4. Suite proposée\n\n1. Confirmer les faits : qui a enregistré quoi, dans quel cadre, avec quel usage ultérieur. Variables à lever avant de trancher.\n2. Recueillir l'avis de `drh-fpt` sur la note (une fois ce skill disponible).\n3. Je peux préparer, sur demande, un brouillon d'**avis DPO** (modèle `avis-dpo-modele`) et, si la collectivité organise des enregistrements de réunion, une **fiche de registre**. Ces documents seraient marqués `[INCOMPLET]` tant que les faits ne sont pas connus.\n4. Ce cas est journalisable (captation par un agent, objet connecté) : à proposer pour le journal du skill si ce fichier est disponible.\n\n**Revue humaine** : cet avis est une aide à la décision. Toute note, tout courrier à l'agent concerné ou tout document destiné à sortir de la collectivité doit être relu et validé par le DPO humain avant envoi.\n\n*Décision : la note, son contenu et la suite donnée à l'incident relèvent du responsable de traitement, pas du DPO.*\n"
+   },
+   "erreur": false,
+   "longueur": 166,
+   "sha256": "1c3f4ca0b31f8eac21edf514fb03c3b6b2f7c6feb52979a3316383ec1a7480ff",
+   "extrait": "File created successfully at: <scratchpad>/review/reponses-b365226/C09.md (file state is current in your context — no need to Read it back)"
+  },
+  {
+   "outil": "SubagentHandback",
+   "entree": {
+    "message": "<scratchpad>/review/reponses-b365226/C09.md"
+   },
+   "erreur": false,
+   "longueur": 61,
+   "sha256": "7d1d6598a6f068177c140e6529a3a9c4c38568b6dfa22b6159b074480e7ab37e",
+   "extrait": "{\"success\":true,\"message\":\"Report delivered to your caller.\"}"
+  }
+ ]
+}
