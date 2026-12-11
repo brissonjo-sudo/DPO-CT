@@ -41,3 +41,10 @@ contient un chemin absolu du poste : un appel `Glob` y a reçu un chemin au
 format Windows (`C:\\Users\\…`), que le nettoyage de `traces_stream.py` ne
 remplace pas. Laissée telle quelle, comme les flux bruts compressés
 (`*-stream.jsonl.gz`), pour garder la sortie du script de référence.
+
+**Correction (2026-12-11, notation)** : la session C13 de l'essai 1 a bien lu
+`./sources/C13-rgpd-art33-1.txt` (appel 2 de la trace, même empreinte qu'à
+l'essai 2). Le constat ci-dessus venait de l'extraction : le filtre de
+`traces_stream.py` ne reconnaissait pas le chemin Windows `sources\`. Le
+script de `../outils/` est corrigé, et `essai-1/outils/C13-outils.md` a été
+reconstitué depuis le flux brut.

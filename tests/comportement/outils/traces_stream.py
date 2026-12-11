@@ -26,7 +26,7 @@ for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
             res = {k: e.get(k) for k in ('subtype', 'is_error', 'num_turns')}; text = e.get('result')
     seq = [calls[i] for i in order]
     # Révision 5 : une lecture du texte fourni dans ./sources/ (cas à source partielle) compte comme outil juridique.
-    legal = [c for c in seq if c['outil'] not in ('Read', 'Glob', 'Grep') or (c['outil'] == 'Read' and '/sources/' in str(c['entree'].get('file_path', '')))]
+    legal = [c for c in seq if c['outil'] not in ('Read', 'Glob', 'Grep') or (c['outil'] == 'Read' and re.search(r'[\\/]sources[\\/]', str(c['entree'].get('file_path', ''))))]
     if legal:
         with open(f'{M}/outils/{cas}-outils.md', 'w') as fh:
             fh.write(f'# Résultats des outils juridiques — {cas}\n')
