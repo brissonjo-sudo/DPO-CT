@@ -68,17 +68,20 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 
 ## 4. Variables à lever
 
-- **Responsable de traitement réel** : commune, EPCI, CCAS (personne morale
-  distincte), État (maire agissant en son nom), responsabilité conjointe —
-  point décisif, source de la moitié des erreurs sectorielles.
+- **Responsable de traitement réel** : statut du CCAS, responsabilité de traitement de la commune, du CCAS et de l'État — CASF ; RGPD, art. 4 point 7 et art. 26.
   > Sortie sans texte reçu : « Point à vérifier — statut du CCAS (personne
   > morale distincte ou non), responsabilité de traitement de la commune, du
   > CCAS et de l'État — CASF ; RGPD, art. 4 point 7 et art. 26 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : commune, EPCI, CCAS (personne morale
+  > distincte), État (maire agissant en son nom), responsabilité conjointe —
+  > point décisif, source de la moitié des erreurs sectorielles.
 - **Régime** : RGPD ou Police-Justice → `analyse-situation.md` §2.
 - **Texte sectoriel applicable** et ce qu'il fixe (durée, publicité,
   destinataires, caractère obligatoire).
 - **Personnes concernées** : mineurs, bénéficiaires de l'action sociale,
-  personnes âgées → risque relevé, AIPD probable.
+  personnes âgées incidence sur le niveau de risque et l'AIPD — listes CNIL (→ `aipd.md`).
+  > Sortie sans texte reçu : « Point à vérifier — incidence de la catégorie de personnes concernées sur l'AIPD — listes CNIL (→ `aipd.md`) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : → risque relevé, AIPD probable.
 - **Catégories de données** : sensibles, infractions, NIR.
 - **Sous-traitants** : éditeur métier, portail familles, prestataire de
   paiement, hébergeur — et localisation.
@@ -91,199 +94,230 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 
 ### 5.1 État civil et affaires générales
 
-- Le maire agit comme **officier d'état civil au nom de l'État** :
-  répartition des responsabilités État / commune à **vérifier au cas par
-  cas** — ne pas inscrire d'office la commune comme responsable unique.
-- Registres d'état civil : **textes propres** — code civil et IGREC
-  (durées, publicité, délivrance), à vérifier en version en vigueur. Le
-  RGPD ne les écrase pas (*lex specialis*, socle §1).
+- **Rôle du maire en état civil et répartition des responsabilités État / commune** — code civil ; IGREC.
+- **Textes propres aux registres d'état civil et articulation avec le RGPD** — code civil ; IGREC ; socle §1.
   > Sortie sans texte reçu : « Point à vérifier — rôle du maire (État ou
   > commune) en état civil et articulation des textes propres aux registres
   > avec le RGPD — code civil, IGREC ; socle §1 ».
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « Rôle du maire en état civil et répartition des responsabilités État / commune ») : Le maire agit comme **officier d'état civil au nom de l'État** :
+  > répartition des responsabilités État / commune à **vérifier au cas par
+  > cas** — ne pas inscrire d'office la commune comme responsable unique.
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « Textes propres aux registres d'état civil et articulation avec le RGPD ») : Registres d'état civil : **textes propres** — code civil et IGREC
+  > (durées, publicité, délivrance), à vérifier en version en vigueur. Le
+  > RGPD ne les écrase pas (*lex specialis*, socle §1).
 - **COMEDEC** : dispositif national encadré — vérifier la convention et le
   rôle de la commune. **Recensement citoyen** : traitement imposé, base
   légale et transmission au ministère à situer dans les textes (à vérifier).
-- **Communicabilité des registres** : registres de naissance et de mariage
-  communicables de plein droit 75 ans à compter de leur clôture, ou 25 ans
-  après le décès de l'intéressé si ce délai est plus bref ; 100 ans pour
-  les documents se rapportant à un mineur (code du patrimoine, art.
-  L. 213-2, I, 4° e et 5°, LEGIARTI000043887707, relevé le 2026-12-10 — à
-  relire en session avant usage).
+- **Délais de communicabilité des registres d'état civil** — code du patrimoine, art. L. 213-2.
   > Sortie sans texte reçu : « Point à vérifier — délais de communicabilité
   > des registres d'état civil — code du patrimoine, art. L. 213-2 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Communicabilité des registres** : registres de naissance et de mariage
+  > communicables de plein droit 75 ans à compter de leur clôture, ou 25 ans
+  > après le décès de l'intéressé si ce délai est plus bref ; 100 ans pour
+  > les documents se rapportant à un mineur (code du patrimoine, art.
+  > L. 213-2, I, 4° e et 5°, LEGIARTI000043887707, relevé le 2026-12-10 — à
+  > relire en session avant usage).
 - Vigilances : délivrance d'actes à des tiers (conditions strictes, à
   vérifier), généalogistes (§5.8), sécurité des registres. Accès aux
   actes ≠ droit d'accès RGPD → `droits-personnes.md`.
 
 ### 5.2 Élections
 
-- **Listes électorales** : le répertoire électoral unique (REU) est tenu
-  par l'INSEE aux seules fins de gestion du processus électoral ; le maire
-  transmet les informations et les changements d'adresse sous 7 jours ;
-  l'INSEE procède directement aux inscriptions et radiations judiciaires
-  et aux radiations pour décès (code électoral, art. L. 16,
-  LEGIARTI000032964795, relevé le 2026-12-10 — à relire en session avant
-  usage). Qualifier les rôles **INSEE / commune** traitement par
-  traitement.
+- **Listes électorales** : rôles de l'INSEE et de la commune, délai de transmission des informations — code électoral, art. L. 16.
+  Qualifier les rôles **INSEE / commune** traitement par traitement.
   > Sortie sans texte reçu : « Point à vérifier — rôles INSEE et commune dans
   > la tenue des listes électorales, délai de transmission des informations —
   > code électoral, art. L. 16 ».
-- **Communication des listes** (code électoral, art. L. 37,
-  LEGIARTI000049715085, relevé le 2026-12-10 — à relire en session avant
-  usage) : tout électeur, tout candidat et tout parti ou groupement
-  politique peut en obtenir communication, selon les modalités du texte
-  (liste de la commune en mairie ; listes du département en préfecture),
-  **sous engagement de ne pas en faire un usage commercial**.
-  - **Masquage** : l'adresse d'une personne bénéficiaire d'une ordonnance
-    de protection (code civil, art. 515-11, 6° ou 6° bis, selon le lot de
-    vérification) est masquée. Vérifier ce masquage avant toute délivrance.
-  - La « finalité électorale » n'est **pas une condition écrite** de
-    l'art. L. 37 : ne pas la présenter comme telle sans source.
-  - Ce régime spécial prime le raisonnement générique.
+  > **Carte interne — ne pas restituer sans texte reçu** : le répertoire électoral unique (REU) est tenu
+  > par l'INSEE aux seules fins de gestion du processus électoral ; le maire
+  > transmet les informations et les changements d'adresse sous 7 jours ;
+  > l'INSEE procède directement aux inscriptions et radiations judiciaires
+  > et aux radiations pour décès (code électoral, art. L. 16,
+  > LEGIARTI000032964795, relevé le 2026-12-10 — à relire en session avant
+  > usage).
+- **Communication des listes électorales** — bénéficiaires, conditions et masquage — code électoral, art. L. 37 ; code civil, art. 515-11.
   > Sortie sans texte reçu : « Point à vérifier — bénéficiaires, conditions et
   > masquage de la communication des listes électorales — code électoral, art.
   > L. 37 ; code civil, art. 515-11 ».
-- **Frontière stricte fichiers collectivité / usage politique** : les
-  fichiers de la collectivité (administrés, GRU, invités) ne servent
-  **jamais** la propagande d'un candidat ou d'un élu — **détournement de
-  finalité**. Doctrine CNIL élections : à citer **avec sa date de version**.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Communication des listes** (code électoral, art. L. 37,
+  > LEGIARTI000049715085, relevé le 2026-12-10 — à relire en session avant
+  > usage) : tout électeur, tout candidat et tout parti ou groupement
+  > politique peut en obtenir communication, selon les modalités du texte
+  > (liste de la commune en mairie ; listes du département en préfecture),
+  > **sous engagement de ne pas en faire un usage commercial**.
+  > - **Masquage** : l'adresse d'une personne bénéficiaire d'une ordonnance
+  >   de protection (code civil, art. 515-11, 6° ou 6° bis, selon le lot de
+  >   vérification) est masquée. Vérifier ce masquage avant toute délivrance.
+  > - La « finalité électorale » n'est **pas une condition écrite** de
+  >   l'art. L. 37 : ne pas la présenter comme telle sans source.
+  > - Ce régime spécial prime le raisonnement générique.
+- **Usage des fichiers de la collectivité à des fins de propagande électorale** — doctrine CNIL élections (version datée).
   > Sortie sans texte reçu : « Point à vérifier — usage de fichiers de la
   > collectivité à des fins de propagande électorale — doctrine CNIL élections
   > (version datée) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Frontière stricte fichiers collectivité / usage politique** : les
+  > fichiers de la collectivité (administrés, GRU, invités) ne servent
+  > **jamais** la propagande d'un candidat ou d'un élu — **détournement de
+  > finalité**. Doctrine CNIL élections : à citer **avec sa date de version**.
 - Vigilances : période préélectorale (tracer les demandes de listes) ; la
   prospection par les candidats relève de leur propre conformité.
 
 ### 5.3 Scolaire, périscolaire, petite enfance
 
-- **Mineurs = personnes vulnérables** : risque relevé d'office ; **AIPD
-  fréquente** — vérifier les listes CNIL → `aipd.md`.
+- **Mineurs et personnes vulnérables : niveau de risque et AIPD** — listes CNIL en vigueur (→ `aipd.md`).
   > Sortie sans texte reçu : « Point à vérifier — caractère obligatoire d'une
   > AIPD pour un traitement concernant des mineurs — listes CNIL en vigueur (→
   > `aipd.md`) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Mineurs = personnes vulnérables** : risque relevé d'office ; **AIPD
+  > fréquente** — vérifier les listes CNIL → `aipd.md`.
 - Points de conformité : inscriptions, transports, cantine (régimes
   alimentaires = données révélatrices possibles de convictions ou de
   santé), **portails familles** et **paiement en ligne**
   (→ `sous-traitance-transferts.md`).
-- **PAI et données de santé** : données sensibles (art. 9 RGPD — à
-  confirmer en version consolidée) ; accès limité au personnel habilité,
-  pas de diffusion large des protocoles.
+- **PAI et données de santé** : catégorie de données et conditions de traitement — RGPD, art. 9.
   > Sortie sans texte reçu : « Point à vérifier — catégorie de données d'un
   > PAI et conditions de traitement — RGPD, art. 9 ».
-- **Photos des enfants** : autorisation parentale distincte par usage ;
-  cumul droit à l'image + données personnelles (§5.9, piège §8).
+  > **Carte interne — ne pas restituer sans texte reçu** : données sensibles (art. 9 RGPD — à
+  > confirmer en version consolidée) ; accès limité au personnel habilité,
+  > pas de diffusion large des protocoles.
+- **Photos des enfants** : autorisation parentale et cumul avec la protection des données — droit à l'image ; RGPD (§5.9, piège §8).
   > Sortie sans texte reçu : « Point à vérifier — autorisation parentale pour
   > les photos d'enfants et cumul avec la protection des données — droit à
   > l'image ; RGPD (§5.9, piège §8) ».
-- **Base élèves / ONDE** : traitement de l'Éducation nationale — la commune
-  reste responsable de ses fichiers et de ses transmissions (à vérifier).
+  > **Carte interne — ne pas restituer sans texte reçu** : autorisation parentale distincte par usage ;
+  > cumul droit à l'image + données personnelles (§5.9, piège §8).
+- **Base élèves / ONDE** : répartition des responsabilités entre Éducation nationale et commune — code de l'éducation.
   > Sortie sans texte reçu : « Point à vérifier — répartition des
   > responsabilités entre Éducation nationale et commune pour ONDE et base
   > élèves — code de l'éducation ».
+  > **Carte interne — ne pas restituer sans texte reçu** : traitement de l'Éducation nationale — la commune
+  > reste responsable de ses fichiers et de ses transmissions (à vérifier).
 - Renvois : information des familles → `droits-personnes.md` ; durées →
   référentiels CNIL datés + archives §5.11.
 
 ### 5.4 Action sociale (CCAS / CIAS)
 
-- **Le CCAS est une personne morale distincte** : responsable de traitement
-  à part entière (registre, mentions propres) ; ne pas le fondre dans la
-  commune.
+- **Statut du CCAS et responsabilité de traitement** — CASF.
   > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et
   > responsabilité de traitement qui en découle — CASF ».
-- **Données sensibles par nature** (santé, précarité, vie familiale) :
-  risque élevé par défaut ; AIPD à examiner systématiquement → `aipd.md`.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Le CCAS est une personne morale distincte** : responsable de traitement
+  > à part entière (registre, mentions propres) ; ne pas le fondre dans la
+  > commune.
+- **Catégorie des données d'action sociale et AIPD** — RGPD, art. 9 ; listes CNIL (→ `aipd.md`).
   > Sortie sans texte reçu : « Point à vérifier — catégorie des données
   > d'action sociale au regard de l'art. 9 et caractère obligatoire de l'AIPD
   > — RGPD, art. 9 ; listes CNIL (→ `aipd.md`) ».
-- **Registre des personnes âgées et handicapées (« canicule »)** : base
-  légale propre dans le **CASF**, non dans le CGCT (art. L. 121-6-1,
-  LEGIARTI000049391523, relevé le 2026-12-10 — à relire en session avant
-  usage) :
-  - recueil par le maire à la demande de la personne ou d'un tiers, sauf
-    opposition ; transmission des données APA et PCH par le département et
-    des données CARSAT, sauf opposition ;
-  - finalités : contact périodique en plan d'alerte et d'urgence, lutte
-    contre l'isolement et repérage de la perte d'autonomie, information sur
-    les droits ;
-  - destinataires limitativement énumérés (services sanitaires, CCAS/CIAS,
-    établissements et services sociaux et médico-sociaux visés) ; consultation
-    réservée aux agents chargés du recueil et du plan ;
-  - **préfet** : communication **à sa demande**, pour la seule finalité du
-    plan d'alerte, données limitées ; demandes écrites des autres
-    destinataires (art. R. 121-8, LEGIARTI000054390484, modifié le
-    05/07/2026) ; radiation en cas de déménagement ou d'accueil en
-    établissement (art. R. 121-5, LEGIARTI000054390460, modifié le
-    05/07/2026) — relevés le 2026-12-10, à relire en session avant usage.
-  Information et droit d'opposition à organiser.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Données sensibles par nature** (santé, précarité, vie familiale) :
+  > risque élevé par défaut ; AIPD à examiner systématiquement → `aipd.md`.
+- **Registre des personnes âgées et handicapées (« canicule »)** : base légale, finalités, destinataires, opposition et radiation — CASF, art. L. 121-6-1, R. 121-5 et R. 121-8.
   > Sortie sans texte reçu : « Point à vérifier — base légale, finalités,
   > destinataires, conditions d'opposition et radiation du registre des
   > personnes âgées et handicapées — CASF, art. L. 121-6-1, R. 121-5 et R.
   > 121-8 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : base
+  > légale propre dans le **CASF**, non dans le CGCT (art. L. 121-6-1,
+  > LEGIARTI000049391523, relevé le 2026-12-10 — à relire en session avant
+  > usage) :
+  > - recueil par le maire à la demande de la personne ou d'un tiers, sauf
+  >   opposition ; transmission des données APA et PCH par le département et
+  >   des données CARSAT, sauf opposition ;
+  > - finalités : contact périodique en plan d'alerte et d'urgence, lutte
+  >   contre l'isolement et repérage de la perte d'autonomie, information sur
+  >   les droits ;
+  > - destinataires limitativement énumérés (services sanitaires, CCAS/CIAS,
+  >   établissements et services sociaux et médico-sociaux visés) ; consultation
+  >   réservée aux agents chargés du recueil et du plan ;
+  > - **préfet** : communication **à sa demande**, pour la seule finalité du
+  >   plan d'alerte, données limitées ; demandes écrites des autres
+  >   destinataires (art. R. 121-8, LEGIARTI000054390484, modifié le
+  >   05/07/2026) ; radiation en cas de déménagement ou d'accueil en
+  >   établissement (art. R. 121-5, LEGIARTI000054390460, modifié le
+  >   05/07/2026) — relevés le 2026-12-10, à relire en session avant usage.
+  > Information et droit d'opposition à organiser.
 - **Référentiel CNIL** : un référentiel relatif au suivi social et
   médico-social des personnes âgées, en situation de handicap ou en
   difficulté existe (titre seul vu, non lu, non daté) : à lire et dater.
 - **Aides, paiements, régies** : le volet financier et comptable relève du
   skill `dirfi-fpt` (BASCULE) ; ne traiter ici que la conformité des
   données.
-- **Domiciliation** : procédure CASF (à vérifier) ; population très
-  vulnérable, confidentialité renforcée. **Aide sociale légale /
-  facultative** : distinguer — textes, destinataires et durées diffèrent.
-- **Secret professionnel des travailleurs sociaux** : s'ajoute au RGPD ; le
-  partage d'informations obéit à ses propres règles (CASF — à vérifier).
-  Les deux cadres se cumulent.
+- **Domiciliation** : procédure de domiciliation et régime de l'aide sociale légale ou facultative — CASF.
+  > Sortie sans texte reçu : « Point à vérifier — procédure de domiciliation, textes, destinataires et durées de l'aide sociale légale ou facultative — CASF ».
+  > **Carte interne — ne pas restituer sans texte reçu** : procédure CASF (à vérifier) ; population très
+  > vulnérable, confidentialité renforcée. **Aide sociale légale /
+  > facultative** : distinguer — textes, destinataires et durées diffèrent.
+- **Secret professionnel des travailleurs sociaux** : cumul avec le RGPD, règles de partage d'informations — CASF.
   > Sortie sans texte reçu : « Point à vérifier — cumul du secret
   > professionnel des travailleurs sociaux et du RGPD, règles de partage
   > d'informations — CASF ».
+  > **Carte interne — ne pas restituer sans texte reçu** : s'ajoute au RGPD ; le
+  > partage d'informations obéit à ses propres règles (CASF — à vérifier).
+  > Les deux cadres se cumulent.
 - Renvois : demandes de tiers → `droits-personnes.md` ; logiciels métier
   → `sous-traitance-transferts.md`.
 
 ### 5.5 Urbanisme, logement, GRU
 
-- **Autorisations d'urbanisme** : téléservice SVE et dématérialisation ADS —
-  obligations issues du CRPA et des textes de dématérialisation, à
-  vérifier. Qualifier les rôles (commune, centre instructeur, plateformes).
-- **Publicité vs données des pétitionnaires** : documents publics dans les
-  conditions des textes, mais la mise en ligne impose l'**occultation des
-  données personnelles** non nécessaires (coordonnées, signatures) —
-  doctrine CNIL/CADA à dater. Ne jamais publier un dossier brut.
+- **Autorisations d'urbanisme** : obligations de dématérialisation (SVE, ADS) — CRPA ; textes de dématérialisation.
+  Qualifier les rôles (commune, centre instructeur, plateformes).
+  > Sortie sans texte reçu : « Point à vérifier — obligations de dématérialisation des autorisations d'urbanisme (SVE, ADS) — CRPA ; textes de dématérialisation ».
+  > **Carte interne — ne pas restituer sans texte reçu** : téléservice SVE et dématérialisation ADS —
+  > obligations issues du CRPA et des textes de dématérialisation, à
+  > vérifier.
+- **Publicité vs données des pétitionnaires** : publicité des dossiers d'urbanisme et occultation des données personnelles — CRPA ; doctrine CNIL/CADA (version datée).
   > Sortie sans texte reçu : « Point à vérifier — publicité des dossiers
   > d'urbanisme et occultation des données personnelles avant mise en ligne —
   > CRPA ; doctrine CNIL/CADA (version datée) ».
-- **Signalements des administrés** : données sur l'auteur ET la personne
-  visée ; information des deux à examiner (art. 14 — à confirmer) ; durées
-  courtes ; finalité répressive → STOP RÉGIME (`analyse-situation.md` §2).
+  > **Carte interne — ne pas restituer sans texte reçu** : documents publics dans les
+  > conditions des textes, mais la mise en ligne impose l'**occultation des
+  > données personnelles** non nécessaires (coordonnées, signatures) —
+  > doctrine CNIL/CADA à dater. Ne jamais publier un dossier brut.
+- **Signalements des administrés** : information de l'auteur et de la personne visée, durées, qualification du régime d'une finalité répressive — RGPD, art. 14 ; `analyse-situation.md` §2.
   > Sortie sans texte reçu : « Point à vérifier — information de l'auteur et
   > de la personne visée par un signalement ; qualification du régime d'une
   > finalité répressive — RGPD, art. 14 ; `analyse-situation.md` §2 ».
-- **GRU et courriers** : minimiser les champs libres (proscrire les
-  commentaires subjectifs) ; durées liées à la demande, référentiels CNIL
-  datés ; formulaires et hébergement → §5.9.
+  > **Carte interne — ne pas restituer sans texte reçu** : données sur l'auteur ET la personne
+  > visée ; information des deux à examiner (art. 14 — à confirmer) ; durées
+  > courtes ; finalité répressive → STOP RÉGIME (`analyse-situation.md` §2).
+- **GRU et courriers** : minimiser les champs libres (proscrire les commentaires subjectifs) ; **durées de conservation** — référentiels CNIL (version datée) ; formulaires et hébergement → §5.9.
+  > Sortie sans texte reçu : « Point à vérifier — durées de conservation des demandes et courriers en GRU — référentiels CNIL (version datée) ».
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « durées de conservation ») : durées liées à la demande, référentiels CNIL
+  > datés ;
 
 ### 5.6 Vidéoprotection et sécurité
 
 - **Renvoi principal** : autorisation préfectorale (CSI), doctrine d'emploi,
   déport aux forces de l'État → skill **dpm-fpt**. Ne pas dérouler ici.
 - Volet données traité ici : **registre** (→ `gouvernance-registre.md`) ;
-  **information du public** (CSI, art. R. 253-6 I : affiches ou panonceaux
-  avec pictogramme de caméra, mentionnant au moins le responsable, les
-  finalités et les droits, le reste par tout autre moyen ; doctrine CNIL à
-  dater) ; **durées** (fixées par l'autorisation et les textes — aucune
-  valeur de mémoire) ; **droits des personnes filmées** (CSI, art.
-  R. 253-6 : exercice direct auprès du responsable pour les traitements
-  des titres II et III de la loi 78-17, auprès de la CNIL pour ceux du
-  titre IV, droit de visionnage, pas d'opposition →
-  `droits-personnes.md` §5.10 ; LEGIARTI000048476439, relevé le
-  2026-12-10 — à relire en session avant usage) ; **AIPD** (surveillance systématique d'un lieu
-  public = risque élevé, listes CNIL à vérifier → `aipd.md`).
+  **information du public** — CSI, art. R. 253-6 ; doctrine CNIL (version datée) ;
+  **durées de conservation** — CSI ;
+  **droits des personnes filmées** — CSI, art. R. 253-6 (→ `droits-personnes.md` §5.10) ;
+  **AIPD** — listes CNIL (→ `aipd.md`).
   > Sortie sans texte reçu : « Point à vérifier — information du public,
   > exercice des droits des personnes filmées et AIPD en vidéoprotection —
   > CSI, art. R. 253-6 ; doctrine CNIL (version datée) ; listes CNIL (→
   > `aipd.md`) ».
-- **Caméras-piétons et vidéoverbalisation** : régime **Police-Justice**
-  probable → `analyse-situation.md` §2 ; opérationnel → **dpm-fpt**. Un
-  même parc peut relever de **deux régimes selon la finalité** : découper.
+  > Sortie sans texte reçu : « Point à vérifier — autorité et acte qui fixent la durée de conservation en vidéoprotection — CSI ».
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « information du public ») : **information du public** (CSI, art. R. 253-6 I : affiches ou panonceaux
+  > avec pictogramme de caméra, mentionnant au moins le responsable, les
+  > finalités et les droits, le reste par tout autre moyen ; doctrine CNIL à
+  > dater) ;
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « durées de conservation ») : **durées** (fixées par l'autorisation et les textes — aucune
+  > valeur de mémoire) ;
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « droits des personnes filmées ») : **droits des personnes filmées** (CSI, art.
+  > R. 253-6 : exercice direct auprès du responsable pour les traitements
+  > des titres II et III de la loi 78-17, auprès de la CNIL pour ceux du
+  > titre IV, droit de visionnage, pas d'opposition →
+  > `droits-personnes.md` §5.10 ; LEGIARTI000048476439, relevé le
+  > 2026-12-10 — à relire en session avant usage) ;
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « AIPD ») : **AIPD** (surveillance systématique d'un lieu
+  > public = risque élevé, listes CNIL à vérifier → `aipd.md`).
+- **Caméras-piétons et vidéoverbalisation** : régime applicable et découpage par finalité — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ; opérationnel → **dpm-fpt**.
   > Sortie sans texte reçu : « Point à vérifier — régime applicable aux
   > caméras-piétons et à la vidéoverbalisation, découpage par finalité — loi
   > 78-17, art. 87 (→ `analyse-situation.md` §2) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : régime **Police-Justice**
+  > probable → `analyse-situation.md` §2 ; opérationnel → **dpm-fpt**. Un
+  > même parc peut relever de **deux régimes selon la finalité** : découper.
 
 ### 5.7 Ressources humaines
 
@@ -291,240 +325,278 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   skill **drh-fpt**. Ne pas dérouler ce fond ici.
 - Conformité RH traitée ici : **SIRH et dossiers agents** (registre,
   durées — référentiels CNIL datés + archives §5.11, habilitations) ;
-  **badgeage** (finalité, proportionnalité) ; **géolocalisation des
-  véhicules** (finalités admises limitées, désactivation hors service —
-  doctrine CNIL à dater) ; **vidéosurveillance des locaux** (pas de
-  surveillance permanente des postes) ; **données syndicales** = **données
-  sensibles** (art. 9 — à confirmer) — cloisonner, hors dossier de carrière.
+  **badgeage** — finalités admises et proportionnalité ; **géolocalisation des véhicules** — doctrine CNIL (version datée) ;
+  **vidéosurveillance des locaux** — doctrine CNIL (version datée) ; **données syndicales** — catégorie de données, RGPD, art. 9.
   > Sortie sans texte reçu : « Point à vérifier — finalités admises pour
   > badgeage, géolocalisation et surveillance des locaux ; catégorie des
   > données syndicales — doctrine CNIL (version datée) ; RGPD, art. 9 ».
-- Tout dispositif de contrôle **mis en place par l'employeur** :
-  **information des personnes concernées** (art. 13.1 RGPD si collecte
-  auprès de la personne, art. 14.1 sinon, textes lus sur cnil.fr le
-  2026-12-10 — à relire en session avant usage ; modalités :
-  `droits-personnes.md` §5.1) et **consultation de l'instance**. Le CST
-  connaît du fonctionnement des services et des dispositifs de régulation
-  de l'utilisation des outils numériques (CGFP, art. L. 253-5 1° et 7°,
-  LEGIARTI000044427240) et est saisi pour avis des projets de décision
-  relatifs au fonctionnement et à l'organisation des services (art.
-  R. 253-7 1°, LEGIARTI000054087794), ainsi qu'à la gestion des dossiers
-  individuels sur support électronique (art. R. 253-7 10°). Textes relevés
-  sur Légifrance le 2026-12-10 (lus aussi par l'auteur du skill le
-  07/12/2026 : provenance, non vérification) — à relire en session avant
-  usage ; chaque article se vérifie texte par texte. Nécessité de la
-  saisine au cas par cas → **drh-fpt**. **Responsable pressenti** : la
-  collectivité employeur (exécutif), à confirmer selon l'organisation.
-  Accès de l'agent à son dossier → `droits-personnes.md`.
+  > **Carte interne — ne pas restituer sans texte reçu** : Conformité RH traitée ici : **SIRH et dossiers agents** (registre,
+  > durées — référentiels CNIL datés + archives §5.11, habilitations) ;
+  > **badgeage** (finalité, proportionnalité) ; **géolocalisation des
+  > véhicules** (finalités admises limitées, désactivation hors service —
+  > doctrine CNIL à dater) ; **vidéosurveillance des locaux** (pas de
+  > surveillance permanente des postes) ; **données syndicales** = **données
+  > sensibles** (art. 9 — à confirmer) — cloisonner, hors dossier de carrière.
+- **Information des agents et consultation de l'instance pour un dispositif de contrôle mis en place par l'employeur** — RGPD, art. 13.1 et 14.1 ; CGFP, art. L. 253-5 et R. 253-7.
+  Renvois : nécessité de la saisine au cas par cas → **drh-fpt** ; accès de l'agent à son dossier → `droits-personnes.md`.
   > Sortie sans texte reçu : « Point à vérifier — information des agents et
   > consultation de l'instance pour un dispositif de contrôle, compétences du
   > CST — RGPD, art. 13.1 et 14.1 ; CGFP, art. L. 253-5 et R. 253-7 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Tout dispositif de contrôle **mis en place par l'employeur** :
+  > **information des personnes concernées** (art. 13.1 RGPD si collecte
+  > auprès de la personne, art. 14.1 sinon, textes lus sur cnil.fr le
+  > 2026-12-10 — à relire en session avant usage ; modalités :
+  > `droits-personnes.md` §5.1) et **consultation de l'instance**. Le CST
+  > connaît du fonctionnement des services et des dispositifs de régulation
+  > de l'utilisation des outils numériques (CGFP, art. L. 253-5 1° et 7°,
+  > LEGIARTI000044427240) et est saisi pour avis des projets de décision
+  > relatifs au fonctionnement et à l'organisation des services (art.
+  > R. 253-7 1°, LEGIARTI000054087794), ainsi qu'à la gestion des dossiers
+  > individuels sur support électronique (art. R. 253-7 10°). Textes relevés
+  > sur Légifrance le 2026-12-10 (lus aussi par l'auteur du skill le
+  > 07/12/2026 : provenance, non vérification) — à relire en session avant
+  > usage ; chaque article se vérifie texte par texte. Nécessité de la
+  > saisine au cas par cas → **drh-fpt**. **Responsable pressenti** : la
+  > collectivité employeur (exécutif), à confirmer selon l'organisation.
+  > Accès de l'agent à son dossier → `droits-personnes.md`.
 - **Captation par un agent** (enregistrement audio ou vidéo, objet connecté
   porté en service : lunettes, montre, dictaphone) — distinguer le champ du
-  RGPD de la responsabilité. Identifier qui décide des **finalités et moyens**
-  pour chaque opération (captation, conservation, réutilisation, diffusion) :
-  art. 4.7 et, en cas de décisions conjointes, art. 26 (art. 4 point 7 et
-  art. 26.1 RGPD, textes lus sur cnil.fr le 2026-12-10 — à relire en
-  session avant usage). Ni le port par un agent
-  ni la propriété de l'appareil ne suffisent à qualifier le responsable.
+  RGPD de la responsabilité. **Détermination du responsable de traitement pour une captation, opération par opération** — RGPD, art. 4 point 7 et art. 26.1.
   > Sortie sans texte reçu : « Point à vérifier — détermination du responsable
   > de traitement pour une captation par un agent — RGPD, art. 4 point 7 et
   > art. 26.1 ».
-  - **l'agent, à ses propres fins** : l'art. 2.2.c exclut l'activité
-    « strictement personnelle ou domestique » (texte lu sur cnil.fr le
-    2026-12-10 — à relire en session avant usage). Cette exception **n'est
-    pas acquise** au travail. La [déclaration 1/2026 du CEPD](https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf)
-    (13/10/2026, points 13–14) écarte l'exception si des lunettes connectées
-    sont utilisées dans une activité professionnelle, officielle ou politique.
-    ⚠️ Provenance : lue par l'auteur du skill le 07/12/2026, non vérifiée en
-    session — à reconfirmer par outil avant toute citation.
-    Le CEPD présente ce texte comme des réflexions préliminaires et demande
-    une appréciation au cas par cas : c'est son interprétation sur les
-    lunettes, pas une décision de justice ni une règle propre à tous les
-    objets. CJUE, 4e ch., 11/12/2014,
-    C-212/13 (directive 95/46 ;
-    points 29, 31 et 33 relevés par extraits sur EUR-Lex par l'auteur du
-    skill le 07/12/2026 — ⚠️ non vérifié en session tant que l'identifiant
-    et les points ne sont pas récupérés par outil) :
-    dérogation d'interprétation stricte, limitée à la sphère
-    « exclusivement » personnelle ou domestique ; une caméra couvrant même
-    partiellement l'espace public n'en relève pas — sa transposition au
-    travail est une inférence. Ne donner à l'agent aucune assurance que son
-    enregistrement échappe au RGPD ;
+  > **Carte interne — ne pas restituer sans texte reçu** : Identifier qui décide des **finalités et moyens**
+  > pour chaque opération (captation, conservation, réutilisation, diffusion) :
+  > art. 4.7 et, en cas de décisions conjointes, art. 26 (art. 4 point 7 et
+  > art. 26.1 RGPD, textes lus sur cnil.fr le 2026-12-10 — à relire en
+  > session avant usage). Ni le port par un agent
+  > ni la propriété de l'appareil ne suffisent à qualifier le responsable.
+  - **l'agent, à ses propres fins** : exception d'activité personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ; CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14.
     > Sortie sans texte reçu : « Point à vérifier — exception d'activité
     > personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ;
     > CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14 ».
-  - **la collectivité** : si elle détermine les finalités et moyens d'une
-    captation (ex. réunion enregistrée pour établir le compte rendu), examiner
-    base légale, minimisation, information, durée, accès et registre. Une
-    captation prise de sa propre initiative par un agent ne rend pas la
-    collectivité responsable d'office et ne l'exonère pas d'office non plus.
-    Distinguer une éventuelle utilisation ultérieure par la collectivité
-    (conservation, instruction d'un dossier ou diffusion) : qualifier cette
-    opération et sa base légale avant usage, sans en déduire la licéité de
-    l'enregistrement initial. Si les rôles restent incertains → DPO et
-    `recherche-juridique`.
+    > **Carte interne — ne pas restituer sans texte reçu** : l'art. 2.2.c exclut l'activité
+    > « strictement personnelle ou domestique » (texte lu sur cnil.fr le
+    > 2026-12-10 — à relire en session avant usage). Cette exception **n'est
+    > pas acquise** au travail. La [déclaration 1/2026 du CEPD](https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf)
+    > (13/10/2026, points 13–14) écarte l'exception si des lunettes connectées
+    > sont utilisées dans une activité professionnelle, officielle ou politique.
+    > ⚠️ Provenance : lue par l'auteur du skill le 07/12/2026, non vérifiée en
+    > session — à reconfirmer par outil avant toute citation.
+    > Le CEPD présente ce texte comme des réflexions préliminaires et demande
+    > une appréciation au cas par cas : c'est son interprétation sur les
+    > lunettes, pas une décision de justice ni une règle propre à tous les
+    > objets. CJUE, 4e ch., 11/12/2014,
+    > C-212/13 (directive 95/46 ;
+    > points 29, 31 et 33 relevés par extraits sur EUR-Lex par l'auteur du
+    > skill le 07/12/2026 — ⚠️ non vérifié en session tant que l'identifiant
+    > et les points ne sont pas récupérés par outil) :
+    > dérogation d'interprétation stricte, limitée à la sphère
+    > « exclusivement » personnelle ou domestique ; une caméra couvrant même
+    > partiellement l'espace public n'en relève pas — sa transposition au
+    > travail est une inférence. Ne donner à l'agent aucune assurance que son
+    > enregistrement échappe au RGPD ;
+  - **la collectivité** : responsabilité de la collectivité pour une captation initiée par un agent, base légale et utilisation ultérieure — RGPD, art. 4 point 7, art. 5.1.c et art. 6.
     > Sortie sans texte reçu : « Point à vérifier — responsabilité de la
     > collectivité pour une captation initiée par un agent, base légale et
     > utilisation ultérieure — RGPD, art. 4 point 7, art. 5.1.c et art. 6 ».
-- **Règle interne** (note encadrant appareils et enregistrements) :
-  inférence du dossier — une note qui interdit ou restreint des appareils ne
-  crée pas en soi de traitement ; une note qui organise l'enregistrement en
-  crée un (volet traité ici).
-  > Sortie sans texte reçu : « Point à vérifier — effet d'une note de service
-  > sur l'existence d'un traitement — RGPD, art. 4 point 2 ». Vérifier finalité, minimisation (art. 5.1.c)
-  et base légale. Pour une mission d'intérêt public, rattacher la nécessité
-  du traitement à une mission fondée en droit (art. 6.1.e et 6.3) ; l'intérêt
-  légitime de l'art. 6.1.f est exclu pour les autorités publiques **dans
-  l'exécution de leurs missions**, pas par le seul statut public (art. 5.1.c,
-  6.1 et 6.3 RGPD, textes lus sur cnil.fr le 2026-12-10 — à relire en
-  session avant usage). L'art. 88
-  permet des règles nationales plus spécifiques pour les relations de
-  travail (⚠️ art. 88 non vérifié : non lu à la source) ; vérifier leur
-  existence et leur champ. Informer les personnes
-  et vérifier la saisine de l'instance. Éléments « données » de la note :
-  annonce d'un enregistrement autorisé, finalité, durée de conservation,
-  personnes habilitées. **Aucun conseil de rédaction de la note hors volet
-  données.**
+    > **Carte interne — ne pas restituer sans texte reçu** : si elle détermine les finalités et moyens d'une
+    > captation (ex. réunion enregistrée pour établir le compte rendu), examiner
+    > base légale, minimisation, information, durée, accès et registre. Une
+    > captation prise de sa propre initiative par un agent ne rend pas la
+    > collectivité responsable d'office et ne l'exonère pas d'office non plus.
+    > Distinguer une éventuelle utilisation ultérieure par la collectivité
+    > (conservation, instruction d'un dossier ou diffusion) : qualifier cette
+    > opération et sa base légale avant usage, sans en déduire la licéité de
+    > l'enregistrement initial. Si les rôles restent incertains → DPO et
+    > `recherche-juridique`.
+- **Règle interne** (note encadrant appareils et enregistrements) : effet d'une note de service sur l'existence d'un traitement ; base légale, minimisation et intérêt légitime des autorités publiques ; règles nationales sur les relations de travail — RGPD, art. 4 point 2, art. 5.1.c, 6.1, 6.3 et 88.
+  **Aucun conseil de rédaction de la note hors volet données.**
   **BASCULE vers `drh-fpt`** (disponibilité à indiquer) : motivation,
   portée et opposabilité d'une interdiction ou d'une note de service ; si
   absent : limite signalée, fond non traité. Auteur, obligations de
   l'agent, discipline et preuve → **drh-fpt** ; outils d'enregistrement
   approuvés et terminaux → **dsi-fpt** ; qualification pénale →
   `recherche-juridique`.
+  > Sortie sans texte reçu : « Point à vérifier — effet d'une note de service
+  > sur l'existence d'un traitement — RGPD, art. 4 point 2 ».
   > Sortie sans texte reçu : « Point à vérifier — base légale, minimisation et
   > intérêt légitime des autorités publiques pour une note organisant un
   > enregistrement, règles nationales sur les relations de travail — RGPD,
   > art. 5.1.c, 6.1, 6.3 et 88 ».
-- **Doctrine datée** : CNIL, « Les lunettes connectées : la CNIL appelle à
-  la vigilance » (11/05/2026 ; ⚠️ non vérifié en session, à relire) — vise
-  les utilisateurs, rien sur l'employeur.
-  La fiche CNIL de 2009 sur l'écoute des appels au travail est indiquée
-  « obsolète » par la CNIL : ne pas la citer comme doctrine actuelle.
+  > **Carte interne — ne pas restituer sans texte reçu** : inférence du dossier — une note qui interdit ou restreint des appareils ne
+  > crée pas en soi de traitement ; une note qui organise l'enregistrement en
+  > crée un (volet traité ici).
+  > Vérifier finalité, minimisation (art. 5.1.c)
+  > et base légale. Pour une mission d'intérêt public, rattacher la nécessité
+  > du traitement à une mission fondée en droit (art. 6.1.e et 6.3) ; l'intérêt
+  > légitime de l'art. 6.1.f est exclu pour les autorités publiques **dans
+  > l'exécution de leurs missions**, pas par le seul statut public (art. 5.1.c,
+  > 6.1 et 6.3 RGPD, textes lus sur cnil.fr le 2026-12-10 — à relire en
+  > session avant usage). L'art. 88
+  > permet des règles nationales plus spécifiques pour les relations de
+  > travail (⚠️ art. 88 non vérifié : non lu à la source) ; vérifier leur
+  > existence et leur champ. Informer les personnes
+  > et vérifier la saisine de l'instance. Éléments « données » de la note :
+  > annonce d'un enregistrement autorisé, finalité, durée de conservation,
+  > personnes habilitées.
+- **Doctrine datée** : contenu et date de la doctrine CNIL sur les lunettes connectées, statut de la fiche CNIL de 2009 sur l'écoute des appels au travail — cnil.fr.
   > Sortie sans texte reçu : « Point à vérifier — contenu et date de la
   > doctrine CNIL sur les lunettes connectées, statut de la fiche CNIL de 2009
   > sur l'écoute des appels au travail — cnil.fr ».
-- **Listes nominatives d'agents** (affichage, diffusion, organigramme) :
-  minimisation (art. 5.1.c) : ne diffuser que ce que la finalité exige.
-  **Candidatures au CST** : distinguer la liste régulièrement déposée
-  (mentions prévues à [R. 211-58](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050546957), relevé le 2026-12-10 — à relire en session avant usage)
-  des déclarations signées qui accompagnent le dépôt : ne pas afficher ces
-  pièces. [R. 211-88](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050547025)
-  (relevé le 2026-12-10 — à relire en session avant usage) impose l'affichage dans la collectivité ou l'établissement auprès duquel
-  le CST est placé, avec la répartition des suffrages en cas de candidature
-  commune. Limiter l'affichage aux mentions nécessaires ; ne pas en déduire
-  une autorisation de mise en ligne ou de rediffusion plus large. CAP, CCP
-  et autres listes : vérifier leurs textes propres. Fond électoral → **drh-fpt**.
+  > **Carte interne — ne pas restituer sans texte reçu** : CNIL, « Les lunettes connectées : la CNIL appelle à
+  > la vigilance » (11/05/2026 ; ⚠️ non vérifié en session, à relire) — vise
+  > les utilisateurs, rien sur l'employeur.
+  > La fiche CNIL de 2009 sur l'écoute des appels au travail est indiquée
+  > « obsolète » par la CNIL : ne pas la citer comme doctrine actuelle.
+- **Listes nominatives d'agents (affichage, diffusion, organigramme) et candidatures au CST** — R. 211-58 et R. 211-88 ; RGPD, art. 5.1.c.
+  Fond électoral → **drh-fpt**.
   > Sortie sans texte reçu : « Point à vérifier — mentions et affichage des
   > listes de candidatures au CST, minimisation des listes nominatives
   > d'agents — R. 211-58 et R. 211-88 ; RGPD, art. 5.1.c ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Listes nominatives d'agents** (affichage, diffusion, organigramme) :
+  > minimisation (art. 5.1.c) : ne diffuser que ce que la finalité exige.
+  > **Candidatures au CST** : distinguer la liste régulièrement déposée
+  > (mentions prévues à [R. 211-58](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050546957), relevé le 2026-12-10 — à relire en session avant usage)
+  > des déclarations signées qui accompagnent le dépôt : ne pas afficher ces
+  > pièces. [R. 211-88](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050547025)
+  > (relevé le 2026-12-10 — à relire en session avant usage) impose l'affichage dans la collectivité ou l'établissement auprès duquel
+  > le CST est placé, avec la répartition des suffrages en cas de candidature
+  > commune. Limiter l'affichage aux mentions nécessaires ; ne pas en déduire
+  > une autorisation de mise en ligne ou de rediffusion plus large. CAP, CCP
+  > et autres listes : vérifier leurs textes propres.
 
 ### 5.8 Cimetières et funéraire
 
-- **Concessions et registres** : encadrés par le CGCT (à vérifier) ; durées
-  longues (concessions + archives §5.11) — pas de minimisation standard.
-- Le RGPD protège les **vivants** ; les données des défunts relèvent d'un
-  régime particulier (directives post-mortem, loi 78-17 — à vérifier) et
-  révèlent souvent des données sur les vivants (filiation).
+- **Concessions et registres** : texte applicable et durées de conservation — CGCT ; archives (§5.11).
+  > Sortie sans texte reçu : « Point à vérifier — texte applicable et durées de conservation des concessions et registres funéraires — CGCT ; archives (§5.11) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : encadrés par le CGCT (à vérifier) ; durées
+  > longues (concessions + archives §5.11) — pas de minimisation standard.
+- **Régime applicable aux données des personnes décédées** — loi 78-17 (directives post-mortem).
   > Sortie sans texte reçu : « Point à vérifier — régime applicable aux
   > données des personnes décédées — loi 78-17 (directives post-mortem) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Le RGPD protège les **vivants** ; les données des défunts relèvent d'un
+  > régime particulier (directives post-mortem, loi 78-17 — à vérifier) et
+  > révèlent souvent des données sur les vivants (filiation).
 - **Généalogistes** : distinguer archives publiques communicables et
-  fichiers vivants de gestion. Délai des registres de naissance et de
-  mariage : 75 ans à compter de leur clôture, sous réserve du délai plus
-  bref de 25 ans après le décès (code du patrimoine, art. L. 213-2, I, 4° e,
-  LEGIARTI000043887707, relevé le 2026-12-10 — à relire en session avant
-  usage ; §5.1). Tracer les communications.
+  fichiers vivants de gestion. Délai de communicabilité des registres de naissance et de mariage — code du patrimoine, art. L. 213-2.
+  Tracer les communications.
   > Sortie sans texte reçu : « Point à vérifier — délai de communicabilité des
   > registres de naissance et de mariage — code du patrimoine, art. L. 213-2
   > ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Délai des registres de naissance et de
+  > mariage : 75 ans à compter de leur clôture, sous réserve du délai plus
+  > bref de 25 ans après le décès (code du patrimoine, art. L. 213-2, I, 4° e,
+  > LEGIARTI000043887707, relevé le 2026-12-10 — à relire en session avant
+  > usage ; §5.1).
 
 ### 5.9 Téléservices, site web, communication
 
-- **Cookies et traceurs** : consentement préalable sauf exemptions —
-  doctrine CNIL à citer **avec sa date de version** ; auditer le site réel,
-  pas la promesse de l'éditeur.
+- **Cookies et traceurs** : conditions du consentement et exemptions — doctrine CNIL (version datée).
+  auditer le site réel, pas la promesse de l'éditeur.
   > Sortie sans texte reçu : « Point à vérifier — conditions du consentement
   > et exemptions pour cookies et traceurs — doctrine CNIL (version datée) ».
-- **Formulaires en ligne** : minimisation, mention d'information (art. 13 —
-  à confirmer) au point de collecte, champs facultatifs signalés.
-- **Newsletters** : cas où le **consentement est la bonne base légale**
-  (exception au socle §4) — inscription libre, pas de pré-cochage.
+  > **Carte interne — ne pas restituer sans texte reçu** : consentement préalable sauf exemptions —
+  > doctrine CNIL à citer **avec sa date de version** ;
+- **Formulaires en ligne** : minimisation et mention d'information — RGPD, art. 13.
+  > Sortie sans texte reçu : « Point à vérifier — minimisation et mention d'information d'un formulaire en ligne — RGPD, art. 13 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : minimisation, mention d'information (art. 13 —
+  > à confirmer) au point de collecte, champs facultatifs signalés.
+- **Newsletters** : base légale d'un traitement facultatif de type newsletter — RGPD, art. 6 ; socle §4.
   > Sortie sans texte reçu : « Point à vérifier — base légale d'un traitement
   > facultatif de type newsletter — RGPD, art. 6 ; socle §4 ».
-- **Photos et vidéos d'événements** : **droit à l'image ET protection des
-  données cumulés** (piège §8) ; autorisation par support ; mineurs → §5.3.
+  > **Carte interne — ne pas restituer sans texte reçu** : cas où le **consentement est la bonne base légale**
+  > (exception au socle §4) — inscription libre, pas de pré-cochage.
+- **Photos et vidéos d'événements** : cumul du droit à l'image et de la protection des données, autorisation — droit à l'image ; RGPD (piège §8).
+  mineurs → §5.3.
   > Sortie sans texte reçu : « Point à vérifier — cumul du droit à l'image et
   > de la protection des données pour les photos et vidéos d'événements —
   > droit à l'image ; RGPD (piège §8) ».
-- **Réseaux sociaux de la commune** : la commune répond de ses pages
-  (statistiques d'audience — jurisprudence CJUE via `recherche-juridique`) ;
-  modérer les commentaires nominatifs ; aucun ciblage depuis les fichiers.
+  > **Carte interne — ne pas restituer sans texte reçu** : **droit à l'image ET protection des
+  > données cumulés** (piège §8) ; autorisation par support ;
+- **Réseaux sociaux de la commune** : responsabilité de la commune pour ses pages — jurisprudence CJUE (via `recherche-juridique`).
   > Sortie sans texte reçu : « Point à vérifier — responsabilité de la commune
   > pour ses pages de réseaux sociaux — jurisprudence CJUE (via
   > `recherche-juridique`) ».
-- **Bulletin municipal** : publications nominatives à fonder ; la rubrique
-  état civil suppose l'accord des intéressés — doctrine à vérifier et dater.
+  > **Carte interne — ne pas restituer sans texte reçu** : la commune répond de ses pages
+  > (statistiques d'audience — jurisprudence CJUE via `recherche-juridique`) ;
+  > modérer les commentaires nominatifs ; aucun ciblage depuis les fichiers.
+- **Bulletin municipal** : conditions de publication nominative — doctrine à dater.
   > Sortie sans texte reçu : « Point à vérifier — conditions de publication
   > nominative dans le bulletin municipal — doctrine à dater ».
+  > **Carte interne — ne pas restituer sans texte reçu** : publications nominatives à fonder ; la rubrique
+  > état civil suppose l'accord des intéressés — doctrine à vérifier et dater.
 - Renvois : hébergeur, éditeur, emailing → `sous-traitance-transferts.md` ;
   sécurité du site → `securite-traitements.md`.
 
 ### 5.10 Open data et réutilisation
 
-- **Obligation d'ouverture** : CRPA, art. L. 312-1-1
-  (LEGIARTI000033205512, relevé le 2026-12-10 — à relire en session avant
-  usage) : exclusion des collectivités de moins de 3 500 habitants ; seuil
-  d'agents fixé par décret, à vérifier. L'ouverture ne neutralise **jamais**
-  la protection des données ; les deux corpus s'articulent.
+- **Champ de l'obligation d'ouverture des données** — CRPA, art. L. 312-1-1.
   > Sortie sans texte reçu : « Point à vérifier — champ de l'obligation
   > d'ouverture des données (seuils de population et d'agents) et articulation
   > avec la protection des données — CRPA, art. L. 312-1-1 ».
-- **Règle d'or avant publication** : sauf disposition législative contraire
-  ou accord des personnes, un document comportant des données personnelles
-  n'est publié en ligne qu'après un traitement rendant **impossible
-  l'identification** (CRPA, art. L. 312-1-2, LEGIARTI000033205514, relevé le
-  2026-12-10 — à relire en session avant usage ; dérogations par décret
-  après avis CNIL, à vérifier). L'obligation est textuelle, pas seulement
-  doctrinale. Anonymisation réelle démontrable : doctrine CNIL/CEPD à
-  dater.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Obligation d'ouverture** : CRPA, art. L. 312-1-1
+  > (LEGIARTI000033205512, relevé le 2026-12-10 — à relire en session avant
+  > usage) : exclusion des collectivités de moins de 3 500 habitants ; seuil
+  > d'agents fixé par décret, à vérifier. L'ouverture ne neutralise **jamais**
+  > la protection des données ; les deux corpus s'articulent.
+- **Publication en ligne d'un document comportant des données personnelles** — CRPA, art. L. 312-1-2 ; doctrine CNIL/CEPD (version datée).
   > Sortie sans texte reçu : « Point à vérifier — condition de publication en
   > ligne d'un document comportant des données personnelles — CRPA, art. L.
   > 312-1-2 ; doctrine CNIL/CEPD (version datée) ».
-- **Délibérations et actes en ligne** : occulter les données personnelles
-  avant mise en ligne — doctrine CNIL/CADA à dater. La transparence de
-  l'acte n'exige pas l'exposition des personnes.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Règle d'or avant publication** : sauf disposition législative contraire
+  > ou accord des personnes, un document comportant des données personnelles
+  > n'est publié en ligne qu'après un traitement rendant **impossible
+  > l'identification** (CRPA, art. L. 312-1-2, LEGIARTI000033205514, relevé le
+  > 2026-12-10 — à relire en session avant usage ; dérogations par décret
+  > après avis CNIL, à vérifier). L'obligation est textuelle, pas seulement
+  > doctrinale. Anonymisation réelle démontrable : doctrine CNIL/CEPD à
+  > dater.
+- **Délibérations et actes en ligne** : occultation des données personnelles avant mise en ligne — doctrine CNIL/CADA (version datée).
   > Sortie sans texte reçu : « Point à vérifier — occultation des données
   > personnelles des actes mis en ligne — doctrine CNIL/CADA (version datée)
   > ».
-- **Subventions** : publication des données essentielles encadrée par des
-  textes propres (à vérifier) ; distinguer personnes morales et physiques.
-- Vigilance : un jeu « pseudonymisé » reste personnel ; la réidentification
-  par croisement est le risque central à l'échelle communale.
+  > **Carte interne — ne pas restituer sans texte reçu** : occulter les données personnelles
+  > avant mise en ligne — doctrine CNIL/CADA à dater. La transparence de
+  > l'acte n'exige pas l'exposition des personnes.
+- **Subventions** : publication des données essentielles — textes propres.
+  > Sortie sans texte reçu : « Point à vérifier — régime de publication des données essentielles des subventions, personnes morales et physiques — textes propres applicables ».
+  > **Carte interne — ne pas restituer sans texte reçu** : publication des données essentielles encadrée par des
+  > textes propres (à vérifier) ; distinguer personnes morales et physiques.
+- Vigilance : qualification d'un jeu de données pseudonymisé et risque de réidentification — doctrine CNIL/CEPD (version datée).
+  > Sortie sans texte reçu : « Point à vérifier — qualification d'un jeu de données pseudonymisé et risque de réidentification — doctrine CNIL/CEPD (version datée) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : un jeu « pseudonymisé » reste personnel ; la réidentification
+  > par croisement est le risque central à l'échelle communale.
 
 ### 5.11 Archives
 
 - **Renvoi sans duplication** : appliquer le réflexe « archives publiques »
-  du socle (`socle-sources-verification.md` §4) — effacement RGPD articulé
-  avec le code du patrimoine. L'élimination des documents des collectivités
-  territoriales est subordonnée au **visa du ministre chargé de la culture
-  ou de son représentant** (code du patrimoine, art. R. 212-51,
-  LEGIARTI000024240442 ; sélection et liste d'élimination par accord avec
-  l'administration des archives, art. L. 212-2, LEGIARTI000019202835 —
-  relevés le 2026-12-10, à relire en session avant usage). En pratique,
-  l'interlocuteur est le service d'archives départementales (désignation à
-  confirmer).
+  du socle (`socle-sources-verification.md` §4) — visa préalable à l'élimination des documents des collectivités et sélection des documents — code du patrimoine, art. R. 212-51 et L. 212-2.
   > Sortie sans texte reçu : « Point à vérifier — visa préalable à
   > l'élimination des documents des collectivités et sélection des documents —
   > code du patrimoine, art. R. 212-51 et L. 212-2 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : effacement RGPD articulé
+  > avec le code du patrimoine. L'élimination des documents des collectivités
+  > territoriales est subordonnée au **visa du ministre chargé de la culture
+  > ou de son représentant** (code du patrimoine, art. R. 212-51,
+  > LEGIARTI000024240442 ; sélection et liste d'élimination par accord avec
+  > l'administration des archives, art. L. 212-2, LEGIARTI000019202835 —
+  > relevés le 2026-12-10, à relire en session avant usage). En pratique,
+  > l'interlocuteur est le service d'archives départementales (désignation à
+  > confirmer).
 - Une seule consigne ici : **aucune conclusion « supprimer / purger » sans
-  ce croisement**. Une durée d'utilité courante débouche sur un sort final
-  (élimination visée ou versement), pas sur une suppression sèche.
+  ce croisement**. Sort final au terme de la durée d'utilité courante — code du patrimoine (§5.11).
+  > Sortie sans texte reçu : « Point à vérifier — sort final des documents au terme de la durée d'utilité courante — code du patrimoine ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Une durée d'utilité courante débouche sur un sort final
+  > (élimination visée ou versement), pas sur une suppression sèche.
 
 ---
 
 ## 6. Procédures et délais
 
-- Pas de délai propre : 72 h, 1 mois, consultation → branches transverses.
+- **Délais applicables à un traitement sectoriel** — branches transverses (`violations.md`, `droits-personnes.md`).
+  > Sortie sans texte reçu : « Point à vérifier — délais applicables à un traitement sectoriel — branches transverses (`violations.md`, `droits-personnes.md`) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Pas de délai propre : 72 h, 1 mois, consultation → branches transverses.
 - Séquence **mise en conformité d'un service existant** : cartographier →
   registre → bases légales et durées (textes sectoriels d'abord) →
   information → sous-traitants et sécurité → prioriser par risque (§11).
@@ -552,31 +624,41 @@ sur :
 
 ## 8. Pièges & confusions fréquentes
 
-- **« Traitement imposé par l'État = commune dispensée »** : faux. La
-  commune conserve des obligations sur son périmètre (registre, sécurité,
-  information). Déterminer qui fait quoi, jamais « personne ».
+- **« Traitement imposé par l'État = commune dispensée »** : partage des obligations entre commune et État — RGPD ; `gouvernance-registre.md`.
   > Sortie sans texte reçu : « Point à vérifier — partage des obligations
   > entre commune et État pour un traitement imposé par l'État — RGPD ;
   > `gouvernance-registre.md` ».
+  > **Carte interne — ne pas restituer sans texte reçu** : faux. La
+  > commune conserve des obligations sur son périmètre (registre, sécurité,
+  > information). Déterminer qui fait quoi, jamais « personne ».
 - **Publier des délibérations ou arrêtés nominatifs sans occultation**
-  (§5.10) : transparence de l'acte ≠ exposition des personnes.
+  (§5.10) : articulation de la publicité des actes et de la protection des personnes — doctrine CNIL/CADA (version datée), §5.10.
+  > Sortie sans texte reçu : « Point à vérifier — articulation de la publicité des actes et de la protection des personnes — doctrine CNIL/CADA (version datée) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : transparence de l'acte ≠ exposition des personnes.
 - **Réutiliser un fichier de service pour la communication ou les vœux du
-  maire** : détournement de finalité, aggravé en période électorale (§5.2).
-  Bloquer ; proposer la voie licite (consentement dédié).
-- **Confondre droit à l'image et protection des données** : les deux
-  s'appliquent — une autorisation d'image ne vaut pas conformité RGPD, et
-  inversement.
-- **Fondre le CCAS dans la commune** (§5.4) : registres, mentions et
-  réponses aux personnes erronés en cascade.
+  maire** : usage d'un fichier de service pour la communication, en période électorale — doctrine CNIL élections (version datée), §5.2.
+  > Sortie sans texte reçu : « Point à vérifier — usage d'un fichier de service pour la communication, en période électorale — doctrine CNIL élections (version datée) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : détournement de finalité, aggravé en période électorale (§5.2).
+  > Bloquer ; proposer la voie licite (consentement dédié).
+- **Confondre droit à l'image et protection des données** : articulation du droit à l'image et du RGPD — droit à l'image ; RGPD.
+  > Sortie sans texte reçu : « Point à vérifier — articulation du droit à l'image et du RGPD — droit à l'image ; RGPD ».
+  > **Carte interne — ne pas restituer sans texte reçu** : les deux
+  > s'appliquent — une autorisation d'image ne vaut pas conformité RGPD, et
+  > inversement.
+- **Fondre le CCAS dans la commune** (§5.4) : statut du CCAS — CASF (§5.4).
   > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et
   > conséquences sur registre, mentions et réponses aux personnes — CASF ».
-- **Retenir le consentement pour un service public obligatoire** :
-  requalifier (socle §4) ; pertinent pour le seul facultatif.
+  > **Carte interne — ne pas restituer sans texte reçu** : registres, mentions et
+  > réponses aux personnes erronés en cascade.
+- **Retenir le consentement pour un service public obligatoire** : base légale d'un service public obligatoire — RGPD, art. 6 ; socle §4.
   > Sortie sans texte reçu : « Point à vérifier — base légale d'un traitement
   > relevant d'un service public obligatoire — RGPD, art. 6 ; socle §4 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : requalifier (socle §4) ; pertinent pour le seul facultatif.
 - **Conclure « supprimer » sans le croisement archives** (§5.11).
-- **Analyser la vidéoverbalisation sous le seul RGPD** : erreur de régime →
-  `analyse-situation.md` §2.
+- **Analyser la vidéoverbalisation sous le seul RGPD** : régime de la vidéoverbalisation — loi 78-17, art. 87 (→ `analyse-situation.md` §2).
+  > Sortie sans texte reçu : « Point à vérifier — régime de la vidéoverbalisation — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : erreur de régime →
+  > `analyse-situation.md` §2.
 - **Faire de la collectivité, d'office, le responsable d'un enregistrement
   fait par un agent** (§5.7), ou écrire qu'un enregistrement de réunion est
   « illégal » sans la qualification pénale de `recherche-juridique`.
