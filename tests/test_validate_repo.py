@@ -178,6 +178,48 @@ class ValidateRepoTests(unittest.TestCase):
         )
         self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
 
+    def test_service_rh_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Durées de conservation à valider avec les RH.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_police_municipale_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Paramétrage des caméras arrêté par la police municipale.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_finances_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Imputation des pénalités confiée à la direction financière.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_achat_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Clauses RGPD transmises au service achat.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_matiere_sans_service_nomme(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + "\n- Stade de la commande publique ; régime de la police municipale ;"
+            " données RH ; les finances publiques.\n",
+            encoding="utf-8",
+        )
+        self.assertFalse(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
     def test_formule_de_sortie_qui_nomme_un_skill(self) -> None:
         path = self.root / "references" / "aipd.md"
         path.write_text(

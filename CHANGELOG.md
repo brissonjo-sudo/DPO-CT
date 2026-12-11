@@ -94,6 +94,23 @@ l'auteur le 2026-12-11.
   service ; §7.14 : formes « il faut », « a priori », « probablement »,
   « ne règle pas la question » et titre « obligations ».
 
+
+### Modifié après la notation de `e32e0ad` (consigne de l'auteur, 2026-12-11)
+- **Validateur** : la reconnaissance d'un service nommé (`SERVICE_NAME`)
+  couvre, outre l'informatique, les ressources humaines (« les RH », « la
+  DRH », « direction des ressources humaines »), la police municipale (« la
+  police municipale », « service de police municipale »), les finances
+  (« service des finances », « direction financière », « les finances ») et
+  la commande publique (« service achat », « service des marchés »,
+  « service de la commande publique »). Seule la désignation d'un service est
+  visée : la matière (« stade de la commande publique », « régime de la
+  police municipale », « données RH », « finances publiques ») ne déclenche
+  pas le contrôle. Un test par famille et un test de non-déclenchement. Aucune
+  unité des cartes `references/` n'est signalée : aucune carte modifiée.
+- `SKILL.md` §5.4, puce « À chaque renvoi » : consigne unique (disponibilité
+  dans la même phrase que le renvoi ; si le skill n'est pas disponible, le
+  dire et s'arrêter sur ce fond), sans la répétition de l'exemple.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

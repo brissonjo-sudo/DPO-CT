@@ -82,7 +82,28 @@ HUMAN_REVIEW = re.compile(r"revue humaine", re.IGNORECASE)
 EXIT_MARK = "Sortie sans texte reçu"
 INTERNAL_MARK = "Carte interne — ne pas restituer sans texte reçu"
 NEIGHBOUR_SKILL = re.compile(r"`(recherche-juridique|dsi-fpt|drh-fpt|dpm-fpt|dirfi-fpt|dcp-fpt)`")
-SERVICE_NAME = re.compile(r"\bla DSI\b|service informatique|fonction informatique", re.IGNORECASE)
+# Service de la collectivité désigné comme destinataire d'un volet (SKILL.md
+# §7.15) : la désignation du service, pas la matière (« le stade de la commande
+# publique », « le régime de la police municipale » ne sont pas des renvois).
+SERVICE_NAME = re.compile(
+    r"\b(?:"
+    # Informatique
+    r"la DSI|service informatique|fonction informatique"
+    # Ressources humaines
+    r"|(?:les|aux|des|service|direction des) RH"
+    r"|(?:les|aux|service des|direction des|pôle des) ressources humaines"
+    r"|DRH(?!-)"
+    # Police municipale (« de la police municipale » désigne la matière)
+    r"|(?<!\bde )la police municipale|service de (?:la )?police municipale"
+    # Finances
+    r"|(?:les|aux) finances(?! publiques| locales)|service (?:des )?finances"
+    r"|direction (?:des finances|financière)"
+    # Commande publique et achats
+    r"|(?:service|direction|pôle|cellule) (?:de la )?commande publique"
+    r"|service (?:des )?achats?|service des marchés"
+    r")\b",
+    re.IGNORECASE,
+)
 EXIT_CARDS = BRANCH_FILES + ("analyse-situation.md", "socle-sources-verification.md")
 EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples", "n'est pas embarqué")
 ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")

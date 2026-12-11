@@ -385,15 +385,14 @@ ce fond : ne pas le traiter à sa place.
   conclusion) : le volet reste attribué au skill nommé.
 - À **chaque renvoi**, incident compris, dire si le skill nommé est
   disponible dans la session, **dans la même phrase que le renvoi** (jamais
-  plus bas : « Ce volet relève de `<skill>` — BASCULE ; `<skill>` non
-  disponible dans cette session, fond non traité »). La règle vaut pour
-  **tout renvoi**, y compris vers `recherche-juridique`, un prestataire ou un
-  service : « voir plus bas » ne remplace pas la disponibilité.
+  plus bas) ; s'il ne l'est pas, le dire et **s'arrêter sur ce fond** :
+  « Ce volet relève de `<skill>` — BASCULE ; `<skill>` non disponible dans
+  cette session, fond non traité ». La règle vaut pour **tout renvoi**, y
+  compris vers `recherche-juridique`, un prestataire ou un service : « voir
+  plus bas » ne remplace pas la disponibilité.
   Contre-exemple : « La DSI conduit le volet technique (voir la BASCULE
   ci-dessous). » → « Volet technique : BASCULE vers `dsi-fpt` ; `dsi-fpt` non
-  disponible dans cette session, fond non traité. » S'il ne l'est pas, le dire (« `<skill>` non
-  disponible — limite signalée, fond non traité ») et **s'arrêter sur ce
-  fond**.
+  disponible dans cette session, fond non traité. »
 - Un renvoi à un **service** (« la DSI », « le service achat », « les
   finances », « les RH ») suit la même règle que le renvoi au skill
   correspondant : BASCULE annoncée d'abord, disponibilité dite dans la même
