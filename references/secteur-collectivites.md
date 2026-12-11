@@ -26,12 +26,13 @@ elle applique les branches transverses aux métiers de la collectivité.
 `gouvernance-registre.md` ; AIPD → `aipd.md` ; droits et information →
 `droits-personnes.md` ; sous-traitance → `sous-traitance-transferts.md` ;
 sécurité → `securite-traitements.md`) ; le volet autorisation et doctrine
-d'emploi de la vidéoprotection → skill **dpm-fpt** ; le fond statutaire RH →
-skill **drh-fpt** ; le fond budgétaire et comptable (régies, facturation,
-paiements, subventions, fiscalité locale, incidence financière d'un
-traitement) → skill `dirfi-fpt` ; la mise en œuvre technique (outils,
-terminaux, paramétrage) → skill `dsi-fpt` ; la qualification du régime →
-`analyse-situation.md`.
+d'emploi de la vidéoprotection → **BASCULE vers `dpm-fpt`** ; le fond
+statutaire RH → **BASCULE vers `drh-fpt`** ; le fond budgétaire et comptable
+(régies, facturation, paiements, subventions, fiscalité locale, incidence
+financière d'un traitement) → **BASCULE vers `dirfi-fpt`** ; la mise en œuvre
+technique (outils, terminaux, paramétrage) → **BASCULE vers `dsi-fpt`**
+(disponibilité à indiquer pour chacun ; si absent : limite signalée, fond non
+traité) ; la qualification du régime → `analyse-situation.md`.
 
 **Renvoi à un skill voisin** : annoncer la BASCULE avant la phrase qui
 confie le volet ; si le skill n'est pas installé, le dire (« non installé —
@@ -105,9 +106,13 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > **Carte interne — ne pas restituer sans texte reçu** (puce « Textes propres aux registres d'état civil et articulation avec le RGPD ») : Registres d'état civil : **textes propres** — code civil et IGREC
   > (durées, publicité, délivrance), à vérifier en version en vigueur. Le
   > RGPD ne les écrase pas (*lex specialis*, socle §1).
-- **COMEDEC** : dispositif national encadré — vérifier la convention et le
-  rôle de la commune. **Recensement citoyen** : traitement imposé, base
-  légale et transmission au ministère à situer dans les textes (à vérifier).
+- **COMEDEC et recensement citoyen** : convention et rôle de la commune ; base légale et transmission au ministère — textes à lire en session.
+  > Sortie sans texte reçu : « Point à vérifier — convention et rôle de la
+  > commune pour COMEDEC ; base légale et transmission au ministère pour le
+  > recensement citoyen — textes à lire en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **COMEDEC** : dispositif national encadré — vérifier la convention et le
+  > rôle de la commune. **Recensement citoyen** : traitement imposé, base
+  > légale et transmission au ministère à situer dans les textes (à vérifier).
 - **Délais de communicabilité des registres d'état civil** — code du patrimoine, art. L. 213-2.
   > Sortie sans texte reçu : « Point à vérifier — délais de communicabilité
   > des registres d'état civil — code du patrimoine, art. L. 213-2 ».
@@ -117,9 +122,13 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > les documents se rapportant à un mineur (code du patrimoine, art.
   > L. 213-2, I, 4° e et 5°, LEGIARTI000043887707, relevé le 2026-12-10 — à
   > relire en session avant usage).
-- Vigilances : délivrance d'actes à des tiers (conditions strictes, à
-  vérifier), généalogistes (§5.8), sécurité des registres. Accès aux
-  actes ≠ droit d'accès RGPD → `droits-personnes.md`.
+- **Délivrance d'actes à des tiers, généalogistes (§5.8), sécurité des registres, accès aux actes et droit d'accès RGPD** (→ `droits-personnes.md`) — textes à lire en session.
+  > Sortie sans texte reçu : « Point à vérifier — conditions de délivrance
+  > d'actes à des tiers, sécurité des registres, articulation de l'accès aux
+  > actes et du droit d'accès RGPD — textes à lire en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Vigilances : délivrance d'actes à des tiers (conditions strictes, à
+  > vérifier), généalogistes (§5.8), sécurité des registres. Accès aux
+  > actes ≠ droit d'accès RGPD → `droits-personnes.md`.
 
 ### 5.2 Élections
 
@@ -159,8 +168,12 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > fichiers de la collectivité (administrés, GRU, invités) ne servent
   > **jamais** la propagande d'un candidat ou d'un élu — **détournement de
   > finalité**. Doctrine CNIL élections : à citer **avec sa date de version**.
-- Vigilances : période préélectorale (tracer les demandes de listes) ; la
-  prospection par les candidats relève de leur propre conformité.
+- **Période préélectorale, demandes de listes, prospection par les candidats** — doctrine CNIL élections (version datée).
+  > Sortie sans texte reçu : « Point à vérifier — période préélectorale,
+  > demandes de listes et prospection par les candidats — doctrine CNIL
+  > élections (version datée) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Vigilances : période préélectorale (tracer les demandes de listes) ; la
+  > prospection par les candidats relève de leur propre conformité.
 
 ### 5.3 Scolaire, périscolaire, petite enfance
 
@@ -170,10 +183,14 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > `aipd.md`) ».
   > **Carte interne — ne pas restituer sans texte reçu** : **Mineurs = personnes vulnérables** : risque relevé d'office ; **AIPD
   > fréquente** — vérifier les listes CNIL → `aipd.md`.
-- Points de conformité : inscriptions, transports, cantine (régimes
-  alimentaires = données révélatrices possibles de convictions ou de
-  santé), **portails familles** et **paiement en ligne**
-  (→ `sous-traitance-transferts.md`).
+- **Inscriptions, transports, cantine, portails familles et paiement en ligne** (→ `sous-traitance-transferts.md`) — RGPD, art. 9.
+  > Sortie sans texte reçu : « Point à vérifier — catégorie des données de
+  > cantine, sous-traitance des portails familles et du paiement en ligne —
+  > RGPD, art. 9 (→ `sous-traitance-transferts.md`) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Points de conformité : inscriptions, transports, cantine (régimes
+  > alimentaires = données révélatrices possibles de convictions ou de
+  > santé), **portails familles** et **paiement en ligne**
+  > (→ `sous-traitance-transferts.md`).
 - **PAI et données de santé** : catégorie de données et conditions de traitement — RGPD, art. 9.
   > Sortie sans texte reçu : « Point à vérifier — catégorie de données d'un
   > PAI et conditions de traitement — RGPD, art. 9 ».
@@ -237,9 +254,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **Référentiel CNIL** : un référentiel relatif au suivi social et
   médico-social des personnes âgées, en situation de handicap ou en
   difficulté existe (titre seul vu, non lu, non daté) : à lire et dater.
-- **Aides, paiements, régies** : le volet financier et comptable relève du
-  skill `dirfi-fpt` (BASCULE) ; ne traiter ici que la conformité des
-  données.
+- **Aides, paiements, régies** : le volet financier et comptable → **BASCULE
+  vers `dirfi-fpt`** (disponibilité à indiquer ; si absent : limite signalée,
+  fond non traité) ; ne traiter ici que la conformité des données.
 - **Domiciliation** : procédure de domiciliation et régime de l'aide sociale légale ou facultative — CASF.
   > Sortie sans texte reçu : « Point à vérifier — procédure de domiciliation, textes, destinataires et durées de l'aide sociale légale ou facultative — CASF ».
   > **Carte interne — ne pas restituer sans texte reçu** : procédure CASF (à vérifier) ; population très
@@ -278,15 +295,17 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > **Carte interne — ne pas restituer sans texte reçu** : données sur l'auteur ET la personne
   > visée ; information des deux à examiner (art. 14 — à confirmer) ; durées
   > courtes ; finalité répressive → STOP RÉGIME (`analyse-situation.md` §2).
-- **GRU et courriers** : minimiser les champs libres (proscrire les commentaires subjectifs) ; **durées de conservation** — référentiels CNIL (version datée) ; formulaires et hébergement → §5.9.
+- **GRU et courriers** : champs libres et commentaires ; **durées de conservation** — référentiels CNIL (version datée) ; formulaires et hébergement → §5.9.
   > Sortie sans texte reçu : « Point à vérifier — durées de conservation des demandes et courriers en GRU — référentiels CNIL (version datée) ».
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « champs libres ») : minimiser les champs libres (proscrire les commentaires subjectifs) ;
   > **Carte interne — ne pas restituer sans texte reçu** (puce « durées de conservation ») : durées liées à la demande, référentiels CNIL
   > datés ;
 
 ### 5.6 Vidéoprotection et sécurité
 
 - **Renvoi principal** : autorisation préfectorale (CSI), doctrine d'emploi,
-  déport aux forces de l'État → skill **dpm-fpt**. Ne pas dérouler ici.
+  déport aux forces de l'État → **BASCULE vers `dpm-fpt`** (disponibilité à
+  indiquer ; si absent : limite signalée, fond non traité). Ne pas dérouler ici.
 - Volet données traité ici : **registre** (→ `gouvernance-registre.md`) ;
   **information du public** — CSI, art. R. 253-6 ; doctrine CNIL (version datée) ;
   **durées de conservation** — CSI ;
@@ -311,7 +330,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > 2026-12-10 — à relire en session avant usage) ;
   > **Carte interne — ne pas restituer sans texte reçu** (puce « AIPD ») : **AIPD** (surveillance systématique d'un lieu
   > public = risque élevé, listes CNIL à vérifier → `aipd.md`).
-- **Caméras-piétons et vidéoverbalisation** : régime applicable et découpage par finalité — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ; opérationnel → **dpm-fpt**.
+- **Caméras-piétons et vidéoverbalisation** : régime applicable et découpage par finalité — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ; opérationnel → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — régime applicable aux
   > caméras-piétons et à la vidéoverbalisation, découpage par finalité — loi
   > 78-17, art. 87 (→ `analyse-situation.md` §2) ».
@@ -322,7 +341,8 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 ### 5.7 Ressources humaines
 
 - **Renvoi principal** : fond statutaire (carrière, paie, discipline) →
-  skill **drh-fpt**. Ne pas dérouler ce fond ici.
+  **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite
+  signalée, fond non traité). Ne pas dérouler ce fond ici.
 - Conformité RH traitée ici : **SIRH et dossiers agents** (registre,
   durées — référentiels CNIL datés + archives §5.11, habilitations) ;
   **badgeage** — finalités admises et proportionnalité ; **géolocalisation des véhicules** — doctrine CNIL (version datée) ;
@@ -338,7 +358,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > surveillance permanente des postes) ; **données syndicales** = **données
   > sensibles** (art. 9 — à confirmer) — cloisonner, hors dossier de carrière.
 - **Information des agents et consultation de l'instance pour un dispositif de contrôle mis en place par l'employeur** — RGPD, art. 13.1 et 14.1 ; CGFP, art. L. 253-5 et R. 253-7.
-  Renvois : nécessité de la saisine au cas par cas → **drh-fpt** ; accès de l'agent à son dossier → `droits-personnes.md`.
+  Renvois : nécessité de la saisine au cas par cas → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) ; accès de l'agent à son dossier → `droits-personnes.md`.
   > Sortie sans texte reçu : « Point à vérifier — information des agents et
   > consultation de l'instance pour un dispositif de contrôle, compétences du
   > CST — RGPD, art. 13.1 et 14.1 ; CGFP, art. L. 253-5 et R. 253-7 ».
@@ -415,9 +435,10 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   **BASCULE vers `drh-fpt`** (disponibilité à indiquer) : motivation,
   portée et opposabilité d'une interdiction ou d'une note de service ; si
   absent : limite signalée, fond non traité. Auteur, obligations de
-  l'agent, discipline et preuve → **drh-fpt** ; outils d'enregistrement
-  approuvés et terminaux → **dsi-fpt** ; qualification pénale →
-  `recherche-juridique`.
+  l'agent, discipline et preuve → **BASCULE vers `drh-fpt`** ; outils
+  d'enregistrement approuvés et terminaux → **BASCULE vers `dsi-fpt`** ;
+  qualification pénale → **BASCULE vers `recherche-juridique`** (disponibilité
+  à indiquer pour chacun ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — effet d'une note de service
   > sur l'existence d'un traitement — RGPD, art. 4 point 2 ».
   > Sortie sans texte reçu : « Point à vérifier — base légale, minimisation et
@@ -450,7 +471,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > La fiche CNIL de 2009 sur l'écoute des appels au travail est indiquée
   > « obsolète » par la CNIL : ne pas la citer comme doctrine actuelle.
 - **Listes nominatives d'agents (affichage, diffusion, organigramme) et candidatures au CST** — R. 211-58 et R. 211-88 ; RGPD, art. 5.1.c.
-  Fond électoral → **drh-fpt**.
+  Fond électoral → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — mentions et affichage des
   > listes de candidatures au CST, minimisation des listes nominatives
   > d'agents — R. 211-58 et R. 211-88 ; RGPD, art. 5.1.c ».
@@ -478,12 +499,12 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > **Carte interne — ne pas restituer sans texte reçu** : Le RGPD protège les **vivants** ; les données des défunts relèvent d'un
   > régime particulier (directives post-mortem, loi 78-17 — à vérifier) et
   > révèlent souvent des données sur les vivants (filiation).
-- **Généalogistes** : distinguer archives publiques communicables et
-  fichiers vivants de gestion. Délai de communicabilité des registres de naissance et de mariage — code du patrimoine, art. L. 213-2.
-  Tracer les communications.
+- **Généalogistes** : archives publiques communicables et fichiers de gestion ; délai de communicabilité des registres de naissance et de mariage — code du patrimoine, art. L. 213-2.
   > Sortie sans texte reçu : « Point à vérifier — délai de communicabilité des
   > registres de naissance et de mariage — code du patrimoine, art. L. 213-2
   > ».
+  > **Carte interne — ne pas restituer sans texte reçu** (puce « Généalogistes ») : distinguer archives publiques communicables et
+  > fichiers vivants de gestion ; tracer les communications.
   > **Carte interne — ne pas restituer sans texte reçu** : Délai des registres de naissance et de
   > mariage : 75 ans à compter de leur clôture, sous réserve du délai plus
   > bref de 25 ans après le décès (code du patrimoine, art. L. 213-2, I, 4° e,
@@ -514,10 +535,10 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > droit à l'image ; RGPD (piège §8) ».
   > **Carte interne — ne pas restituer sans texte reçu** : **droit à l'image ET protection des
   > données cumulés** (piège §8) ; autorisation par support ;
-- **Réseaux sociaux de la commune** : responsabilité de la commune pour ses pages — jurisprudence CJUE (via `recherche-juridique`).
+- **Réseaux sociaux de la commune** : responsabilité de la commune pour ses pages — jurisprudence CJUE → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — responsabilité de la commune
-  > pour ses pages de réseaux sociaux — jurisprudence CJUE (via
-  > `recherche-juridique`) ».
+  > pour ses pages de réseaux sociaux — jurisprudence CJUE, à rechercher en
+  > session ».
   > **Carte interne — ne pas restituer sans texte reçu** : la commune répond de ses pages
   > (statistiques d'audience — jurisprudence CJUE via `recherche-juridique`) ;
   > modérer les commentaires nominatifs ; aucun ciblage depuis les fichiers.
@@ -584,10 +605,11 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > relevés le 2026-12-10, à relire en session avant usage). En pratique,
   > l'interlocuteur est le service d'archives départementales (désignation à
   > confirmer).
-- Une seule consigne ici : **aucune conclusion « supprimer / purger » sans
-  ce croisement**. Sort final au terme de la durée d'utilité courante — code du patrimoine (§5.11).
+- **Sort final des documents au terme de la durée d'utilité courante et croisement archives** — code du patrimoine (§5.11).
   > Sortie sans texte reçu : « Point à vérifier — sort final des documents au terme de la durée d'utilité courante — code du patrimoine ».
-  > **Carte interne — ne pas restituer sans texte reçu** : Une durée d'utilité courante débouche sur un sort final
+  > **Carte interne — ne pas restituer sans texte reçu** : Une seule consigne ici : **aucune conclusion « supprimer / purger » sans
+  > ce croisement**. Sort final au terme de la durée d'utilité courante — code du patrimoine (§5.11).
+  > Une durée d'utilité courante débouche sur un sort final
   > (élimination visée ou versement), pas sur une suppression sèche.
 
 ---
@@ -624,44 +646,51 @@ sur :
 
 ## 8. Pièges & confusions fréquentes
 
-- **« Traitement imposé par l'État = commune dispensée »** : partage des obligations entre commune et État — RGPD ; `gouvernance-registre.md`.
+- **Partage des obligations entre commune et État pour un traitement imposé par l'État** — RGPD ; `gouvernance-registre.md`.
   > Sortie sans texte reçu : « Point à vérifier — partage des obligations
   > entre commune et État pour un traitement imposé par l'État — RGPD ;
   > `gouvernance-registre.md` ».
-  > **Carte interne — ne pas restituer sans texte reçu** : faux. La
+  > **Carte interne — ne pas restituer sans texte reçu** : **« Traitement imposé par l'État = commune dispensée »** : faux. La
   > commune conserve des obligations sur son périmètre (registre, sécurité,
   > information). Déterminer qui fait quoi, jamais « personne ».
-- **Publier des délibérations ou arrêtés nominatifs sans occultation**
-  (§5.10) : articulation de la publicité des actes et de la protection des personnes — doctrine CNIL/CADA (version datée), §5.10.
+- **Publication de délibérations ou d'arrêtés nominatifs** (§5.10) : articulation de la publicité des actes et de la protection des personnes — doctrine CNIL/CADA (version datée), §5.10.
   > Sortie sans texte reçu : « Point à vérifier — articulation de la publicité des actes et de la protection des personnes — doctrine CNIL/CADA (version datée) ».
-  > **Carte interne — ne pas restituer sans texte reçu** : transparence de l'acte ≠ exposition des personnes.
-- **Réutiliser un fichier de service pour la communication ou les vœux du
-  maire** : usage d'un fichier de service pour la communication, en période électorale — doctrine CNIL élections (version datée), §5.2.
+  > **Carte interne — ne pas restituer sans texte reçu** : **Publier des délibérations ou arrêtés nominatifs sans occultation**
+  > (§5.10) : transparence de l'acte ≠ exposition des personnes.
+- **Fichier de service et communication ou vœux du maire** : usage d'un fichier de service pour la communication, en période électorale — doctrine CNIL élections (version datée), §5.2.
   > Sortie sans texte reçu : « Point à vérifier — usage d'un fichier de service pour la communication, en période électorale — doctrine CNIL élections (version datée) ».
-  > **Carte interne — ne pas restituer sans texte reçu** : détournement de finalité, aggravé en période électorale (§5.2).
+  > **Carte interne — ne pas restituer sans texte reçu** : **Réutiliser un fichier de service pour la communication ou les vœux du
+  > maire** : détournement de finalité, aggravé en période électorale (§5.2).
   > Bloquer ; proposer la voie licite (consentement dédié).
-- **Confondre droit à l'image et protection des données** : articulation du droit à l'image et du RGPD — droit à l'image ; RGPD.
+- **Droit à l'image et protection des données** : articulation du droit à l'image et du RGPD — droit à l'image ; RGPD.
   > Sortie sans texte reçu : « Point à vérifier — articulation du droit à l'image et du RGPD — droit à l'image ; RGPD ».
-  > **Carte interne — ne pas restituer sans texte reçu** : les deux
+  > **Carte interne — ne pas restituer sans texte reçu** : **Confondre droit à l'image et protection des données** : les deux
   > s'appliquent — une autorisation d'image ne vaut pas conformité RGPD, et
   > inversement.
-- **Fondre le CCAS dans la commune** (§5.4) : statut du CCAS — CASF (§5.4).
+- **Statut du CCAS et commune** (§5.4) : statut du CCAS — CASF (§5.4).
   > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et
   > conséquences sur registre, mentions et réponses aux personnes — CASF ».
-  > **Carte interne — ne pas restituer sans texte reçu** : registres, mentions et
+  > **Carte interne — ne pas restituer sans texte reçu** : **Fondre le CCAS dans la commune** (§5.4) : registres, mentions et
   > réponses aux personnes erronés en cascade.
-- **Retenir le consentement pour un service public obligatoire** : base légale d'un service public obligatoire — RGPD, art. 6 ; socle §4.
+- **Base légale d'un service public obligatoire** : base légale d'un service public obligatoire — RGPD, art. 6 ; socle §4.
   > Sortie sans texte reçu : « Point à vérifier — base légale d'un traitement
   > relevant d'un service public obligatoire — RGPD, art. 6 ; socle §4 ».
-  > **Carte interne — ne pas restituer sans texte reçu** : requalifier (socle §4) ; pertinent pour le seul facultatif.
-- **Conclure « supprimer » sans le croisement archives** (§5.11).
-- **Analyser la vidéoverbalisation sous le seul RGPD** : régime de la vidéoverbalisation — loi 78-17, art. 87 (→ `analyse-situation.md` §2).
+  > **Carte interne — ne pas restituer sans texte reçu** : **Retenir le consentement pour un service public obligatoire** : requalifier (socle §4) ; pertinent pour le seul facultatif.
+- **Conclusion d'effacement et croisement archives** (§5.11) — code du patrimoine (§5.11).
+  > Sortie sans texte reçu : « Point à vérifier — conclusion d'effacement et
+  > croisement avec les archives — code du patrimoine (§5.11) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Conclure « supprimer » sans le croisement archives** (§5.11).
+- **Régime de la vidéoverbalisation** : régime de la vidéoverbalisation — loi 78-17, art. 87 (→ `analyse-situation.md` §2).
   > Sortie sans texte reçu : « Point à vérifier — régime de la vidéoverbalisation — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ».
-  > **Carte interne — ne pas restituer sans texte reçu** : erreur de régime →
+  > **Carte interne — ne pas restituer sans texte reçu** : **Analyser la vidéoverbalisation sous le seul RGPD** : erreur de régime →
   > `analyse-situation.md` §2.
-- **Faire de la collectivité, d'office, le responsable d'un enregistrement
-  fait par un agent** (§5.7), ou écrire qu'un enregistrement de réunion est
-  « illégal » sans la qualification pénale de `recherche-juridique`.
+- **Responsable d'un enregistrement fait par un agent et qualification d'un enregistrement de réunion** (§5.7) : qualification pénale → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+  > Sortie sans texte reçu : « Point à vérifier — responsable de traitement
+  > d'un enregistrement fait par un agent, qualification d'un enregistrement
+  > de réunion — RGPD, art. 4 point 7 et art. 26.1 (§5.7) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : **Faire de la collectivité, d'office, le responsable d'un enregistrement
+  > fait par un agent** (§5.7), ou écrire qu'un enregistrement de réunion est
+  > « illégal » sans la qualification pénale de `recherche-juridique`.
 
 ---
 
@@ -676,10 +705,12 @@ Ne jamais citer de mémoire ; vérifier en version consolidée ou dater :
 - CGCT (cimetières, publicité des actes).
 - CASF (registre canicule : art. L. 121-6-1, R. 121-5 et R. 121-8 relevés le
   2026-12-10, §5.4 ; domiciliation, aide sociale, partage d'informations).
-- Skill `dirfi-fpt` pour tout volet budgétaire ou comptable rencontré.
+- Volet budgétaire ou comptable rencontré → **BASCULE vers `dirfi-fpt`**
+  (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
 - Code de l'urbanisme + CRPA (SVE, ADS, publicité, open data) ; loi pour
   une République numérique (seuils).
-- CSI (vidéoprotection, caméras-piétons — via `dpm-fpt`).
+- CSI (vidéoprotection, caméras-piétons) → **BASCULE vers `dpm-fpt`**
+  (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
 - Code du patrimoine (communicabilité : art. L. 213-2 ; élimination :
   art. R. 212-51 et L. 212-2) : relevés le 2026-12-10, à relire en session.
 - Référentiels et durées CNIL sectoriels (collectivités, GRU, RH, vidéo) ;
@@ -714,19 +745,23 @@ Ne jamais citer de mémoire ; vérifier en version consolidée ou dater :
 
 Repères par famille (cf. `SKILL.md` §5.1) :
 
-- **Critique** : action sociale (données sensibles + personnes
-  vulnérables), données de santé scolaires (PAI), régime mal qualifié.
-- **Élevé** : scolaire et petite enfance (mineurs, grande échelle),
-  vidéoprotection, publication non occultée, fichiers en période
-  électorale, données syndicales, captation par un agent (enregistrement
-  allégué ou établi ; clandestinité à établir). Un fait rapporté au
-  conditionnel reste au conditionnel ; l'hypothèse aggravante
-  (clandestinité, usagers enregistrés) est signalée comme telle.
-- **Moyen** : GRU, urbanisme courant, téléservices standard, funéraire.
-- **Faible** : traitements internes sans donnée sensible ni diffusion.
-- **Confiance** : « stable » pour les principes ; « à vérifier » pour toute
-  durée, publicité, répartition État/commune et doctrine non datée en
-  session ; « jurisprudentiel » pour réseaux sociaux et open data fins.
+- **Niveau de risque et confiance par famille de traitements** — échelle de `SKILL.md` §5.1.
+  > Sortie sans texte reçu : « Point à vérifier — niveau de risque et de
+  > confiance du traitement concerné — échelle de `SKILL.md` §5.1 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Repères par famille (cf. `SKILL.md` §5.1) :
+  > - **Critique** : action sociale (données sensibles + personnes
+  > vulnérables), données de santé scolaires (PAI), régime mal qualifié.
+  > - **Élevé** : scolaire et petite enfance (mineurs, grande échelle),
+  > vidéoprotection, publication non occultée, fichiers en période
+  > électorale, données syndicales, captation par un agent (enregistrement
+  > allégué ou établi ; clandestinité à établir). Un fait rapporté au
+  > conditionnel reste au conditionnel ; l'hypothèse aggravante
+  > (clandestinité, usagers enregistrés) est signalée comme telle.
+  > - **Moyen** : GRU, urbanisme courant, téléservices standard, funéraire.
+  > - **Faible** : traitements internes sans donnée sensible ni diffusion.
+  > - **Confiance** : « stable » pour les principes ; « à vérifier » pour toute
+  > durée, publicité, répartition État/commune et doctrine non datée en
+  > session ; « jurisprudentiel » pour réseaux sociaux et open data fins.
 
 ---
 
@@ -736,17 +771,27 @@ Repères par famille (cf. `SKILL.md` §5.1) :
    État, EPCI) désignés ?
 2. Texte sectoriel identifié — « à confirmer en version consolidée » si
    non vérifié en session ?
-3. Base légale sans consentement par défaut (sauf facultatif réel) ?
-4. Personnes vulnérables ou données sensibles → risque relevé, AIPD
-   examinée ?
-5. Publication ou transmission → occultation / anonymisation traitée ?
-6. Frontière fichiers de service / usage politique vérifiée si élu en cause ?
+3. Base légale : source lue en session (RGPD, art. 6 ; socle §4) ?
+4. Personnes concernées et catégories de données : niveau de risque et AIPD
+   examinés sur les listes CNIL lues en session (→ `aipd.md`) ?
+5. Publication ou transmission : texte et doctrine lus en session (§5.10) ?
+6. Fichiers de service et élu en cause : doctrine CNIL élections lue en
+   session (§5.2) ?
 7. Cumul droit à l'image + données personnelles traité si images ?
    Captation par un agent : responsable qualifié (agent, collectivité, hors
    champ) avant tout conseil (§5.7) ?
-8. Croisement archives fait avant toute conclusion d'effacement ?
+8. Archives : texte lu en session avant toute conclusion d'effacement
+   (§5.11) ?
 9. Doctrine CNIL / CADA citée **avec sa date** ?
 10. Renvois `dpm-fpt` / `drh-fpt` / `dsi-fpt` / `dirfi-fpt` (BASCULE annoncée,
-    absence signalée) et branches transverses sans duplication ?
+    disponibilité indiquée, absence signalée) et branches transverses sans
+    duplication ?
 11. Sortie = recommandation au responsable de traitement, pas décision
     (garde-fou §5.2.a) ?
+
+> **Carte interne — ne pas restituer sans texte reçu** (points 3, 4, 5, 6 et 8) : 3. Base légale sans consentement par défaut (sauf facultatif réel) ?
+> 4. Personnes vulnérables ou données sensibles → risque relevé, AIPD
+> examinée ?
+> 5. Publication ou transmission → occultation / anonymisation traitée ?
+> 6. Frontière fichiers de service / usage politique vérifiée si élu en cause ?
+> 8. Croisement archives fait avant toute conclusion d'effacement ?

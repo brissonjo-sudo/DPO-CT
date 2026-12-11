@@ -31,8 +31,9 @@ Dérouler dans cet ordre, sans sauter d'étape :
    > mais l'anonymisation se démontre (doctrine CNIL/CEPD à vérifier).
 2. **Quel traitement, quelle finalité ?** Décrire l'opération (collecte,
    enregistrement, diffusion, croisement...) et sa ou ses finalités
-   déterminées, explicites, légitimes. Une finalité floue est le premier
-   signal de non-conformité.
+   déterminées, explicites, légitimes.
+   > **Carte interne — ne pas restituer sans texte reçu** : Une finalité floue est le premier
+   > signal de non-conformité.
 3. **Quel régime ?** — garde-fou §5.2.b du `SKILL.md` :
    - **Critères de rattachement au titre III (Police-Justice)** — loi 78-17, art. 87.
    - **Régime applicable à défaut** — RGPD ; loi 78-17.
@@ -98,9 +99,12 @@ Dérouler dans cet ordre, sans sauter d'étape :
    > **Carte interne — ne pas restituer sans texte reçu** (puce « AIPD ») : **AIPD** si risque élevé probable (listes CNIL, critères CEPD) →
    > `aipd.md` ;
    > **Carte interne — ne pas restituer sans texte reçu** (puce « sécurité ») : **sécurité** proportionnée (art. 32) → `securite-traitements.md` ;
-7. **Quel niveau de risque ?** (échelle §5.1) — données sensibles ou
-   d'infraction, personnes vulnérables, grande échelle, surveillance,
-   croisement de fichiers, décision automatisée → risque élevé ou critique.
+7. **Quel niveau de risque ?** (échelle §5.1) — critères : catégories de
+   données, personnes concernées, échelle, surveillance, croisement de
+   fichiers, décision automatisée.
+   > **Carte interne — ne pas restituer sans texte reçu** : données sensibles ou
+   > d'infraction, personnes vulnérables, grande échelle, surveillance,
+   > croisement de fichiers, décision automatisée → risque élevé ou critique.
 8. **Quelle orientation ?** Branche(s) de couche 2 à lire + livrable de
    couche 3 à proposer.
 
@@ -110,10 +114,10 @@ Dérouler dans cet ordre, sans sauter d'étape :
 
 | Dispositif | Thème de qualification | Vigilance |
 |---|---|---|
-| Vidéoprotection voie publique (tranquillité) | **Régime de la vidéoprotection sur la voie publique** — loi 78-17, art. 87 ; CSI | Analyser selon §1, étape 3 (sortie : point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87) ; autorisation préfectorale → `dpm-fpt` ; exercice des droits : CSI, art. R. 253-6 |
+| Vidéoprotection voie publique (tranquillité) | **Régime de la vidéoprotection sur la voie publique** — loi 78-17, art. 87 ; CSI | Analyser selon §1, étape 3 (sortie : point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87) ; autorisation préfectorale → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) ; exercice des droits : CSI, art. R. 253-6 |
 | Vidéoverbalisation | **Régime de la vidéoverbalisation** — loi 78-17, art. 87 | Dispositif mixte : voir §1, étape 3 |
-| Main courante / rapports PM | **Régime de la main courante et des rapports PM** — loi 78-17, art. 87 | Contenu opérationnel → `dpm-fpt` |
-| Caméras-piétons PM | **Régime des caméras-piétons PM** — loi 78-17, art. 87 ; CSI | Croiser `dpm-fpt` |
+| Main courante / rapports PM | **Régime de la main courante et des rapports PM** — loi 78-17, art. 87 | Contenu opérationnel → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) |
+| Caméras-piétons PM | **Régime des caméras-piétons PM** — loi 78-17, art. 87 ; CSI | Croiser avec **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) |
 | Contrôle d'accès bâtiments | **Régime du contrôle d'accès aux bâtiments** — loi 78-17, art. 87 ; RGPD | Badgeage agents → volet RH |
 | Stationnement payant (FPS) | **Régime du stationnement payant (FPS)** — CGCT, art. L. 2333-87 | §1, étape 3 |
 | Fichiers scolaires / périscolaires | **Régime des fichiers scolaires et périscolaires** — loi 78-17, art. 87 ; RGPD | Mineurs → risque relevé |
@@ -177,8 +181,10 @@ en **conditionnel borné**.
   > **Carte interne — ne pas restituer sans texte reçu** : réponse « dans les meilleurs délais et au plus tard dans un mois » (art.
   > 12.3 RGPD, lu sur cnil.fr le 10/12/2026 par l'auteur du skill ; à relire en
   > session) à compter de la réception par la collectivité, pas par le DPO.
-- **Contrôle ou courrier CNIL** → `relations-cnil.md` ; risque élevé par
-  défaut.
+- **Contrôle ou courrier CNIL** → `relations-cnil.md` ; niveau de risque à
+  situer.
+  > **Carte interne — ne pas restituer sans texte reçu** : risque élevé par
+  > défaut.
 
 ---
 
@@ -188,6 +194,8 @@ en **conditionnel borné**.
 2. Finalité(s) explicitée(s) ?
 3. Régime identifié — STOP RÉGIME affiché si frontière proche ?
 4. Responsable de traitement et sous-traitants nommés ?
-5. Base légale pressentie sans consentement par défaut ?
+5. Base légale pressentie : source lue en session (RGPD, art. 6 ; socle §4) ?
 6. Obligations déclenchées listées ?
 7. Risque coté et branches + livrable annoncés ?
+
+> **Carte interne — ne pas restituer sans texte reçu** (point 5) : Base légale pressentie sans consentement par défaut ?
