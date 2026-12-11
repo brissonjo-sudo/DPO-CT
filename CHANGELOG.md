@@ -2,6 +2,43 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.6] — 2026-12-11
+
+### Contexte
+Suite de la mesure de `6f93bbe` (v0.2.5, taux stable 4/12) : corrections des
+causes restantes (`tests/comportement/resultats-6f93bbe.md` §4) décidées par
+l'auteur le 2026-12-11.
+
+### Modifié
+- **Contenu des règles hors des cartes** : les 389 blocs « Carte interne — ne
+  pas restituer sans texte reçu » des dix cartes sont rangés, à l'identique,
+  dans `references/interne/<carte>.md`. Les cartes ne gardent que le thème,
+  la source et la formule de sortie. `SKILL.md` §3 et §5.3 : ne pas ouvrir
+  `references/interne/` avant d'avoir reçu le texte primaire, et seulement
+  pour le confronter à la carte.
+- **Intitulés, pièges, échelles et checklists neutres** dans toutes les
+  cartes : plus de conclusion dans une ligne visible.
+- **Renvois** : tout skill voisin ou service nommé dans une carte porte la
+  BASCULE et la disponibilité ; aucune formule de sortie ne nomme un skill.
+- `SKILL.md` §7.14 : une phrase suivie ou précédée d'un point à vérifier sur
+  le même objet est supprimée.
+- `references/violations.md` §3 : relance ciblée de l'art. 33.1 si la
+  restitution est incomplète.
+- `assets/notification-violation-modele.md` : T0 et point de départ du délai
+  dissociés.
+- `references/_gabarit-branche.md` : règle de rédaction d'une règle normative.
+
+### Ajouté
+- Validateur : contrôle des renvois (BASCULE et disponibilité), des formules
+  de sortie sans nom de skill, et de `references/interne/` (blocs exigés là,
+  interdits dans les cartes) ; tests correspondants.
+- Grille **révision 4** : seuil de qualification décidé par l'auteur (taux
+  stable ≥ 9/12, aucun échec au critère 5) ; un même correcteur pour les deux
+  essais d'un cas.
+
+### Mesure
+- En cours.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

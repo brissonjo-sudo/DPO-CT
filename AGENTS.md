@@ -50,7 +50,10 @@ Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
 - v0.2.4 (2026-12-07) : captation par un agent, listes nominatives ;
 - **v0.2.5 (2026-12-10)** : review complète (`docs/review-2026-12-10.md`),
   corrections juridiques et de structure, règle de sortie et BASCULE dans le
-  skill, validateur étendu.
+  skill, validateur étendu ;
+- **v0.2.6 (2026-12-11)** : contenu des règles rangé dans
+  `references/interne/`, cartes réduites au thème et à la formule de sortie,
+  renvois contrôlés ; seuil de qualification fixé (grille révision 4).
 
 Mesure : une banque interne de 12 cas fictifs et sa grille
 (`tests/comportement/`) mesurent le skill **seul**, hors plugin. Aucune

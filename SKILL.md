@@ -16,9 +16,9 @@ description: >-
   statutaire (drh-fpt), la mise en œuvre technique de la sécurité (dsi-fpt),
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
-  version: 0.2.5
-  statut: candidate 0.2.5 non qualifiée — règle de sortie en échec à la mesure interne isolée (taux stable 4/12 sur deux essais au 2026-12-11, voir tests/comportement) ; non mesurée dans le plugin
-  date_derniere_revue_methodologique: 2026-12-10
+  version: 0.2.6
+  statut: candidate 0.2.6 non qualifiée — mesure interne en deux essais en cours (seuil : grille révision 4) ; non mesurée dans le plugin
+  date_derniere_revue_methodologique: 2026-12-11
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
   dependances:
@@ -34,7 +34,7 @@ metadata:
   langue: français
 ---
 
-# Skill : dpo-ct (v0.2.5)
+# Skill : dpo-ct (v0.2.6)
 
 > **Objet** : expertise d'un **Délégué à la Protection des Données** de
 > collectivité territoriale, à la fois **opérationnelle** (orientée avis,
@@ -164,6 +164,10 @@ risque (§5.1) → orientation branche + livrable.
 | 1 — Decision Engine | Routeur (qualifie et oriente) | `references/analyse-situation.md` |
 | 2 — Branches métier | 8 branches | `references/*.md` |
 | 3 — Générateurs | Livrables interactifs | `assets/*.md` |
+
+Hors couches : `references/interne/` garde le contenu des règles des cartes.
+**Ne pas le lire avant d'avoir reçu le texte primaire dans la session** ;
+il sert seulement à confronter ce texte à la carte (§5.3).
 
 ---
 
@@ -309,10 +313,13 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   reçue et elle s'énonce, soit elle devient un point à vérifier.
 - **La carte n'est pas la sortie.** Dans les références, chaque règle
   normative est présentée par son **thème** et sa source, suivis d'une ligne
-  « Sortie sans texte reçu » puis d'un bloc « **Carte interne — ne pas
-  restituer sans texte reçu** ». Tant que le texte n'a pas été reçu, c'est la
-  formule de sortie (objet + source), et elle seule, qui passe en sortie. Le
-  bloc interne oriente la lecture : il ne se recopie ni ne se paraphrase.
+  « Sortie sans texte reçu ». Tant que le texte n'a pas été reçu, c'est cette
+  formule (objet + source), et elle seule, qui passe en sortie. Le contenu
+  des règles est rangé à part, dans `references/interne/` (« **Carte
+  interne — ne pas restituer sans texte reçu** ») : **ne pas l'ouvrir avant
+  d'avoir reçu le texte primaire** de la disposition dans la session, et
+  seulement pour confronter ce texte à la carte ; il ne se recopie ni ne se
+  paraphrase.
 - Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
   « selon le skill », « d'après les références ») : ce n'est pas une source.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature

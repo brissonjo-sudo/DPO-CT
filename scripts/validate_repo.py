@@ -368,7 +368,7 @@ def validate_human_review(validation: Validation, root: Path) -> None:
 
 
 def validate_exit_rule(validation: Validation, root: Path) -> None:
-    """Règle de sortie : §5.3 outillé, formules et blocs internes dans les cartes, aucun dans les modèles."""
+    """Règle de sortie : §5.3 outillé, formules dans les cartes, blocs internes rangés dans references/interne/, aucun dans les modèles."""
     rule = section(read_text(root / "SKILL.md"), "### 5.3", "### 5.4")
     for marker in EXIT_RULE_MARKERS:
         validation.require(marker in rule, f"SKILL.md §5.3 : « {marker} » absent")
@@ -379,8 +379,13 @@ def validate_exit_rule(validation: Validation, root: Path) -> None:
             f"references/{name} : aucune formule « {EXIT_MARK} »",
         )
         validation.require(
-            path.is_file() and INTERNAL_MARK in read_text(path),
-            f"references/{name} : aucun bloc « {INTERNAL_MARK} »",
+            not path.is_file() or INTERNAL_MARK not in read_text(path),
+            f"references/{name} : bloc « {INTERNAL_MARK} » dans la carte (à ranger dans references/interne/)",
+        )
+        internal = root / "references" / "interne" / name
+        validation.require(
+            internal.is_file() and INTERNAL_MARK in read_text(internal),
+            f"references/interne/{name} : carte interne absente ou sans bloc « {INTERNAL_MARK} »",
         )
     for path in sorted((root / "assets").glob("*.md")):
         validation.require(

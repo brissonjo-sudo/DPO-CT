@@ -135,13 +135,17 @@ class ValidateRepoTests(unittest.TestCase):
         )
         self.assertTrue(any("modèle de livrable" in e for e in self.errors()))
 
-    def test_bloc_interne_retire_d_une_carte(self) -> None:
+    def test_carte_interne_absente(self) -> None:
+        (self.root / "references" / "interne" / "aipd.md").unlink()
+        self.assertTrue(any("interne/aipd.md" in e for e in self.errors()))
+
+    def test_bloc_interne_dans_une_carte(self) -> None:
         path = self.root / "references" / "aipd.md"
         path.write_text(
-            path.read_text(encoding="utf-8").replace(validate_repo.INTERNAL_MARK, "Carte"),
+            path.read_text(encoding="utf-8") + f"\n  > **{validate_repo.INTERNAL_MARK}** : x\n",
             encoding="utf-8",
         )
-        self.assertTrue(any("aipd.md" in e and "bloc" in e for e in self.errors()))
+        self.assertTrue(any("aipd.md" in e and "dans la carte" in e for e in self.errors()))
 
     def test_bloc_interne_dans_un_modele(self) -> None:
         path = self.root / "assets" / "aipd-modele.md"
