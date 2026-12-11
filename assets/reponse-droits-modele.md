@@ -10,6 +10,13 @@
 > vérifier avant envoi » ne sont jamais du texte à diffuser ; supprimer tout
 > marqueur avant envoi. Sans texte primaire reçu en session, ne pas faire
 > figurer la référence dans la sortie.
+> Les délais, prolongations, exclusions de droits, motifs de refus et
+> contenus obligatoires de ce modèle sont des **emplacements** : ils se
+> remplissent à partir des articles du RGPD **lus en session** ; sinon ils
+> deviennent des points à vérifier (objet + source), sans en reprendre le
+> contenu. Avant de remplir le modèle, récupérer ces articles si un outil de
+> lecture est disponible et finir par « Dispositions récupérées : … / non
+> récupérées : … ».
 
 ## 1. Objet et cas d'usage
 
@@ -70,21 +77,18 @@ responsable de traitement (ou son délégataire) ; le DPO instruit et conseille.
    marqué « à instruire avec les archives ».
 10. **Pour une portabilité : le traitement repose-t-il sur le consentement ou
     un contrat, ou sur une mission d'intérêt public / l'exercice de
-    l'autorité publique ?** — *Pourquoi* : l'art. 20.3 exclut la portabilité
-    pour les traitements nécessaires à une mission d'intérêt public ou à
-    l'exercice de l'autorité publique ; le cas est fréquent en collectivité.
-    — *Défaut* : variante (c) refus motivé si la base est une mission
-    d'intérêt public.
-11. **Y a-t-il un motif de refus ou une exception applicable ?** (opposition
-    à un traitement fondé sur l'art. 6.1 e : motifs légitimes et impérieux de
-    la collectivité possibles ; demande manifestement infondée ou excessive,
-    dont la démonstration incombe au responsable de traitement — art. 12.5) —
+    l'autorité publique ?** — *Pourquoi* : conditions de la portabilité, à
+    lire à l'art. 20 en session ; la question est fréquente en collectivité.
+    — *Défaut* : point à vérifier avant de choisir entre (b) et (c).
+11. **Y a-t-il un motif de refus ou une exception applicable ?** (conditions de
+    refus de l'opposition : art. 21.1 ; demande manifestement infondée ou
+    excessive : art. 12.5 — à lire en session) —
     *Pourquoi* : un refus se motive en droit. — *Si incertain* : vérifier la
     base du refus avant de rédiger.
-12. **La demande est-elle complexe ou multiple ?** — *Pourquoi* : possibilité
-    de prolongation de deux mois, compte tenu de la complexité et du nombre
-    de demandes, à annoncer avec les motifs dans le premier mois (art. 12.3).
-    — *Défaut* : réponse dans le délai d'un mois.
+12. **La demande est-elle complexe ou multiple ?** — *Pourquoi* : délai,
+    prolongation et conditions de son annonce, à lire à l'art. 12.3 en
+    session. — *Défaut* : délai de l'art. 12.3 lu en session, sinon point à
+    vérifier.
 
 ## 3. Gabarits des documents finaux
 
@@ -96,11 +100,8 @@ Objet : accusé de réception — demande d'exercice du droit [DROIT]
 Madame, Monsieur,
 Nous accusons réception de votre demande de [OBJET], reçue le [DATE DE
 RÉCEPTION — CHAMP À DEMANDER, jamais présumé].
-Nous vous répondrons dans les meilleurs délais et, en tout état de cause,
-dans un délai d'un mois à compter de la réception de votre demande. Ce délai
-peut être prolongé de deux mois en raison de la complexité ou du nombre des
-demandes ; dans ce cas, nous vous en informerons, avec les motifs, avant la
-fin du premier mois.
+Nous vous répondrons [DÉLAI DE RÉPONSE ET CONDITIONS DE PROLONGATION — à
+reprendre de l'art. 12.3 lu en session].
 [SI DOUTE RAISONNABLE SUR L'IDENTITÉ : afin de nous assurer que les données
 ne soient communiquées qu'à vous-même, nous vous remercions de nous fournir
 [INFORMATION SUPPLÉMENTAIRE PROPORTIONNÉE].]
@@ -165,8 +166,8 @@ Suite à votre demande reçue le [DATE], nous [ACTION SELON LE DROIT] :
 - PORTABILITÉ : [SI BASE = CONSENTEMENT OU CONTRAT ET TRAITEMENT AUTOMATISÉ :
   vous trouverez ci-joint vos données [CELLES QUE VOUS AVEZ FOURNIES] dans un
   format structuré, couramment utilisé et lisible par machine] / [SI MISSION
-  D'INTÉRÊT PUBLIC OU AUTORITÉ PUBLIQUE : utiliser le gabarit (c) — ce droit
-  ne s'applique pas à ce type de traitement].
+  D'INTÉRÊT PUBLIC OU AUTORITÉ PUBLIQUE : gabarit (c) si l'art. 20 lu en
+  session l'exclut — sinon point à vérifier].
 - OPPOSITION : votre opposition est acceptée ; le traitement de vos données
   pour [FINALITÉ] a cessé le [DATE].
 Contact : [DPO]. Vous disposez d'un droit de réclamation auprès de la CNIL
@@ -175,8 +176,8 @@ et d'un recours juridictionnel.
 
 **Points à vérifier avant envoi** (hors du document) : liste de l'art. 15.1
 a) à h) et garanties de transfert (art. 15.2) ; notification aux destinataires
-(art. 19) ou motif d'impossibilité ; exclusion de l'art. 20.3 pour la
-portabilité ; croisement avec le régime des archives publiques ; occultation
+(art. 19) ou motif d'impossibilité ; conditions de la portabilité
+(art. 20) ; croisement avec le régime des archives publiques ; occultation
 des tiers.
 
 ### (c) Refus motivé
@@ -185,38 +186,36 @@ des tiers.
 Objet : réponse à votre demande d'exercice du droit [DROIT]
 Après instruction, nous ne pouvons donner suite à votre demande reçue le
 [DATE], pour le motif suivant :
-[BASE DU REFUS — ex. : traitement nécessaire à une mission d'intérêt public,
-à qui la portabilité ne s'applique pas ; motifs légitimes et impérieux
-prévalant sur vos intérêts ; demande manifestement infondée ou excessive —
-EXPLICATION EN LANGAGE CLAIR].
+[BASE DU REFUS — reprise du texte lu en session (art. 12.5, 20 ou 21.1
+selon le cas) — EXPLICATION EN LANGAGE CLAIR].
 Voies de réclamation et de recours : vous pouvez introduire une réclamation
 auprès de la CNIL (cnil.fr) et former un recours juridictionnel.
 Contact : [DPO — COORDONNÉES]. [SIGNATURE — RESPONSABLE DE TRAITEMENT]
 ```
 
-Ce courrier est envoyé sans tarder et au plus tard dans le délai d'un mois à
-compter de la réception de la demande (art. 12.4 RGPD, texte lu sur cnil.fr le
-2026-12-10 — à relire en session avant usage) ; l'absence de suite se motive
-dans ce même délai.
+Délai d'envoi du refus et de motivation de l'absence de suite : à lire à
+l'art. 12.4 RGPD en session (texte lu sur cnil.fr le 2026-12-10 par l'auteur
+— à relire avant usage).
 
 **Points à vérifier avant envoi** (hors du document) : base du refus citée et
-vérifiée à la source (art. 12.5, 20.3, 21.1 selon le cas) ; envoi dans le
-délai d'un mois ; mention de la réclamation et du recours juridictionnel.
+vérifiée à la source (art. 12.5, 20, 21.1 selon le cas) ; envoi dans le
+délai de l'art. 12.4 lu en session ; mention de la réclamation et du recours juridictionnel.
 
 ### (d) Prolongation motivée
 
 ```
 Objet : prolongation du délai de traitement de votre demande
 Votre demande reçue le [DATE] nécessite, en raison de [COMPLEXITÉ / NOMBRE
-DE DEMANDES — MOTIF CONCRET], une prolongation du délai de réponse de deux
-mois au plus. Nous vous répondrons au plus tard le [DATE LIMITE].
+DE DEMANDES — MOTIF CONCRET], une prolongation du délai de réponse [DURÉE —
+à reprendre de l'art. 12.3 lu en session]. Nous vous répondrons au plus tard
+le [DATE LIMITE].
 Contact : [DPO — COORDONNÉES].
 ```
 
-À envoyer avant la fin du premier mois suivant la réception (art. 12.3 — à lire en session).
+Moment de l'envoi : à lire à l'art. 12.3 en session.
 
-**Points à vérifier avant envoi** (hors du document) : envoi dans le premier
-mois ; motifs concrets (et non formules générales) ; date limite calculée à
+**Points à vérifier avant envoi** (hors du document) : moment de l'envoi
+(art. 12.3) ; motifs concrets (et non formules générales) ; date limite calculée à
 partir de la date de réception établie.
 
 ## 4. Règles de production
@@ -252,12 +251,13 @@ partir de la date de réception établie.
 - [ ] Accès : informations de l'art. 15.1 a) à h) et garanties de transfert ?
 - [ ] Rectification, effacement, limitation : destinataires notifiés (art. 19)
       ou motif d'impossibilité ?
-- [ ] Portabilité : exclusion de l'art. 20.3 examinée ?
+- [ ] Portabilité : conditions de l'art. 20 lues en session ?
 - [ ] Données de tiers occultées (réponse favorable) ?
 - [ ] Effacement croisé avec les archives publiques ?
-- [ ] Refus : base citée, notifié dans le délai d'un mois, voies de
+- [ ] Refus : base citée, notifié dans le délai lu en session, voies de
       réclamation et de recours ?
-- [ ] Prolongation annoncée avec motifs dans le premier mois ?
+- [ ] Prolongation annoncée selon l'art. 12.3 lu en session ?
+- [ ] Ligne « Dispositions récupérées : … / non récupérées : … » présente ?
 - [ ] Validation humaine du DPO tracée avant envoi de (a) à (d) ?
 - [ ] « Points à vérifier avant envoi » séparés du corps des courriers ?
 - [ ] Champs manquants listés si `[INCOMPLET]` ?

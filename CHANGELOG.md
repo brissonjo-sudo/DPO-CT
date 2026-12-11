@@ -107,6 +107,11 @@ Sources :
   - **Toujours non qualifiée.** Causes restantes (intitulés et pièges hors
     bloc, skills nommés sans disponibilité, blocs repris puis « à
     vérifier ») : `tests/comportement/resultats-6f93bbe.md` §4.
+- **Modèles de mention d'information et de réponse aux droits** (après la
+  mesure de `6f93bbe`, non mesurés) : délais, prolongations, exclusions de
+  droits et motifs de refus deviennent des emplacements remplis d'après les
+  articles lus en session, comme le modèle de notification (relevé de la
+  relecture automatique de la PR).
 
 ### Non intégré (points ouverts)
 - Décret 2019-536 : version consolidée du 06/12/2026 non lue.

@@ -10,6 +10,13 @@
 > Consignes internes : les notes entre crochets et la rubrique « Points à
 > vérifier avant diffusion » ne sont jamais du texte à publier. Sans texte
 > primaire reçu en session, ne pas faire figurer la référence dans la sortie.
+> Les délais, prolongations, exclusions de droits, motifs de refus et
+> contenus obligatoires de ce modèle sont des **emplacements** : ils se
+> remplissent à partir des articles du RGPD **lus en session** ; sinon ils
+> deviennent des points à vérifier (objet + source), sans en reprendre le
+> contenu. Avant de remplir le modèle, récupérer ces articles si un outil de
+> lecture est disponible et finir par « Dispositions récupérées : … / non
+> récupérées : … ».
 
 ## 1. Objet et cas d'usage
 
@@ -77,9 +84,8 @@ vidéoprotection, inscription scolaire/périscolaire, action sociale.
     `[À COMPLÉTER]` sinon.
 14. **En collecte indirecte : quelle est la source des données (accessible au
     public ou non) et quand les personnes sont-elles informées ?** —
-    *Pourquoi* : art. 14.2 f et 14.3 (un mois au plus après l'obtention des
-    données ; au plus tard à la première communication avec la personne ou à
-    la première communication à un autre destinataire, selon le cas). — *Si
+    *Pourquoi* : source et moment de l'information, à lire aux art. 14.2 f
+    et 14.3 en session. — *Si
     inconnu* : `[À COMPLÉTER]`.
 
 ## 3. Gabarits des documents finaux
@@ -134,18 +140,14 @@ Traitement : [NOM] — [COLLECTIVITÉ]
    soit expressément écarté avec son motif :
    [ACCÈS, RECTIFICATION : OUI] ; [EFFACEMENT, LIMITATION : OUI, dans les
    conditions prévues] ;
-   [OPPOSITION : OUI, pour des raisons tenant à votre situation particulière,
-   pour un traitement fondé sur une mission d'intérêt public — la collectivité
-   peut la refuser si elle démontre des motifs légitimes et impérieux ; /
-   NON — [MOTIF]] ;
-   [PORTABILITÉ : NON — ce droit ne s'applique pas aux traitements nécessaires
-   à une mission d'intérêt public ou à l'exercice de l'autorité publique /
-   OUI — base consentement ou contrat, traitement automatisé] ;
+   [OPPOSITION : OUI — [CONDITIONS, à reprendre de l'art. 21.1 lu en
+   session] / NON — [MOTIF, d'après le texte lu en session]] ;
+   [PORTABILITÉ : OUI / NON — [CONDITION OU MOTIF, à reprendre de
+   l'art. 20 lu en session]] ;
    [SI CONSENTEMENT : retrait du consentement, voir 2].
    Pour les exercer : [MODALITÉS — courrier, courriel, justificatif seulement
-   en cas de doutes raisonnables sur l'identité]. Réponse dans un délai d'un
-   mois à compter de la réception de la demande, prolongeable de deux mois
-   dans les conditions prévues par le RGPD.
+   en cas de doutes raisonnables sur l'identité]. [DÉLAI DE RÉPONSE ET
+   PROLONGATION — à reprendre de l'art. 12.3 lu en session.]
 8. Réclamation : vous pouvez saisir la CNIL (cnil.fr — [COORDONNÉES CNIL]).
    [COLLECTE INDIRECTE : date ou moment de cette information : [À COMPLÉTER].]
 Version du [DATE].
@@ -153,10 +155,9 @@ Version du [DATE].
 
 **Points à vérifier avant diffusion** (hors du document — à ne pas
 reproduire) : liste de l'art. 13.1 et 13.2 (collecte directe) ou 14.1 et 14.2
-(collecte indirecte) ; délai de l'art. 14.3 (un mois au plus après l'obtention
-des données, ou première communication) ; exclusion de la portabilité
-(art. 20.3) et périmètre de l'opposition (art. 21.1, limité aux traitements
-fondés sur l'art. 6.1 e ou f) ; garanties de transfert et moyen d'en obtenir
+(collecte indirecte) ; moment de l'information (art. 14.3) ; conditions de
+la portabilité (art. 20) et de l'opposition (art. 21.1) ; délai de réponse
+(art. 12.3) ; garanties de transfert et moyen d'en obtenir
 copie ; coordonnées de la CNIL, à reprendre de cnil.fr au moment de la
 diffusion ; mention des intérêts légitimes sans objet pour les missions des
 autorités publiques.
@@ -184,9 +185,9 @@ Toi ou tes parents pouvez demander à les voir ou à les corriger :
   clarté est une exigence de l'art. 12, pas une coquetterie.
 - **Aucun droit tu** : ne pas promettre un droit qui ne s'applique pas à la
   base légale retenue, mais ne pas le taire non plus — chaque droit (art. 13.2
-  b / 14.2 c) est listé ou expressément écarté avec son motif (ex. portabilité
-  exclue par l'art. 20.3 pour une mission d'intérêt public ; opposition limitée
-  par l'art. 21.1 aux traitements fondés sur l'art. 6.1 e ou f).
+  b / 14.2 c) est listé ou expressément écarté avec son motif, tiré du texte
+  lu en session (art. 20 et 21 notamment) ; sans texte reçu, le motif reste un
+  point à vérifier.
 - **Rôle du DPO** : le DPO propose la mention ; la décision de la diffuser et
   son contenu final relèvent du responsable de traitement — le rappeler lors
   de la remise si un arbitrage est en jeu.
