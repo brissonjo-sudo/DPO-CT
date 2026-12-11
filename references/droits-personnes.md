@@ -140,8 +140,8 @@ Générateur → `assets/mention-information-modele.md`.
 
 ### 5.2 Chaque droit avec ses limites en contexte public
 - **Accès** — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ; loi 78-17,
-  art. 49 al. 1. Ne pas confondre avec la communication de documents (§5.8).
-  Geler les données visées dès réception d'une demande d'accès.
+  art. 49 al. 1. Articulation avec l'accès aux documents administratifs
+  (§5.8).
   > Sortie sans texte reçu : « Point à vérifier — contenu et limites du droit d'accès, y compris données inexistantes ou détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ; loi 78-17, art. 49 al. 1 ».
   > **Carte interne — ne pas restituer sans texte reçu** : **Accès** : confirmation du traitement + copie des données + informations
   > associées. Ne pas confondre avec la communication de documents (§5.8).
@@ -159,8 +159,8 @@ Générateur → `assets/mention-information-modele.md`.
   > référé (loi 78-17, art. 49 al. 1, LEGIARTI000043887429, relevé le
   > 2026-12-10) : geler les données visées dès réception d'une demande
   > d'accès.
-- **Rectification** : attention aux actes authentiques (état civil), à
-  vérifier.
+- **Rectification** — RGPD, droit de rectification (article à identifier en
+  session).
   > Sortie sans texte reçu : « Point à vérifier — contenu du droit de rectification et actes authentiques — RGPD, droit de rectification (article à identifier en session) ».
   > **Carte interne — ne pas restituer sans texte reçu** : **Rectification** : données inexactes ou incomplètes. Attention aux actes
   > authentiques (état civil) : procédures sectorielles propres — vérifier.
@@ -243,7 +243,7 @@ Générateur → `assets/mention-information-modele.md`.
 
 ### 5.3 Délais
 **Délai de réponse, prolongation et point de départ** — RGPD, art. 12.3 ; CE,
-31/12/2025, n° 497866. Organiser le circuit interne de remontée au DPO.
+31/12/2025, n° 497866.
 > Sortie sans texte reçu : « Point à vérifier — délai de réponse à une demande d'exercice de droits, prolongation et point de départ — RGPD, art. 12.3 ; CE, 31/12/2025, n° 497866 ».
 > **Carte interne — ne pas restituer sans texte reçu** : Art. 12.3 RGPD (texte lu sur cnil.fr le 2026-12-10 — à relire en session
 > avant usage) : réponse « dans les meilleurs délais et en tout état de cause
@@ -282,8 +282,6 @@ refus** — RGPD, art. 12.4.
 ### 5.6 Vérification d'identité proportionnée
 **Effet d'une demande de justificatif d'identité sur le délai** — RGPD,
 art. 12.6 ; lignes directrices du CEPD sur le droit d'accès (non lues).
-Traiter le délai comme courant, demander le justificatif sans attendre, et
-signaler le point au responsable de traitement.
 
 **Pièce d'identité et proportionnalité** — doctrine CNIL (version à dater).
 > Sortie sans texte reçu : « Point à vérifier — vérification d'identité, effet sur le délai, justificatif systématique — RGPD, art. 12.6 ; doctrine CNIL (version à dater) ; lignes directrices du CEPD sur le droit d'accès (non lues) ».
@@ -315,15 +313,15 @@ signaler le point au responsable de traitement.
   > **Carte interne — ne pas restituer sans texte reçu** (ligne « Avocat / mandataire ») : exiger un mandat exprès de la personne.
   > **Carte interne — ne pas restituer sans texte reçu** (ligne « Héritier ») : pas de droit d'accès général aux données du défunt.
 
-### 5.8 RGPD ≠ CADA
+### 5.8 RGPD et CADA
 **Articulation entre droit d'accès RGPD et accès aux documents
 administratifs** — RGPD, art. 15 ; CRPA (accès aux documents administratifs),
-à identifier en session. Qualifier la demande d'après son objet, orienter vers
-le bon régime — ou traiter les deux si la demande les mêle. En régime CRPA,
-saisir le circuit PRADA/CADA de la collectivité. Occulter les données de tiers
-dans les documents communiqués.
+à identifier en session.
 > Sortie sans texte reçu : « Point à vérifier — articulation entre droit d'accès RGPD et accès aux documents administratifs — RGPD, art. 15 ; CRPA (accès aux documents administratifs), à identifier en session ».
-> **Carte interne — ne pas restituer sans texte reçu** : Ne pas confondre le **droit d'accès RGPD** (la personne accède à **ses**
+> **Carte interne — ne pas restituer sans texte reçu** : Qualifier la demande d'après son objet, orienter vers
+> le bon régime — ou traiter les deux si la demande les mêle. En régime CRPA,
+> saisir le circuit PRADA/CADA de la collectivité. Occulter les données de tiers
+> dans les documents communiqués. Ne pas confondre le **droit d'accès RGPD** (la personne accède à **ses**
 > données) et l'**accès aux documents administratifs** (CADA/CRPA : accès à
 > des **documents**, y compris par des tiers, avec occultations). Les deux
 > régimes **coexistent** : qualifier la demande d'après son objet, orienter
@@ -416,7 +414,9 @@ Qualifier d'abord le régime
   l'accès au §5.2.
   > Sortie sans texte reçu : « Point à vérifier — accès à des images déjà détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ».
   > **Carte interne — ne pas restituer sans texte reçu** : (pas de reconstitution).
-Autorisation et doctrine d'emploi du système → skill **dpm-fpt**.
+
+Autorisation et doctrine d'emploi du système → **BASCULE vers `dpm-fpt`**
+(disponibilité à indiquer ; si absent : limite signalée, fond non traité).
 
 ---
 
@@ -425,14 +425,14 @@ Autorisation et doctrine d'emploi du système → skill **dpm-fpt**.
 | Étape | Acteur | Échéance | Point de contrôle |
 |---|---|---|---|
 | Réception + horodatage | Tout service → DPO | Immédiat | Circuit interne formalisé |
-| Vérification d'identité / mandat | DPO | Sans retarder l'instruction ; effet sur le délai (art. 12.6) | Voir §5.6 |
+| Vérification d'identité / mandat | DPO | Effet sur le délai (art. 12.6) | Voir §5.6 |
 | Instruction | DPO + service métier | Délai d'instruction (art. 12.3) | Limites du droit en contexte public |
 | Prolongation éventuelle | Responsable de traitement | Conditions de la prolongation (art. 12.3) | Motivation (art. 12.3) |
 | Réponse | Responsable de traitement | Délai de réponse (art. 12.3) | Données de tiers ; refus (art. 12.4) ; revue humaine avant envoi |
 | Notification aux destinataires | DPO + service métier | Cas de notification (art. 19) | Exceptions (art. 19) |
 | Traçage | DPO | Au fil de l'eau | Registre des demandes |
 
-> **Carte interne — ne pas restituer sans texte reçu** (ligne « Vérification d'identité / mandat ») : échéance : le délai n'est pas textuellement suspendu ; point de contrôle : Proportionnée (§5.6).
+> **Carte interne — ne pas restituer sans texte reçu** (ligne « Vérification d'identité / mandat ») : échéance : sans retarder l'instruction ; le délai n'est pas textuellement suspendu ; point de contrôle : Proportionnée (§5.6).
 > **Carte interne — ne pas restituer sans texte reçu** (ligne « Instruction ») : échéance : Dans le mois.
 > **Carte interne — ne pas restituer sans texte reçu** (ligne « Prolongation éventuelle ») : échéance : Annoncée dans le 1er mois (art. 12.3) ; point de contrôle : Motivée.
 > **Carte interne — ne pas restituer sans texte reçu** (ligne « Réponse ») : échéance : Dans les meilleurs délais, 1 mois au plus (+2 si complexité, art. 12.3) ; point de contrôle : Pas de données de tiers ; refus motivé + recours ; revue humaine avant envoi.
@@ -461,36 +461,50 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 8. Pièges & confusions fréquentes
 
-- **Exiger systématiquement une pièce d'identité**.
-  > **Carte interne — ne pas restituer sans texte reçu** : contraire à la proportionnalité (doctrine CNIL — à dater).
-- **Laisser courir le délai** parce que « c'est le DPO qui gère ».
-  > **Carte interne — ne pas restituer sans texte reçu** : le délai engage la collectivité dès réception, par n'importe quel
+- **Pièce d'identité et proportionnalité** — doctrine CNIL (version à dater).
+  > Sortie sans texte reçu : « Point à vérifier — vérification d'identité, effet sur le délai, justificatif systématique — RGPD, art. 12.6 ; doctrine CNIL (version à dater) ; lignes directrices du CEPD sur le droit d'accès (non lues) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Exiger systématiquement une pièce d'identité : contraire à la proportionnalité (doctrine CNIL — à dater).
+- **Réception de la demande et point de départ du délai** — RGPD, art. 12.3.
+  > Sortie sans texte reçu : « Point à vérifier — notion de réception de la demande et point de départ du délai — RGPD, art. 12.3 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Laisser courir le délai parce que « c'est le DPO qui gère » : le délai engage la collectivité dès réception, par n'importe quel
   > service.
-  > Sortie sans texte reçu : « Point à vérifier — notion de réception de la
-  > demande et point de départ du délai — RGPD, art. 12.3 ».
-- **Présenter la demande de justificatif d'identité comme suspensive** du
-  délai.
-  > **Carte interne — ne pas restituer sans texte reçu** : l'art. 12.6 ne le prévoit pas.
-- **Effacer des archives publiques sans le visa** du contrôle scientifique
-  et technique de l'État (en pratique les archives départementales — à
-  vérifier).
-  > **Carte interne — ne pas restituer sans texte reçu** : l'effacement RGPD ne prime pas le code du patrimoine.
-- **Oublier de notifier les destinataires** après rectification, effacement
-  ou limitation (art. 19).
-- **Confondre CADA et RGPD** — ou répondre sous un seul régime à une demande
-  qui relève des deux.
-- **Divulguer des données de tiers** dans les documents communiqués :
-  occulter avant remise.
-- Promettre la **portabilité** pour un traitement en mission d'intérêt
-  public, ou accorder l'**opposition** contre un traitement obligatoire.
-  > **Carte interne — ne pas restituer sans texte reçu** : (art. 20.3 l'exclut).
-- Présenter l'art. 22 comme une « interdiction de principe » sans source.
-  > **Carte interne — ne pas restituer sans texte reçu** : le texte formule un droit.
-- Refuser sans **motivation ni voies de recours**.
-- Répondre sur un fichier Police-Justice comme s'il relevait du RGPD.
-- Oublier le statut du CCAS.
-  > **Carte interne — ne pas restituer sans texte reçu** : le CCAS répond pour ses propres traitements.
-> Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ; `references/secteur-collectivites.md` ».
+- **Effet d'une demande de justificatif d'identité sur le délai** — RGPD, art. 12.6.
+  > Sortie sans texte reçu : « Point à vérifier — effet d'une demande de justificatif d'identité sur le délai — RGPD, art. 12.6 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Présenter la demande de justificatif d'identité comme suspensive du
+  > délai : l'art. 12.6 ne le prévoit pas.
+- **Effacement et archives publiques** — code du patrimoine, art. R. 212-14 et L. 212-2 ; RGPD, art. 17.
+  > Sortie sans texte reçu : « Point à vérifier — effacement, archives publiques et visa préalable à toute élimination — code du patrimoine, art. R. 212-14 et L. 212-2 ; loi 78-17, art. 78 ; RGPD, art. 17 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Effacer des archives publiques sans le visa du contrôle scientifique
+  > et technique de l'État (en pratique les archives départementales — à
+  > vérifier) : l'effacement RGPD ne prime pas le code du patrimoine.
+- **Notification aux destinataires** — RGPD, art. 19.
+  > Sortie sans texte reçu : « Point à vérifier — notification aux destinataires après rectification, effacement ou limitation — RGPD, art. 19 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Oublier de notifier les destinataires après rectification, effacement
+  > ou limitation (art. 19).
+- **Articulation entre droit d'accès RGPD et accès aux documents administratifs** — RGPD, art. 15 ; CRPA (accès aux documents administratifs), à identifier en session.
+  > Sortie sans texte reçu : « Point à vérifier — articulation entre droit d'accès RGPD et accès aux documents administratifs — RGPD, art. 15 ; CRPA (accès aux documents administratifs), à identifier en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Confondre CADA et RGPD — ou répondre sous un seul régime à une demande
+  > qui relève des deux.
+- **Données de tiers dans les documents communiqués** — RGPD, art. 15 ; CRPA, à identifier en session.
+  > Sortie sans texte reçu : « Point à vérifier — données de tiers dans les documents communiqués — RGPD, art. 15 ; CRPA (accès aux documents administratifs), à identifier en session ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Divulguer des données de tiers dans les documents communiqués :
+  > occulter avant remise.
+- **Portabilité et opposition en mission d'intérêt public** — RGPD, art. 20.3 et art. 21.1.
+  > Sortie sans texte reçu : « Point à vérifier — conditions et exclusions des droits d'opposition et de portabilité — RGPD, art. 20.1, art. 20.3, art. 21.1 et art. 23 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Promettre la **portabilité** pour un traitement en mission d'intérêt
+  > public, ou accorder l'**opposition** contre un traitement obligatoire : (art. 20.3 l'exclut).
+- **Décision individuelle automatisée** — RGPD, art. 22.
+  > Sortie sans texte reçu : « Point à vérifier — droit de ne pas faire l'objet d'une décision automatisée, exceptions et garanties — RGPD, art. 22 ; jurisprudence, non lue ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Présenter l'art. 22 comme une « interdiction de principe » sans source : le texte formule un droit.
+- **Motivation et voies de recours d'un refus** — RGPD, art. 12.4.
+  > Sortie sans texte reçu : « Point à vérifier — motivation et voies de recours d'un refus, et délai de notification du refus — RGPD, art. 12.4 ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Refuser sans **motivation ni voies de recours**.
+- **Régime applicable à un fichier Police-Justice** — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698).
+  > Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Répondre sur un fichier Police-Justice comme s'il relevait du RGPD.
+- **Statut du CCAS** — code de l'action sociale et des familles.
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ; `references/secteur-collectivites.md` ».
+  > **Carte interne — ne pas restituer sans texte reçu** : Oublier le statut du CCAS : le CCAS répond pour ses propres traitements.
 
 ---
 
@@ -531,16 +545,25 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 11. Double échelle [risque / confiance]
 
-- Mention d'information standard : risque faible — réponse directe, contenu
-  obligatoire vérifié avant usage en acte.
-- Instruction d'un droit courant (accès, rectification) : risque moyen —
-  vérifier délais et limites avant réponse.
+- Mention d'information standard : niveau de risque, d'après le texte lu en
+  session.
+- Instruction d'un droit courant (accès, rectification) : niveau de risque,
+  d'après le texte lu en session.
 - Refus opposé à une personne, effacement d'archives, demande d'héritier :
-  risque **élevé** — citation de source obligatoire, réserve « à
-  confirmer » sinon.
+  niveau de risque, d'après le texte lu en session.
 - Fichier Police-Justice, dossier social, mineur en contexte familial
-  conflictuel : risque **critique** — abstention si doute persistant,
-  revérification en session de la loi 78-17.
+  conflictuel : niveau de risque, d'après le texte lu en session.
+  > **Carte interne — ne pas restituer sans texte reçu** : (double échelle, lignes d'origine) :
+  > - Mention d'information standard : risque faible — réponse directe, contenu
+  >   obligatoire vérifié avant usage en acte.
+  > - Instruction d'un droit courant (accès, rectification) : risque moyen —
+  >   vérifier délais et limites avant réponse.
+  > - Refus opposé à une personne, effacement d'archives, demande d'héritier :
+  >   risque **élevé** — citation de source obligatoire, réserve « à
+  >   confirmer » sinon.
+  > - Fichier Police-Justice, dossier social, mineur en contexte familial
+  >   conflictuel : risque **critique** — abstention si doute persistant,
+  >   revérification en session de la loi 78-17.
 
 ---
 
@@ -551,16 +574,25 @@ Vérifier la source officielle avant de conclure sur :
 3. Responsable de traitement correctement désigné (commune / CCAS / EPCI /
    État) ?
 4. Date de réception tracée, délai calculé, prolongation motivée si besoin ?
-5. Identité / mandat vérifiés de façon **proportionnée** ?
-6. Limites du droit en contexte public appliquées (opposition, portabilité,
-   effacement vs archives) ?
-7. Aucune donnée de tiers divulguée dans la réponse ?
-8. Refus motivé + voies de recours mentionnées ?
+5. Identité / mandat : vérification et proportionnalité lues en session (§5.6) ?
+6. Limites du droit invoqué en contexte public lues en session (§5.2) ?
+7. Données de tiers dans la réponse : traitement lu en session (§5.8) ?
+8. Motivation et voies de recours d'un refus : texte lu en session
+   (RGPD, art. 12.4) ?
 9. Décision formellement portée par le responsable de traitement
    (garde-fou §5.2.a) ?
 10. Références loi 78-17 revérifiées en session ; doctrine CNIL datée ?
-    Demande de justificatif non présentée comme suspensive du délai ?
-    Destinataires notifiés (art. 19) ?
+    Effet d'une demande de justificatif sur le délai : art. 12.6 lu en
+    session ? Notification aux destinataires : art. 19 lu en session ?
 11. Livrable produit via le bon générateur (ou brouillon `[INCOMPLET]`),
     revue humaine rappelée avant envoi ?
 12. Cas significatif → entrée `JOURNAL.md` proposée ?
+  > **Carte interne — ne pas restituer sans texte reçu** : (checklist, lignes d'origine 5, 6, 7, 8 et 10) :
+  > 5. Identité / mandat vérifiés de façon **proportionnée** ?
+  > 6. Limites du droit en contexte public appliquées (opposition, portabilité,
+  >    effacement vs archives) ?
+  > 7. Aucune donnée de tiers divulguée dans la réponse ?
+  > 8. Refus motivé + voies de recours mentionnées ?
+  > 10. Références loi 78-17 revérifiées en session ; doctrine CNIL datée ?
+  >     Demande de justificatif non présentée comme suspensive du délai ?
+  >     Destinataires notifiés (art. 19) ?
