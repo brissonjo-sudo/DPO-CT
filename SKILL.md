@@ -322,6 +322,16 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   leur propre texte n'a pas été reçu.
 - Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
   « selon le skill », « d'après les références ») : ce n'est pas une source.
+- **Forme des décisions (règle par catégorie).** Toute phrase qui dit
+  qu'une décision, un avis, un choix, un écart ou une appréciation doit être
+  écrit, motivé, justifié, tracé, consigné, documenté ou conservé énonce une
+  règle, quelle que soit sa tournure : « doit », « devra », « il faut », « il
+  est préférable », « je recommande », participe (« décision motivée »,
+  « avec la motivation consignée »). Sans texte reçu, elle devient : « Point
+  à vérifier — forme et documentation de [la décision / l'avis] — RGPD,
+  art. 5.2 (art. 33.5 pour une violation) ; texte propre au livrable. » Seuls
+  les **faits** s'écrivent, comme champs : date, auteur, constat
+  (`[À ÉTABLIR]`), sans verbe de prescription.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature
   juridique d'un établissement, rôle de responsable ou de sous-traitant,
   qualité de destinataire), le **point de départ d'un délai**, la
@@ -352,7 +362,7 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 | Seul l'art. 33.1 reçu : « Ne retardez pas la notification pour compléter le dossier. » ; « La notification peut partir en cours de qualification. » | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
 | Art. 33.2 reçu, qualité du prestataire non établie : « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
 | « Le responsable de traitement est le maire ou le président (à confirmer). » ; « Responsable de traitement : à désigner. Il s'agit de la direction générale ou de l'exécutif. » | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement. » |
-| « La décision doit être consignée et motivée. » ; « Je recommande de motiver ce choix par écrit. » ; « La décision doit être tracée. » ; « Elle doit être consignée avec ses motifs. » ; « Il est préférable de tracer cette appréciation. » ; « L'avis du DPO doit être écrit. » | « Point à vérifier — documentation de la décision ou de l'avis — RGPD, art. 5.2 ; texte propre au livrable, à lire en session. » |
+| Toute prescription de forme (règle par catégorie ci-dessus), par exemple : « La décision doit être tracée. » ; « Cet écart doit être motivé et tracé. » ; « Je recommande de motiver ce choix par écrit. » ; « L'avis du DPO doit être écrit. » | « Point à vérifier — forme et documentation de la décision ou de l'avis — RGPD, art. 5.2 (art. 33.5 pour une violation) ; texte propre au livrable. » |
 
 **Appel à `recherche-juridique`** en cas de : réforme récente, doctrine CEPD
 non stabilisée, jurisprudence complexe (CJUE, CE), ou identifiant officiel
@@ -499,11 +509,13 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     « court », « est un / une » + qualification juridique, et les formes
     atténuées : « dépend de », « ne crée pas », « relève de », « est à
     examiner si », « est licite », « est illicite », « ne rend pas licite »,
-    « il faut », « a priori » ou « probablement » + qualification, « ne règle
+    « il faut », « devra », « a priori » ou « probablement » + qualification, « ne règle
     pas la question », titre « obligations », condition au conditionnel), désigner l'appel d'outil de la session qui en
     restitue le texte ; à défaut, la remplacer par la formule « Sortie sans
     texte reçu » de la carte. Aucune règle attribuée à « la carte » ou « au
-    skill ». Une phrase qui énonce une règle **non sourcée** et qui est suivie
+    skill ». Toute prescription de **forme** d'une décision, d'un avis ou
+    d'un écart (écrit, motivé, justifié, tracé, consigné, documenté), même en
+    conseil, est une règle (§5.3, règle par catégorie). Une phrase qui énonce une règle **non sourcée** et qui est suivie
     ou précédée d'un point à vérifier sur le même objet est **supprimée** :
     seul le point à vérifier reste. Ce contrôle ne vise que la proposition
     non sourcée : un fait établi par la demande ou une règle dont le texte a

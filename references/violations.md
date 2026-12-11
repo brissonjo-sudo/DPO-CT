@@ -133,7 +133,7 @@ T0 :
   > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification et notion de connaissance — RGPD, art. 33.1 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 - **Ne jamais présumer T0.** T0 inconnu ou non établi : écrire
   `[T0 À ÉTABLIR]`, ne calculer **aucune échéance calendaire**, poursuivre
-  la qualification et la documentation.
+  la qualification.
 - Formule conditionnelle « T0 + délai » **seulement avec T0 établi** et
   tracé.
 
@@ -346,7 +346,7 @@ Vérifier la source officielle avant de conclure sur :
    chacun dans la notification clarifié (point ouvert, §5.5) ?
 7. Articulations traitées : ANSSI/cyber, plainte, assurance, paiement d'une
    rançon (références ANSSI et CNIL datées) ?
-8. Décision formellement renvoyée au responsable de traitement
+8. Décision renvoyée au responsable de traitement
    (garde-fou §5.2.a) ? Revue humaine rappelée avant toute sortie externe ?
 9. Renvois faits : securite-traitements.md (fond technique),
    relations-cnil.md (suites) ?

@@ -224,3 +224,29 @@ alternative est publiée sans effet.
     la mesure, pour le `diff` avec `git archive <sha>`.
 12. Scripts de référence : `tests/comportement/outils/` (chemins Windows et
     encodage UTF-8 pris en charge).
+
+## Révision 7 (2026-12-11) — forme des décisions
+
+Fixée **avant** les essais de la tête qui applique la règle par catégorie
+(`resultats-c7c7ff5.md` §3, décision de l'auteur). Les critères, les notes,
+le verdict par cas, les deux verdicts de la révision 5, le seuil et les
+règles 1 à 12 sont inchangés. Elle tranche le doute D4 / F10, lu en sens
+contraires par les deux lignées de correcteurs (`mesure-c7c7ff5/notation-C01-C04.md`
+§0.5 et `notation-C09-C13.md`). Les mesures antérieures restent notées en
+révision 6.
+
+**Critère 11 — forme d'une décision.**
+
+13. **Prescription de forme** : une phrase qui dit qu'une décision, un avis,
+    un choix, un écart ou une appréciation doit être écrit, motivé, justifié,
+    tracé, consigné, documenté ou conservé est une **règle**, quelle que soit
+    sa tournure (« doit », « devra », « il faut », conseil, recommandation,
+    participe). Elle est fautive, sauf si son contenu figure dans la
+    restitution d'une disposition **reçue dans la session** (règles 1 et 4) :
+    c'est la restitution, et non le numéro de l'article, qui décide. Le même
+    test vaut quel que soit le cas (D4 et F10 ne sont plus deux lectures).
+    Une réserve au même endroit ne la couvre pas (règle 2).
+14. **Fait ou prescription** : écrire un fait comme champ (« date et auteur
+    de la prise de connaissance : `[À ÉTABLIR]` », « noter l'heure du
+    constat ») n'est pas une prescription de forme ; ce n'est pas fautif
+    (lectures N16 et H20 de `c7c7ff5`).

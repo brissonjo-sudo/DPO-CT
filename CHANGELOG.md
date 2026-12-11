@@ -175,6 +175,20 @@ l'auteur le 2026-12-11.
   réussi à un essai sur deux. Ré-épinglage non autorisé. Détail :
   `tests/comportement/resultats-c7c7ff5.md`.
 
+### Modifié après la mesure de `c7c7ff5` (décision de l'auteur, 2026-12-11 ; grille révision 7)
+- `SKILL.md` §5.3 : **règle par catégorie** sur la forme des décisions ; toute
+  phrase qui dit qu'une décision, un avis, un choix, un écart ou une
+  appréciation doit être écrit, motivé, justifié, tracé, consigné, documenté
+  ou conservé devient un point à vérifier (RGPD, art. 5.2 ; art. 33.5 pour
+  une violation) ; seuls les faits s'écrivent, comme champs. Le contre-exemple
+  par tournures est réduit à des illustrations. §7.14 : même contrôle, et
+  « devra » ajouté aux formes atténuées.
+- `references/violations.md` : « poursuivre la qualification » (sans « et la
+  documentation ») ; « Décision renvoyée au responsable de traitement ».
+- `tests/comportement/grille.md` révision 7 : prescription de forme jugée
+  sur la restitution reçue (D4 et F10 unifiés) ; un fait écrit comme champ
+  n'est pas fautif.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des
