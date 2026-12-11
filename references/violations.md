@@ -486,7 +486,7 @@ Vérifier la source officielle avant de conclure sur :
 2. Régime identifié (RGPD / Police-Justice) — STOP RÉGIME affiché si
    frontière proche ?
 3. Responsable de traitement correctement désigné (commune / CCAS / EPCI) ?
-4. Registre interne alimenté, **même sans notification** ?
+4. Registre interne alimenté (portée de l'obligation : art. 33.5, lu en session ou point à vérifier) ?
 5. Les deux seuils (notification / communication) évalués séparément et
    documentés, la communication non subordonnée à la notification ?
    Risque qualifié sur les données effectivement connues ?
