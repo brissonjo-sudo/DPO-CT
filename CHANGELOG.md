@@ -156,6 +156,15 @@ l'auteur le 2026-12-11.
   consignation de la décision de notifier) : ré-épinglage non autorisé.
   Détail : `tests/comportement/resultats-3b6cc1f.md`.
 
+### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
+- Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
+  `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des
+  traces recalculées. Correspondance des anciens et nouveaux commits :
+  `tests/comportement/caviardage-2026-12-11.md`.
+- `tests/comportement/outils/traces_stream.py` masque le profil dans le flux
+  avant toute empreinte ; `run_mesure.sh` archive `runs/` sans propriétaire
+  nominatif.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

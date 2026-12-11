@@ -38,4 +38,5 @@ $PROMPTCAS"
 done
 wait
 # Copies figées conservées pour le diff avec git archive (révision 6)
-tar -czf "$OUT/runs.tar.gz" -C "$OUT" runs
+# Sans propriétaire nominatif dans l'archive (confidentialité du poste de mesure).
+tar --owner=0 --group=0 --numeric-owner -czf "$OUT/runs.tar.gz" -C "$OUT" runs

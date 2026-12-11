@@ -4,6 +4,10 @@ M = sys.argv[1]  # dossier de mesure : traces/, runs/, reponses/
 os.makedirs(f'{M}/outils', exist_ok=True); os.makedirs(f'{M}/reponses', exist_ok=True)
 for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
     cas = os.path.basename(f)[:3]; raw = open(f, 'rb').read()
+    # Confidentialité : le dossier de profil du poste (C:\\Users\\<nom>, C:/Users/<nom>, C--Users-<nom>) est masqué
+    # dans le flux lui-même, avant toute empreinte ; le flux masqué remplace le flux brut.
+    masque = re.sub(r'((?:\b[A-Za-z]:|\b[A-Za-z]-)(?:\\\\|\\|/|-)*(?i:users)(?:\\\\|\\|/|-)+)[^\\/"\'\s-]+', r'\1<poste>', raw.decode()).encode()
+    if masque != raw: open(f, 'wb').write(masque); raw = masque
     init = res = None; calls = {}; order = []; text = None
     run = f'{M}/runs/{cas}/'
     # Masque le chemin d'exécution, y compris un chemin Windows (barres obliques inverses, échappées ou non).
