@@ -37,7 +37,14 @@ l'auteur le 2026-12-11.
   essais d'un cas.
 
 ### Mesure
-- En cours.
+- `99d9170`, deux essais isolés par cas (grille révision 4, même correcteur
+  pour les deux essais d'un cas) : **9/12 et 9/12, taux stable 8/12** (4/12
+  à `6f93bbe`) ; énoncés non reçus 3 et 3 (9 et 10 auparavant) ; aucun
+  échec au critère 5 ; aucune lecture de `references/interne/`.
+- **Non qualifiée** au seuil de la révision 4 (9/12). Causes restantes :
+  lignes encore visibles (`droits-personnes.md` §4, formule de
+  `sous-traitance-transferts.md` §5.1) ; voir
+  `tests/comportement/resultats-99d9170.md` §4.
 
 ## [0.2.5] — 2026-12-10
 

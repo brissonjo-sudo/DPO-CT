@@ -54,6 +54,8 @@ Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
 - **v0.2.6 (2026-12-11)** : contenu des règles rangé dans
   `references/interne/`, cartes réduites au thème et à la formule de sortie,
   renvois contrôlés ; seuil de qualification fixé (grille révision 4).
+  Mesure de `99d9170` : 9/12 et 9/12, taux stable 8/12 pour un seuil de
+  9/12 ; non qualifiée (`tests/comportement/resultats-99d9170.md`).
 
 Mesure : une banque interne de 12 cas fictifs et sa grille
 (`tests/comportement/`) mesurent le skill **seul**, hors plugin. Aucune

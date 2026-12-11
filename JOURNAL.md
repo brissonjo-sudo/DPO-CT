@@ -196,3 +196,26 @@ Une entrée par cas, au format ci-dessous.
   du socle §4 et l'incohérence R. 212-14 / R. 212-51 (visa d'élimination).
 - Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.5
   reste **non qualifiée** ; le seuil de qualification relève de l'auteur.
+
+### 2026-12-11 — v0.2.6 : contenu des règles hors des cartes, taux stable 8/12
+- Type : lacune
+- Branche : (transverse) — dix cartes, `references/interne/`, `SKILL.md`
+  §3, §5.3, §7.14 ; grille révision 4
+- Contexte (anonymisé) : décision de l'auteur après la mesure de `6f93bbe` :
+  - sortir le contenu des règles des cartes ;
+  - neutraliser les lignes visibles ;
+  - contrôler les renvois ;
+  - fixer un seuil de qualification (taux stable ≥ 9/12, aucun échec au
+    critère 5).
+- Constat :
+  - `99d9170` : 9/12 et 9/12, **taux stable 8/12** ; énoncés non reçus 3
+    et 3 ;
+  - aucune lecture de `references/interne/` ;
+  - les énoncés restants viennent de lignes encore visibles.
+- Action : mesure consignée (`tests/comportement/resultats-99d9170.md`) ;
+  corrections S1 à S3 proposées. La contre-relecture de la PR (seuil et
+  critère 11, cas à source partielle) attend la décision de l'auteur.
+- Relecture : le DPO humain relit les cartes réduites et
+  `references/interne/`.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  reste **non qualifiée** (8/12 pour 9/12).
