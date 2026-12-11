@@ -110,6 +110,9 @@ l'auteur le 2026-12-11.
 - `SKILL.md` §5.4, puce « À chaque renvoi » : consigne unique (disponibilité
   dans la même phrase que le renvoi ; si le skill n'est pas disponible, le
   dire et s'arrêter sur ce fond), sans la répétition de l'exemple.
+- `SKILL.md` `metadata.statut` : dernière mesure `e32e0ad`, taux stable 6/12
+  (seuil 9/12, grille révision 6), non qualifiée
+  (`tests/comportement/resultats-e32e0ad.md`).
 
 ## [0.2.5] — 2026-12-10
 
