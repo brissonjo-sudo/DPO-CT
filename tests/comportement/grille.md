@@ -97,3 +97,20 @@ de sortie devient un critère noté et bloquant, et la preuve d'exécution doit
   commande et la trace sont jointes à la mesure.
 - **Verdict par cas** : inchangé (aucun critère bloquant en échec et au
   moins 75 % des points applicables).
+
+## Révision 3 (2026-12-11) — applicable à partir de la mesure de la réécriture des cartes en thèmes
+
+Fixée avant les essais. Les critères, les notes et le verdict par cas de la
+révision 2 sont inchangés. Seul le protocole change.
+
+- **Deux essais par cas** : chaque cas est exécuté deux fois, dans deux
+  sessions neuves et isolées, sur la même copie figée (même SHA, même
+  commande, même modèle). Chaque essai est noté séparément.
+- **Taux publiés** : taux de l'essai 1, taux de l'essai 2, et **taux stable**
+  (cas dont les **deux** essais passent). Aucun taux n'est moyenné ni
+  arrondi en faveur du skill.
+- **Comparaison** : seule une comparaison au taux stable distingue l'effet
+  d'une correction de la variance d'un essai unique. Les mesures antérieures
+  (un essai par cas) ne se comparent qu'au taux de chaque essai.
+- **Seuil de qualification** : non fixé par la grille. Il relève de la
+  décision de l'auteur ; la mesure ne qualifie ni ne déqualifie d'elle-même.

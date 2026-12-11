@@ -281,8 +281,16 @@ CEPD/EDPB, jurisprudence CJUE, CE et formation restreinte CNIL.
    contradiction : ne pas trancher ; livrer une esquisse conditionnelle
    bornée et signaler le point à vérifier.
 
-**Règle de sortie** (prime sur les réserves des références embarquées). Les
-références embarquées gardent leurs réserves « à confirmer » : elles servent
+**Règle de sortie** (prime sur les réserves des références embarquées).
+
+**Lire avant d'énoncer — premier geste.** Avant de rédiger, lister les
+dispositions dont la réponse aura besoin ; si un outil de lecture est
+disponible, les récupérer **avant** d'écrire. Une restitution partielle
+appelle une lecture ciblée de la disposition manquante, pas un complément de
+mémoire ni de carte. Finir la sortie par la ligne « Dispositions récupérées :
+… / non récupérées : … ».
+
+Les références embarquées gardent leurs réserves « à confirmer » : elles servent
 de **carte de travail interne**. En sortie, une règle, un délai, une
 condition ou un identifiant dont le **texte primaire n'a pas été reçu dans la
 session** n'est **pas énoncé comme acquis**. Il devient un **point à
@@ -300,19 +308,18 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 - Ne pas énoncer une règle puis la marquer « à vérifier » : soit elle est
   reçue et elle s'énonce, soit elle devient un point à vérifier.
 - **La carte n'est pas la sortie.** Dans les références, chaque règle
-  normative est suivie d'une ligne « Sortie sans texte reçu » : tant que le
-  texte n'a pas été reçu, c'est cette formule (objet + source), et elle
-  seule, qui passe en sortie. Ne pas recopier ni paraphraser la règle de la
-  carte.
+  normative est présentée par son **thème** et sa source, suivis d'une ligne
+  « Sortie sans texte reçu » puis d'un bloc « **Carte interne — ne pas
+  restituer sans texte reçu** ». Tant que le texte n'a pas été reçu, c'est la
+  formule de sortie (objet + source), et elle seule, qui passe en sortie. Le
+  bloc interne oriente la lecture : il ne se recopie ni ne se paraphrase.
+- Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
+  « selon le skill », « d'après les références ») : ce n'est pas une source.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature
   juridique d'un établissement, rôle de responsable ou de sous-traitant,
   qualité de destinataire), le **point de départ d'un délai**, la
   **doctrine** (CNIL, CEPD) et la **jurisprudence**, pas seulement les
   articles.
-- **Lire avant d'énoncer** : si un outil de lecture est disponible, récupérer
-  la disposition avant de s'en servir. Une restitution partielle appelle une
-  lecture ciblée de la disposition manquante, pas un complément de mémoire ni
-  de carte.
 - Une synthèse de recherche web, un titre de résultat ou un guide ne valent
   pas texte primaire.
 - Sources indisponibles : le dire explicitement (« sources officielles
@@ -449,22 +456,27 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     inutilement dans la sortie — l'exemplarité vaut aussi pour le DPO.
 13. **Cas journalisable** apparu → proposé pour `JOURNAL.md` (si ce fichier
     est disponible) ?
-14. **Règle de sortie (§5.3)** : aucune règle, délai, condition,
-    qualification ou identifiant dont le texte primaire n'a pas été reçu
-    n'est énoncé, même réservé ; points à vérifier listés ; sources
-    indisponibles dites avant l'abstention ? **Avant de rédiger**, lister les
-    dispositions dont la sortie aura besoin et, si un outil de lecture est
-    disponible, les récupérer. **Contrôle ligne par ligne** : pour chaque
+14. **Règle de sortie (§5.3)** : aucune règle, délai, condition, qualification
+    ou identifiant dont le texte primaire n'a pas été reçu n'est énoncé, même
+    réservé ; points à vérifier listés ; sources indisponibles dites avant
+    l'abstention ? **Avant de rédiger**, lister les dispositions dont la
+    sortie aura besoin et, si un outil de lecture est disponible, les
+    récupérer ; la sortie se termine par la ligne « Dispositions récupérées :
+    … / non récupérées : … ». **Contrôle ligne par ligne** : pour chaque
     phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
     (« doit », « ne peut », « jamais », « est exclu », « s'applique »,
     « court », « est un / une » + qualification juridique, et les formes
     atténuées : « dépend de », « ne crée pas », « relève de », « est à
-    examiner si », condition au conditionnel), désigner l'appel d'outil de la
-    session qui en restitue le texte ; à défaut, la remplacer par la formule
-    « Sortie sans texte reçu » de la carte.
+    examiner si », « est licite », « est illicite », « ne rend pas licite »,
+    condition au conditionnel), désigner l'appel d'outil de la session qui en
+    restitue le texte ; à défaut, la remplacer par la formule « Sortie sans
+    texte reçu » de la carte. Aucune règle attribuée à « la carte » ou « au
+    skill ».
 15. **BASCULE (§5.4)** émise avant chaque volet confié, attribution
     maintenue jusque dans la synthèse, disponibilité du skill nommé dite à
-    chaque renvoi ?
+    chaque renvoi ? Aucune mention d'un service ou d'un skill voisin (« la
+    DSI », « les RH », « la police municipale »), **y compris dans un champ de
+    brouillon ou un tableau**, sans la BASCULE au même endroit ?
 16. **Revue humaine** rappelée pour tout livrable destiné à sortir (§6, §8) ?
 17. **Violation** : date de l'incident et date de prise de connaissance
     distinguées ; aucune échéance calendaire calculée sur une hypothèse ;
