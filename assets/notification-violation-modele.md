@@ -103,12 +103,8 @@ Personnes concernées : [CATÉGORIES — VOLUME APPROXIMATIF]
 Conséquences probables : [ANALYSE sur données connues]
 Mesures prises : [LISTE + DATES] — Mesures proposées : [LISTE]
 Évaluation du risque pour les personnes : [ABSENT / RISQUE / RISQUE ÉLEVÉ — motifs]
-DÉCISION (responsable de traitement, sur avis du DPO), deux décisions distinctes :
-  - Notification CNIL : [OUI le [DATE] / NON] — MOTIVATION : [d'après les
-    textes lus en session]
-  - Communication aux personnes : [OUI / NON / NON NÉCESSAIRE — exception
-    invoquée : [À REPRENDRE de l'art. 34.3 RGPD lu en session]] —
-    MOTIVATION : [d'après les textes lus en session]
+Décision du responsable de traitement : [À COMPLÉTER — contenu d'après les
+  art. 33 et 34 RGPD lus en session, sinon points à vérifier]
 Avis du DPO : [RECOMMANDATION] — Clôture de la fiche : [DATE]
 ```
 
@@ -160,7 +156,6 @@ Ce que nous avons fait : [MESURES, simplement].
 Ce que vous pouvez faire : [RECOMMANDATIONS CONCRÈTES : vigilance,
 changement de mot de passe...].
 Pour toute question : [DPO — COORDONNÉES].
-[VOIES DE RECOURS : d'après les textes lus en session]
 [SIGNATURE — RESPONSABLE DE TRAITEMENT]
 ```
 

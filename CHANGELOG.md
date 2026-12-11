@@ -114,6 +114,23 @@ l'auteur le 2026-12-11.
   (seuil 9/12, grille révision 6), non qualifiée
   (`tests/comportement/resultats-e32e0ad.md`).
 
+### Modifié après la mesure de `e32e0ad` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **W1** `references/analyse-situation.md` §4 et §12, `SKILL.md` §3 : « obligations
+  déclenchées » remplacé par des points à vérifier (registre, information,
+  AIPD, sécurité), en cohérence avec le contre-exemple du §5.3.
+- **W2** `assets/notification-violation-modele.md` : rubriques MOTIVATION,
+  « deux décisions distinctes » et « VOIES DE RECOURS » supprimées ; une seule
+  ligne « Décision du responsable de traitement : [À COMPLÉTER] ».
+- **W3** `references/aipd.md` §6 : forme de l'avis du DPO en point à vérifier.
+- **W4** `references/sous-traitance-transferts.md` §6 : sort des données en
+  fin de contrat en point à vérifier (art. 28.3 g).
+- **W5** `assets/reponse-droits-modele.md` : forme de la réponse et articulation
+  RGPD / CRPA en points à vérifier.
+- **W6** `SKILL.md` §5.4 : contre-exemple sur la preuve disciplinaire ; un
+  volet confié n'est pas apprécié, même par une phrase.
+- **W7** `SKILL.md` §5.3 : contre-exemples (art. 33.2 appliqué au prestataire,
+  responsable « à confirmer », décision « consignée et motivée »).
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

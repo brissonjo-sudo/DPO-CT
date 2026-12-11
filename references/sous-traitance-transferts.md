@@ -162,8 +162,8 @@ Avant de trancher, clarifier :
 - **Marché public** : clauses RGPD proposées pour le DCE → vérification
   RGPD à l'attribution → suivi en exécution (sous-traitants ultérieurs,
   audits). La conduite de la procédure → **BASCULE vers `dcp-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
-- **Fin de contrat** : sort des données exécuté, attestation de suppression
-  ou restitution ; croiser avec les archives publiques
+- **Fin de contrat** : sort des données — point à vérifier (RGPD,
+  art. 28.3 g) ; croiser avec les archives publiques
   (→ `socle-sources-verification.md` §4).
 - Aucun délai chiffré cité de mémoire : vérifier à la source.
 

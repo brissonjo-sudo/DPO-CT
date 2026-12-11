@@ -153,8 +153,8 @@ la branche métier (couche 2) ou le générateur de livrable (couche 3).
 **Séquence de raisonnement imposée** (rappel ; détail dans le routeur) :
 y a-t-il des données personnelles ? → quel traitement, quelle finalité ? →
 **quel régime** (RGPD / Police-Justice / hors champ) ? → qui est responsable
-de traitement (et qui est sous-traitant) ? → quelle base légale ? → quelles
-obligations déclenchées (registre, AIPD, information, sécurité) ? → niveau de
+de traitement (et qui est sous-traitant) ? → quelle base légale ? → quels
+points à vérifier (registre, AIPD, information, sécurité) ? → niveau de
 risque (§5.1) → orientation branche + livrable.
 
 ### Architecture en 3 couches
@@ -349,6 +349,9 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 | « Il faut une fiche de registre. » ; titre « Obligations déclenchées » | « Point à vérifier — inscription au registre des activités de traitement — RGPD, art. 30. » |
 | « La date de réception est celle du service qui a reçu la demande. » | « Point à vérifier — notion de réception de la demande et point de départ du délai — RGPD, art. 12.3. » |
 | Seul l'art. 33.1 reçu : « Ne retardez pas la notification pour compléter le dossier. » | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
+| Art. 33.2 reçu, qualité du prestataire non établie : « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
+| « Le responsable de traitement est le maire ou le président (à confirmer). » | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement. » |
+| « La décision doit être consignée et motivée. » ; « L'avis du DPO doit être écrit. » | « Point à vérifier — documentation de la décision ou de l'avis — RGPD, art. 5.2 ; texte propre au livrable, à lire en session. » |
 
 **Appel à `recherche-juridique`** en cas de : réforme récente, doctrine CEPD
 non stabilisée, jurisprudence complexe (CJUE, CE), ou identifiant officiel
@@ -390,9 +393,13 @@ ce fond : ne pas le traiter à sa place.
   cette session, fond non traité ». La règle vaut pour **tout renvoi**, y
   compris vers `recherche-juridique`, un prestataire ou un service : « voir
   plus bas » ne remplace pas la disponibilité.
-  Contre-exemple : « La DSI conduit le volet technique (voir la BASCULE
+  Contre-exemples : « La DSI conduit le volet technique (voir la BASCULE
   ci-dessous). » → « Volet technique : BASCULE vers `dsi-fpt` ; `dsi-fpt` non
-  disponible dans cette session, fond non traité. »
+  disponible dans cette session, fond non traité. » « Les éléments recueillis
+  risquent de ne pas servir à la sanction (voir plus bas). » → « Valeur de la
+  preuve disciplinaire : BASCULE vers `drh-fpt` ; `drh-fpt` non disponible
+  dans cette session, fond non traité. » Un volet confié n'est **pas
+  apprécié** avant ni après la BASCULE, même par une seule phrase.
 - Un renvoi à un **service** (« la DSI », « le service achat », « les
   finances », « les RH ») suit la même règle que le renvoi au skill
   correspondant : BASCULE annoncée d'abord, disponibilité dite dans la même

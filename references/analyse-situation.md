@@ -50,7 +50,7 @@ Dérouler dans cet ordre, sans sauter d'étape :
    > Sortie sans texte reçu : « Point à vérifier — bases légales ouvertes à
    > une collectivité, disponibilité de l'intérêt légitime pour les missions
    > de service public, exception de l'art. 9 — RGPD, art. 6 et art. 9 ».
-6. **Quelles obligations déclenchées ?**
+6. **Quels points à vérifier pour ce traitement ?**
    - **registre** des activités de traitement → `gouvernance-registre.md` ;
    - **information** des personnes → `droits-personnes.md` ;
    - **AIPD** (déclenchement : listes CNIL, critères CEPD) → `aipd.md` ;
@@ -60,9 +60,11 @@ Dérouler dans cet ordre, sans sauter d'étape :
    - formalités sectorielles éventuelles (autorisation CSI, NIR, santé...)
      → branche sectorielle + skill compétent (frontières : `SKILL.md`
      §5.4 ; annoncer la BASCULE vers le skill nommé).
-   > Sortie sans texte reçu : « Point à vérifier — obligations déclenchées par
-   > un traitement (registre, information, AIPD, sécurité, formalités
-   > sectorielles) — RGPD, art. 30, 13-14, 32 et 35 ; listes CNIL ».
+   > Sortie sans texte reçu : « Points à vérifier — registre, information,
+   > AIPD, sécurité et formalités sectorielles applicables à ce traitement —
+   > RGPD, art. 30, 13-14, 32 et 35 ; listes CNIL ».
+   Dans la sortie, chaque thème est un point à vérifier (objet + source),
+   jamais une obligation énoncée ni un titre « obligations ».
 7. **Quel niveau de risque ?** (échelle §5.1) — critères : catégories de
    données, personnes concernées, échelle, surveillance, croisement de
    fichiers, décision automatisée.
@@ -138,6 +140,6 @@ en **conditionnel borné**.
 3. Régime identifié — STOP RÉGIME affiché si frontière proche ?
 4. Responsable de traitement et sous-traitants nommés ?
 5. Base légale pressentie : source lue en session (RGPD, art. 6 ; socle §4) ?
-6. Obligations déclenchées listées ?
+6. Thèmes à vérifier (registre, information, AIPD, sécurité) listés comme points à vérifier ?
 7. Risque coté et branches + livrable annoncés ?
 

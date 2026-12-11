@@ -132,7 +132,7 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
 3. **Réalisation** : quatre parties (§5.4) ; éléments du sous-traitant
    exigés au titre de l'assistance art. 28 —
    → `sous-traitance-transferts.md`.
-4. **Avis du DPO** : écrit, joint à l'AIPD.
+4. **Avis du DPO** : forme et place dans l'AIPD — point à vérifier (RGPD, art. 35.2).
 5. **Validation** : décision du responsable de traitement (accepter les
    risques résiduels, renforcer, renoncer).
 6. **Si risque résiduel élevé** : consultation préalable CNIL (§5.5).
