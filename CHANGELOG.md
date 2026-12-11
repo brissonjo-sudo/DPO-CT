@@ -139,6 +139,17 @@ l'auteur le 2026-12-11.
 - **Y1** `SKILL.md` §5.3 : contre-exemple de régime conclu d'après l'outil,
   l'hébergeur ou la nature de l'entité.
 
+### Modifié après la mesure de `4776792` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **Z1** `assets/notification-violation-modele.md` : « en cours de
+  qualification » et « nombre approximatif » remplacés par
+  `[INCONNU — à établir]` ; le point sur l'art. 33.4 n'est plus accolé aux
+  données inconnues. `SKILL.md` §5.3 : contre-exemple « la notification peut
+  partir en cours de qualification ».
+- **F1** `SKILL.md` §5.4 : un volet confié n'est pas annoncé avant sa BASCULE ;
+  la BASCULE et la disponibilité se placent à sa première mention.
+- **Z2** `SKILL.md` posture et §7.3 : responsable de traitement désigné
+  d'après les faits ou « à désigner », jamais une désignation probable.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

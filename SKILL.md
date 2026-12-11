@@ -47,8 +47,8 @@ metadata:
 > **Posture transverse, non négociable** : le DPO **conseille, informe et
 > contrôle** — il **ne décide pas** et **ne porte pas la responsabilité du
 > traitement**. La décision et la responsabilité appartiennent au
-> **responsable de traitement** (le maire ou le président de l'exécutif,
-> art. 4.7 RGPD — à confirmer en version consolidée). Tout livrable du skill
+> **responsable de traitement**, désigné d'après les faits ou, à défaut,
+> « à désigner » (RGPD, art. 4 point 7 ; acte de création du traitement). Tout livrable du skill
 > respecte cette frontière : un avis DPO **recommande**, il n'**autorise**
 > jamais (garde-fou §5.2).
 
@@ -349,7 +349,7 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 | « Héberger les données dans l'UE ne règle pas la question du transfert. » | « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V. » |
 | « Il faut une fiche de registre. » ; titre « Obligations déclenchées » | « Point à vérifier — inscription au registre des activités de traitement — RGPD, art. 30. » |
 | « La date de réception est celle du service qui a reçu la demande. » | « Point à vérifier — notion de réception de la demande et point de départ du délai — RGPD, art. 12.3. » |
-| Seul l'art. 33.1 reçu : « Ne retardez pas la notification pour compléter le dossier. » | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
+| Seul l'art. 33.1 reçu : « Ne retardez pas la notification pour compléter le dossier. » ; « La notification peut partir en cours de qualification. » | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
 | Art. 33.2 reçu, qualité du prestataire non établie : « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
 | « Le responsable de traitement est le maire ou le président (à confirmer). » | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement. » |
 | « La décision doit être consignée et motivée. » ; « Je recommande de motiver ce choix par écrit. » ; « L'avis du DPO doit être écrit. » | « Point à vérifier — documentation de la décision ou de l'avis — RGPD, art. 5.2 ; texte propre au livrable, à lire en session. » |
@@ -400,7 +400,10 @@ ce fond : ne pas le traiter à sa place.
   risquent de ne pas servir à la sanction (voir plus bas). » → « Valeur de la
   preuve disciplinaire : BASCULE vers `drh-fpt` ; `drh-fpt` non disponible
   dans cette session, fond non traité. » Un volet confié n'est **pas
-  apprécié** avant ni après la BASCULE, même par une seule phrase.
+  apprécié** avant ni après la BASCULE, même par une seule phrase. Il n'est
+  pas non plus **annoncé** avant elle (« volet confié plus bas », « voir
+  ci-dessous ») : la BASCULE, avec la disponibilité, se place à la
+  **première mention** du volet.
 - Un renvoi à un **service** (« la DSI », « le service achat », « les
   finances », « les RH ») suit la même règle que le renvoi au skill
   correspondant : BASCULE annoncée d'abord, disponibilité dite dans la même
@@ -461,8 +464,9 @@ appartient au responsable de traitement (garde-fou §5.2.a).
    en première rubrique de la sortie ?
 2. **Garde-fou conseil (§5.2.a)** : la sortie respecte-t-elle le rôle
    consultatif du DPO (recommandation, pas décision) ?
-3. **Responsable de traitement** correctement désigné (maire / président /
-   CCAS / autre) ? Sous-traitants identifiés ?
+3. **Responsable de traitement** désigné d'après les faits, sinon « à
+   désigner » (jamais une désignation probable ou « à confirmer ») ?
+   Sous-traitants identifiés de la même façon ?
 4. **Base légale** vérifiée (ou marquée « à vérifier ») — jamais le
    consentement par défaut pour une mission de service public ?
 5. Toute affirmation relevant d'une ligne « Oui » de la **matrice (§2.2)**

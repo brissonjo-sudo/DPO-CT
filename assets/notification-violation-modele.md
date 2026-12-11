@@ -54,12 +54,10 @@ vérifier.
    documentation sans attendre.
 3. **Quelles données sont concernées ?** (catégories, données sensibles,
    mineurs) — *Pourquoi* : fonde l'évaluation du risque et le contenu de la
-   notification. — *Si inconnu* : « en cours de qualification » ; point à
-   vérifier : transmission d'informations après la notification initiale —
-   RGPD, art. 33.4.
+   notification. — *Si inconnu* : `[INCONNU — à établir]`.
 4. **Combien de personnes sont concernées ?** (volumes approximatifs) —
-   *Pourquoi* : contenu de la notification. — *Si inconnu* : « en cours de
-   qualification ».
+   *Pourquoi* : contenu de la notification. — *Si inconnu* :
+   `[INCONNU — à établir]`.
 5. **Qui est le responsable de traitement du traitement touché ?** —
    *Pourquoi* : c'est lui qui notifie et décide. — *Défaut* : `[À COMPLÉTER]`.
 6. **Quelles sont les conséquences probables pour les personnes ?**
@@ -167,8 +165,8 @@ absence de détail technique exploitable.
 ## 4. Règles de production
 
 - **Jamais de donnée inventée** : dates, volumes et catégories uniquement
-  d'après les éléments fournis ; l'incertitude s'écrit (« nombre
-  approximatif », « en cours de qualification »). Éléments essentiels
+  d'après les éléments fournis ; l'incertitude s'écrit
+  `[INCONNU — à établir]`. Éléments essentiels
   manquants → brouillon `[INCOMPLET]` listant les champs manquants — sans
   jamais retarder l'alerte sur le délai de notification.
 - **T0** : jamais présumé. Tant que T0 est inconnu, aucune échéance
