@@ -150,6 +150,12 @@ l'auteur le 2026-12-11.
 - **Z2** `SKILL.md` posture et §7.3 : responsable de traitement désigné
   d'après les faits ou « à désigner », jamais une désignation probable.
 
+### Mesuré : `3b6cc1f` (2026-12-11 ; grille révision 6)
+- Taux stable 11/12 (12/12 et 11/12), banque qualifiée ; zéro échec aux
+  critères 5 et 11 sur les 24 essais. C13 échoué aux deux essais (critère 11 :
+  consignation de la décision de notifier) : ré-épinglage non autorisé.
+  Détail : `tests/comportement/resultats-3b6cc1f.md`.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte
