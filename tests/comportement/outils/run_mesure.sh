@@ -2,11 +2,15 @@
 # Usage : [CAS="C10 C13"] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
 # Révision 8 : la banque est lue au SHA mesuré (git show), CAS restreint le lot,
 # un lot est refusé (code 1) si une session manque, échoue ou rend une réponse vide.
+# Révision 9 : dossier de sortie vide exigé (code 2), un seul statut par cas,
+# archivage de runs/ obligatoire (un archivage en échec refuse le lot).
 # Version de référence (grille révision 6) : chemins Windows (Git Bash), UTF-8, runs/ archivé, plate-forme notée.
 # Révision 5 : ajoute C13 (sources=partielle : seul le fichier source_fichier est copié dans ./sources/, outils Read, Glob, Grep).
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
+# Un dossier déjà rempli pourrait mêler d'anciens statuts au lot : refus.
+if [ -n "$(ls -A "$OUT")" ]; then echo "dossier de sortie non vide : $OUT" >&2; exit 2; fi
 export PYTHONUTF8=1
 PY=${PYTHON:-python3}
 # Sous Git Bash, Python Windows ne lit pas les chemins /c/... : chemin mixte C:/...
@@ -50,11 +54,13 @@ done
 wait
 # Copies figées conservées pour le diff avec git archive (révision 6)
 # Sans propriétaire nominatif dans l'archive (confidentialité du poste de mesure).
-tar --owner=0 --group=0 --numeric-owner -czf "$OUT/runs.tar.gz" -C "$OUT" runs
-# Contrôle du lot : chaque cas a une session terminée (exit 0) avec un résultat non vide.
 REFUS=0
+tar --owner=0 --group=0 --numeric-owner -czf "$OUT/runs.tar.gz" -C "$OUT" runs || { echo "archivage de runs/ en échec" >&2; REFUS=1; }
+# Contrôle du lot : chaque cas a un seul statut, exit 0, et un résultat non vide.
 for ID in $LOT; do
-  grep -qx "$ID exit=0" "$OUT/statut.txt" 2>/dev/null || { echo "$ID : session absente ou en échec" >&2; REFUS=1; continue; }
+  N=$(grep -c "^$ID exit=" "$OUT/statut.txt" 2>/dev/null); N=${N:-0}
+  [ "$N" = "1" ] || { echo "$ID : $N statut(s) au lieu d'un" >&2; REFUS=1; continue; }
+  grep -qx "$ID exit=0" "$OUT/statut.txt" || { echo "$ID : session en échec" >&2; REFUS=1; continue; }
   "$PY" - "$OUT/traces/$ID-stream.jsonl" <<'PYEOF' || { echo "$ID : aucun résultat valide dans le flux" >&2; REFUS=1; }
 import json, sys
 ok = False
