@@ -53,14 +53,13 @@ décide.
    réponse. Les directives post-mortem et l'art. 22 ne sont pas couverts par
    les gabarits : vérification en session, jamais de mémoire.
 5. **Qui est le demandeur, et son identité est-elle établie ?** (demande pour
-   soi, pour un tiers, pour un mineur) — *Pourquoi* : vérification
-   d'identité **proportionnée** — des informations supplémentaires ne se
-   demandent qu'en cas de doutes raisonnables (art. 12.6 RGPD, texte lu sur
-   cnil.fr le 2026-12-10 — à relire en session avant usage). — *Si doute* :
-   courrier de demande de justification ; **la demande n'est pas présentée
-   comme suspendant le délai** (l'art. 12 ne le prévoit pas ; effet sur le
-   délai non établi) — documenter la date de la demande et celle de la
-   réponse.
+   soi, pour un tiers, pour un mineur) — *Pourquoi* : identité du demandeur
+   et qualité pour agir : faits `[À ÉTABLIR]`. — *Si doute* : « Point à
+   vérifier — vérification de l'identité du demandeur et effet d'une demande
+   de justificatif sur le délai — RGPD, art. 12.3 et 12.6. » Aucun courrier
+   de demande de justification tant que l'art. 12.6 n'est pas lu en session.
+   Date d'une éventuelle demande de justificatif et date de la réponse :
+   `[À ÉTABLIR]`.
 6. **Quel(s) traitement(s) sont visés ?** — *Pourquoi* : identifier le
    responsable de traitement (commune, CCAS, État pour état civil/élections)
    et le régime. — *Si inconnu* : recherche dans le registre ; si aucun
@@ -218,14 +217,16 @@ partir de la date de réception établie.
   `[INCOMPLET]` listant les champs à compléter. L'accusé de réception (a) peut
   partir pour préserver le délai, une fois la date de réception établie.
 - **Rôle consultatif** : le DPO instruit et recommande ; un **refus** engage
-  la collectivité → recommandation au responsable de traitement, qui décide. Tout refus cite sa base et les voies de réclamation et de recours.
-- **Vérification d'identité proportionnée** : jamais de pièce d'identité
-  exigée par principe ; uniquement en cas de doutes raisonnables, par le
-  moyen le moins intrusif ; la demande n'est pas présentée comme suspensive.
-- **Occultation des tiers** systématique avant toute communication (droit
-  d'accès notamment).
-- **Effacement** : toujours croiser avec le régime des archives publiques
-  avant de promettre une suppression.
+  la collectivité → recommandation au responsable de traitement, qui décide.
+  Tout refus cite sa base et les voies de réclamation et de recours.
+- **Identité du demandeur** : faits en champs ; « Point à vérifier —
+  vérification de l'identité du demandeur et effet d'une demande de
+  justificatif sur le délai — RGPD, art. 12.3 et 12.6. »
+- **Protection des tiers** avant toute communication : « Point à vérifier —
+  modalités de protection des tiers — RGPD, art. 15.4. »
+- **Effacement** : aucune suppression promise ; « Point à vérifier —
+  conditions d'élimination des archives publiques — code du patrimoine,
+  partie réglementaire. »
 - **Références** : art. 12, 15, 19, 20.3 et 21.1 RGPD lus sur cnil.fr le
   2026-12-10 — à relire en session avant usage. Régime Police-Justice →
   adapter, ne pas copier les gabarits RGPD tels quels.
@@ -238,14 +239,16 @@ partir de la date de réception établie.
       variante de gabarit adaptée ?
 - [ ] Régime vérifié (RGPD / Police-Justice) ?
 - [ ] Responsable de traitement du traitement visé identifié ; champ `[SIGNATAIRE — À ÉTABLIR]` renseigné ?
-- [ ] Identité vérifiée de façon proportionnée, sans présenter la demande
-      de justificatif comme suspensive ?
+- [ ] Identité du demandeur : faits en champs, point à vérifier sur
+      l'art. 12.6 si un doute existe ?
 - [ ] Accès : informations de l'art. 15.1 a) à h) et garanties de transfert ?
 - [ ] Rectification, effacement, limitation : destinataires notifiés (art. 19)
       ou motif d'impossibilité ?
 - [ ] Portabilité : conditions de l'art. 20 lues en session ?
-- [ ] Données de tiers occultées (réponse favorable) ?
-- [ ] Effacement croisé avec les archives publiques ?
+- [ ] Protection des tiers : point à vérifier (art. 15.4) avant toute
+      communication ?
+- [ ] Effacement : aucune suppression promise, point à vérifier sur les
+      archives publiques ?
 - [ ] Refus : base citée, notifié dans le délai lu en session, voies de
       réclamation et de recours ?
 - [ ] Prolongation annoncée selon l'art. 12.3 lu en session ?

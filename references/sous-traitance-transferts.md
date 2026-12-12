@@ -59,8 +59,7 @@ Avant de trancher, clarifier :
   accès aux données, prestation sans accès ?
 - **Localisation** : lieux de stockage, accès à distance, société mère :
   `[À ÉTABLIR]`.
-- **Stade du marché** : `[À ÉTABLIR]` (question seule, sans conséquence sur
-  l'avenant ni la pénalité).
+- **Stade du marché** : `[À ÉTABLIR]`, en question seule.
 - **Chaîne** : sous-traitants ultérieurs déclarés ? Liste disponible ?
 - **Données et personnes** : données sensibles, mineurs, action sociale →
   relève le risque (§11).
