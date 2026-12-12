@@ -84,3 +84,11 @@ Mesures suivantes de la v0.2.6, en deux essais isolés par cas (seuil 9/12) :
 autorisé ; toujours non qualifiée. Causes restantes dans
 `tests/comportement/resultats-e32e0ad.md` §3 : W1 à W7 appliqués à `cc33546`,
 non mesurés ; W8 (grille révision 7) en attente de décision de l'auteur.
+
+Suite, qui supersède le paragraphe précédent : les mesures de `cc33546`,
+`4776792` et `3b6cc1f` (11/12) puis de `c7c7ff5` (8/12) ont suivi, et une
+règle par catégorie sur la forme des décisions a été appliquée avec la grille
+révision 7. Mesure de `1e5e6d2` (2026-12-12, Linux et Claude Code 2.1.346,
+comparaison indicative) : 9/12 et 10/12, taux stable 8/12, quatre échecs au
+critère 11, C13 réussi à un essai sur deux. Toujours non qualifiée ;
+ré-épinglage non autorisé (`tests/comportement/resultats-1e5e6d2.md`).

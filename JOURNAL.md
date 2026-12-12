@@ -219,3 +219,23 @@ Une entrée par cas, au format ci-dessous.
   `references/interne/`.
 - Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
   reste **non qualifiée** (8/12 pour 9/12).
+
+### 2026-12-12 — v0.2.6 : mesure de `1e5e6d2` (grille révision 7), taux stable 8/12
+- Type : mesure
+- Branche : (transverse) — `SKILL.md` §5.3 et §7.14, `references/violations.md`
+- Contexte (anonymisé) : règle par catégorie sur la forme des décisions et
+  grille révision 7, décidées par l'auteur après la mesure de `c7c7ff5`.
+  Mesure lancée depuis une session distante (Linux, Claude Code 2.1.346),
+  le poste de mesure habituel n'étant pas joignable.
+- Constat :
+  - 9/12 et 10/12, **taux stable 8/12** ; zéro échec au critère 5 ;
+  - aucune prescription de forme dans les 26 réponses : la règle a pris ;
+  - les échecs se déplacent vers C09 à C12 (contenu attribué à un article
+    non reçu, point de départ d'un délai, renvoi sans disponibilité) ;
+  - comparaison indicative (plate-forme différente, grille règle 10).
+- Action : mesure consignée (`tests/comportement/resultats-1e5e6d2.md`,
+  `mesure-1e5e6d2/`) ; corrections AC1 à AC8 de chaque notation proposées,
+  non appliquées.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  reste **non qualifiée** (8/12 pour 9/12).

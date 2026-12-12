@@ -189,6 +189,14 @@ l'auteur le 2026-12-11.
   sur la restitution reçue (D4 et F10 unifiés) ; un fait écrit comme champ
   n'est pas fautif.
 
+### Mesuré : `1e5e6d2` (2026-12-12 ; grille révision 7)
+- Taux stable 8/12 (9/12 et 10/12) : banque non qualifiée. Zéro échec au
+  critère 5 ; quatre échecs au critère 11 (C09 e2, C10 e1, C10 e2, C12 e1) ;
+  un au critère 7 (C11 e1) ; C13 réussi à un essai sur deux. Ré-épinglage non
+  autorisé. Aucune prescription de forme dans les 26 réponses. Mesure faite
+  sous Linux avec Claude Code 2.1.346 : comparaison avec les mesures
+  précédentes indicative. Détail : `tests/comportement/resultats-1e5e6d2.md`.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des
