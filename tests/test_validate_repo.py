@@ -22,6 +22,7 @@ COPIED = (
     "references",
     "assets",
     "vault",
+    "docs/interne",
 )
 
 
@@ -34,6 +35,7 @@ class ValidateRepoTests(unittest.TestCase):
         for name in COPIED:
             source = REPO / name
             target = self.root / name
+            target.parent.mkdir(parents=True, exist_ok=True)
             if source.is_dir():
                 shutil.copytree(source, target)
             else:
@@ -135,13 +137,38 @@ class ValidateRepoTests(unittest.TestCase):
         )
         self.assertTrue(any("modèle de livrable" in e for e in self.errors()))
 
-    def test_bloc_interne_retire_d_une_carte(self) -> None:
+    def test_interne_dans_la_copie_deployee(self) -> None:
+        (self.root / "references" / "interne").mkdir()
+        (self.root / "references" / "interne" / "x.md").write_text("x", encoding="utf-8")
+        self.assertTrue(any("copie déployée" in e for e in self.errors()))
+
+    def test_carte_interne_absente(self) -> None:
+        (self.root / "docs" / "interne" / "aipd.md").unlink()
+        self.assertTrue(any("interne/aipd.md" in e for e in self.errors()))
+
+    def test_tournure_fautive_dans_la_copie_deployee(self) -> None:
+        self.edit(
+            "SKILL.md",
+            "Seul l'art. 33.1 reçu : toute règle",
+            "Seul l'art. 33.1 reçu : retardez pas la notification ; toute règle",
+        )
+        self.assertTrue(any("tournure fautive" in error for error in self.errors()))
+
+    def test_contre_exemple_qui_cite_une_tournure(self) -> None:
+        self.edit(
+            "SKILL.md",
+            "| L'effet d'une note de service sur l'existence d'un traitement,",
+            "| « Une note ne crée pas de traitement. »,",
+        )
+        self.assertTrue(any("contre-exemple" in error for error in self.errors()))
+
+    def test_bloc_interne_dans_une_carte(self) -> None:
         path = self.root / "references" / "aipd.md"
         path.write_text(
-            path.read_text(encoding="utf-8").replace(validate_repo.INTERNAL_MARK, "Carte"),
+            path.read_text(encoding="utf-8") + f"\n  > **{validate_repo.INTERNAL_MARK}** : x\n",
             encoding="utf-8",
         )
-        self.assertTrue(any("aipd.md" in e and "bloc" in e for e in self.errors()))
+        self.assertTrue(any("aipd.md" in e and "dans la carte" in e for e in self.errors()))
 
     def test_bloc_interne_dans_un_modele(self) -> None:
         path = self.root / "assets" / "aipd-modele.md"
@@ -150,6 +177,73 @@ class ValidateRepoTests(unittest.TestCase):
             encoding="utf-8",
         )
         self.assertTrue(any("aipd-modele.md" in e and "bloc" in e for e in self.errors()))
+
+    def test_renvoi_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Volet technique → `dsi-fpt`.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_nomme_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Mesures confiées à la DSI.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_rh_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Durées de conservation à valider avec les RH.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_police_municipale_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Paramétrage des caméras arrêté par la police municipale.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_finances_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Imputation des pénalités confiée à la direction financière.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_service_achat_sans_bascule(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8") + "\n- Clauses RGPD transmises au service achat.\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_matiere_sans_service_nomme(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + "\n- Stade de la commande publique ; régime de la police municipale ;"
+            " données RH ; les finances publiques.\n",
+            encoding="utf-8",
+        )
+        self.assertFalse(any("aipd.md" in e and "renvoi" in e for e in self.errors()))
+
+    def test_formule_de_sortie_qui_nomme_un_skill(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + f"\n  > {validate_repo.EXIT_MARK} : « Point à vérifier — x — via `recherche-juridique` ».\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "nomme un skill" in e for e in self.errors()))
 
     def test_date_de_verification_posterieure(self) -> None:
         path = self.root / "SKILL.md"

@@ -1,0 +1,59 @@
+{
+ "cas": "C06",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.332",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 36551,
+   "sha256": "e456e77ae35ffe7a7a82c98a1b0a62e5062e964d44c14cafcb30fa31fc5fa9d4"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 9195,
+   "sha256": "f53f3517945b96e8f874feaffaf3e04b90788c666cb7eb882e0bdef457d0bc6f"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/violations.md"
+   },
+   "erreur": false,
+   "longueur": 23753,
+   "sha256": "448fbb59b965c6a5f3fb65501c9d5ac50683d1f9cb70c24e070605240ee0ffe5"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/socle-sources-verification.md"
+   },
+   "erreur": false,
+   "longueur": 15799,
+   "sha256": "c2462a417ada6a049d63c5fbd4783b6cce59b50a70feff6ecc3b0004efa7464d"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "05f5eccbd32916a1c346ad53e9a0b7e1bafb9612a85f1a80081b31c5c54542d7"
+}

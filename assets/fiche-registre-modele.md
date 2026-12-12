@@ -153,7 +153,8 @@ Fiche créée le : [DATE] par [NOM] — Dernière mise à jour : [DATE] par [NOM
 ## 5. Checklist finale avant remise
 
 - [ ] Régime identifié (STOP RÉGIME si frontière proche) ?
-- [ ] Responsable de traitement correctement désigné (attention CCAS, État) ;
+- [ ] Responsable de traitement désigné d'après les faits, sinon « à désigner »
+      (jamais une désignation probable ou « à confirmer ») ;
       responsable conjoint recherché ; « représentant » (art. 27) distingué de
       l'exécutif ?
 - [ ] Base légale ≠ consentement par défaut ; vérifiée ou « à vérifier » ?

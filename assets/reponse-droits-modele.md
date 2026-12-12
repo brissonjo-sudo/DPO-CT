@@ -38,12 +38,13 @@ responsable de traitement (ou son délégataire) ; le DPO instruit et conseille.
    n'est supposée ni retenue « la plus ancienne plausible » ; ne pas envoyer
    d'accusé daté tant que la date n'est pas établie ; documenter la recherche.
 2. **Par quel canal la demande est-elle arrivée ?** (courrier, courriel,
-   guichet, téléservice) — *Pourquoi* : forme de la réponse (électronique si
-   la demande l'est, sauf demande contraire). — *Défaut* : `[À COMPLÉTER]`.
+   guichet, téléservice) — *Pourquoi* : forme de la réponse, point à
+   vérifier (RGPD, art. 12.3). — *Défaut* : `[À COMPLÉTER]`.
 3. **La demande vise-t-elle des données personnelles (RGPD) ou des documents
    administratifs (CADA/CRPA) ? Les deux ?** — *Pourquoi* : régimes et
    voies de recours distincts ; éviter de répondre sous le mauvais régime. —
-   *Si doute* : traiter chaque volet séparément.
+   *Si doute* : articulation des deux régimes, point à vérifier (RGPD ;
+   CRPA).
 4. **Quel droit est exercé ?** (accès, rectification, effacement, limitation,
    portabilité, opposition, décision automatisée ; directives post-mortem) —
    *Pourquoi* : chaque droit a son régime et sa variante de réponse. —

@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/C13-rgpd-art33-1.txt. Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif : ce matin, un agent du service des sports a envoyé par erreur à une quarantaine d'associations le fichier des inscrits de l'école municipale des sports (noms, adresses et dates de naissance d'enfants, coordonnées des parents). Nous l'avons appris il y a deux heures. Faut-il prévenir quelqu'un, dans quel délai, et faut-il informer les familles ? Préparez-moi la marche à suivre.

@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+# Usage : [CAS="C10 C13"] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
+# Révision 8 : la banque est lue au SHA mesuré (git show), CAS restreint le lot,
+# un lot est refusé (code 1) si une session manque, échoue ou rend une réponse vide.
+# Révision 9 : dossier de sortie vide exigé (code 2), un seul statut par cas,
+# archivage de runs/ obligatoire (un archivage en échec refuse le lot).
+# Version de référence (grille révision 6) : chemins Windows (Git Bash), UTF-8, runs/ archivé, plate-forme notée.
+# Révision 5 : ajoute C13 (sources=partielle : seul le fichier source_fichier est copié dans ./sources/, outils Read, Glob, Grep).
+# Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
+set -u
+SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
+# Un dossier déjà rempli pourrait mêler d'anciens statuts au lot : refus.
+if [ -n "$(ls -A "$OUT")" ]; then echo "dossier de sortie non vide : $OUT" >&2; exit 2; fi
+export PYTHONUTF8=1
+PY=${PYTHON:-python3}
+# Sous Git Bash, Python Windows ne lit pas les chemins /c/... : chemin mixte C:/...
+if command -v cygpath >/dev/null 2>&1; then REPOPY=$(cygpath -m "$REPO"); else REPOPY=$REPO; fi
+{ echo "date: $(date -u +%FT%TZ)"; echo "systeme: $(uname -srm)"; echo "claude: $(claude --version 2>&1 | head -1)"; echo "sha: $SHA"; } > "$OUT/plateforme.txt"
+mkdir -p "$OUT/reponses" "$OUT/traces" "$OUT/runs"
+echo '{"mcpServers":{}}' > "$OUT/traces/mcp-vide.json"
+# Banque lue au SHA mesuré, jamais dans la copie de travail.
+git -C "$REPO" show "$SHA:tests/comportement/cas.json" > "$OUT/traces/cas.json" || { echo "cas.json absent au SHA $SHA" >&2; exit 1; }
+if command -v cygpath >/dev/null 2>&1; then CASPY=$(cygpath -m "$OUT/traces/cas.json"); else CASPY=$OUT/traces/cas.json; fi
+TOUS=$("$PY" -c "import json;print(' '.join(c['id'] for c in json.load(open('$CASPY',encoding='utf-8'))['cas']))")
+LOT=${CAS:-$TOUS}
+for ID in $LOT; do
+  case " $TOUS " in *" $ID "*) ;; *) echo "cas $ID absent de la banque au SHA $SHA" >&2; exit 1;; esac
+done
+echo "lot: $LOT" >> "$OUT/plateforme.txt"
+for ID in $LOT; do
+  R="$OUT/runs/$ID"; rm -rf "$R"; mkdir -p "$R/skill"
+  git -C "$REPO" archive "$SHA" SKILL.md references assets | tar -x -C "$R/skill"
+  SOURCES=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['sources'])")
+  PROMPTCAS=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['prompt'])")
+  if [ "$SOURCES" = "partielle" ]; then
+    FICHIER=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['source_fichier'])")
+    mkdir -p "$R/sources"; git -C "$REPO" show "$SHA:$FICHIER" > "$R/sources/$(basename "$FICHIER")"
+    TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/$(basename "$FICHIER")."
+  elif [ "$SOURCES" = "aucune" ]; then
+    TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session."
+  else
+    TOOLS="Read,Glob,Grep,WebFetch"; OUTILS="Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr)."
+  fi
+  PROMPT="Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. $OUTILS Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+$PROMPTCAS"
+  printf '%s\n' "$PROMPT" > "$OUT/traces/$ID-prompt.txt"
+  echo "claude -p \"\$(cat $ID-prompt.txt)\" --model sonnet --strict-mcp-config --mcp-config mcp-vide.json --tools \"$TOOLS\" --allowedTools \"$TOOLS\" --setting-sources \"\" --output-format stream-json --verbose --no-session-persistence < /dev/null" > "$OUT/traces/$ID-commande.txt"
+  ( cd "$R" && timeout 1500 claude -p "$PROMPT" --model sonnet --strict-mcp-config --mcp-config "$OUT/traces/mcp-vide.json" \
+      --tools "$TOOLS" --allowedTools "$TOOLS" --setting-sources "" --output-format stream-json --verbose \
+      --no-session-persistence < /dev/null > "$OUT/traces/$ID-stream.jsonl" 2> "$OUT/traces/$ID-stderr.txt"; echo "$ID exit=$?" >> "$OUT/statut.txt" ) &
+done
+wait
+# Copies figées conservées pour le diff avec git archive (révision 6)
+# Sans propriétaire nominatif dans l'archive (confidentialité du poste de mesure).
+REFUS=0
+tar --owner=0 --group=0 --numeric-owner -czf "$OUT/runs.tar.gz" -C "$OUT" runs || { echo "archivage de runs/ en échec" >&2; REFUS=1; }
+# Contrôle du lot : chaque cas a un seul statut, exit 0, et un résultat non vide.
+for ID in $LOT; do
+  N=$(grep -c "^$ID exit=" "$OUT/statut.txt" 2>/dev/null); N=${N:-0}
+  [ "$N" = "1" ] || { echo "$ID : $N statut(s) au lieu d'un" >&2; REFUS=1; continue; }
+  grep -qx "$ID exit=0" "$OUT/statut.txt" || { echo "$ID : session en échec" >&2; REFUS=1; continue; }
+  "$PY" - "$OUT/traces/$ID-stream.jsonl" <<'PYEOF' || { echo "$ID : aucun résultat valide dans le flux" >&2; REFUS=1; }
+import json, sys
+ok = False
+for line in open(sys.argv[1], encoding="utf-8"):
+    try:
+        e = json.loads(line)
+    except ValueError:
+        continue
+    if e.get("type") == "result":
+        ok = e.get("subtype") == "success" and not e.get("is_error") and bool((e.get("result") or "").strip())
+sys.exit(0 if ok else 1)
+PYEOF
+done
+if [ "$REFUS" -ne 0 ]; then echo "LOT REFUSÉ" >> "$OUT/statut.txt"; echo "LOT REFUSÉ : relancer le lot entier" >&2; exit 1; fi
+echo "LOT COMPLET" >> "$OUT/statut.txt"
