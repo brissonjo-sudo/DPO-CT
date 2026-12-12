@@ -12,7 +12,7 @@
 ## 1. Périmètre / Exclusions
 
 **Couvre** : la qualification d'une violation de données, la
-documentation des violations (art. 33.5 RGPD), la notification à la CNIL (art. 33
+documentation des violations (art. 33.5 RGPD), la notification à l'autorité de contrôle (art. 33
 RGPD), la communication aux personnes concernées (art. 34 RGPD) et la
 coordination de la remédiation. Les art. 33 et 34 sont cités d'après le
 texte lu sur cnil.fr le 2026-12-10 (§9) : à relire en session avant usage.
@@ -45,9 +45,16 @@ texte lu sur cnil.fr le 2026-12-10 (§9) : à relire en session avant usage.
 **Méthode** — Avant toute réponse sur une violation, si un outil de lecture
 est disponible, récupérer les art. 33 et 34 du RGPD et lister en fin de
 réponse les dispositions récupérées et non récupérées. Si la restitution de
-l'art. 33.1 ne contient pas les mots relatifs au délai (« dans les meilleurs
-délais », « après en avoir pris connaissance »), relancer une lecture ciblée
-de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
+l'art. 33.1 ne contient pas le délai et son point de départ, relancer une
+lecture ciblée par une demande neutre (« Restitue mot à mot l'art. 33,
+paragraphe 1 »), sans écrire dans la demande les mots attendus ; si la
+relance n'est pas faite, le signaler dans la ligne « Dispositions » ; à
+défaut, dates en champs (« date de l'incident », « date de connaissance »)
+sans phrase qui les relie au délai. Ne jamais compléter la restitution par
+la carte. Tant que la qualification reste ouverte, restituer les
+dispositions reçues sans les appliquer à l'indice ni dire ce qu'elles ne
+prévoient pas, puis : « Je n'applique pas ces textes à votre cas : la
+qualification reste ouverte. »
 
 ```
 0. INCIDENT CYBER EN COURS (ransomware, intrusion, exfiltration) ?
@@ -59,23 +66,29 @@ de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
    toute phrase qui traite ce volet, qui n'apparaît qu'une fois, dans cette
    BASCULE. Le DPO ne remédie pas : il qualifie la violation, conseille le
    responsable de traitement. Si `dsi-fpt` n'est pas
-   disponible : le dire et s'arrêter sur ce fond technique.
+   disponible : le dire et s'arrêter sur ce fond technique. La conservation
+   des traces jusqu'à la qualification est une recommandation du DPO (volet
+   données) ; leur gel, leur collecte et leur analyse relèvent de la BASCULE
+   vers `dsi-fpt` (disponibilité dans la même phrase). La décision sur les
+   traces ne se place pas dans la BASCULE.
 1. FIGER LES FAITS — que s'est-il passé, quand, sur quelles données,
    qui sait quoi ? Point de départ du délai de notification (T0) : RGPD,
    art. 33.1.
 2. QUALIFIER — qualification de l'événement (incident de sécurité,
    violation de données) : RGPD, définition de la violation.
 3. ÉVALUER LE RISQUE — grille §5.4.
-4. DOCUMENTATION — objet seul, sans dire qu'une fiche doit être tenue :
-   « Point à vérifier — documentation des violations — RGPD, art. 33.5 » ;
-   brouillon de fiche (livrable (a)) proposé sur demande.
-5. NOTIFICATION CNIL — conditions, délai et informations transmises après
+4. FICHE — proposée en une phrase (« je peux préparer la fiche de
+   documentation »), produite seulement si l'utilisateur la demande ; jamais
+   « je prépare » sans la produire. La formule « Point à vérifier —
+   documentation des violations — RGPD, art. 33.5 » se place seule, hors de
+   la liste des actions.
+5. NOTIFICATION À L'AUTORITÉ DE CONTRÔLE — conditions, délai et informations transmises après
    la notification initiale : RGPD, art. 33.1 et 33.4.
 6. COMMUNICATION AUX PERSONNES — conditions et délai : RGPD, art. 34.1.
-7. FAIRE REMÉDIER ET COORDONNER — la remédiation technique : BASCULE vers
+7. FAIRE REMÉDIER — la remédiation technique : BASCULE vers
    `dsi-fpt` (disponibilité à indiquer ; si absent : limite signalée, fond
-   non traité) et responsable de traitement ; le DPO coordonne les
-   articulations ANSSI / plainte / assurance (§5.6).
+   non traité) et responsable de traitement. Dépôt de plainte et déclaration
+   à l'assureur : décisions du responsable de traitement (§5.6).
 8. RETEX — volet organisationnel (carte securite-traitements.md) ; mise en
    œuvre technique : BASCULE vers `dsi-fpt` (disponibilité dans la même
    phrase).
@@ -99,11 +112,19 @@ recommande (garde-fou §5.2.a du `SKILL.md`).
   (responsable de traitement, DPO, DSI, prestataire). Deux variables
   distinctes ; le point de départ du délai de notification se fixe d'après
   la source (§5.2, point ouvert).
+- **Connaissance des faits** : « Quand et comment le responsable de
+  traitement a-t-il eu connaissance des faits ? (date, heure, personne) »,
+  sans substitut. La notion de connaissance reste le point à vérifier
+  « point de départ du délai de notification et notion de connaissance —
+  RGPD, art. 33.1 ».
+- **Destinataire erroné** (identité, interne ou externe) : `[À ÉTABLIR]` ;
+  aucun qualificatif de son identité ou de son habilitation dans les faits
+  établis.
 - **Responsable de traitement** concerné : commune, CCAS, EPCI, État (état
   civil, élections) ?
   > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ; `references/secteur-collectivites.md` ».
-- **Régime** : RGPD ou Police-Justice (fichier PM, vidéoverbalisation) ?
-  Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
+- **Régime** : RGPD ou Police-Justice, d'après la seule finalité du
+  traitement ? Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
   RÉGIME, `SKILL.md` §5.2.b).
   > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD ».
 - **Nature de l'atteinte** : confidentialité / intégrité / disponibilité.
@@ -124,12 +145,18 @@ délai de notification (T0) : RGPD, art. 33.1 (§5.2, point ouvert).
 ## 5. Règles métier
 
 ### 5.1 Définition large de la violation
+- **Faits établis** : destinataire erroné en champ (« Destinataire erroné
+  (identité, interne ou externe) : `[À ÉTABLIR]` ») ; aucun qualificatif de
+  son identité ou de son habilitation.
+- **Rattachement d'un indice nouveau à un incident antérieur** — RGPD,
+  art. 4 (définition de la violation de données) ; art. 33.
+  > Sortie sans texte reçu : « Point à vérifier — rattachement d'un indice nouveau à un incident antérieur — RGPD, art. 4 (définition de la violation de données) ; art. 33 ».
 - **Définition de la violation de données** — RGPD, définition de la
   violation de données (article des définitions, à identifier en session).
   > Sortie sans texte reçu : « Point à vérifier — définition de la violation de données (nature accidentelle ou illicite, rôle de la malveillance) — RGPD, définition de la violation de données (article des définitions, à identifier en session) ».
 
 ### 5.2 Le délai de notification et T0
-- **Délai de notification à la CNIL et motifs du retard** — RGPD,
+- **Délai de notification à l'autorité de contrôle et motifs du retard** — RGPD,
   art. 33.1.
   > Sortie sans texte reçu : « Point à vérifier — délai de notification, plafond et motifs du retard — RGPD, art. 33.1 ».
 
@@ -138,10 +165,9 @@ T0 :
   RGPD, art. 33.1 ; point ouvert (lignes directrices du CEPD).
   > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification et notion de connaissance — RGPD, art. 33.1 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 - **Ne jamais présumer T0.** T0 inconnu ou non établi : écrire
-  `[T0 À ÉTABLIR]`, ne calculer **aucune échéance calendaire**, poursuivre
-  la qualification.
-- Formule conditionnelle « T0 + délai » **seulement avec T0 établi** et
-  tracé.
+  `[T0 À ÉTABLIR]` ; **aucune échéance calendaire n'est calculée** ;
+  poursuivre la qualification. La date de prise de connaissance reste un
+  champ distinct.
 
 - **Informations transmises après la notification initiale** — RGPD, art. 33.4.
   > Sortie sans texte reçu : « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4 ».
@@ -151,7 +177,7 @@ T0 :
   > Sortie sans texte reçu : « Point à vérifier — week-ends et jours fériés dans le décompte du délai — RGPD, art. 33 ; règlement (CEE, Euratom) n° 1182/71 ; lignes directrices du CEPD (non lus) ».
 
 ### 5.3 Seuils de notification et de communication
-- **Seuil de notification à la CNIL et documentation des violations** —
+- **Seuil de notification à l'autorité de contrôle et documentation des violations** —
   RGPD, art. 33.1 et art. 33.5.
   > Sortie sans texte reçu : « Point à vérifier — seuil de notification à la CNIL et documentation des violations — RGPD, art. 33.1 et art. 33.5 ».
 - **Seuil et exceptions de la communication aux personnes** — RGPD,
@@ -183,15 +209,17 @@ T0 :
   > Sortie sans texte reçu : « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33.1, art. 33.2 et art. 28 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 
 ### 5.6 Canal et articulations
-- **Téléservice CNIL** de notification des violations : canal officiel —
-  vérifier l'URL et le formulaire en vigueur au moment de l'usage.
+- **Canal et formulaire** : seulement après la décision du responsable de
+  traitement de notifier ; aucune autre formule tant que l'art. 33 n'est pas
+  reçu.
+  > Sortie sans texte reçu : « Point à vérifier — autorité compétente et canal — RGPD, art. 55 ».
 - **ANSSI / dispositifs cyber** : articulation entre déclaration d'incident
   cyber et notification à la CNIL (appui technique : CSIRT régional,
   cybermalveillance.gouv.fr).
   > Sortie sans texte reçu : « Point à vérifier — articulation entre déclaration d'incident cyber et notification à la CNIL — régimes de déclaration d'incident applicables à la collectivité (ANSSI), à identifier en session ».
-- **Dépôt de plainte** : recommander au responsable de traitement en cas
-  d'origine malveillante ; utile à l'assurance et à l'enquête.
-- **Assurance cyber** : déclarer dans les délais contractuels de la police.
+- **Dépôt de plainte et déclaration à l'assureur** : décisions du
+  responsable de traitement ; aucun titulaire ni coordinateur désigné.
+  > Sortie sans texte reçu : « Point à vérifier — dépôt de plainte et déclaration à l'assureur — décision du responsable de traitement ; contrat d'assurance, à lire ».
 - **Paiement d'une rançon** : position publique : références ANSSI et CNIL,
   à dater.
   > Sortie sans texte reçu : « Point à vérifier — position publique sur le paiement d'une rançon — références ANSSI et CNIL, à dater ».
@@ -201,8 +229,7 @@ T0 :
   définition de la violation) ; **BASCULE vers `dsi-fpt`** pour le volet
   technique (disponibilité à indiquer ; si absent : limite signalée, fond
   non traité, §3) ; risque à qualifier sur les données réellement affectées
-  (§5.4) ; dérouler §5.6 en parallèle du délai de notification, une fois T0
-  établi.
+  (§5.4) ; dérouler §5.6 en parallèle du délai de notification.
   > Sortie sans texte reçu : « Point à vérifier — qualification d'une atteinte par ransomware — RGPD, définition de la violation de données (article des définitions, à identifier en session) ».
 - **Mail collectif en CC au lieu de CCI** : qualification et risque à
   évaluer selon la liste réelle des destinataires (§5.4).
@@ -217,7 +244,8 @@ T0 :
   art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD.
   > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD ».
 
-Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
+Afficher le STOP RÉGIME (`SKILL.md` §5.2.b) ; la ligne de régime dépend de
+la seule finalité du traitement.
 
 ---
 
@@ -237,7 +265,7 @@ Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
 
 Textes relus à la source le 2026-12-10 (§9) : à relire en session avant
 tout usage en acte (matrice §2.2 du `SKILL.md`). Aucune échéance
-calendaire sans T0 établi.
+calendaire n'est calculée.
 > Sortie sans texte reçu : « Point à vérifier — acteurs, échéances et conditions du tableau de procédure de notification — RGPD, art. 33 et art. 34 ».
 
 ---
@@ -319,7 +347,7 @@ Vérifier la source officielle avant de conclure sur :
   ÉTABLIR]` si T0 inconnu).
   > Sortie sans texte reçu : « Point à vérifier — contenu de la notification — RGPD, art. 33.3 ».
   > Sortie sans texte reçu : « Point à vérifier — documentation des violations — RGPD, art. 33.5 ».
-- **Sortie externe** (notification CNIL, communication aux personnes) :
+- **Sortie externe** (notification à l'autorité de contrôle, communication aux personnes) :
   brouillon soumis à revue humaine obligatoire avant envoi (`SKILL.md` §8).
 - Communication aux personnes : contenu et langage (RGPD, art. 34).
   > Sortie sans texte reçu : « Point à vérifier — contenu et langage de la communication aux personnes — RGPD, art. 34 ».
@@ -341,7 +369,10 @@ Vérifier la source officielle avant de conclure sur :
 0. Incident cyber : BASCULE vers `dsi-fpt` annoncée avec sa disponibilité ;
    ou limite signalée et arrêt sur le fond technique si le skill est absent ?
 1. T0 de connaissance daté et tracé, distinct de la date de l'incident —
-   ou `[T0 À ÉTABLIR]` et aucune échéance calendaire ?
+   ou `[T0 À ÉTABLIR]` et aucune échéance calendaire ? Restitution de
+   l'art. 33.1 relancée par une demande neutre si elle ne contient pas le
+   délai et son point de départ, ou relance non faite signalée dans la ligne
+   « Dispositions » ?
 2. Régime identifié (RGPD / Police-Justice) — STOP RÉGIME affiché si
    frontière proche ?
 3. Responsable de traitement désigné d'après les faits, sinon « à désigner »

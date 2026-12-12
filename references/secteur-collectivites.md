@@ -70,9 +70,12 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 ## 4. Variables à lever
 
 - **Responsable de traitement réel** : statut du CCAS, responsabilité de traitement de la commune, du CCAS et de l'État — CASF ; RGPD, art. 4 point 7 et art. 26.
-  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS (personne
-  > morale distincte ou non), responsabilité de traitement de la commune, du
-  > CCAS et de l'État — CASF ; RGPD, art. 4 point 7 et art. 26 ».
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS,
+  > responsabilité de traitement de la commune, du CCAS et de l'État — CASF ;
+  > RGPD, art. 4 point 7 et art. 26 ».
+  Formule de statut d'un établissement (CCAS, etc.) : écrite seulement si la
+  demande nomme l'établissement ; aucune condition (« si », « s'il s'agit de »)
+  dans l'objet, de fait ou de droit.
 - **Régime** : RGPD ou Police-Justice → `analyse-situation.md` §2.
 - **Texte sectoriel applicable** et ce qu'il fixe (durée, publicité,
   destinataires, caractère obligatoire).
@@ -232,6 +235,16 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > Sortie sans texte reçu : « Point à vérifier — finalités admises pour
   > badgeage, géolocalisation et surveillance des locaux ; catégorie des
   > données syndicales — doctrine CNIL (version datée) ; RGPD, art. 9 ».
+- **Surveillance d'agents (mesures conservatoires)** — suspendre seulement les
+  opérations nouvelles sur les données : collecte, consultation, extraction,
+  communication. La liste de ce qu'il faut arrêter ne vise que ces opérations :
+  ni décision, ni façon dont la surveillance pourrait être conduite. Aucune
+  phrase n'annonce ni ne résume les renvois hors de la ligne de BASCULE (pas de
+  « services compétents », « volets confiés », « ci-dessous »). Éléments déjà
+  recueillis : champ « Collecte déjà commencée : `[À ÉTABLIR]` (qui, quoi,
+  quand) » ; ni « conserver » ni « détruire ».
+  > Sortie sans texte reçu : « Point à vérifier — sort des données déjà
+  > recueillies — RGPD, art. 5.1 e et 17 ».
 - **Information des agents pour un dispositif de contrôle mis en place par l'employeur** — RGPD, art. 13.1 et 14.1.
   > Sortie sans texte reçu : « Point à vérifier — information des agents pour
   > un dispositif de contrôle — RGPD, art. 13.1 et 14.1 ».
@@ -244,12 +257,15 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   porté en service : lunettes, montre, dictaphone) — distinguer le champ du
   RGPD de la responsabilité. **Détermination du responsable de traitement pour une captation, opération par opération** — RGPD, art. 4 point 7 et art. 26.1.
   > Sortie sans texte reçu : « Point à vérifier — détermination du responsable
-  > de traitement pour une captation par un agent — RGPD, art. 4 point 7 et
-  > art. 26.1 ».
+  > de traitement pour une captation par un agent, opération par opération
+  > (captation, conservation, diffusion, réutilisation) — RGPD, art. 4 point 7
+  > et art. 26.1 ».
   - **l'agent, à ses propres fins** : exception d'activité personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ; CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14.
     > Sortie sans texte reçu : « Point à vérifier — exception d'activité
     > personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ;
     > CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14 ».
+    Formule reprise mot pour mot, identifiants compris (C-212/13 ; déclaration
+    CEPD 1/2026, points 13 et 14) ; jamais réduite à une mention générique.
   - **la collectivité** : responsabilité de la collectivité pour une captation initiée par un agent, base légale et utilisation ultérieure — RGPD, art. 4 point 7, art. 5.1.c et art. 6.
     > Sortie sans texte reçu : « Point à vérifier — responsabilité de la
     > collectivité pour une captation initiée par un agent, base légale et
