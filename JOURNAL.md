@@ -239,3 +239,24 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
 - Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
   reste **non qualifiée** (8/12 pour 9/12).
+
+### 2026-12-12 — v0.2.6 : contre-relecture de `49d0b83`, P1 et P2, mesure ciblée de `2862a6a`
+- Type : mesure
+- Branche : (transverse) — `SKILL.md` §5.3, validateur, lanceur de mesure,
+  banque (C14), grille révision 8
+- Contexte (anonymisé) : la contre-relecture de `49d0b83` recommande de
+  garder le plugin en 0.2.3, de retirer la tournure fautive du contre-exemple
+  restitué par C13 (P1) et de séparer l'effet du skill de celui des sources
+  et de l'environnement (P2). Décision de l'auteur : appliquer P1 et P2 et
+  rejouer C10 et C13.
+- Constat :
+  - C13 réussi aux deux essais ; la tournure retirée ne réapparaît pas ;
+  - C10 réussi aux deux essais, en partie grâce aux textes restitués ;
+  - C14 (source figée) : la définition de la donnée personnelle, non
+    fournie, est énoncée une fois sur deux : cause propre au skill.
+- Action : mesure consignée (`tests/comportement/resultats-2862a6a.md`) ;
+  corrections AD1 à AD8 proposées, AD7 appliquée.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  reste **non qualifiée** ; aucune mesure de la banque entière depuis
+  `1e5e6d2`.

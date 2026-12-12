@@ -197,6 +197,23 @@ l'auteur le 2026-12-11.
   sous Linux avec Claude Code 2.1.346 : comparaison avec les mesures
   précédentes indicative. Détail : `tests/comportement/resultats-1e5e6d2.md`.
 
+### Modifié après la contre-relecture de `49d0b83` (décision de l'auteur, 2026-12-12 ; grille révision 8)
+- **P1** `SKILL.md` §5.3 : le contre-exemple sur la notification ne reproduit
+  plus la tournure fautive restituée par C13. Validateur : tournures déjà
+  reproduites en mesure interdites dans la copie déployée (test ajouté).
+- **P2** `run_mesure.sh` : banque lue au SHA mesuré, lot restreint (`CAS`),
+  lot refusé si une session manque, échoue ou rend une réponse vide. Cas C14
+  (hors taux, non bloquant) : demande de C10 avec une source figée (RGPD,
+  art. 12.3, 12.4, 15.1 à 15.4). `traces_stream.py` : dossier de mesure en
+  chemin absolu (AD7).
+
+### Mesuré : `2862a6a`, lot C10, C13, C14 (2026-12-12 ; grille révision 8)
+- C10 réussi aux deux essais, C13 réussi aux deux essais (première fois),
+  C14 réussi à un essai sur deux (critère 11 : définition non reçue). Aucun
+  échec aux critères 5 et 7. Lot restreint : ni taux sur 12, ni
+  qualification, ni ré-épinglage. Détail :
+  `tests/comportement/resultats-2862a6a.md`.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

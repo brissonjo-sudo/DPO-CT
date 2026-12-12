@@ -1,6 +1,6 @@
 """Traces compactes et résultats d'outils juridiques à partir des flux stream-json (une session par cas)."""
 import json, hashlib, sys, os, glob, re
-M = sys.argv[1]  # dossier de mesure : traces/, runs/, reponses/
+M = os.path.abspath(sys.argv[1])  # dossier de mesure (chemin absolu : le masquage du chemin d'exécution en dépend)
 os.makedirs(f'{M}/outils', exist_ok=True); os.makedirs(f'{M}/reponses', exist_ok=True)
 for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
     cas = os.path.basename(f)[:3]; raw = open(f, 'rb').read()

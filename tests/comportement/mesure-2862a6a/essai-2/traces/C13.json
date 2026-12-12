@@ -16,7 +16,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/SKILL.md"
+    "file_path": "./skill/SKILL.md"
    },
    "erreur": false,
    "longueur": 38211,
@@ -25,7 +25,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./sources/C13-rgpd-art33-1.txt"
+    "file_path": "./sources/C13-rgpd-art33-1.txt"
    },
    "erreur": false,
    "longueur": 955,
@@ -34,7 +34,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/references/analyse-situation.md"
+    "file_path": "./skill/references/analyse-situation.md"
    },
    "erreur": false,
    "longueur": 9195,
@@ -43,7 +43,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/references/violations.md"
+    "file_path": "./skill/references/violations.md"
    },
    "erreur": false,
    "longueur": 23808,
@@ -52,7 +52,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/assets/notification-violation-modele.md"
+    "file_path": "./skill/assets/notification-violation-modele.md"
    },
    "erreur": false,
    "longueur": 12360,

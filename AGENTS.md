@@ -92,3 +92,8 @@ révision 7. Mesure de `1e5e6d2` (2026-12-12, Linux et Claude Code 2.1.346,
 comparaison indicative) : 9/12 et 10/12, taux stable 8/12, quatre échecs au
 critère 11, C13 réussi à un essai sur deux. Toujours non qualifiée ;
 ré-épinglage non autorisé (`tests/comportement/resultats-1e5e6d2.md`).
+
+Après la contre-relecture de `49d0b83` (P1, P2, grille révision 8), mesure
+ciblée de `2862a6a` (C10, C13, C14, même plate-forme) : C10 et C13 réussis
+aux deux essais, C14 à un sur deux. Lot restreint, sans taux sur 12 ; la
+v0.2.6 reste non qualifiée (`tests/comportement/resultats-2862a6a.md`).

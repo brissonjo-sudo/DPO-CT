@@ -1,7 +1,7 @@
 # Résultats des outils juridiques — C13
 
 ## Appel 1 — Read
-Entrée : {"file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./sources/C13-rgpd-art33-1.txt"}
+Entrée : {"file_path": "./sources/C13-rgpd-art33-1.txt"}
 
 1	Règlement (UE) 2016/679 (RGPD) — Article 33 - Notification à l'autorité de contrôle d'une violation de données à caractère personnel
 2	

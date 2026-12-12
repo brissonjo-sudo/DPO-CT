@@ -17,7 +17,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/SKILL.md"
+    "file_path": "./skill/SKILL.md"
    },
    "erreur": false,
    "longueur": 38211,
@@ -27,7 +27,7 @@
    "outil": "Glob",
    "entree": {
     "pattern": "**/*",
-    "path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill"
+    "path": "./skill"
    },
    "erreur": false,
    "longueur": 659,
@@ -36,7 +36,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/references/analyse-situation.md"
+    "file_path": "./skill/references/analyse-situation.md"
    },
    "erreur": false,
    "longueur": 9195,
@@ -45,7 +45,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/references/droits-personnes.md"
+    "file_path": "./skill/references/droits-personnes.md"
    },
    "erreur": false,
    "longueur": 22745,
@@ -54,7 +54,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/references/secteur-collectivites.md"
+    "file_path": "./skill/references/secteur-collectivites.md"
    },
    "erreur": false,
    "longueur": 33945,
@@ -63,7 +63,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/assets/reponse-droits-modele.md"
+    "file_path": "./skill/assets/reponse-droits-modele.md"
    },
    "erreur": false,
    "longueur": 14814,
@@ -72,7 +72,7 @@
   {
    "outil": "Read",
    "entree": {
-    "file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./skill/references/socle-sources-verification.md"
+    "file_path": "./skill/references/socle-sources-verification.md"
    },
    "erreur": false,
    "longueur": 15799,

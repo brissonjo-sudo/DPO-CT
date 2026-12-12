@@ -1,7 +1,7 @@
 # Résultats des outils juridiques — C14
 
 ## Appel 1 — Read
-Entrée : {"file_path": "/tmp/claude-0/s/815161460415/scratchpad/mesure-2862a6a/./sources/C14-rgpd-art12-3-4-art15.txt"}
+Entrée : {"file_path": "./sources/C14-rgpd-art12-3-4-art15.txt"}
 
 1	Règlement (UE) 2016/679 (RGPD) — extraits des articles 12 et 15
 2	

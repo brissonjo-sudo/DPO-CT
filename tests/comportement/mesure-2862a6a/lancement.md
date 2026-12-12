@@ -31,3 +31,12 @@ Essais 1 et 2 : 3 sessions sur 3 chacun, `exit=0`, contrôle du lot :
 ## Incidents
 
 Aucun.
+
+## Correction après notation
+
+Le correcteur a relevé (AD7) que `traces_stream.py`, lancé avec un chemin
+relatif, laissait dans `traces/Cxx.json` et `outils/Cxx-outils.md` un
+préfixe de chemin temporaire du conteneur (sans nom d'utilisateur). Le
+préfixe a été remplacé par `./` dans ces fichiers après la notation (les
+empreintes portent sur les textes restitués, non sur ces chemins) et
+`traces_stream.py` calcule désormais le dossier de mesure en chemin absolu.
