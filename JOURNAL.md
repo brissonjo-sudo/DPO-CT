@@ -349,3 +349,24 @@ Une entrée par cas, au format ci-dessous.
   est **autorisée au ré-épinglage au sens de la grille** ; la décision
   revient à l'auteur, après relecture du DPO humain et au vu de la mesure
   de confirmation.
+
+### 2026-12-12 — v0.2.6 : confirmation de `68eeb47` (second lot), 12/12
+- Type : mesure
+- Branche : (transverse) — aucune modification du skill entre les deux lots
+- Contexte (anonymisé) : résultat 12/12 du premier lot jugé fragile par les
+  correcteurs ; second lot du même commit, mêmes conditions, pour éprouver
+  sa stabilité avant la décision de l'auteur.
+- Constat :
+  - 12/12 et 12/12, **taux stable 12/12** ; aucun échec aux critères 5, 7
+    et 11 sur C01 à C12 ; C13 réussi aux deux essais ;
+  - C14 (hors taux, non bloquant) : un échec au critère 11 en e1 ;
+  - incident : premier lancement de l'essai 1 refusé (limite d'usage),
+    relancé en entier ; lot refusé ni versé ni noté.
+- Action : mesure consignée (`tests/comportement/resultats-68eeb47-b.md`) ;
+  corrections proposées reportées à la version suivante pour ne pas changer
+  la copie mesurée.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée précédente :
+  l'autorisation de ré-épingler au sens de la grille est **confirmée** ;
+  la décision de ré-épingler `68eeb47` et de fusionner la PR revient à
+  l'auteur, après relecture du DPO humain.

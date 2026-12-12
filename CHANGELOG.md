@@ -332,6 +332,19 @@ l'auteur le 2026-12-11.
   relecture automatique sur `SKILL.md` l. 51 (réserve « s'il en existe un »
   absente de la posture transverse).
 
+### Mesuré : `68eeb47`, second lot (2026-12-12 ; confirmation, grille révision 9)
+- Même commit, mêmes conditions : taux stable **12/12** (12/12 et 12/12),
+  aucun échec aux critères 5, 7 et 11 sur C01 à C12, C13 réussi aux deux
+  essais ; autorisation de ré-épingler au sens de la grille **confirmée**
+  (48 essais de C01 à C12, 4 de C13). C14 (hors taux, non bloquant) : un
+  échec au critère 11 (rubrique conditionnelle de la trame (a) du modèle de
+  réponse aux droits). Premier lancement de l'essai 1 refusé (limite
+  d'usage en C11), relancé en entier. Détail :
+  `tests/comportement/resultats-68eeb47-b.md`.
+- Corrections reportées à la version suivante, avec nouvelle mesure : AH1
+  à AH11 et AI1 à AI12 des notations ; réserve « s'il en existe un » de
+  `SKILL.md` l. 51 ; précision sur l'extension dans le gabarit de branche.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

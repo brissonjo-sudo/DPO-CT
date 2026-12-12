@@ -122,3 +122,11 @@ pour la première fois. Résultat jugé fragile par les correcteurs ; mesure
 de confirmation du même commit engagée. Le ré-épinglage reste une décision
 de l'auteur, après relecture du DPO humain
 (`tests/comportement/resultats-68eeb47.md`).
+
+Mesure de confirmation du même commit `68eeb47` (second lot) : 12/12 et
+12/12, **taux stable 12/12**, aucun échec aux critères 5, 7 et 11 sur C01 à
+C12, C13 réussi aux deux essais ; un échec au critère 11 en C14 (hors taux,
+non bloquant). L'autorisation de ré-épingler au sens de la grille est
+**confirmée** ; la décision reste à l'auteur, après relecture du DPO
+humain. Corrections proposées reportées à la version suivante
+(`tests/comportement/resultats-68eeb47-b.md`).
