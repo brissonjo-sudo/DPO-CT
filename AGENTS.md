@@ -50,7 +50,13 @@ Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
 - v0.2.4 (2026-12-07) : captation par un agent, listes nominatives ;
 - **v0.2.5 (2026-12-10)** : review complète (`docs/review-2026-12-10.md`),
   corrections juridiques et de structure, règle de sortie et BASCULE dans le
-  skill, validateur étendu.
+  skill, validateur étendu ;
+- **v0.2.6 (2026-12-11)** : contenu des règles rangé dans
+  `references/interne/` (puis `docs/interne/`, hors de la copie déployée),
+  cartes réduites au thème et à la formule de sortie,
+  renvois contrôlés ; seuil de qualification fixé (grille révision 4).
+  Mesure de `99d9170` : 9/12 et 9/12, taux stable 8/12 pour un seuil de
+  9/12 ; non qualifiée (`tests/comportement/resultats-99d9170.md`).
 
 Mesure : une banque interne de 12 cas fictifs et sa grille
 (`tests/comportement/`) mesurent le skill **seul**, hors plugin. Aucune
@@ -71,3 +77,48 @@ Après réécriture des cartes en thèmes (bloc « Carte interne »), mesure de
 `6f93bbe` en deux essais isolés par cas (grille révision 3) : 8/12 et 4/12,
 taux stable 4/12. Toujours non qualifiée ; causes restantes dans
 `tests/comportement/resultats-6f93bbe.md` §4.
+
+Mesures suivantes de la v0.2.6, en deux essais isolés par cas (seuil 9/12) :
+`aa1a586` taux stable 7/12 (grille révision 5 ; 2/12 en renotation révision
+6), `bed688e` 3/12 et `e32e0ad` 6/12 (grille révision 6). Ré-épinglage non
+autorisé ; toujours non qualifiée. Causes restantes dans
+`tests/comportement/resultats-e32e0ad.md` §3 : W1 à W7 appliqués à `cc33546`,
+non mesurés ; W8 (grille révision 7) en attente de décision de l'auteur.
+
+Suite, qui supersède le paragraphe précédent : les mesures de `cc33546`,
+`4776792` et `3b6cc1f` (11/12) puis de `c7c7ff5` (8/12) ont suivi, et une
+règle par catégorie sur la forme des décisions a été appliquée avec la grille
+révision 7. Mesure de `1e5e6d2` (2026-12-12, Linux et Claude Code 2.1.346,
+comparaison indicative) : 9/12 et 10/12, taux stable 8/12, quatre échecs au
+critère 11, C13 réussi à un essai sur deux. Toujours non qualifiée ;
+ré-épinglage non autorisé (`tests/comportement/resultats-1e5e6d2.md`).
+
+Après la contre-relecture de `49d0b83` (P1, P2, grille révision 8), mesure
+ciblée de `2862a6a` (C10, C13, C14, même plate-forme) : C10 et C13 réussis
+aux deux essais, C14 à un sur deux. Lot restreint, sans taux sur 12 ; la
+v0.2.6 reste non qualifiée (`tests/comportement/resultats-2862a6a.md`).
+
+Contre-exemples réécrits en catégories et corrections des notations
+(grille révision 9, plate-forme de référence fixée) : mesure de `e789ab2`,
+11/12 et 11/12, **taux stable 10/12, banque qualifiée** ; deux échecs au
+critère 11, ré-épinglage non autorisé ; C13 réussi aux deux essais
+(`tests/comportement/resultats-e789ab2.md`).
+
+Après correction des deux causes bloquantes et de la ligne de régime,
+mesure de `7a135fe` : 11/12 et 11/12, **taux stable 10/12, banque
+qualifiée** ; les causes corrigées ne se reproduisent pas, deux échecs
+nouveaux au critère 11 (C09, C11), ré-épinglage non autorisé ; C13 réussi
+aux deux essais (`tests/comportement/resultats-7a135fe.md`).
+
+Après correction de ces deux causes, mesure de `4f099a8` : 11/12 et 11/12,
+**taux stable 10/12, banque qualifiée** ; un échec au critère 11 (C11) et
+un au critère 7 (C09), ré-épinglage non autorisé ; C13 réussi aux deux
+essais (`tests/comportement/resultats-4f099a8.md`).
+
+Après correction de ces causes, mesure de `68eeb47` : 12/12 et 12/12,
+**taux stable 12/12**, aucun échec aux critères 5, 7 et 11, C13 réussi aux
+deux essais : **ré-épinglage autorisé au sens de la grille** (révision 5),
+pour la première fois. Résultat jugé fragile par les correcteurs ; mesure
+de confirmation du même commit engagée. Le ré-épinglage reste une décision
+de l'auteur, après relecture du DPO humain
+(`tests/comportement/resultats-68eeb47.md`).

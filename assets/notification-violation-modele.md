@@ -1,4 +1,4 @@
-# Générateur — Violation de données : registre interne, notification CNIL, communication aux personnes
+# Générateur — Violation de données : fiche de documentation, notification CNIL, communication aux personnes
 
 > **Revue humaine obligatoire avant envoi : relecture et validation par le DPO
 > humain ; la décision appartient au responsable de traitement ; ce document
@@ -20,18 +20,21 @@
 ## 1. Objet et cas d'usage
 
 Produire, en situation de violation de données (art. 33 et 34 RGPD), jusqu'à
-trois livrables : **(a)** la fiche du registre interne des violations,
+trois livrables : **(a)** une fiche de documentation de la violation
+(brouillon sur demande ; sa tenue n'est pas présentée comme une obligation
+sans texte reçu : point à vérifier, RGPD, art. 33.5),
 **(b)** le contenu de la notification à la CNIL, **(c)** le squelette de
 communication aux personnes concernées (conditions : art. 34, à lire en
 session). Contexte souvent urgent : aller à l'essentiel. Distinguer la date
 des faits, la date de découverte et la date de **prise de connaissance** par
-le responsable de traitement (T0) ; le point de départ du délai de
-notification se lit à l'art. 33.1 en session, sinon il reste un point à
-vérifier.
+le responsable de traitement (T0). Le point de départ du délai de
+notification est un objet distinct, à lire à l'art. 33.1 en session ; sans
+texte reçu, point à vérifier.
 
-Notification à l'autorité (b) et communication aux personnes (c) sont
-**évaluées et décidées séparément** ; le seuil de chacune se lit en session
-(art. 33.1 et 34.1). Ne pas faire de l'une le préalable de l'autre.
+Notification à l'autorité (b) et communication aux personnes (c) sont deux
+livrables distincts. Leurs conditions et leur articulation se lisent en
+session (RGPD, art. 33 et 34) ; sans texte reçu, ce sont des points à
+vérifier.
 
 ## 2. Questions à poser une à une
 
@@ -44,21 +47,19 @@ Notification à l'autorité (b) et communication aux personnes (c) sont
    violation. — *Si flou* : lister les faits certains vs incertains.
 2. **Quand le responsable de traitement a-t-il pris connaissance de la
    violation (T0) ?** (date et heure ; ≠ date des faits, ≠ date de découverte
-   par un service ou par un sous-traitant) — *Pourquoi* : point de départ du
-   délai de notification, à lire à l'art. 33.1 RGPD en session (texte lu sur
+   par un service ou par un sous-traitant) — *Pourquoi* : date à confronter à
+   l'art. 33.1 RGPD lu en session (texte lu sur
    cnil.fr le 2026-12-10 par l'auteur — à relire avant usage). — *Si
    inconnu* : laisser T0 = `[INCONNU]`, demander quand et comment le
    responsable de traitement a été informé de la violation ; ne jamais le déduire de la date de
-   l'incident ni retenir une date « plausible » ; poursuivre confinement et
-   documentation sans attendre.
+   l'incident ni retenir une date « plausible » ; poursuivre la collecte
+   des faits.
 3. **Quelles données sont concernées ?** (catégories, données sensibles,
    mineurs) — *Pourquoi* : fonde l'évaluation du risque et le contenu de la
-   notification. — *Si inconnu* : « en cours de qualification » ;
-   possibilité de compléter la notification ultérieurement : art. 33.4, à
-   lire en session.
+   notification. — *Si inconnu* : `[INCONNU — à établir]`.
 4. **Combien de personnes sont concernées ?** (volumes approximatifs) —
-   *Pourquoi* : contenu de la notification. — *Si inconnu* : « en cours de
-   qualification ».
+   *Pourquoi* : contenu de la notification. — *Si inconnu* :
+   `[INCONNU — à établir]`.
 5. **Qui est le responsable de traitement du traitement touché ?** —
    *Pourquoi* : c'est lui qui notifie et décide. — *Défaut* : `[À COMPLÉTER]`.
 6. **Quelles sont les conséquences probables pour les personnes ?**
@@ -70,7 +71,7 @@ Notification à l'autorité (b) et communication aux personnes (c) sont
    présumée (« données sociales » ne prouve pas à lui seul la présence de
    données de santé).
 7. **Quelles mesures ont été prises ou sont proposées ?** (confinement,
-   correction, prévention) — *Pourquoi* : registre + notification. —
+   correction, prévention) — *Pourquoi* : fiche (a) + notification. —
    *Défaut* : « aucune mesure communiquée » = constat signalé, pas invention.
 8. **Un sous-traitant est-il à l'origine ou informé ?** — *Pourquoi* : rôle
    et délai du sous-traitant à lire à l'art. 33.2 RGPD en session (texte lu
@@ -82,17 +83,18 @@ Notification à l'autorité (b) et communication aux personnes (c) sont
 
 ## 3. Gabarits des documents finaux
 
-### (a) Fiche de registre interne des violations
+### (a) Fiche de documentation de la violation (brouillon sur demande)
 
 ```
-REGISTRE DES VIOLATIONS — FICHE N° [N°] — [COLLECTIVITÉ]
+DOCUMENTATION D'UNE VIOLATION — FICHE N° [N°] — [COLLECTIVITÉ]
 Faits et nature : [DESCRIPTION — confidentialité / intégrité / disponibilité]
 Date des faits : [DATE] — Date de découverte : [DATE]
 T0 — date de PRISE DE CONNAISSANCE par le responsable de traitement :
   [DATE + HEURE / INCONNU — à établir]
   → Délai de notification : [À REPRENDRE de l'art. 33.1 RGPD lu en session —
     sinon : point à vérifier, délai et point de départ de la notification,
-    RGPD art. 33.1] ; motifs du retard : [SI DÉLAI DÉPASSÉ]
+    RGPD art. 33.1] ; dépassement du délai : [CONSÉQUENCE À REPRENDRE de
+    l'art. 33.1 lu en session]
   → Échéance calendaire : [NON CALCULÉE tant que T0 est inconnu ou que
     l'art. 33.1 n'a pas été lu en session / DATE + HEURE sinon]
 Origine : [interne / sous-traitant [NOM], informé le [DATE] / externe / indéterminée]
@@ -100,14 +102,11 @@ Données concernées : [CATÉGORIES, dont sensibles : OUI/NON]
 Personnes concernées : [CATÉGORIES — VOLUME APPROXIMATIF]
 Conséquences probables : [ANALYSE sur données connues]
 Mesures prises : [LISTE + DATES] — Mesures proposées : [LISTE]
-Évaluation du risque pour les personnes : [ABSENT / RISQUE / RISQUE ÉLEVÉ — motifs]
-DÉCISION (responsable de traitement, sur avis du DPO), deux décisions distinctes :
-  - Notification CNIL : [OUI le [DATE] / NON] — MOTIVATION : [MOTIFS —
-    obligatoire aussi en cas de non-notification]
-  - Communication aux personnes : [OUI / NON / NON NÉCESSAIRE — exception
-    invoquée : [À REPRENDRE de l'art. 34.3 RGPD lu en session]] —
-    MOTIVATION : [MOTIFS]
-Avis du DPO : [RECOMMANDATION] — Clôture de la fiche : [DATE]
+Évaluation du risque pour les personnes : [ABSENT / RISQUE / RISQUE ÉLEVÉ — faits retenus]
+Décision du responsable de traitement : [CHAMP — renseigné après la
+  décision ; contenu d'après les art. 33 et 34 RGPD lus en session, sinon
+  points à vérifier]
+Avis du DPO : [CHAMP — renseigné après l'avis] — Clôture de la fiche : [DATE]
 ```
 
 ### (b) Contenu de la notification CNIL
@@ -116,32 +115,24 @@ Avis du DPO : [RECOMMANDATION] — Clôture de la fiche : [DATE]
 > DPO humain ; la décision de notifier appartient au responsable de
 > traitement ; ce document est un brouillon d'aide à la décision.**
 
-À déposer sur le **téléservice de notification de la CNIL** (cnil.fr). Si
-toutes les informations ne sont pas disponibles en même temps : possibilité
-de **notifier par étapes** à lire à l'art. 33.4 RGPD en session (texte lu sur
-cnil.fr le 2026-12-10 par l'auteur — à relire avant usage) ; l'indiquer dans
-la notification.
+À déposer sur le **téléservice de notification de la CNIL** (cnil.fr). Les
+rubriques de la notification ne sont **pas fixées par ce modèle** : elles se
+reprennent du contenu minimal de l'art. 33.3 RGPD **lu en session** et des
+rubriques du téléservice. Sans texte reçu, ne pas produire de trame de
+notification : remettre la fiche (a) et le point à vérifier « contenu minimal
+de la notification — RGPD, art. 33.3 ». La transmission d'informations après
+la notification initiale est un point à vérifier (RGPD, art. 33.4).
 
 ```
-NOTIFICATION DE VIOLATION — [COLLECTIVITÉ] — [INITIALE / COMPLÉMENTAIRE]
-1. Nature de la violation : [FAITS, TYPE, DATES — dont date de prise de
-   connaissance par le responsable de traitement ; si le délai lu à
-   l'art. 33.1 est dépassé : motifs du retard]
-2. Catégories et nombre approximatif de personnes concernées : [X]
-   Catégories et nombre approximatif d'enregistrements : [X]
-3. Nom et coordonnées du DPO (ou autre point de contact) : [NOM, FONCTION,
-   TÉL., COURRIEL]
-4. Conséquences probables de la violation : [ANALYSE sur données connues]
-5. Mesures prises ou proposées pour remédier à la violation, y compris, le cas
-   échéant, pour en atténuer les conséquences négatives : [LISTE]
-[SI NOTIFICATION PAR ÉTAPES : informations manquantes et échéance prévisionnelle des compléments]
+NOTIFICATION DE VIOLATION — [COLLECTIVITÉ]
+[RUBRIQUES : À REPRENDRE de l'art. 33.3 RGPD lu en session et du téléservice]
+Faits établis (d'après la fiche (a)) : [FAITS ET DATES, dont T0]
 ```
 
 **Points à vérifier avant envoi** (hors du document — à ne pas reproduire) :
-contenu minimal de l'art. 33.3 RGPD (points a à d, texte lu sur cnil.fr le
-2026-12-10 — à relire en session avant usage) ; T0 établi ou, à défaut,
-mention explicite qu'il reste à établir ; rubriques du téléservice en vigueur ;
-régime applicable (STOP RÉGIME).
+contenu minimal de la notification (RGPD, art. 33.3) ; T0 établi ou, à
+défaut, mention explicite qu'il reste à établir ; rubriques du téléservice en
+vigueur ; régime applicable (STOP RÉGIME).
 
 ### (c) Communication aux personnes concernées (conditions : art. 34, à lire en session)
 
@@ -149,13 +140,11 @@ régime applicable (STOP RÉGIME).
 > DPO humain ; la décision de communiquer appartient au responsable de
 > traitement ; ce document est un brouillon d'aide à la décision.**
 
-Évaluée et décidée séparément de (b) : ne pas attendre l'achèvement de la
-notification à la CNIL. Seuil et délai (art. 34.1), exceptions (art. 34.3),
-pouvoir de la CNIL (art. 34.4) et forme (art. 34.2) : à lire en session
-avant toute recommandation ; sans texte reçu, ce sont des points à vérifier
-(objet + source), sans en reprendre le contenu. Toute non-communication se
-motive dans la fiche (a), une fois la décision du responsable de traitement
-prise et la relecture humaine faite. Rédiger en langage clair, sans jargon.
+Conditions, délai, exceptions, pouvoir de la CNIL, forme et articulation
+avec (b) : RGPD, art. 34, à lire en session avant toute recommandation ; sans
+texte reçu, ce sont des points à vérifier (objet + source), sans en reprendre
+le contenu. La décision appartient au responsable de traitement, après
+relecture humaine.
 
 ```
 Objet : information importante concernant vos données personnelles
@@ -167,32 +156,30 @@ Ce que cela peut impliquer pour vous : [CONSÉQUENCES POSSIBLES, simplement].
 Ce que nous avons fait : [MESURES, simplement].
 Ce que vous pouvez faire : [RECOMMANDATIONS CONCRÈTES : vigilance,
 changement de mot de passe...].
-Pour toute question : [DPO — COORDONNÉES]. Vous pouvez également adresser
-une réclamation à la CNIL (cnil.fr).
+Pour toute question : [DPO — COORDONNÉES].
 [SIGNATURE — RESPONSABLE DE TRAITEMENT]
 ```
 
-**Points à vérifier avant envoi** (hors du document) : exceptions de
-l'art. 34.3 écartées et motivées ; contenu minimal de l'art. 34.2 (à lire en
-session) ; cohérence avec
-(b) si elle a été déposée ; absence de détail technique exploitable.
+**Points à vérifier avant envoi** (hors du document) : conditions et
+exceptions de la communication (RGPD, art. 34) ; contenu et forme de la
+communication (RGPD, art. 34) ; cohérence avec (b) si elle a été déposée ;
+absence de détail technique exploitable.
 
 ## 4. Règles de production
 
 - **Jamais de donnée inventée** : dates, volumes et catégories uniquement
-  d'après les éléments fournis ; l'incertitude s'écrit (« nombre
-  approximatif », « en cours de qualification »). Éléments essentiels
-  manquants → brouillon `[INCOMPLET]` listant les champs manquants — sans
-  jamais retarder l'alerte sur le délai de notification.
+  d'après les éléments fournis ; l'incertitude s'écrit
+  `[INCONNU — à établir]`. Éléments essentiels
+  manquants → brouillon `[INCOMPLET]` listant les champs manquants ;
+  l'incertitude n'empêche pas de signaler le délai de l'art. 33.1 lu en
+  session.
 - **T0** : jamais présumé. Tant que T0 est inconnu, aucune échéance
   calendaire n'est calculée ni affichée ; la question de T0 reste ouverte et
   signalée. Une fois T0 établi, l'échéance peut être calculée à partir de
   l'art. 33.1 (à lire en session).
-- **Rôle consultatif** : le DPO recommande de notifier ou non ; la **décision
-  de notification appartient au responsable de traitement** et se motive dans
-  les deux sens (notifier / ne pas notifier). Même règle pour la
-  communication aux personnes.
-- Fiche de registre (a) : portée de l'obligation de documentation à lire à
+- **Rôle consultatif** : le DPO recommande ; la **décision de notifier ou non,
+  et de communiquer ou non, appartient au responsable de traitement**.
+- Fiche de documentation (a) : portée de l'obligation de documentation à lire à
   l'art. 33.5 RGPD en session (texte lu sur cnil.fr le 2026-12-10 par
   l'auteur — à relire avant usage) ; sans texte reçu, point à vérifier
   (documentation des violations — RGPD, art. 33.5).
@@ -210,18 +197,17 @@ session) ; cohérence avec
       explicitement `[INCONNU]` et demandé ; échéance calendaire affichée
       seulement si T0 est établi ?
 - [ ] Livrables nécessaires identifiés d'après les art. 33, 33.5 et 34 lus
-      en session (sinon points à vérifier), évalués séparément ?
-- [ ] Décision de notifier / ne pas notifier motivée, attribuée au
+      en session (sinon points à vérifier), examinés un par un ?
+- [ ] Décision de notifier / ne pas notifier attribuée au
       responsable de traitement, distincte de l'avis du DPO ?
-- [ ] Notification par étapes envisagée si informations incomplètes
-      (art. 33.4 lu en session) ?
-- [ ] Motifs du retard joints si le délai lu à l'art. 33.1 est dépassé ?
-- [ ] Exceptions de l'art. 34.3 lues en session et examinées avant toute
-      non-communication ?
+- [ ] Art. 33.4 lu en session, ou listé en point à vérifier ?
+- [ ] Dépassement du délai traité d'après l'art. 33.1 lu en session ?
+- [ ] Art. 34 lu en session, ou listé en point à vérifier, avant toute
+      recommandation sur la communication ?
 - [ ] Ligne « Dispositions récupérées : … / non récupérées : … » présente ?
 - [ ] Validation humaine du DPO tracée avant envoi de (b) et de (c) ?
 - [ ] Téléservice CNIL mentionné ?
-- [ ] Communication aux personnes en langage clair, sans jargon ?
+- [ ] Forme de la communication reprise de l'art. 34 lu en session ?
 - [ ] Coordonnées du DPO présentes dans (b) et (c) ?
 - [ ] STOP RÉGIME tranché avant remise de (b) ?
 - [ ] « Points à vérifier avant envoi » séparés du corps des documents ?

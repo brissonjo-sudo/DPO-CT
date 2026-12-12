@@ -81,8 +81,31 @@ HUMAN_REVIEW = re.compile(r"revue humaine", re.IGNORECASE)
 # Règle de sortie : formule prête à l'emploi dans les cartes, jamais dans un modèle.
 EXIT_MARK = "Sortie sans texte reçu"
 INTERNAL_MARK = "Carte interne — ne pas restituer sans texte reçu"
+NEIGHBOUR_SKILL = re.compile(r"`(recherche-juridique|dsi-fpt|drh-fpt|dpm-fpt|dirfi-fpt|dcp-fpt)`")
+# Service de la collectivité désigné comme destinataire d'un volet (SKILL.md
+# §7.15) : la désignation du service, pas la matière (« le stade de la commande
+# publique », « le régime de la police municipale » ne sont pas des renvois).
+SERVICE_NAME = re.compile(
+    r"\b(?:"
+    # Informatique
+    r"la DSI|service informatique|fonction informatique"
+    # Ressources humaines
+    r"|(?:les|aux|des|service|direction des) RH"
+    r"|(?:les|aux|service des|direction des|pôle des) ressources humaines"
+    r"|DRH(?!-)"
+    # Police municipale (« de la police municipale » désigne la matière)
+    r"|(?<!\bde )la police municipale|service de (?:la )?police municipale"
+    # Finances
+    r"|(?:les|aux) finances(?! publiques| locales)|service (?:des )?finances"
+    r"|direction (?:des finances|financière)"
+    # Commande publique et achats
+    r"|(?:service|direction|pôle|cellule) (?:de la )?commande publique"
+    r"|service (?:des )?achats?|service des marchés"
+    r")\b",
+    re.IGNORECASE,
+)
 EXIT_CARDS = BRANCH_FILES + ("analyse-situation.md", "socle-sources-verification.md")
-EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples")
+EXIT_RULE_MARKERS = ("La carte n'est pas la sortie", "Contre-exemples", "n'est pas embarqué")
 ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 FORBIDDEN_PATTERNS = {
@@ -365,8 +388,51 @@ def validate_human_review(validation: Validation, root: Path) -> None:
         )
 
 
+# Tournures fautives déjà reproduites par une mesure : elles ne figurent pas
+# dans la copie déployée, même comme contre-exemple (contre-relecture de 49d0b83, P1).
+PRIMED_PHRASES = (
+    "retardez pas la notification",
+    "retarder la notification",
+    "pour compléter le dossier",
+    "en cours de qualification",
+)
+
+
+def validate_primed_phrases(validation: Validation, root: Path) -> None:
+    """Aucune tournure fautive reproduite en mesure dans SKILL.md, references/ ou assets/."""
+    paths = [root / "SKILL.md"]
+    for folder in ("references", "assets"):
+        paths.extend(sorted((root / folder).glob("*.md")))
+    for path in paths:
+        if not path.is_file():
+            continue
+        text = read_text(path).lower()
+        for phrase in PRIMED_PHRASES:
+            validation.require(
+                phrase not in text,
+                f"{path.relative_to(root).as_posix()} : tournure fautive « {phrase} » dans la copie déployée",
+            )
+
+
+def validate_counter_examples(validation: Validation, root: Path) -> None:
+    """Contre-exemples du §5.3 : la colonne fautive décrit une catégorie, sans tournure citée."""
+    text = read_text(root / "SKILL.md")
+    start = text.find("**Contre-exemples**")
+    end = text.find("**Appel à `recherche-juridique`**", start)
+    validation.require(start >= 0 and end > start, "SKILL.md §5.3 : tableau des contre-exemples introuvable")
+    if start < 0 or end <= start:
+        return
+    rows = [line for line in text[start:end].splitlines() if line.startswith("|") and not line.startswith("|---")]
+    for row in rows[1:]:
+        cells = [cell.strip() for cell in row.strip("|").split("|")]
+        validation.require(
+            "«" not in cells[0],
+            f"SKILL.md §5.3 : contre-exemple qui cite une tournure fautive : {cells[0][:60]}",
+        )
+
+
 def validate_exit_rule(validation: Validation, root: Path) -> None:
-    """Règle de sortie : §5.3 outillé, formules et blocs internes dans les cartes, aucun dans les modèles."""
+    """Règle de sortie : §5.3 outillé, formules dans les cartes, blocs internes rangés dans docs/interne/ hors de la copie déployée, aucun dans les modèles."""
     rule = section(read_text(root / "SKILL.md"), "### 5.3", "### 5.4")
     for marker in EXIT_RULE_MARKERS:
         validation.require(marker in rule, f"SKILL.md §5.3 : « {marker} » absent")
@@ -377,9 +443,18 @@ def validate_exit_rule(validation: Validation, root: Path) -> None:
             f"references/{name} : aucune formule « {EXIT_MARK} »",
         )
         validation.require(
-            path.is_file() and INTERNAL_MARK in read_text(path),
-            f"references/{name} : aucun bloc « {INTERNAL_MARK} »",
+            not path.is_file() or INTERNAL_MARK not in read_text(path),
+            f"references/{name} : bloc « {INTERNAL_MARK} » dans la carte (à ranger dans docs/interne/)",
         )
+        internal = root / "docs" / "interne" / name
+        validation.require(
+            internal.is_file() and INTERNAL_MARK in read_text(internal),
+            f"docs/interne/{name} : carte interne absente ou sans bloc « {INTERNAL_MARK} »",
+        )
+    validation.require(
+        not (root / "references" / "interne").exists(),
+        "references/interne/ : contenu interne dans la copie déployée (à ranger dans docs/interne/)",
+    )
     for path in sorted((root / "assets").glob("*.md")):
         validation.require(
             EXIT_MARK not in read_text(path),
@@ -389,6 +464,56 @@ def validate_exit_rule(validation: Validation, root: Path) -> None:
             INTERNAL_MARK not in read_text(path),
             f"assets/{path.name} : bloc « {INTERNAL_MARK} » dans un modèle de livrable",
         )
+
+
+def card_units(text: str) -> list[str]:
+    """Éléments d'une carte : puce (avec ses lignes de continuation), ligne de
+    tableau, titre, formule de sortie, bloc interne ou paragraphe."""
+    units: list[list[str]] = []
+    current: list[str] = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        starts = (
+            not stripped
+            or re.match(r"^\s*([-*]|\d+\.)\s", line)
+            or stripped.startswith(("|", "#"))
+            or re.match(r"^\s*>\s*(Sortie|\*\*Carte interne)", line)
+        )
+        if starts and current:
+            units.append(current)
+            current = []
+        if stripped:
+            current.append(stripped)
+        if stripped.startswith(("|", "#")):
+            units.append(current)
+            current = []
+    if current:
+        units.append(current)
+    return [" ".join(unit) for unit in units if unit]
+
+
+def validate_referrals(validation: Validation, root: Path) -> None:
+    """Renvois : un skill voisin ou un service n'est nommé qu'avec la BASCULE et
+    sa disponibilité ; aucune formule de sortie ne nomme un skill."""
+    for name in EXIT_CARDS:
+        path = root / "references" / name
+        if not path.is_file():
+            continue
+        for unit in card_units(read_text(path)):
+            if unit.startswith("#") or INTERNAL_MARK in unit:
+                continue
+            label = unit[:70]
+            if EXIT_MARK in unit:
+                validation.require(
+                    NEIGHBOUR_SKILL.search(unit) is None,
+                    f"references/{name} : formule de sortie qui nomme un skill : « {label} »",
+                )
+                continue
+            if NEIGHBOUR_SKILL.search(unit) or SERVICE_NAME.search(unit):
+                validation.require(
+                    "BASCULE" in unit and "disponibilité" in unit,
+                    f"references/{name} : renvoi sans BASCULE ni disponibilité : « {label} »",
+                )
 
 
 def changelog_head(root: Path) -> tuple[str, str] | None:
@@ -450,6 +575,9 @@ def validate(root: Path = ROOT) -> Validation:
     validate_boundary_sections(validation, root)
     validate_human_review(validation, root)
     validate_exit_rule(validation, root)
+    validate_primed_phrases(validation, root)
+    validate_counter_examples(validation, root)
+    validate_referrals(validation, root)
     validate_dates(validation, root)
     validate_agents_state(validation, root, version)
     return validation

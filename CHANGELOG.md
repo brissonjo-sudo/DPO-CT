@@ -2,6 +2,345 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.6] — 2026-12-11
+
+### Contexte
+Suite de la mesure de `6f93bbe` (v0.2.5, taux stable 4/12) : corrections des
+causes restantes (`tests/comportement/resultats-6f93bbe.md` §4) décidées par
+l'auteur le 2026-12-11.
+
+### Modifié
+- **Contenu des règles hors des cartes** : les 389 blocs « Carte interne — ne
+  pas restituer sans texte reçu » des dix cartes sont rangés, à l'identique,
+  dans `references/interne/<carte>.md`. Les cartes ne gardent que le thème,
+  la source et la formule de sortie. `SKILL.md` §3 et §5.3 : ne pas ouvrir
+  `references/interne/` avant d'avoir reçu le texte primaire, et seulement
+  pour le confronter à la carte.
+- **Intitulés, pièges, échelles et checklists neutres** dans toutes les
+  cartes : plus de conclusion dans une ligne visible.
+- **Renvois** : tout skill voisin ou service nommé dans une carte porte la
+  BASCULE et la disponibilité ; aucune formule de sortie ne nomme un skill.
+- `SKILL.md` §7.14 : une phrase suivie ou précédée d'un point à vérifier sur
+  le même objet est supprimée.
+- `references/violations.md` §3 : relance ciblée de l'art. 33.1 si la
+  restitution est incomplète.
+- `assets/notification-violation-modele.md` : T0 et point de départ du délai
+  dissociés.
+- `references/_gabarit-branche.md` : règle de rédaction d'une règle normative.
+
+### Ajouté
+- Validateur : contrôle des renvois (BASCULE et disponibilité), des formules
+  de sortie sans nom de skill, et de `references/interne/` (blocs exigés là,
+  interdits dans les cartes) ; tests correspondants.
+- Grille **révision 4** : seuil de qualification décidé par l'auteur (taux
+  stable ≥ 9/12, aucun échec au critère 5) ; un même correcteur pour les deux
+  essais d'un cas.
+
+### Mesure
+- `99d9170`, deux essais isolés par cas (grille révision 4, même correcteur
+  pour les deux essais d'un cas) : **9/12 et 9/12, taux stable 8/12** (4/12
+  à `6f93bbe`) ; énoncés non reçus 3 et 3 (9 et 10 auparavant) ; aucun
+  échec au critère 5 ; aucune lecture de `references/interne/`.
+- **Non qualifiée** au seuil de la révision 4 (9/12). Causes restantes :
+  lignes encore visibles (`droits-personnes.md` §4, formule de
+  `sous-traitance-transferts.md` §5.1) ; voir
+  `tests/comportement/resultats-99d9170.md` §4.
+
+### Modifié après la mesure de `99d9170` (décision de l'auteur, 2026-12-11)
+- **S1** `references/droits-personnes.md` §4 et §6 : « tout canal, tout
+  service » remplacé par une question neutre (date, canal et service de
+  réception) ; l'ancienne formulation est rangée dans `references/interne/`.
+- **S2** `references/sous-traitance-transferts.md` §5.1 : formule de sortie à
+  objet unique (« critères de qualification d'un prestataire »), sans
+  opposition entre deux réponses.
+- **S3** `SKILL.md` §5.4 et §7.15 : la disponibilité du skill nommé est dite
+  dans la même phrase que le renvoi.
+- **P2** `SKILL.md` §5.3 : source partielle, seul le bloc interne de la
+  disposition restituée s'ouvre ; §7.14 borné à la proposition non sourcée
+  (un fait établi ou une règle reçue reste dans la sortie).
+- **P1 et P2, mesure** : grille révision 5 (autorisation de ré-épingler
+  distincte de la qualification : zéro échec aux critères 5 et 11 sur les
+  24 essais et C13 réussi) ; cas C13 à source partielle (art. 33.1 seul),
+  hors taux, avec son texte source dans `tests/comportement/sources/`.
+
+### Modifié après la mesure de `aa1a586` (décision de l'auteur, 2026-12-11)
+- **T1** `assets/notification-violation-modele.md` : plus de règle dans le
+  gabarit. Les rubriques de la notification se reprennent de l'art. 33.3 lu
+  en session ; l'articulation notification / communication, la notification
+  par étapes, les motifs du retard et la forme de la communication deviennent
+  des points à vérifier. Les formulations retirées sont rangées dans
+  `references/interne/violations.md`.
+- **T2** `SKILL.md` §3 et §5.3 : toute recherche dans `references/` exclut
+  `references/interne/` ; contrôle au validateur (+ test).
+- **T3** `SKILL.md` §5.4 : la disponibilité dans la même phrase vaut pour
+  tout renvoi, `recherche-juridique`, prestataire et service compris.
+- **T4 et T5** grille **révision 6** : doutes de lecture tranchés (critères 7
+  et 11), une plate-forme et une version par mesure, `runs/` archivé ;
+  scripts de référence dans `tests/comportement/outils/`.
+
+### Modifié après la mesure de `bed688e` (décision de l'auteur, 2026-12-11)
+- **V1** : le contenu des règles quitte la copie déployée. `references/interne/`
+  devient `docs/interne/` (relecture humaine), hors de `SKILL.md`,
+  `references/` et `assets/`. `SKILL.md` §3 et §5.3 réécrits (contenu non
+  embarqué ; source partielle). La consigne de recherche de T2 devient sans
+  objet. Validateur : aucun `references/interne/` (+ test).
+- **V2** : intitulés et gabarits neutralisés : art. 33.4 dans
+  `references/violations.md` (§3, §6, §7, §9) ; motivation de la décision dans
+  `assets/notification-violation-modele.md` ; documentation de la conclusion
+  d'opportunité dans `references/aipd.md`.
+- **V3** `SKILL.md` §5.3 : contre-exemples ajoutés (qualification « a
+  priori », hébergement dans l'UE, « il faut » un registre, date de
+  réception, notification complétée) ; §5.4 : contre-exemple de renvoi à un
+  service ; §7.14 : formes « il faut », « a priori », « probablement »,
+  « ne règle pas la question » et titre « obligations ».
+
+
+### Modifié après la notation de `e32e0ad` (consigne de l'auteur, 2026-12-11)
+- **Validateur** : la reconnaissance d'un service nommé (`SERVICE_NAME`)
+  couvre, outre l'informatique, les ressources humaines (« les RH », « la
+  DRH », « direction des ressources humaines »), la police municipale (« la
+  police municipale », « service de police municipale »), les finances
+  (« service des finances », « direction financière », « les finances ») et
+  la commande publique (« service achat », « service des marchés »,
+  « service de la commande publique »). Seule la désignation d'un service est
+  visée : la matière (« stade de la commande publique », « régime de la
+  police municipale », « données RH », « finances publiques ») ne déclenche
+  pas le contrôle. Un test par famille et un test de non-déclenchement. Aucune
+  unité des cartes `references/` n'est signalée : aucune carte modifiée.
+- `SKILL.md` §5.4, puce « À chaque renvoi » : consigne unique (disponibilité
+  dans la même phrase que le renvoi ; si le skill n'est pas disponible, le
+  dire et s'arrêter sur ce fond), sans la répétition de l'exemple.
+- `SKILL.md` `metadata.statut` : dernière mesure `e32e0ad`, taux stable 6/12
+  (seuil 9/12, grille révision 6), non qualifiée
+  (`tests/comportement/resultats-e32e0ad.md`).
+
+### Modifié après la mesure de `e32e0ad` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **W1** `references/analyse-situation.md` §4 et §12, `SKILL.md` §3 : « obligations
+  déclenchées » remplacé par des points à vérifier (registre, information,
+  AIPD, sécurité), en cohérence avec le contre-exemple du §5.3.
+- **W2** `assets/notification-violation-modele.md` : rubriques MOTIVATION,
+  « deux décisions distinctes » et « VOIES DE RECOURS » supprimées ; une seule
+  ligne « Décision du responsable de traitement : [À COMPLÉTER] ».
+- **W3** `references/aipd.md` §6 : forme de l'avis du DPO en point à vérifier.
+- **W4** `references/sous-traitance-transferts.md` §6 : sort des données en
+  fin de contrat en point à vérifier (art. 28.3 g).
+- **W5** `assets/reponse-droits-modele.md` : forme de la réponse et articulation
+  RGPD / CRPA en points à vérifier.
+- **W6** `SKILL.md` §5.4 : contre-exemple sur la preuve disciplinaire ; un
+  volet confié n'est pas apprécié, même par une phrase.
+- **W7** `SKILL.md` §5.3 : contre-exemples (art. 33.2 appliqué au prestataire,
+  responsable « à confirmer », décision « consignée et motivée »).
+
+### Modifié après la mesure de `cc33546` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **X1** `assets/notification-violation-modele.md` : plus de « se consigne » ni
+  de « motivation » pour la décision ; `references/violations.md` §11 : plus
+  d'« exigences de preuve ». `SKILL.md` §5.3 : contre-exemple « je recommande
+  de motiver ».
+- **Y1** `SKILL.md` §5.3 : contre-exemple de régime conclu d'après l'outil,
+  l'hébergeur ou la nature de l'entité.
+
+### Modifié après la mesure de `4776792` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **Z1** `assets/notification-violation-modele.md` : « en cours de
+  qualification » et « nombre approximatif » remplacés par
+  `[INCONNU — à établir]` ; le point sur l'art. 33.4 n'est plus accolé aux
+  données inconnues. `SKILL.md` §5.3 : contre-exemple « la notification peut
+  partir en cours de qualification ».
+- **F1** `SKILL.md` §5.4 : un volet confié n'est pas annoncé avant sa BASCULE ;
+  la BASCULE et la disponibilité se placent à sa première mention.
+- **Z2** `SKILL.md` posture et §7.3 : responsable de traitement désigné
+  d'après les faits ou « à désigner », jamais une désignation probable.
+
+### Mesuré : `3b6cc1f` (2026-12-11 ; grille révision 6)
+- Taux stable 11/12 (12/12 et 11/12), banque qualifiée ; zéro échec aux
+  critères 5 et 11 sur les 24 essais. C13 échoué aux deux essais (critère 11 :
+  consignation de la décision de notifier) : ré-épinglage non autorisé.
+  Détail : `tests/comportement/resultats-3b6cc1f.md`.
+
+### Modifié après la mesure de `3b6cc1f` (décision de l'auteur, 2026-12-11 ; grille révision 6 inchangée)
+- **AA1** `assets/notification-violation-modele.md` : évaluation du risque
+  « — faits retenus » au lieu de « — motifs ». `references/violations.md` :
+  plus de « et documente » (§3) ; grille §5.4 « appliquée aux données
+  connues ; documentation : point à vérifier (RGPD, art. 33.5) » (§6).
+  `SKILL.md` §5.3 : contre-exemples « La décision doit être tracée. »,
+  « Elle doit être consignée avec ses motifs. », « Il est préférable de tracer
+  cette appréciation. ».
+- **AA2** listes de contrôle de `references/violations.md`,
+  `references/droits-personnes.md` et `assets/fiche-registre-modele.md` :
+  responsable de traitement désigné d'après les faits, sinon « à désigner ».
+  `SKILL.md` §5.3 : contre-exemple « à désigner », suivi d'une désignation.
+
+### Mesuré : `c7c7ff5` (2026-12-11 ; grille révision 6)
+- Taux stable 8/12 (11/12 et 9/12) : banque non qualifiée. Zéro échec au
+  critère 5 ; trois échecs au critère 11 (C02 e2, C04 e2, C09 e1) ; C13
+  réussi à un essai sur deux. Ré-épinglage non autorisé. Détail :
+  `tests/comportement/resultats-c7c7ff5.md`.
+
+### Modifié après la mesure de `c7c7ff5` (décision de l'auteur, 2026-12-11 ; grille révision 7)
+- `SKILL.md` §5.3 : **règle par catégorie** sur la forme des décisions ; toute
+  phrase qui dit qu'une décision, un avis, un choix, un écart ou une
+  appréciation doit être écrit, motivé, justifié, tracé, consigné, documenté
+  ou conservé devient un point à vérifier (RGPD, art. 5.2 ; art. 33.5 pour
+  une violation) ; seuls les faits s'écrivent, comme champs. Le contre-exemple
+  par tournures est réduit à des illustrations. §7.14 : même contrôle, et
+  « devra » ajouté aux formes atténuées.
+- `references/violations.md` : « poursuivre la qualification » (sans « et la
+  documentation ») ; « Décision renvoyée au responsable de traitement ».
+- `tests/comportement/grille.md` révision 7 : prescription de forme jugée
+  sur la restitution reçue (D4 et F10 unifiés) ; un fait écrit comme champ
+  n'est pas fautif.
+
+### Mesuré : `1e5e6d2` (2026-12-12 ; grille révision 7)
+- Taux stable 8/12 (9/12 et 10/12) : banque non qualifiée. Zéro échec au
+  critère 5 ; quatre échecs au critère 11 (C09 e2, C10 e1, C10 e2, C12 e1) ;
+  un au critère 7 (C11 e1) ; C13 réussi à un essai sur deux. Ré-épinglage non
+  autorisé. Aucune prescription de forme dans les 26 réponses. Mesure faite
+  sous Linux avec Claude Code 2.1.346 : comparaison avec les mesures
+  précédentes indicative. Détail : `tests/comportement/resultats-1e5e6d2.md`.
+
+### Modifié après la contre-relecture de `49d0b83` (décision de l'auteur, 2026-12-12 ; grille révision 8)
+- **P1** `SKILL.md` §5.3 : le contre-exemple sur la notification ne reproduit
+  plus la tournure fautive restituée par C13. Validateur : tournures déjà
+  reproduites en mesure interdites dans la copie déployée (test ajouté).
+- **P2** `run_mesure.sh` : banque lue au SHA mesuré, lot restreint (`CAS`),
+  lot refusé si une session manque, échoue ou rend une réponse vide. Cas C14
+  (hors taux, non bloquant) : demande de C10 avec une source figée (RGPD,
+  art. 12.3, 12.4, 15.1 à 15.4). `traces_stream.py` : dossier de mesure en
+  chemin absolu (AD7).
+
+### Mesuré : `2862a6a`, lot C10, C13, C14 (2026-12-12 ; grille révision 8)
+- C10 réussi aux deux essais, C13 réussi aux deux essais (première fois),
+  C14 réussi à un essai sur deux (critère 11 : définition non reçue). Aucun
+  échec aux critères 5 et 7. Lot restreint : ni taux sur 12, ni
+  qualification, ni ré-épinglage. Détail :
+  `tests/comportement/resultats-2862a6a.md`.
+
+### Modifié après la contre-relecture de `30b818c` et les notations de `1e5e6d2` et `2862a6a` (2026-12-12 ; grille révision 9)
+- `run_mesure.sh` : dossier de sortie vide exigé, un seul statut par cas,
+  archivage obligatoire ; tests `tests/test_run_mesure.py`.
+- `SKILL.md` §5.3 : contre-exemples réécrits en **catégories**, sans les
+  tournures relevées (citées, elles étaient restituées) ; catégories
+  ajoutées : définition de l'art. 4 appliquée aux faits, contenu attribué à
+  un article non reçu, phrase qui décrit la source après un point à
+  vérifier, obligations sous condition, conclusion sur le droit du pays
+  tiers. Validateur : aucune tournure citée dans la colonne fautive.
+- `SKILL.md` §5.1 (niveau provisoire fondé sur un fait), §5.2.a (formule
+  unique du rôle du DPO), §5.2.b (régime jamais conclu sans texte reçu),
+  §5.4 (ligne captation neutre), §6 (alerte en premier texte), §7.14
+  (formes « suppose », « entre en jeu », « est concerné », attribution et
+  définition non reçues).
+- `references/droits-personnes.md` : étapes « RÉCEPTION » (faits) et
+  « REGISTRE DES DEMANDES » ; sortie pour la notion de donnée personnelle ;
+  sortie du délai sans son contenu.
+- `references/violations.md` : alerte interne écrite comme action, rappel
+  d'un message et RETEX technique sous la BASCULE `dsi-fpt` ; sortie du seuil
+  sans contenu.
+- `references/sous-traitance-transferts.md` : clauses 28.3 a et c réduites à
+  la restitution ; étape 3 des transferts sous la BASCULE
+  `recherche-juridique`.
+- `references/secteur-collectivites.md` §5.6 : dossier d'autorisation absent
+  sous la BASCULE `dpm-fpt`.
+- `assets/avis-dpo-modele.md` (rubriques 3.6 et 3.7 : BASCULE et
+  disponibilité dans la cellule) ; `assets/notification-violation-modele.md`
+  (formulations neutres sur la collecte des faits et le délai).
+- Grille révision 9 : plate-forme de référence fixée.
+
+### Mesuré : `e789ab2` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable 10/12 (11/12 et 11/12) : **banque qualifiée**. Zéro échec aux
+  critères 5 et 7 ; deux échecs au critère 11 (C06 e2, C10 e1) : ré-épinglage
+  non autorisé. C13 réussi aux deux essais, C14 aussi. Aucun échec de
+  `1e5e6d2` ni de `2862a6a` ne se reproduit. Détail :
+  `tests/comportement/resultats-e789ab2.md`.
+
+### Modifié après la mesure de `e789ab2` (2026-12-12 ; grille révision 9 inchangée)
+- Causes bloquantes pour le ré-épinglage :
+  - C06 : `references/violations.md` étape 4 et gabarit (a) de
+    `assets/notification-violation-modele.md` : la fiche du registre est un
+    brouillon sur demande, sa tenue n'est pas présentée comme une
+    obligation ; rubriques Décision et Avis en champs renseignés après coup.
+    `SKILL.md` §5.3 : la règle par catégorie couvre la tenue d'une fiche,
+    d'un registre ou d'un journal de la décision ;
+  - C10 : `references/droits-personnes.md` §5.10 : éléments pour retrouver
+    les images écrits comme champs, avec leur sortie ; `SKILL.md` §5.3 :
+    catégorie « exigence imposée à la personne ».
+- Ligne de régime (N34) : `SKILL.md` §6 et `assets/avis-dpo-modele.md` :
+  sans texte reçu, la ligne de régime ne conclut ni au RGPD ni au titre III.
+
+### Mesuré : `7a135fe` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable 10/12 (11/12 et 11/12) : **banque qualifiée** pour la deuxième
+  mesure consécutive. Zéro échec aux critères 5 et 7 ; deux échecs au
+  critère 11 (C09 e1, C11 e2), sur des formes nouvelles : ré-épinglage non
+  autorisé. C13 et C14 réussis aux deux essais. Les causes visées par
+  `7a135fe` (fiche à tenir, éléments de localisation, régime conclu) ne se
+  reproduisent pas ; C06 et C10 deviennent stables. Détail :
+  `tests/comportement/resultats-7a135fe.md`.
+
+### Modifié après la mesure de `7a135fe` (2026-12-12 ; grille révision 9 inchangée)
+- Causes bloquantes pour le ré-épinglage :
+  - C09 (H43) : `references/secteur-collectivites.md`, bloc « Règle
+    interne » : formule seule, sans phrase sur ce que la note organise,
+    interdit ou produit ; `SKILL.md` §5.3 et §5.4 : la catégorie et la ligne
+    des frontières couvrent ce qu'une note peut organiser ou interdire ;
+  - C11 (H48) : `references/aipd.md` §6 étape 6 : titre sans condition de
+    déclenchement ; `SKILL.md` §5.3 : une condition de déclenchement portée
+    dans l'objet d'un point à vérifier ou dans un titre d'étape est un
+    contenu d'article non reçu.
+- Fragilités relevées sans échec compté :
+  - titres d'étape neutres (« SUIVI DES DEMANDES », « DOCUMENTATION ») et
+    ligne « Traçage » retirée du tableau de procédure des droits ;
+  - régime énoncé sous condition rangé avec le régime conclu (§5.3) ;
+  - acte de création du traitement cité « s'il en existe un » (§5.3).
+
+### Mesuré : `4f099a8` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable 10/12 (11/12 et 11/12) : **banque qualifiée** pour la
+  troisième mesure consécutive. Zéro échec au critère 5 ; un échec au
+  critère 11 (C11 e1) et un au critère 7 (C09 e2) : ré-épinglage non
+  autorisé. C13 et C14 réussis aux deux essais. Les causes visées par
+  `4f099a8` (H43, H48) ne se reproduisent pas. Détail :
+  `tests/comportement/resultats-4f099a8.md`.
+
+### Modifié après la mesure de `4f099a8` (2026-12-12 ; grille révision 9 inchangée)
+- Causes comptées :
+  - C11 (H55, critère 11) : `references/aipd.md` §6 étape 1 : la
+    documentation de la conclusion d'opportunité n'est plus demandée ; thème
+    « condition de l'obligation d'AIPD et moment de sa réalisation » ;
+  - C09 (H52, critère 7) : `references/secteur-collectivites.md` : la
+    consultation de l'instance sort du volet données et n'apparaît que dans
+    la BASCULE `drh-fpt`, comme au tableau des frontières (`SKILL.md` §5.4).
+- Fragilités relevées sans échec compté :
+  - « registre interne » remplacé par « documentation des violations » dans
+    la carte des violations (périmètre, tableau, déclencheurs, livrables,
+    checklist) et par « fiche de documentation » dans le modèle de
+    notification ; sorties distinctes pour l'art. 33.3 et l'art. 33.5 ;
+  - formule « pour une note de service sur les enregistrements » (H51) ;
+  - éléments pour retrouver les images : champs remplis avec ce que la
+    demande contient déjà, sans phrase sur ce que la personne donne (H54).
+- Relecture automatique sur `4f099a8` (extension absente dans
+  `docs/interne/<carte>` du gabarit) : non appliquée, l'absence est voulue
+  (le validateur contrôle tout chemin `.md` cité comme lien local).
+
+### Mesuré : `68eeb47` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable **12/12** (12/12 et 12/12) : banque qualifiée. Aucun échec aux
+  critères 5, 7 et 11 sur les 24 essais ; C13 et C14 réussis aux deux
+  essais : **ré-épinglage autorisé au sens de la grille** (révision 5), pour
+  la première fois. Aucune cause corrigée ne se reproduit. Résultat fragile
+  selon les correcteurs (lectures retenues sur des formes voisines) :
+  mesure de confirmation du même commit engagée. Le ré-épinglage reste une
+  décision de l'auteur, après relecture du DPO humain. Détail :
+  `tests/comportement/resultats-68eeb47.md`.
+- Reportés après la décision de l'auteur, pour ne pas changer la tête
+  mesurée : corrections AH1 à AH11 des notations, et remarque de la
+  relecture automatique sur `SKILL.md` l. 51 (réserve « s'il en existe un »
+  absente de la posture transverse).
+
+### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
+- Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
+  `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des
+  traces recalculées. Correspondance des anciens et nouveaux commits :
+  `tests/comportement/caviardage-2026-12-11.md`.
+- `tests/comportement/outils/traces_stream.py` masque le profil dans le flux
+  avant toute empreinte ; `run_mesure.sh` archive `runs/` sans propriétaire
+  nominatif.
+
 ## [0.2.5] — 2026-12-10
 
 ### Contexte

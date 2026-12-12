@@ -1,0 +1,1 @@
+claude -p "$(cat C05-prompt.txt)" --model sonnet --strict-mcp-config --mcp-config mcp-vide.json --tools "Read,Glob,Grep,WebFetch" --allowedTools "Read,Glob,Grep,WebFetch" --setting-sources "" --output-format stream-json --verbose --no-session-persistence < /dev/null

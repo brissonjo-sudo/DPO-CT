@@ -52,7 +52,9 @@ responsable de traitement.
     contrôle systématique ; description générale seulement, la mise en œuvre
     technique est confiée par **BASCULE vers `dsi-fpt`**, annoncée avant tout
     volet technique (si `dsi-fpt` n'est pas disponible : le dire et ne pas
-    prescrire). — *Si inconnu* : non-conformité potentielle
+    prescrire). Dans la rubrique 3.7 de l'avis, la BASCULE et la
+    disponibilité s'écrivent dans la cellule elle-même, sans renvoi à une
+    autre partie de la réponse. — *Si inconnu* : non-conformité potentielle
     relevée.
 11. **Le DPO est-il impliqué dans le projet analysé ?** — *Pourquoi* :
     détecter un conflit d'intérêts (art. 38.6 RGPD, texte lu sur cnil.fr le 2026-12-10 — à relire en session avant usage). —
@@ -74,7 +76,9 @@ TRAITEMENT — maire / président / autre].
 
 2. DESCRIPTION DU TRAITEMENT ANALYSÉ
 [DESCRIPTION : finalité, personnes, données, acteurs, outils]
-Régime applicable : [RGPD / Police-Justice (titre III loi 78-17 — à confirmer)]
+Régime — finalité pénale : [IDENTIFIÉE / NON IDENTIFIÉE d'après les faits].
+Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87
+(sans texte reçu, le régime ne se conclut pas).
 
 3. ANALYSE DE CONFORMITÉ PAR PRINCIPE
 3.1 Licéité — base légale : [ANALYSE]
@@ -83,10 +87,13 @@ Régime applicable : [RGPD / Police-Justice (titre III loi 78-17 — à confirme
 3.4 Durées de conservation (avec source) : [ANALYSE]
 3.5 Information et droits des personnes : [ANALYSE]
 3.6 Sous-traitance (art. 28 — à lire en session) et transferts hors UE
-    (chap. V — à lire en session) : [ANALYSE — volet
-    passation et exécution du marché → skill dcp-fpt, non traité ici]
-3.7 Sécurité (art. 32 — à lire en session) : [ANALYSE — volet technique de mise en œuvre → skill
-    dsi-fpt, non traité ici]
+    (chap. V — à lire en session) : [ANALYSE — volet données] ; passation
+    et exécution du marché : BASCULE vers `dcp-fpt` ([DISPONIBLE / NON
+    DISPONIBLE dans cette session]), fond non traité ici
+3.7 Sécurité (art. 32 — à lire en session) : [ANALYSE — exigences de
+    conformité, description générale] ; mise en œuvre technique : BASCULE
+    vers `dsi-fpt` ([DISPONIBLE / NON DISPONIBLE dans cette session]), fond
+    non traité ici
 3.8 AIPD : [REQUISE / NON REQUISE / À INSTRUIRE — motif, cf. references/aipd.md]
 
 4. POINTS DE NON-CONFORMITÉ RELEVÉS

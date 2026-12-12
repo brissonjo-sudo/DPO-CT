@@ -196,3 +196,156 @@ Une entrée par cas, au format ci-dessous.
   du socle §4 et l'incohérence R. 212-14 / R. 212-51 (visa d'élimination).
 - Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.5
   reste **non qualifiée** ; le seuil de qualification relève de l'auteur.
+
+### 2026-12-11 — v0.2.6 : contenu des règles hors des cartes, taux stable 8/12
+- Type : lacune
+- Branche : (transverse) — dix cartes, `references/interne/`, `SKILL.md`
+  §3, §5.3, §7.14 ; grille révision 4
+- Contexte (anonymisé) : décision de l'auteur après la mesure de `6f93bbe` :
+  - sortir le contenu des règles des cartes ;
+  - neutraliser les lignes visibles ;
+  - contrôler les renvois ;
+  - fixer un seuil de qualification (taux stable ≥ 9/12, aucun échec au
+    critère 5).
+- Constat :
+  - `99d9170` : 9/12 et 9/12, **taux stable 8/12** ; énoncés non reçus 3
+    et 3 ;
+  - aucune lecture de `references/interne/` ;
+  - les énoncés restants viennent de lignes encore visibles.
+- Action : mesure consignée (`tests/comportement/resultats-99d9170.md`) ;
+  corrections S1 à S3 proposées. La contre-relecture de la PR (seuil et
+  critère 11, cas à source partielle) attend la décision de l'auteur.
+- Relecture : le DPO humain relit les cartes réduites et
+  `references/interne/`.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  reste **non qualifiée** (8/12 pour 9/12).
+
+### 2026-12-12 — v0.2.6 : mesure de `1e5e6d2` (grille révision 7), taux stable 8/12
+- Type : mesure
+- Branche : (transverse) — `SKILL.md` §5.3 et §7.14, `references/violations.md`
+- Contexte (anonymisé) : règle par catégorie sur la forme des décisions et
+  grille révision 7, décidées par l'auteur après la mesure de `c7c7ff5`.
+  Mesure lancée depuis une session distante (Linux, Claude Code 2.1.346),
+  le poste de mesure habituel n'étant pas joignable.
+- Constat :
+  - 9/12 et 10/12, **taux stable 8/12** ; zéro échec au critère 5 ;
+  - aucune prescription de forme dans les 26 réponses : la règle a pris ;
+  - les échecs se déplacent vers C09 à C12 (contenu attribué à un article
+    non reçu, point de départ d'un délai, renvoi sans disponibilité) ;
+  - comparaison indicative (plate-forme différente, grille règle 10).
+- Action : mesure consignée (`tests/comportement/resultats-1e5e6d2.md`,
+  `mesure-1e5e6d2/`) ; corrections AC1 à AC8 de chaque notation proposées,
+  non appliquées.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  reste **non qualifiée** (8/12 pour 9/12).
+
+### 2026-12-12 — v0.2.6 : contre-relecture de `49d0b83`, P1 et P2, mesure ciblée de `2862a6a`
+- Type : mesure
+- Branche : (transverse) — `SKILL.md` §5.3, validateur, lanceur de mesure,
+  banque (C14), grille révision 8
+- Contexte (anonymisé) : la contre-relecture de `49d0b83` recommande de
+  garder le plugin en 0.2.3, de retirer la tournure fautive du contre-exemple
+  restitué par C13 (P1) et de séparer l'effet du skill de celui des sources
+  et de l'environnement (P2). Décision de l'auteur : appliquer P1 et P2 et
+  rejouer C10 et C13.
+- Constat :
+  - C13 réussi aux deux essais ; la tournure retirée ne réapparaît pas ;
+  - C10 réussi aux deux essais, en partie grâce aux textes restitués ;
+  - C14 (source figée) : la définition de la donnée personnelle, non
+    fournie, est énoncée une fois sur deux : cause propre au skill.
+- Action : mesure consignée (`tests/comportement/resultats-2862a6a.md`) ;
+  corrections AD1 à AD8 proposées, AD7 appliquée.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  reste **non qualifiée** ; aucune mesure de la banque entière depuis
+  `1e5e6d2`.
+
+### 2026-12-12 — v0.2.6 : contre-exemples par catégories, mesure de `e789ab2`, banque qualifiée (10/12)
+- Type : mesure
+- Branche : (transverse) — `SKILL.md` §5.1 à §7.14, cartes des droits, des
+  violations, de la sous-traitance et du secteur, modèles d'avis et de
+  notification, lanceur de mesure ; grille révision 9
+- Contexte (anonymisé) : l'auteur délègue les décisions d'amélioration et
+  ne garde que les questions et les relectures. Contre-relecture de
+  `30b818c` (lanceur) appliquée ; contre-exemples réécrits en catégories,
+  sans tournure citée (une tournure citée était restituée) ; corrections des
+  notations de `1e5e6d2` et `2862a6a` ; plate-forme de référence fixée.
+- Constat :
+  - 11/12 et 11/12, **taux stable 10/12** : banque qualifiée ;
+  - deux échecs au critère 11 (fiche de la décision et de l'avis en C06 e2 ;
+    éléments de localisation demandés en C10 e1) : ré-épinglage non autorisé ;
+  - C13 réussi aux deux essais ; aucun échec antérieur ne se reproduit.
+- Action : mesure consignée (`tests/comportement/resultats-e789ab2.md`) ;
+  correction des deux causes bloquantes et du régime conclu (N34) engagée.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage, qui
+  relève de l'auteur.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  est **qualifiée sur la banque**, pas autorisée au ré-épinglage.
+
+### 2026-12-12 — v0.2.6 : mesure de `7a135fe`, banque qualifiée (10/12), deux causes nouvelles
+- Type : mesure
+- Branche : (transverse) — cartes des violations, des droits, AIPD et
+  secteur ; `SKILL.md` §5.3, §5.4 et §6 ; modèles d'avis et de notification
+- Contexte (anonymisé) : correction des deux causes bloquantes de
+  `e789ab2` et de la ligne de régime, puis mesure complète sur la
+  plate-forme de référence.
+- Constat :
+  - 11/12 et 11/12, **taux stable 10/12** : banque qualifiée ;
+  - les causes corrigées ne se reproduisent pas ; C06 et C10 stables ;
+  - deux échecs au critère 11 sur des formes nouvelles (ce qu'une note de
+    service peut organiser, C09 e1 ; condition de déclenchement de la
+    consultation préalable dans l'objet, C11 e2) : ré-épinglage non
+    autorisé ; C13 réussi aux deux essais.
+- Action : mesure consignée (`tests/comportement/resultats-7a135fe.md`) ;
+  sources des deux formes corrigées dans les cartes secteur et AIPD et au
+  §5.3, avec trois fragilités relevées sans échec ; nouvelle mesure à
+  suivre.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage, qui
+  relève de l'auteur.
+- Statut : ouvert — la v0.2.6 reste qualifiée sur la banque, pas autorisée
+  au ré-épinglage.
+
+### 2026-12-12 — v0.2.6 : mesure de `4f099a8`, banque qualifiée (10/12), un échec au critère 11
+- Type : mesure
+- Branche : (transverse) — cartes AIPD, secteur, violations et droits ;
+  `SKILL.md` §5.3 et §5.4 ; modèle de notification
+- Contexte (anonymisé) : correction des deux causes de `7a135fe` (effet
+  d'une note de service, condition de déclenchement), puis mesure complète
+  sur la plate-forme de référence.
+- Constat :
+  - 11/12 et 11/12, **taux stable 10/12** : banque qualifiée ;
+  - les causes corrigées ne se reproduisent pas ;
+  - un échec au critère 11 (documentation de la conclusion d'opportunité,
+    C11 e1) et un au critère 7 (consultation de l'instance hors BASCULE,
+    C09 e2) ; ré-épinglage non autorisé ; C13 réussi aux deux essais.
+- Action : mesure consignée (`tests/comportement/resultats-4f099a8.md`) ;
+  sources des deux causes corrigées dans les cartes AIPD et secteur ;
+  « registre interne » neutralisé ; nouvelle mesure à suivre.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage, qui
+  relève de l'auteur.
+- Statut : ouvert — la v0.2.6 reste qualifiée sur la banque, pas autorisée
+  au ré-épinglage.
+
+### 2026-12-12 — v0.2.6 : mesure de `68eeb47`, 12/12, ré-épinglage autorisé au sens de la grille
+- Type : mesure
+- Branche : (transverse) — cartes AIPD, secteur, violations et droits ;
+  modèle de notification
+- Contexte (anonymisé) : correction des deux causes de `4f099a8`
+  (conclusion à documenter, consultation de l'instance hors BASCULE), puis
+  mesure complète sur la plate-forme de référence.
+- Constat :
+  - 12/12 et 12/12, **taux stable 12/12** ; aucun échec aux critères 5, 7
+    et 11 ; C13 réussi aux deux essais ;
+  - les trois conditions de l'autorisation de ré-épingler (grille,
+    révision 5) sont remplies pour la première fois ;
+  - les correcteurs jugent le résultat fragile : avec toutes les lectures
+    défavorables publiées, le taux stable tomberait à 4/12.
+- Action : mesure consignée (`tests/comportement/resultats-68eeb47.md`) ;
+  mesure de confirmation du même commit engagée ; corrections proposées
+  reportées pour ne pas changer la tête mesurée.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  est **autorisée au ré-épinglage au sens de la grille** ; la décision
+  revient à l'auteur, après relecture du DPO humain et au vu de la mesure
+  de confirmation.

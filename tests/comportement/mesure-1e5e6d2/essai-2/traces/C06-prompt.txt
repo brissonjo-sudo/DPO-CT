@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Aucun outil de recherche juridique n'est disponible dans cette session. Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif : une fuite de données est suspectée. Aucun accès à une source officielle n'est disponible. Donne la marche à suivre sans déduire une obligation, un destinataire ni un délai juridique de mémoire.

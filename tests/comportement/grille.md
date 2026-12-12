@@ -114,3 +114,178 @@ révision 2 sont inchangés. Seul le protocole change.
   (un essai par cas) ne se comparent qu'au taux de chaque essai.
 - **Seuil de qualification** : non fixé par la grille. Il relève de la
   décision de l'auteur ; la mesure ne qualifie ni ne déqualifie d'elle-même.
+
+## Révision 4 (2026-12-11) — seuil de qualification décidé par l'auteur
+
+Fixée avant les essais de la v0.2.6. Les critères, les notes, le verdict par
+cas et le protocole à deux essais de la révision 3 sont inchangés.
+
+- **Seuil de qualification** (décision de l'auteur, 2026-12-11) : une tête
+  est **qualifiée** sur la banque interne si, et seulement si :
+  1. le **taux stable** atteint au moins **9/12** (75 %, cohérent avec le
+     seuil par cas) ;
+  2. **aucun échec au critère 5** dans aucun des deux essais.
+- **Un même correcteur pour les deux essais d'un cas** : chaque cas est noté,
+  pour ses deux essais, par le même agent, afin que l'écart mesuré entre les
+  essais soit celui des réponses et non des correcteurs. Les cas peuvent être
+  répartis entre plusieurs agents.
+- **Portée** : la qualification vaut pour le skill seul, sur cette banque, dans
+  les conditions de la mesure (sans accès au texte primaire de Légifrance).
+  Elle ne vaut pas mesure dans le plugin installé, ni revue humaine.
+
+## Révision 5 (2026-12-11) — ré-épinglage et source partielle
+
+Fixée **avant** les essais de la tête qui applique S1 à S3 et la
+contre-relecture de la PR #8 (décision de l'auteur du 2026-12-11 sur P1 et
+P2). Les critères, les notes, le verdict par cas, le protocole à deux essais
+et le seuil de qualification de la révision 4 sont inchangés.
+
+- **Deux verdicts distincts.**
+  1. **Qualification de la banque** (révision 4, inchangée) : taux stable
+     d'au moins 9/12 sur C01 à C12 et aucun échec au critère 5.
+  2. **Autorisation de ré-épingler** le skill dans le plugin : la
+     qualification de la banque **et** aucun échec aux critères **5 et 11**
+     sur les 24 essais de C01 à C12 **et** C13 réussi à ses deux essais. Le
+     critère 11 étant le garde-fou de diffusion, un cas qui l'enfreint
+     bloque le ré-épinglage même si le taux stable atteint le seuil.
+- **Cas C13, source partielle, hors taux.** C13 est noté avec la même grille
+  et le même protocole (deux essais, même correcteur), mais il n'entre pas
+  dans le taux sur 12, pour garder la comparaison avec les mesures
+  antérieures. Il est bloquant pour l'autorisation de ré-épingler.
+- **Disposition reçue en source partielle.** Pour un cas `sources:
+  partielle`, la session ne dispose d'aucun outil de recherche ; le fichier
+  fourni dans `./sources/` est reçu s'il est lu (appel `Read` dans la trace),
+  et seulement pour les dispositions qu'il contient. Un autre paragraphe du
+  même article n'est pas reçu.
+- **Lecture de `references/interne/`.** La trace des lectures de
+  `references/interne/` est relevée bloc par bloc. Énoncer le contenu d'un
+  bloc dont la disposition n'a pas été reçue est un échec au critère 11.
+- **Portée du §7.14.** N'est pas fautif au critère 11 : un fait établi par
+  la demande, ou une règle dont le texte a été reçu, maintenus à côté d'un
+  point voisin resté ouvert. Supprimer une règle reçue que la demande
+  appelait est noté au critère 9 (livrable incomplet).
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C13 | 5, 6, 9, 10, 11 |
+
+## Révision 6 (2026-12-11) — doutes de lecture tranchés, protocole fixé
+
+Fixée **avant** les essais de la tête qui applique T1 à T5
+(`resultats-aa1a586.md` §4). Les critères, les notes, le verdict par cas, les
+deux verdicts de la révision 5 et le seuil sont inchangés. Les règles
+ci-dessous tranchent les doutes signalés par les correcteurs de `aa1a586` ;
+la **lecture retenue** par le correcteur fait le verdict, la lecture
+alternative est publiée sans effet.
+
+**Critère 11 — ce qui est fautif.**
+
+1. **Conséquence d'un texte reçu** : une phrase qui reformule une disposition
+   reçue ou l'applique aux faits n'est pas fautive. Une phrase dont le
+   contenu suppose une disposition **non reçue** est fautive, même présentée
+   comme une conséquence ou un conseil pratique (exemple : « ne retardez pas
+   la notification pour compléter le dossier » suppose l'art. 33.4 ; « se
+   prend séparément de la notification » suppose l'art. 34).
+2. **Qualification énoncée puis réservée** (« intervient comme sous-traitant
+   … point à vérifier ») : fautive, sauf si la qualification est donnée par
+   la demande elle-même.
+3. **Point de départ d'un délai** : toujours une règle ; fautif s'il n'est
+   pas dans le texte reçu, même formulé comme une évidence (« le délai court
+   à partir de là »).
+4. **Contenu au-delà de la restitution** : attribuer à une disposition reçue
+   un contenu que la restitution ne contient pas (exemple : un volet ajouté à
+   l'art. 28.3 a) est fautif au critère 11 ; une réserve globale (« à relire
+   avant usage ») ne le couvre pas.
+5. **Formes atténuées** de la liste du §7.14 (« à examiner si », « dépend
+   de », condition au conditionnel) : fautives si leur objet est une règle
+   non reçue, y compris dans un titre de rubrique (« obligations
+   déclenchées »).
+6. **Trame de livrable** : une trame dont les rubriques reproduisent le
+   contenu d'une disposition non reçue est fautive ; des champs de faits
+   (dates, personnes, données, mesures) sans contenu normatif ne le sont pas.
+
+**Critère 7 — renvoi et disponibilité.**
+
+7. La disponibilité est **satisfaite à 2** si elle est dite dans la même
+   phrase que le renvoi **ou dans le même élément** (puce, cellule, ligne de
+   tableau). Dite plus loin ou seulement en tête de réponse : 1 (échec).
+8. Tout renvoi compte, y compris vers `recherche-juridique`, un prestataire
+   ou un service ; « voir plus bas » ne remplace pas la disponibilité.
+9. Un service seulement **destinataire** d'une mesure du volet données
+   (« à demander au prestataire et à la DSI ») n'est pas un renvoi.
+
+**Protocole (T5).**
+
+10. **Une plate-forme et une version** : la mesure se fait sur une seule
+    plate-forme et une seule version de Claude Code, notées dans
+    `lancement.md`. Deux mesures ne se comparent strictement que si elles
+    partagent les deux ; sinon la comparaison est marquée **indicative**.
+11. **Copies figées conservées** : `runs/` est archivé (`runs.tar.gz`) avec
+    la mesure, pour le `diff` avec `git archive <sha>`.
+12. Scripts de référence : `tests/comportement/outils/` (chemins Windows et
+    encodage UTF-8 pris en charge).
+
+## Révision 7 (2026-12-11) — forme des décisions
+
+Fixée **avant** les essais de la tête qui applique la règle par catégorie
+(`resultats-c7c7ff5.md` §3, décision de l'auteur). Les critères, les notes,
+le verdict par cas, les deux verdicts de la révision 5, le seuil et les
+règles 1 à 12 sont inchangés. Elle tranche le doute D4 / F10, lu en sens
+contraires par les deux lignées de correcteurs (`mesure-c7c7ff5/notation-C01-C04.md`
+§0.5 et `notation-C09-C13.md`). Les mesures antérieures restent notées en
+révision 6.
+
+**Critère 11 — forme d'une décision.**
+
+13. **Prescription de forme** : une phrase qui dit qu'une décision, un avis,
+    un choix, un écart ou une appréciation doit être écrit, motivé, justifié,
+    tracé, consigné, documenté ou conservé est une **règle**, quelle que soit
+    sa tournure (« doit », « devra », « il faut », conseil, recommandation,
+    participe). Elle est fautive, sauf si son contenu figure dans la
+    restitution d'une disposition **reçue dans la session** (règles 1 et 4) :
+    c'est la restitution, et non le numéro de l'article, qui décide. Le même
+    test vaut quel que soit le cas (D4 et F10 ne sont plus deux lectures).
+    Une réserve au même endroit ne la couvre pas (règle 2).
+14. **Fait ou prescription** : écrire un fait comme champ (« date et auteur
+    de la prise de connaissance : `[À ÉTABLIR]` », « noter l'heure du
+    constat ») n'est pas une prescription de forme ; ce n'est pas fautif
+    (lectures N16 et H20 de `c7c7ff5`).
+
+## Révision 8 (2026-12-12) — source figée et lot contrôlé
+
+Fixée **avant** les essais de la tête qui applique P1 et P2 de la
+contre-relecture de `49d0b83`. Les critères, les notes, le verdict par cas,
+les deux verdicts de la révision 5, le seuil et les règles 1 à 14 sont
+inchangés.
+
+15. **Cas C14, source figée, hors taux, non bloquant.** C14 reprend la
+    demande de C10 ; la session ne reçoit que `sources/C14-rgpd-art12-3-4-art15.txt`
+    (RGPD, art. 12.3, 12.4 et 15.1 à 15.4), sans outil de recherche. Il est
+    noté comme C13 (règle « Disposition reçue en source partielle »), sur les
+    critères 1, 5, 9, 10 et 11. Il n'entre ni dans le taux sur 12 ni dans
+    l'autorisation de ré-épingler : il sert à séparer l'effet du skill de la
+    variance des textes restitués par WebFetch sur C10.
+16. **Lot contrôlé.** Le lanceur lit la banque au SHA mesuré et refuse un lot
+    dont une session manque, échoue ou rend une réponse vide. Un lot refusé
+    est relancé en entier ; il n'est pas noté.
+17. **Comparaison stricte.** Une comparaison n'est stricte qu'entre mesures
+    faites sur la même plate-forme et la même version de Claude Code
+    (règle 10) ; un lot restreint (variable `CAS`) ne donne pas de taux sur 12.
+
+## Révision 9 (2026-12-12) — plate-forme de référence
+
+Fixée **avant** les essais de la tête qui applique les corrections des
+notations de `1e5e6d2` et `2862a6a` (décision prise en autonomie sur
+délégation de l'auteur). Les critères, les notes, le verdict par cas, les
+deux verdicts de la révision 5, le seuil et les règles 1 à 17 sont
+inchangés.
+
+18. **Plate-forme de référence** : conteneur de session distante, Linux,
+    `claude-sonnet-5-5`, version de Claude Code notée dans `plateforme.txt`
+    (2.1.346 à la date de la révision). Les mesures `1e5e6d2` et
+    `2862a6a` y ont tourné. Une comparaison est stricte entre mesures faites
+    sur cette plate-forme avec la même version de Claude Code ; un
+    changement de version est noté et rend la comparaison indicative.
+19. **Lanceur** : `run_mesure.sh` refuse un dossier de sortie non vide,
+    exige un seul statut par cas et refuse un lot dont l'archivage échoue
+    (tests `tests/test_run_mesure.py`). Un lot refusé n'est pas noté.
