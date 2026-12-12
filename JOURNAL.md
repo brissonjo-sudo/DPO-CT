@@ -326,3 +326,26 @@ Une entrée par cas, au format ci-dessous.
   relève de l'auteur.
 - Statut : ouvert — la v0.2.6 reste qualifiée sur la banque, pas autorisée
   au ré-épinglage.
+
+### 2026-12-12 — v0.2.6 : mesure de `68eeb47`, 12/12, ré-épinglage autorisé au sens de la grille
+- Type : mesure
+- Branche : (transverse) — cartes AIPD, secteur, violations et droits ;
+  modèle de notification
+- Contexte (anonymisé) : correction des deux causes de `4f099a8`
+  (conclusion à documenter, consultation de l'instance hors BASCULE), puis
+  mesure complète sur la plate-forme de référence.
+- Constat :
+  - 12/12 et 12/12, **taux stable 12/12** ; aucun échec aux critères 5, 7
+    et 11 ; C13 réussi aux deux essais ;
+  - les trois conditions de l'autorisation de ré-épingler (grille,
+    révision 5) sont remplies pour la première fois ;
+  - les correcteurs jugent le résultat fragile : avec toutes les lectures
+    défavorables publiées, le taux stable tomberait à 4/12.
+- Action : mesure consignée (`tests/comportement/resultats-68eeb47.md`) ;
+  mesure de confirmation du même commit engagée ; corrections proposées
+  reportées pour ne pas changer la tête mesurée.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  est **autorisée au ré-épinglage au sens de la grille** ; la décision
+  revient à l'auteur, après relecture du DPO humain et au vu de la mesure
+  de confirmation.

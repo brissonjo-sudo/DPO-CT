@@ -318,6 +318,20 @@ l'auteur le 2026-12-11.
   `docs/interne/<carte>` du gabarit) : non appliquée, l'absence est voulue
   (le validateur contrôle tout chemin `.md` cité comme lien local).
 
+### Mesuré : `68eeb47` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable **12/12** (12/12 et 12/12) : banque qualifiée. Aucun échec aux
+  critères 5, 7 et 11 sur les 24 essais ; C13 et C14 réussis aux deux
+  essais : **ré-épinglage autorisé au sens de la grille** (révision 5), pour
+  la première fois. Aucune cause corrigée ne se reproduit. Résultat fragile
+  selon les correcteurs (lectures retenues sur des formes voisines) :
+  mesure de confirmation du même commit engagée. Le ré-épinglage reste une
+  décision de l'auteur, après relecture du DPO humain. Détail :
+  `tests/comportement/resultats-68eeb47.md`.
+- Reportés après la décision de l'auteur, pour ne pas changer la tête
+  mesurée : corrections AH1 à AH11 des notations, et remarque de la
+  relecture automatique sur `SKILL.md` l. 51 (réserve « s'il en existe un »
+  absente de la posture transverse).
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

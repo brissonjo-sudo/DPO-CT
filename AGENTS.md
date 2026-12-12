@@ -114,3 +114,11 @@ Après correction de ces deux causes, mesure de `4f099a8` : 11/12 et 11/12,
 **taux stable 10/12, banque qualifiée** ; un échec au critère 11 (C11) et
 un au critère 7 (C09), ré-épinglage non autorisé ; C13 réussi aux deux
 essais (`tests/comportement/resultats-4f099a8.md`).
+
+Après correction de ces causes, mesure de `68eeb47` : 12/12 et 12/12,
+**taux stable 12/12**, aucun échec aux critères 5, 7 et 11, C13 réussi aux
+deux essais : **ré-épinglage autorisé au sens de la grille** (révision 5),
+pour la première fois. Résultat jugé fragile par les correcteurs ; mesure
+de confirmation du même commit engagée. Le ré-épinglage reste une décision
+de l'auteur, après relecture du DPO humain
+(`tests/comportement/resultats-68eeb47.md`).

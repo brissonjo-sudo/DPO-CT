@@ -65,8 +65,9 @@ liens, frontières par section, ancre unique, sections du gabarit, revue
 humaine dans les livrables externes, état de `AGENTS.md`). Exécutés en CI
 (`validate.yml`). Ils ne mesurent pas la qualité des réponses du skill :
 celle-ci relève de la banque de cas `tests/comportement/` (dernière mesure :
-`tests/comportement/resultats-4f099a8.md`, v0.2.6, deux essais par cas,
-taux stable 10/12, banque qualifiée, ré-épinglage non autorisé ; seuil de
+`tests/comportement/resultats-68eeb47.md`, v0.2.6, deux essais par cas,
+taux stable 12/12, banque qualifiée, ré-épinglage autorisé au sens de la
+grille, décision de l'auteur après relecture du DPO humain ; seuil de
 qualification : `tests/comportement/grille.md`, révision 9).
 
 ## Licence
