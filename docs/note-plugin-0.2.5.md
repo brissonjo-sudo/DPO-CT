@@ -1,5 +1,8 @@
 # Note de passation — ré-épinglage de `dpo-ct` 0.2.5 dans le plugin
 
+> **Historique — remplacée par `note-plugin-0.2.6.md`.** La 0.2.5 n'a pas
+> été qualifiée ni épinglée. Ne pas suivre cette note pour un ré-épinglage.
+
 Destinataire : la session qui conduit le prochain candidat du plugin
 `collectivite-territoriale`. Cette note remplace `note-plugin-0.2.2.md`, qui
 est conservée à titre historique. Rien n'est modifié dans le plugin par la PR

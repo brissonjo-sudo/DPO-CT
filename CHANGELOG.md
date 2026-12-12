@@ -345,6 +345,15 @@ l'auteur le 2026-12-11.
   à AH11 et AI1 à AI12 des notations ; réserve « s'il en existe un » de
   `SKILL.md` l. 51 ; précision sur l'extension dans le gabarit de branche.
 
+### Ajouté après la mesure de confirmation de `68eeb47` (2026-12-12)
+- `docs/note-plugin-0.2.6.md` : note de passation pour ré-épingler la 0.2.6
+  dans le plugin. Elle reprend les préalables (relecture du DPO humain,
+  décision de l'auteur), les deux lots à 12/12, le commit recommandé (fusion
+  de la PR #8, copie déployée identique à `68eeb47` hors ligne `statut:`),
+  les empreintes de `SKILL.md`, la copie à synchroniser (sans `docs/`) et
+  les points de vigilance. `docs/note-plugin-0.2.5.md` est marquée
+  historique. Copie déployée inchangée.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

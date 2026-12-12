@@ -370,3 +370,23 @@ Une entrée par cas, au format ci-dessous.
   l'autorisation de ré-épingler au sens de la grille est **confirmée** ;
   la décision de ré-épingler `68eeb47` et de fusionner la PR revient à
   l'auteur, après relecture du DPO humain.
+
+### 2026-12-12 — v0.2.6 : note de ré-épinglage de `68eeb47`
+- Type : documentation
+- Branche : (transverse) — copie déployée inchangée
+- Contexte (anonymisé) : demande de l'auteur de préparer la note de
+  passation pour ré-épingler la 0.2.6 dans le plugin, après les deux lots
+  à 12/12.
+- Constat :
+  - bloc `description:` identique à la 0.2.3 au caractère près, ancre
+    `## 1. Déclenchement` unique, liste des fichiers de `references/` et
+    `assets/` inchangée ;
+  - la ligne `statut:` de `68eeb47` est antérieure aux mesures et annonce
+    encore « ré-épinglage non autorisé ».
+- Action : `docs/note-plugin-0.2.6.md` rédigée ; commit recommandé : la
+  fusion de la PR #8 dans `main`, après contrôle que sa copie déployée ne
+  diffère de `68eeb47` que par la ligne `statut:` ; note 0.2.5 marquée
+  historique.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
+- Statut : ouvert — la décision de ré-épingler et de fusionner revient à
+  l'auteur.

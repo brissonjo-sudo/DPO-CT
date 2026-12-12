@@ -62,7 +62,7 @@ Mesure : une banque interne de 12 cas fictifs et sa grille
 (`tests/comportement/`) mesurent le skill **seul**, hors plugin. Aucune
 campagne n'a été rejouée dans le plugin installé. Version déployée dans le
 plugin à la date de la review : 0.2.3. Une mise à jour de version suppose de
-re-épingler le skill dans le plugin : voir `docs/note-plugin-0.2.5.md` (les
+re-épingler le skill dans le plugin : voir `docs/note-plugin-0.2.6.md` (les
 notes antérieures sont historiques).
 
 Remesure de la tête `b365226` (grille révision 2, règle de sortie bloquante) :

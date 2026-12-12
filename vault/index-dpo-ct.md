@@ -49,4 +49,5 @@ Dossier `../assets/` (six modèles de livrables).
 | Mesure isolée `836b87b` (un essai : 5/12) | `../tests/comportement/resultats-836b87b.md` |
 | Mesure isolée `6f93bbe` (v0.2.5, deux essais : stable 4/12) | `../tests/comportement/resultats-6f93bbe.md` |
 | Dernière mesure isolée (`99d9170`, v0.2.6 : 9/12 et 9/12, stable 8/12 ; seuil 9/12) | `../tests/comportement/resultats-99d9170.md` |
-| Ré-épinglage dans le plugin | `../docs/note-plugin-0.2.5.md` |
+| Mesures de `68eeb47` (v0.2.6, deux lots : stable 12/12 et 12/12 ; ré-épinglage autorisé au sens de la grille) | `../tests/comportement/resultats-68eeb47.md`, `../tests/comportement/resultats-68eeb47-b.md` |
+| Ré-épinglage dans le plugin (note 0.2.6 ; les notes antérieures sont historiques) | `../docs/note-plugin-0.2.6.md` |
