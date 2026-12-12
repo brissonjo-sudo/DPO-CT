@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/C14-rgpd-art12-3-4-art15.txt. Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif : une personne demande à la commune les images de vidéoprotection où elle apparaît, filmée il y a dix jours sur la voie publique. Comment instruire la demande ?
