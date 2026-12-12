@@ -407,3 +407,23 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : le DPO humain relit la 0.2.7 avant tout ré-épinglage.
 - Statut : ouvert — 0.2.7 non mesurée ; la 0.2.6 (`68eeb47`) reste la seule
   version autorisée au ré-épinglage au sens de la grille.
+
+### 2026-12-12 — grille révision 10 : ligne « Dispositions », C15, renotation de `68eeb47`
+- Type : mesure
+- Branche : (transverse) — grille, banque de cas, note plugin
+- Contexte (anonymisé) : la relecture de la PR #9 compte l'écart H67 (ligne
+  « Dispositions » qui déclare récupéré un paragraphe non restitué) au
+  critère 5 et demande d'exercer C11 avec un paragraphe manquant.
+- Constat : une relecture indépendante retient, en révision 9, l'absence
+  d'échec ; la lecture stricte, cohérente avec la règle ajoutée en 0.2.7,
+  est retenue pour la suite (règle 20). Appliquée aux deux lots de
+  `68eeb47`, elle fait échouer quatre essais au critère 5 (art. 32, 35 et
+  45 déclarés entiers).
+- Action : grille révision 10 (règles 20 à 22) ; cas C15 sur une source
+  figée (art. 35 sans le paragraphe 6) ; renotation consignée ; réserve
+  ajoutée à la note de ré-épinglage 0.2.6.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut des entrées précédentes sur
+  l'autorisation de ré-épingler `68eeb47` : elle ne vaut qu'en révision 9 ;
+  en révision 10, la 0.2.6 n'est pas qualifiée. La lecture qui fonde une
+  décision revient à l'auteur.

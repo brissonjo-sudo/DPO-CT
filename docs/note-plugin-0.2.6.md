@@ -7,6 +7,16 @@ PR #8.
 
 **Rien n'est à épingler avant les deux préalables de la section suivante.**
 
+> **Réserve du 2026-12-12 (grille révision 10).** Renotés selon la règle 20
+> (ligne « Dispositions » : un paragraphe déclaré récupéré sans restitution
+> est un échec au critère 5), les deux lots de `68eeb47` ne qualifient plus
+> la 0.2.6 : quatre essais déclarent récupérés des paragraphes non restitués
+> (`tests/comportement/renotation-regle20-68eeb47.md`). L'autorisation
+> décrite ci-dessous ne vaut qu'en révision 9. La relecture de la PR #9
+> recommande de garder l'épinglage 0.2.3 tant que la relecture du DPO
+> humain et un test dans le plugin installé (STOP en premier, abstention sur
+> source partielle) ne sont pas faits. La décision revient à l'auteur.
+
 ## Situation
 
 - Version épinglée dans le plugin : **0.2.3** (commit `5b33862`). Les

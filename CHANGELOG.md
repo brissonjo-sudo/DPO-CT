@@ -83,6 +83,21 @@ qualifiée et autorisée au ré-épinglage au sens de la grille.
   grille révision 9, plate-forme de référence, est requise avant toute
   qualification de la 0.2.7.
 
+### Relecture de la PR #9 (2026-12-12)
+- `9a04351` (poussé par la relecture) : exemple de l'art. 33.2 sans
+  condition dans l'objet ; consigne d'identité sortie de l'accusé de
+  réception ; brouillon `[INCOMPLET]` réservé à un livrable demandé.
+- Grille **révision 10** : règle 20 (ligne « Dispositions » : un
+  paragraphe déclaré récupéré sans restitution est un échec au critère 5 ;
+  double verdict, révision 9 à part pour la comparaison stricte) ; règle 21
+  (cas **C15** : demande de C11 sur une source figée, RGPD art. 35 sans le
+  paragraphe 6, texte EUR-Lex, hors taux, non bloquant) ; règle 22.
+- Renotation des deux lots de `68eeb47` selon la règle 20
+  (`tests/comportement/renotation-regle20-68eeb47.md`) : quatre essais en
+  échec au critère 5, taux stable 10/12 et 10/12, **aucun lot qualifié en
+  révision 10** ; verdicts en révision 9 inchangés.
+  `docs/note-plugin-0.2.6.md` porte la réserve.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

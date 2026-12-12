@@ -323,4 +323,4 @@ verdicts de la révision 5, le seuil et les règles 1 à 19 sont inchangés.
     « §1–11 » déclaré, §6 non restitué) : ce lot n'est plus qualifié et ne
     confirme plus l'autorisation de ré-épingler. Le premier lot de
     `68eeb47` reste à renoter selon la même règle avant toute décision de
-    ré-épinglage.
+    ré-épinglage. (Renotation faite : `renotation-regle20-68eeb47.md`.)
