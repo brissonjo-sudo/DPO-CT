@@ -201,6 +201,10 @@ Qualifier d'abord le régime
 - **images déjà détruites** au terme de la durée de conservation : voir
   l'accès au §5.2.
   > Sortie sans texte reçu : « Point à vérifier — accès à des images déjà détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ».
+- **éléments pour retrouver les images** (date, heure, lieu, description) :
+  faits donnés par la personne, écrits comme champs ; aucune exigence
+  imposée à la personne sans texte reçu.
+  > Sortie sans texte reçu : « Point à vérifier — informations que le responsable de traitement peut demander pour retrouver les images — RGPD, art. 12 et 15 ; CSI, art. R. 253-6 ».
 
 Autorisation et doctrine d'emploi du système → **BASCULE vers `dpm-fpt`**
 (disponibilité à indiquer ; si absent : limite signalée, fond non traité).

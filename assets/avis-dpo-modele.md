@@ -76,7 +76,9 @@ TRAITEMENT — maire / président / autre].
 
 2. DESCRIPTION DU TRAITEMENT ANALYSÉ
 [DESCRIPTION : finalité, personnes, données, acteurs, outils]
-Régime applicable : [RGPD / Police-Justice (titre III loi 78-17 — à confirmer)]
+Régime — finalité pénale : [IDENTIFIÉE / NON IDENTIFIÉE d'après les faits].
+Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87
+(sans texte reçu, le régime ne se conclut pas).
 
 3. ANALYSE DE CONFORMITÉ PAR PRINCIPE
 3.1 Licéité — base légale : [ANALYSE]

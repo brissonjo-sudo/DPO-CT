@@ -66,7 +66,9 @@ de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
 2. QUALIFIER — qualification de l'événement (incident de sécurité,
    violation de données) : RGPD, définition de la violation.
 3. ÉVALUER LE RISQUE — grille §5.4.
-4. REGISTRE INTERNE — documentation des violations : RGPD, art. 33.5.
+4. REGISTRE INTERNE — objet seul, sans dire qu'une fiche doit être tenue :
+   « Point à vérifier — documentation des violations — RGPD, art. 33.5 » ;
+   brouillon de fiche (livrable (a)) proposé sur demande.
 5. NOTIFICATION CNIL — conditions, délai et informations transmises après
    la notification initiale : RGPD, art. 33.1 et 33.4.
 6. COMMUNICATION AUX PERSONNES — conditions et délai : RGPD, art. 34.1.

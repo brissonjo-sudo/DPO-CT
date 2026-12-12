@@ -20,7 +20,9 @@
 ## 1. Objet et cas d'usage
 
 Produire, en situation de violation de données (art. 33 et 34 RGPD), jusqu'à
-trois livrables : **(a)** la fiche du registre interne des violations,
+trois livrables : **(a)** la fiche du registre interne des violations
+(brouillon sur demande ; sa tenue n'est pas présentée comme une obligation
+sans texte reçu : point à vérifier, RGPD, art. 33.5),
 **(b)** le contenu de la notification à la CNIL, **(c)** le squelette de
 communication aux personnes concernées (conditions : art. 34, à lire en
 session). Contexte souvent urgent : aller à l'essentiel. Distinguer la date
@@ -101,9 +103,10 @@ Personnes concernées : [CATÉGORIES — VOLUME APPROXIMATIF]
 Conséquences probables : [ANALYSE sur données connues]
 Mesures prises : [LISTE + DATES] — Mesures proposées : [LISTE]
 Évaluation du risque pour les personnes : [ABSENT / RISQUE / RISQUE ÉLEVÉ — faits retenus]
-Décision du responsable de traitement : [À COMPLÉTER — contenu d'après les
-  art. 33 et 34 RGPD lus en session, sinon points à vérifier]
-Avis du DPO : [RECOMMANDATION] — Clôture de la fiche : [DATE]
+Décision du responsable de traitement : [CHAMP — renseigné après la
+  décision ; contenu d'après les art. 33 et 34 RGPD lus en session, sinon
+  points à vérifier]
+Avis du DPO : [CHAMP — renseigné après l'avis] — Clôture de la fiche : [DATE]
 ```
 
 ### (b) Contenu de la notification CNIL

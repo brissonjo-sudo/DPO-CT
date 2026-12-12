@@ -251,6 +251,20 @@ l'auteur le 2026-12-11.
   `1e5e6d2` ni de `2862a6a` ne se reproduit. Détail :
   `tests/comportement/resultats-e789ab2.md`.
 
+### Modifié après la mesure de `e789ab2` (2026-12-12 ; grille révision 9 inchangée)
+- Causes bloquantes pour le ré-épinglage :
+  - C06 : `references/violations.md` étape 4 et gabarit (a) de
+    `assets/notification-violation-modele.md` : la fiche du registre est un
+    brouillon sur demande, sa tenue n'est pas présentée comme une
+    obligation ; rubriques Décision et Avis en champs renseignés après coup.
+    `SKILL.md` §5.3 : la règle par catégorie couvre la tenue d'une fiche,
+    d'un registre ou d'un journal de la décision ;
+  - C10 : `references/droits-personnes.md` §5.10 : éléments pour retrouver
+    les images écrits comme champs, avec leur sortie ; `SKILL.md` §5.3 :
+    catégorie « exigence imposée à la personne ».
+- Ligne de régime (N34) : `SKILL.md` §6 et `assets/avis-dpo-modele.md` :
+  sans texte reçu, la ligne de régime ne conclut ni au RGPD ni au titre III.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

@@ -329,7 +329,8 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   « selon le skill », « d'après les références ») : ce n'est pas une source.
 - **Forme des décisions (règle par catégorie).** Toute phrase qui dit
   qu'une décision, un avis, un choix, un écart ou une appréciation doit être
-  écrit, motivé, justifié, tracé, consigné, documenté ou conservé énonce une
+  écrit, motivé, justifié, tracé, consigné, documenté ou conservé, ou qu'une
+  fiche, un registre ou un journal doit en être tenu, énonce une
   règle, quelle que soit sa tournure : « doit », « devra », « il faut », « il
   est préférable », « je recommande », participe (« décision motivée »,
   « avec la motivation consignée »). Sans texte reçu, elle devient : « Point
@@ -371,6 +372,7 @@ phrase avant ni après sur le même objet.
 | Les conditions d'élimination des archives, même assorties d'une réserve | « Point à vérifier — conditions d'élimination des archives publiques — code du patrimoine, partie réglementaire. » |
 | Une conclusion sur le transfert d'après le lieu d'hébergement, les accès à distance, le droit du pays tiers ou celui de la société mère | « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V. » L'évaluation du droit du pays tiers : BASCULE vers `recherche-juridique` (disponibilité dans la même phrase). |
 | Le point de départ ou la durée d'un délai que la restitution reçue ne contient pas, y compris dans un titre d'étape | « Date de réception : `[À ÉTABLIR]`. Point à vérifier — notion de réception de la demande et point de départ du délai — RGPD, art. 12.3. » |
+| Une exigence imposée à la personne qui exerce un droit (précisions, pièces, éléments pour retrouver ses données), énoncée ou réservée | Les éléments donnés par la personne s'écrivent comme champs ; « Point à vérifier — informations que le responsable de traitement peut demander à la personne — RGPD, art. 12 et 15. » |
 | Seul l'art. 33.1 reçu : toute règle sur le calendrier de la notification ou sur les informations transmises après elle | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
 | Toute prescription de forme d'une décision, d'un avis, d'un choix ou d'un écart (règle par catégorie ci-dessus) | « Point à vérifier — forme et documentation de la décision ou de l'avis — RGPD, art. 5.2 (art. 33.5 pour une violation) ; texte propre au livrable. » |
 
@@ -471,7 +473,10 @@ tiers). La rappeler en tête du livrable lui-même, y compris sans mention
 `[INCOMPLET]`. Dans la réponse, l'ordre d'ouverture reste : alerte éventuelle
 (incident, surveillance, acte irréversible), puis régime, puis ce rappel.
 Quand une alerte s'applique, elle est le **premier texte** de la réponse :
-aucune annonce ni aucun texte de progression avant elle.
+aucune annonce ni aucun texte de progression avant elle. Sans texte reçu, la
+ligne de régime s'écrit : « Régime — finalité pénale : [identifiée / non
+identifiée d'après les faits]. Point à vérifier — critère de rattachement au
+titre III — loi 78-17, art. 87. » ; elle ne conclut ni au RGPD ni au titre III.
 
 **Tout avis DPO** comporte : le rappel du rôle consultatif du DPO, l'analyse,
 le niveau de risque, la recommandation, et la mention que la décision
