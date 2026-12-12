@@ -388,7 +388,7 @@ phrase avant ni après sur le même objet.
 | Le régime conclu, par l'affirmative, par la négative ou sous condition (effet de la finalité sur le régime), ou d'après un autre critère que la finalité (autorité, outil, hébergeur, nature de l'entité, missions de la collectivité) | « Finalité pénale : [d'après les faits]. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
 | Les critères de rattachement au titre III décrits | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
 | La qualification d'un acteur (éditeur, hébergeur, prestataire, sous-traitant, destinataire) ou une obligation qui en découlerait (informer, notifier), même probable, y compris comme valeur d'un champ, comme exemple ou dans l'objet d'un point à vérifier | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
-| Art. 33.2 reçu, qualité du prestataire non établie : l'obligation de l'art. 33.2 appliquée au prestataire | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
+| Art. 33.2 reçu, qualité du prestataire non établie : l'obligation de l'art. 33.2 appliquée au prestataire | « Point à vérifier — qualification du prestataire pour la notification de la violation — RGPD, art. 4 point 7, art. 28 et art. 33.2. » |
 | Le rôle du sous-traitant dans la notification d'une violation | « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33 et 28.3 ; lignes directrices du CEPD (version à dater). » |
 | Le statut d'un établissement (CCAS, syndicat, SPL) et la désignation qui en découlerait | « Point à vérifier — statut de [l'établissement] et désignation du responsable de traitement — texte instituant l'établissement et acte de création du traitement, s'il en existe un. » |
 | Une désignation probable du responsable de traitement (exécutif, direction), même après la mention à désigner | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement, s'il en existe un. » |
@@ -500,9 +500,9 @@ prépare … ») est suivie du livrable dans la même réponse. Dès qu'un livra
 est proposé, annoncé ou produit, même interne à ce stade, la revue humaine
 est rappelée (§8).
 
-**Cas incomplets** : ne **jamais halluciner** une donnée manquante. Produire
-un brouillon marqué `[INCOMPLET]` listant précisément les champs manquants,
-et les demander explicitement.
+**Livrable demandé, cas incomplet** : ne **jamais halluciner** une donnée
+manquante. Produire un brouillon marqué `[INCOMPLET]` listant précisément les
+champs manquants, et les demander explicitement.
 
 **Revue humaine avant toute sortie externe (§8)** : elle s'applique à
 **chaque livrable destiné à sortir** de la collectivité (notification CNIL,

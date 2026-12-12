@@ -103,14 +103,16 @@ Nous accusons réception de votre demande de [OBJET], reçue le [DATE DE
 RÉCEPTION — CHAMP À DEMANDER, jamais présumé].
 Nous vous répondrons [DÉLAI DE RÉPONSE ET CONDITIONS DE PROLONGATION — à
 reprendre de l'art. 12.3 lu en session].
-[IDENTITÉ — rubrique seulement si l'art. 12.6 est lu en session ; sinon aucune
-rubrique, point à vérifier hors du document]
 Contact : [DPO — COORDONNÉES].
 ```
 
 **Points à vérifier avant envoi** (hors du document) : date de réception
 établie ; art. 12.3 (délai, prolongation) ; art. 12.6 (identité) ; effet d'une
 demande de justificatif sur le délai.
+
+**Consigne interne** : aucune rubrique sur l'identité dans l'accusé de
+réception sans lecture de l'art. 12.6 en session. Si la question reste ouverte,
+la garder dans les points à vérifier, hors du courrier.
 
 ### (b) Réponse favorable
 
