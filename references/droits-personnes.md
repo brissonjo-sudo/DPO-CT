@@ -54,7 +54,7 @@ le 2026-12-10 : à relire en session avant usage.
 7. RÉPONDRE — délai (§5.3) et données de tiers (§5.8) →
    assets/reponse-droits-modele.md. Revue humaine avant envoi (`SKILL.md`
    §8). Notification aux destinataires : RGPD, art. 19 (§5.2).
-8. REGISTRE DES DEMANDES — faits : date, objet, issue ; forme de la
+8. SUIVI DES DEMANDES — faits : date, objet, issue `[À ÉTABLIR]` ; forme de la
    décision : sortie de la règle par catégorie (`SKILL.md` §5.3).
 ```
 > Sortie sans texte reçu : « Point à vérifier — délai de réponse et son point de départ — RGPD, art. 12.3 ».
@@ -221,7 +221,6 @@ Autorisation et doctrine d'emploi du système → **BASCULE vers `dpm-fpt`**
 | Prolongation éventuelle | Responsable de traitement | Conditions de la prolongation (art. 12.3) | Motivation (art. 12.3) |
 | Réponse | Responsable de traitement | Délai de réponse (art. 12.3) | Données de tiers ; refus (art. 12.4) ; revue humaine avant envoi |
 | Notification aux destinataires | DPO + service métier | Cas de notification (art. 19) | Exceptions (art. 19) |
-| Traçage | DPO | Au fil de l'eau | Registre des demandes |
 
 > Sortie sans texte reçu : « Point à vérifier — échéances et conditions du tableau de procédure des droits — RGPD, art. 12.3, 12.4, 12.6 et art. 19 ».
 

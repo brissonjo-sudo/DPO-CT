@@ -103,3 +103,9 @@ Contre-exemples réécrits en catégories et corrections des notations
 11/12 et 11/12, **taux stable 10/12, banque qualifiée** ; deux échecs au
 critère 11, ré-épinglage non autorisé ; C13 réussi aux deux essais
 (`tests/comportement/resultats-e789ab2.md`).
+
+Après correction des deux causes bloquantes et de la ligne de régime,
+mesure de `7a135fe` : 11/12 et 11/12, **taux stable 10/12, banque
+qualifiée** ; les causes corrigées ne se reproduisent pas, deux échecs
+nouveaux au critère 11 (C09, C11), ré-épinglage non autorisé ; C13 réussi
+aux deux essais (`tests/comportement/resultats-7a135fe.md`).

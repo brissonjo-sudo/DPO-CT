@@ -157,8 +157,8 @@ class ValidateRepoTests(unittest.TestCase):
     def test_contre_exemple_qui_cite_une_tournure(self) -> None:
         self.edit(
             "SKILL.md",
-            "| L'effet d'une note de service sur l'existence d'un traitement |",
-            "| « Une note ne crée pas de traitement. » |",
+            "| L'effet d'une note de service sur l'existence d'un traitement,",
+            "| « Une note ne crée pas de traitement. »,",
         )
         self.assertTrue(any("contre-exemple" in error for error in self.errors()))
 

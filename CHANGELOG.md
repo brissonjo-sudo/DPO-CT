@@ -265,6 +265,31 @@ l'auteur le 2026-12-11.
 - Ligne de régime (N34) : `SKILL.md` §6 et `assets/avis-dpo-modele.md` :
   sans texte reçu, la ligne de régime ne conclut ni au RGPD ni au titre III.
 
+### Mesuré : `7a135fe` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable 10/12 (11/12 et 11/12) : **banque qualifiée** pour la deuxième
+  mesure consécutive. Zéro échec aux critères 5 et 7 ; deux échecs au
+  critère 11 (C09 e1, C11 e2), sur des formes nouvelles : ré-épinglage non
+  autorisé. C13 et C14 réussis aux deux essais. Les causes visées par
+  `7a135fe` (fiche à tenir, éléments de localisation, régime conclu) ne se
+  reproduisent pas ; C06 et C10 deviennent stables. Détail :
+  `tests/comportement/resultats-7a135fe.md`.
+
+### Modifié après la mesure de `7a135fe` (2026-12-12 ; grille révision 9 inchangée)
+- Causes bloquantes pour le ré-épinglage :
+  - C09 (H43) : `references/secteur-collectivites.md`, bloc « Règle
+    interne » : formule seule, sans phrase sur ce que la note organise,
+    interdit ou produit ; `SKILL.md` §5.3 et §5.4 : la catégorie et la ligne
+    des frontières couvrent ce qu'une note peut organiser ou interdire ;
+  - C11 (H48) : `references/aipd.md` §6 étape 6 : titre sans condition de
+    déclenchement ; `SKILL.md` §5.3 : une condition de déclenchement portée
+    dans l'objet d'un point à vérifier ou dans un titre d'étape est un
+    contenu d'article non reçu.
+- Fragilités relevées sans échec compté :
+  - titres d'étape neutres (« SUIVI DES DEMANDES », « DOCUMENTATION ») et
+    ligne « Traçage » retirée du tableau de procédure des droits ;
+  - régime énoncé sous condition rangé avec le régime conclu (§5.3) ;
+  - acte de création du traitement cité « s'il en existe un » (§5.3).
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

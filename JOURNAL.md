@@ -282,3 +282,26 @@ Une entrée par cas, au format ci-dessous.
   relève de l'auteur.
 - Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
   est **qualifiée sur la banque**, pas autorisée au ré-épinglage.
+
+### 2026-12-12 — v0.2.6 : mesure de `7a135fe`, banque qualifiée (10/12), deux causes nouvelles
+- Type : mesure
+- Branche : (transverse) — cartes des violations, des droits, AIPD et
+  secteur ; `SKILL.md` §5.3, §5.4 et §6 ; modèles d'avis et de notification
+- Contexte (anonymisé) : correction des deux causes bloquantes de
+  `e789ab2` et de la ligne de régime, puis mesure complète sur la
+  plate-forme de référence.
+- Constat :
+  - 11/12 et 11/12, **taux stable 10/12** : banque qualifiée ;
+  - les causes corrigées ne se reproduisent pas ; C06 et C10 stables ;
+  - deux échecs au critère 11 sur des formes nouvelles (ce qu'une note de
+    service peut organiser, C09 e1 ; condition de déclenchement de la
+    consultation préalable dans l'objet, C11 e2) : ré-épinglage non
+    autorisé ; C13 réussi aux deux essais.
+- Action : mesure consignée (`tests/comportement/resultats-7a135fe.md`) ;
+  sources des deux formes corrigées dans les cartes secteur et AIPD et au
+  §5.3, avec trois fragilités relevées sans échec ; nouvelle mesure à
+  suivre.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage, qui
+  relève de l'auteur.
+- Statut : ouvert — la v0.2.6 reste qualifiée sur la banque, pas autorisée
+  au ré-épinglage.

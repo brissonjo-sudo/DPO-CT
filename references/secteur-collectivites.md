@@ -251,7 +251,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
     > Sortie sans texte reçu : « Point à vérifier — responsabilité de la
     > collectivité pour une captation initiée par un agent, base légale et
     > utilisation ultérieure — RGPD, art. 4 point 7, art. 5.1.c et art. 6 ».
-- **Règle interne** (note encadrant appareils et enregistrements) : effet d'une note de service sur l'existence d'un traitement ; base légale, minimisation et intérêt légitime des autorités publiques ; règles nationales sur les relations de travail — RGPD, art. 4 point 2, art. 5.1.c, 6.1, 6.3 et 88.
+- **Règle interne** (note de service sur les appareils et les enregistrements) — formule seule, sans phrase sur ce que la note organise, interdit ou produit : effet d'une note de service sur l'existence d'un traitement ; base légale, minimisation et intérêt légitime des autorités publiques ; règles nationales sur les relations de travail — RGPD, art. 4 point 2, art. 5.1.c, 6.1, 6.3 et 88.
   **Aucun conseil de rédaction de la note hors volet données.**
   **BASCULE vers `drh-fpt`** (disponibilité à indiquer) : motivation,
   portée et opposabilité d'une interdiction ou d'une note de service ; si
