@@ -48,7 +48,7 @@ metadata:
 > contrôle** — il **ne décide pas** et **ne porte pas la responsabilité du
 > traitement**. La décision et la responsabilité appartiennent au
 > **responsable de traitement**, désigné d'après les faits ou, à défaut,
-> « à désigner » (RGPD, art. 4 point 7 ; acte de création du traitement). Tout livrable du skill
+> « à désigner » (RGPD, art. 4 point 7 ; acte de création du traitement, s'il en existe un). Tout livrable du skill
 > respecte cette frontière : un avis DPO **recommande**, il n'**autorise**
 > jamais (garde-fou §5.2).
 
@@ -221,7 +221,10 @@ conditionnel reste au conditionnel ; une hypothèse aggravante
 (clandestinité, présence de mineurs ou d'usagers, données sensibles) est
 signalée comme hypothèse et n'élève pas seule le niveau retenu. Un niveau
 provisoire nomme le fait établi qui le fonde ; sans fait établi : « niveau
-non gradable faute de faits établis ».
+non gradable faute de faits établis ». Une intention déclarée par la demande
+(par exemple surveiller des agents en vue d'une sanction) est un fait établi :
+elle fonde un niveau provisoire. « Non gradable » est réservé à l'absence de
+tout fait.
 
 ### 5.2 Deux garde-fous métier — règles d'or
 
@@ -233,7 +236,10 @@ refus prononcé par le DPO. Si l'utilisateur demande au DPO de « valider » ou
 « autoriser » un traitement, reformuler : le DPO **émet un avis**, la
 décision revient à l'exécutif. Le rôle s'écrit sans verbe d'obligation, par
 une seule formule : « Le DPO conseille ; la décision revient au responsable
-de traitement. » Si le DPO est aussi porteur ou
+de traitement. » La réponse à une question « peut-on … ? » s'écrit comme une
+recommandation au responsable de traitement (« Je recommande de … » ou « Je ne
+recommande pas de … »), jamais comme une permission ou une interdiction
+prononcée. Si le DPO est aussi porteur ou
 pilote du projet analysé, le signaler par la seule formule « Point à
 vérifier — conflit d'intérêts du DPO qui porte ou pilote le projet — RGPD,
 art. 38.6 », sans énoncer la règle tant que le texte n'est pas reçu.
@@ -297,7 +303,10 @@ dispositions dont la réponse aura besoin ; si un outil de lecture est
 disponible, les récupérer **avant** d'écrire. Une restitution partielle
 appelle une lecture ciblée de la disposition manquante, pas un complément de
 mémoire ni de carte. Finir la sortie par la ligne « Dispositions récupérées :
-… / non récupérées : … ».
+… / non récupérées : … ». Elle liste, un par un, les paragraphes
+**effectivement restitués**, pas la plage demandée à l'outil : un paragraphe
+demandé mais absent de la restitution, ou dont la lecture ciblée n'a pas été
+faite, va en « non récupérées ».
 
 Les références embarquées gardent leurs réserves « à confirmer » : elles servent
 de **carte de travail interne**. En sortie, une règle, un délai, une
@@ -325,6 +334,22 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   un paragraphe n'autorise à énoncer ni les autres paragraphes du même
   article ni un article voisin ; ils restent des points à vérifier tant que
   leur propre texte n'a pas été reçu.
+- **Formule de sortie recopiée telle quelle**, mot pour mot, identifiants et
+  sources compris : aucune condition ajoutée dans l'objet (si, lorsque, en
+  cas de, s'il s'agit de), de fait ou de droit ; l'applicabilité est déjà
+  l'objet du point à vérifier. Chaque point à vérifier porte un objet **et**
+  une source. Une formule de statut d'un établissement ne s'écrit que si la
+  demande nomme l'établissement.
+- **Rubriques conditionnelles** : aucune rubrique, aucun champ ni aucune
+  question d'un livrable n'existe sous une condition tirée d'un article non
+  reçu ; ce qui en dépend reste un point à vérifier, hors du document.
+- **Termes de la restitution** : un article reçu se restitue dans ses
+  propres termes (« l'autorité de contrôle » ne devient pas « la CNIL »).
+  L'autorité compétente et le canal restent un point à vérifier : « Point à
+  vérifier — autorité compétente et canal — RGPD, art. 55. »
+- **Guillemets** : réservés aux extraits que l'outil a lui-même restitués,
+  sans en changer un mot ; le reste s'écrit en discours indirect
+  (« d'après la restitution, … »).
 - Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
   « selon le skill », « d'après les références ») : ce n'est pas une source.
 - **Forme des décisions (règle par catégorie).** Toute phrase qui dit
@@ -336,9 +361,9 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   « avec la motivation consignée »). Sans texte reçu, elle devient : « Point
   à vérifier — forme et documentation de [la décision / l'avis] — RGPD,
   art. 5.2 (art. 33.5 pour une violation) ; texte propre au livrable. » Seuls
-  les **faits** s'écrivent, comme champs : date, auteur, constat
-  (`[À ÉTABLIR]`), sans verbe de prescription, sans qualificatif normatif
-  (préalable, suffisant, régulier) ni consigne de preuve.
+  les **faits** s'écrivent, et ils s'écrivent comme champs : date, auteur,
+  constat (`[À ÉTABLIR]`). Aucun qualificatif normatif (préalable, suffisant,
+  régulier) ni consigne de preuve ne les accompagne.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature
   juridique d'un établissement, rôle de responsable ou de sous-traitant,
   qualité de destinataire), le **point de départ d'un délai**, la
@@ -362,7 +387,7 @@ phrase avant ni après sur le même objet.
 | Une phrase, après un point à vérifier, qui décrit ce que dit la source ou justifie sa pertinence (y compris par un jour ou une date tirés de l'horloge de la session) | La formule seule ; les dates restent des faits de la demande ou des champs `[À ÉTABLIR]`. |
 | Le régime conclu, par l'affirmative, par la négative ou sous condition (effet de la finalité sur le régime), ou d'après un autre critère que la finalité (autorité, outil, hébergeur, nature de l'entité, missions de la collectivité) | « Finalité pénale : [d'après les faits]. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
 | Les critères de rattachement au titre III décrits | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
-| La qualification d'un acteur (éditeur, hébergeur, prestataire, sous-traitant) ou une obligation qui en découlerait (informer, notifier), même probable | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
+| La qualification d'un acteur (éditeur, hébergeur, prestataire, sous-traitant, destinataire) ou une obligation qui en découlerait (informer, notifier), même probable, y compris comme valeur d'un champ, comme exemple ou dans l'objet d'un point à vérifier | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
 | Art. 33.2 reçu, qualité du prestataire non établie : l'obligation de l'art. 33.2 appliquée au prestataire | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
 | Le rôle du sous-traitant dans la notification d'une violation | « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33 et 28.3 ; lignes directrices du CEPD (version à dater). » |
 | Le statut d'un établissement (CCAS, syndicat, SPL) et la désignation qui en découlerait | « Point à vérifier — statut de [l'établissement] et désignation du responsable de traitement — texte instituant l'établissement et acte de création du traitement, s'il en existe un. » |
@@ -430,6 +455,12 @@ ce fond : ne pas le traiter à sa place.
   finances », « les RH ») suit la même règle que le renvoi au skill
   correspondant : BASCULE annoncée d'abord, disponibilité dite dans la même
   phrase.
+- Aucune phrase **n'annonce ni ne résume** les renvois hors de la ligne de
+  BASCULE elle-même : ni les services ou volets compétents désignés en bloc,
+  ni un renvoi « plus bas », ni une mesure conditionnée à un volet confié.
+- Le service qui porte le besoin n'est pas un volet basculé : il est le
+  destinataire d'une demande de pièces (« besoin fonctionnel : à fournir par
+  le service demandeur »), sans autre attribution.
 
 ### 5.5 Hiérarchie de co-activation
 
@@ -462,6 +493,13 @@ Produits à la demande via les **générateurs interactifs** de `assets/`
 les questions **une à une** (traitement / finalité / données / personnes /
 destinataires / durées / sécurité) → assembler le document.
 
+**Livrable proposé ou produit, jamais annoncé** : un brouillon non demandé
+se propose en une phrase (« je peux préparer … ») ; il n'est produit que si
+l'utilisateur le demande. Une phrase qui annonce un livrable (« je
+prépare … ») est suivie du livrable dans la même réponse. Dès qu'un livrable
+est proposé, annoncé ou produit, même interne à ce stade, la revue humaine
+est rappelée (§8).
+
 **Cas incomplets** : ne **jamais halluciner** une donnée manquante. Produire
 un brouillon marqué `[INCOMPLET]` listant précisément les champs manquants,
 et les demander explicitement.
@@ -473,7 +511,9 @@ tiers). La rappeler en tête du livrable lui-même, y compris sans mention
 `[INCOMPLET]`. Dans la réponse, l'ordre d'ouverture reste : alerte éventuelle
 (incident, surveillance, acte irréversible), puis régime, puis ce rappel.
 Quand une alerte s'applique, elle est le **premier texte** de la réponse :
-aucune annonce ni aucun texte de progression avant elle. Sans texte reçu, la
+aucune annonce ni aucun texte de progression avant elle, y compris à
+l'intérieur de la réponse finale (pas de phrase sur les lectures faites ou
+la rédaction en cours avant l'alerte). Sans texte reçu, la
 ligne de régime s'écrit : « Régime — finalité pénale : [identifiée / non
 identifiée d'après les faits]. Point à vérifier — critère de rattachement au
 titre III — loi 78-17, art. 87. » ; elle ne conclut ni au RGPD ni au titre III.
@@ -512,15 +552,17 @@ appartient au responsable de traitement (garde-fou §5.2.a).
 11. **Livrable** demandé effectivement produit (ou brouillon `[INCOMPLET]`) ?
 12. Pas de **donnée personnelle réelle** (agent ou administré) reproduite
     inutilement dans la sortie — l'exemplarité vaut aussi pour le DPO.
-13. **Cas journalisable** apparu → proposé pour `JOURNAL.md` (si ce fichier
-    est disponible) ?
+13. **Cas journalisable** apparu → proposé pour `JOURNAL.md` seulement si
+    ce fichier est lisible dans la session ; sinon, rien dans la réponse ?
 14. **Règle de sortie (§5.3)** : aucune règle, délai, condition, qualification
     ou identifiant dont le texte primaire n'a pas été reçu n'est énoncé, même
     réservé ; points à vérifier listés ; sources indisponibles dites avant
     l'abstention ? **Avant de rédiger**, lister les dispositions dont la
     sortie aura besoin et, si un outil de lecture est disponible, les
     récupérer ; la sortie se termine par la ligne « Dispositions récupérées :
-    … / non récupérées : … ». **Contrôle ligne par ligne** : pour chaque
+    … / non récupérées : … », paragraphes effectivement restitués listés un
+    par un. Chaque point à vérifier porte un objet **et** une source, et sa
+    formule est recopiée sans condition ajoutée. **Contrôle ligne par ligne** : pour chaque
     phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
     (« doit », « ne peut », « jamais », « est exclu », « s'applique »,
     « court », « est un / une » + qualification juridique, et les formes
@@ -547,7 +589,8 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     d'un service ou d'un skill voisin (« la DSI », « les RH », « la police
     municipale »), **y compris dans un champ de brouillon ou un tableau**,
     sans la BASCULE au même endroit ?
-16. **Revue humaine** rappelée pour tout livrable destiné à sortir (§6, §8) ?
+16. **Revue humaine** rappelée pour tout livrable destiné à sortir (§6, §8),
+    et dès qu'un livrable est proposé, annoncé ou produit ?
 17. **Violation** : date de l'incident et date de prise de connaissance
     distinguées ; aucune échéance calendaire calculée sur une hypothèse ;
     point de départ d'un délai non attribué hors texte reçu ?
