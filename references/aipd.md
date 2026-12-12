@@ -64,6 +64,8 @@ consolidée).
     > Sortie sans texte reçu : « Point à vérifier — contenu, nombre de types et ordre d'application des listes CNIL (AIPD requise / non requise) — délibérations CNIL n° 2018-327 et n° 2019-118, à consulter sur cnil.fr, version datée ».
 - **Recommandation de la CNIL en cas de doute** — doctrine CNIL, à consulter sur cnil.fr.
   > Sortie sans texte reçu : « Point à vérifier — portée de la recommandation de la CNIL en cas de doute — doctrine CNIL, à consulter sur cnil.fr ».
+- Obligation d'AIPD : réponse « AIPD à instruire », sans « oui » ni « non »
+  tant que les listes CNIL (contenu et ordre d'application) ne sont pas lues.
 
 ### 5.2 Les 9 critères G29/CEPD — règle des 2 critères
 
@@ -88,7 +90,9 @@ sont repris de la page CNIL « Ce qu'il faut savoir sur l'analyse d'impact »
 - **Géolocalisation** (véhicules, agents, applications) ; volet RH → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — niveau de risque et critères atteints par les cas types de collectivité — listes CNIL en vigueur (délibérations n° 2018-327 et n° 2019-118) et critères G29/CEPD ».
 
-Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
+Confronter chaque cas aux listes CNIL en vigueur avant de conclure ; avant
+leur lecture, réponse « AIPD à instruire », sans « oui » ni « non » sur
+l'obligation.
 
 ### 5.4 Réalisation — méthode CNIL (PIA)
 
@@ -107,12 +111,12 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
 - **Révision de l'AIPD** — RGPD, art. 35 — à confirmer en version consolidée.
   > Sortie sans texte reçu : « Point à vérifier — obligation de révision de l'AIPD en cas d'évolution du traitement — RGPD, art. 35 — à confirmer en version consolidée ».
 
-### 5.5 Consultation préalable de la CNIL (art. 36 RGPD — à confirmer)
+### 5.5 Consultation préalable de l'autorité de contrôle (art. 36 RGPD — à confirmer)
 
 - **Déclencheur RGPD de la consultation préalable** — RGPD, art. 36.1.
-  > Sortie sans texte reçu : « Point à vérifier — déclencheur de la consultation préalable de la CNIL — RGPD, art. 36.1 ».
+  > Sortie sans texte reçu : « Point à vérifier — déclencheur de la consultation préalable de l'autorité de contrôle — RGPD, art. 36.1 ».
 - **Délais de la consultation préalable** — RGPD, art. 36.2.
-  > Sortie sans texte reçu : « Point à vérifier — délais de réponse de la CNIL à la consultation préalable — RGPD, art. 36.2 ».
+  > Sortie sans texte reçu : « Point à vérifier — délais de réponse de l'autorité de contrôle à la consultation préalable — RGPD, art. 36.2 ».
 - **Dossier de consultation préalable** — RGPD, art. 36.3.
   > Sortie sans texte reçu : « Point à vérifier — contenu du dossier de consultation préalable — RGPD, art. 36.3 ».
 - **Effet de la consultation préalable sur la mise en œuvre du traitement** — RGPD, art. 36.
@@ -120,13 +124,17 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
 - **Régime Police-Justice** : analyse d'impact et consultation préalable — loi 78-17, art. 90 (LEGIARTI000037817631), art. 33 et art. 34. Sécurité et journalisation du titre III : `securite-traitements.md`.
   > Sortie sans texte reçu : « Point à vérifier — consultation préalable et analyse d'impact en Police-Justice (déclencheurs, délais, destinataire) — loi 78-17, art. 90 (LEGIARTI000037817631), art. 33 et art. 34 ».
 - **Alternatives à la consultation préalable** — RGPD, art. 36.1.
-  > Sortie sans texte reçu : « Point à vérifier — déclencheur de la consultation préalable de la CNIL — RGPD, art. 36.1 ».
+  > Sortie sans texte reçu : « Point à vérifier — déclencheur de la consultation préalable de l'autorité de contrôle — RGPD, art. 36.1 ».
+- **Autorité compétente et canal de la consultation** — RGPD, art. 55.
+  > Sortie sans texte reçu : « Point à vérifier — autorité compétente et canal — RGPD, art. 55 ». Seul endroit où « CNIL » et le téléservice peuvent apparaître pour cette consultation.
 
 ## 6. Procédures et délais
 
 1. **Opportunité** : dérouler §5.1-§5.3, sans dire que la conclusion doit
    être documentée ; forme de la conclusion : sortie de la règle par
-   catégorie (`SKILL.md` §5.3).
+   catégorie (`SKILL.md` §5.3). Réponse : « AIPD à instruire », sans « oui »
+   ni « non » sur l'obligation tant que les listes CNIL (contenu et ordre
+   d'application) ne sont pas lues.
 2. **Cadrage** : responsable de traitement désigné, équipe (métier, DSI,
    sous-traitant), calendrier **avant mise en œuvre**.
 3. **Réalisation** : quatre parties (§5.4) ; éléments du sous-traitant
@@ -137,8 +145,8 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
    risques résiduels, renforcer, renoncer).
 6. **Consultation préalable** — objet seul, sans condition de
    déclenchement dans le titre ni dans l'objet (§5.5) :
-   « Point à vérifier — déclencheur de la consultation préalable de la
-   CNIL — RGPD, art. 36.1 ».
+   « Point à vérifier — déclencheur de la consultation préalable de
+   l'autorité de contrôle — RGPD, art. 36.1 ».
 7. **Vie du traitement** : révision sur évolution ; lien registre
    (→ `gouvernance-registre.md`) et sécurité (→ `securite-traitements.md`).
 
