@@ -64,12 +64,12 @@ Contrôles statiques (frontmatter, version et dates alignées, inventaire,
 liens, frontières par section, ancre unique, sections du gabarit, revue
 humaine dans les livrables externes, état de `AGENTS.md`). Exécutés en CI
 (`validate.yml`). Ils ne mesurent pas la qualité des réponses du skill :
-celle-ci relève de la banque de cas `tests/comportement/` (v0.2.7 non
-mesurée ; dernière mesure :
-`tests/comportement/resultats-68eeb47-b.md`, v0.2.6, confirmation du
-même commit en deux essais par cas, taux stable 12/12, banque qualifiée,
-ré-épinglage autorisé au sens de la grille, décision de l'auteur après relecture du DPO humain ; seuil de
-qualification : `tests/comportement/grille.md`, révision 9).
+celle-ci relève de la banque de cas `tests/comportement/` (dernière
+mesure : `tests/comportement/resultats-9a04351.md`, v0.2.7, deux essais
+par cas : taux stable 12/12 en révision 9, ré-épinglage autorisé au sens
+de la grille ; 11/12 en révision 10, un échec au critère 5, non qualifiée ;
+lecture applicable et ré-épinglage : décision de l'auteur après relecture
+du DPO humain ; seuil de qualification : `tests/comportement/grille.md`).
 
 ## Licence
 

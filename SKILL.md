@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.7
-  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; non mesurée (grille révision 9 inchangée, voir tests/comportement) ; la version qualifiée et autorisée au ré-épinglage au sens de la grille reste la 0.2.6 (68eeb47) ; non mesurée dans le plugin
+  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à 9a04351 (tests/comportement/resultats-9a04351.md) : taux stable 12/12 en révision 9 (ré-épinglage autorisé au sens de la grille), 11/12 en révision 10 (un échec au critère 5, non qualifiée) ; lecture applicable et ré-épinglage : décision de l'auteur après relecture du DPO humain ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France

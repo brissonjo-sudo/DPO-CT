@@ -140,3 +140,13 @@ Non mesurée ; la grille reste en révision 9 pour une comparaison stricte avec
 les deux lots de `68eeb47`. La 0.2.6 (`68eeb47`) reste la seule version
 autorisée au ré-épinglage au sens de la grille ; la note
 `docs/note-plugin-0.2.6.md` vaut pour elle seule.
+
+Mesure de la v0.2.7 au commit `9a04351` (2026-12-12, qui supersède le
+paragraphe précédent sur la mesure) : en révision 9, 12/12 et 12/12,
+**taux stable 12/12**, aucun échec aux critères 5, 7 et 11, C13 réussi aux
+deux essais : ré-épinglage autorisé au sens de la grille. En révision 10
+(règle 20, ligne « Dispositions »), taux stable 11/12, un échec au
+critère 5 (C12 e2) : non qualifiée. C14 et C15 réussis aux deux essais.
+La lecture applicable et le ré-épinglage restent des décisions de
+l'auteur, après relecture du DPO humain ; le plugin reste en 0.2.3
+d'ici là (`tests/comportement/resultats-9a04351.md`).

@@ -427,3 +427,20 @@ Une entrée par cas, au format ci-dessous.
   l'autorisation de ré-épingler `68eeb47` : elle ne vaut qu'en révision 9 ;
   en révision 10, la 0.2.6 n'est pas qualifiée. La lecture qui fonde une
   décision revient à l'auteur.
+
+### 2026-12-12 — v0.2.7 : mesure de `9a04351` et lot C15
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : la relecture de la PR #9 demande de mesurer ce
+  SHA exact en révision 9 et d'exercer C11 avec un paragraphe manquant.
+- Constat : en révision 9, taux stable 12/12, aucun échec bloquant, C13
+  réussi aux deux essais ; en révision 10, taux stable 11/12, un échec au
+  critère 5 (C12 e2, article déclaré sans ses paragraphes). C14 et C15
+  réussis aux deux essais. Détail : `tests/comportement/resultats-9a04351.md`.
+- Action : notations et résultats versés ; corrections AJ et AK reportées
+  à la version suivante.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « v0.2.7 : corrections
+  reportées » (« 0.2.7 non mesurée »). La lecture applicable (révision 9 ou
+  10) et le ré-épinglage reviennent à l'auteur ; le plugin reste en 0.2.3
+  jusqu'à la relecture du DPO humain et un test dans le plugin installé.

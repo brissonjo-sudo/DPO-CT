@@ -82,6 +82,18 @@ qualifiée et autorisée au ré-épinglage au sens de la grille.
 - Aucune à la date de la version. Une mesure en deux essais isolés par cas,
   grille révision 9, plate-forme de référence, est requise avant toute
   qualification de la 0.2.7.
+- Mesure de `9a04351` (supersède la ligne précédente ;
+  `tests/comportement/resultats-9a04351.md`) :
+  - en **révision 9** : 12/12 et 12/12, taux stable 12/12, aucun échec aux
+    critères 5, 7 et 11, C13 réussi aux deux essais ; banque qualifiée et
+    ré-épinglage autorisé au sens de la grille ;
+  - en **révision 10** : 12/12 et 11/12, taux stable 11/12, un échec au
+    critère 5 (C12 e2 : « art. 45 » déclaré sans les paragraphes 45.4 et
+    45.6 à 45.9) ; non qualifiée ;
+  - C14 réussi aux deux essais ; C15 (lot sur `fbaf48c`, même copie
+    déployée) réussi aux deux essais, paragraphe 35.6 en « non
+    récupérées ».
+- Corrections AJ et AK des notations reportées à la version suivante.
 
 ### Relecture de la PR #9 (2026-12-12)
 - `9a04351` (poussé par la relecture) : exemple de l'art. 33.2 sans
