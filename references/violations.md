@@ -11,8 +11,8 @@
 
 ## 1. Périmètre / Exclusions
 
-**Couvre** : la qualification d'une violation de données, le registre
-interne des violations (art. 33.5 RGPD), la notification à la CNIL (art. 33
+**Couvre** : la qualification d'une violation de données, la
+documentation des violations (art. 33.5 RGPD), la notification à la CNIL (art. 33
 RGPD), la communication aux personnes concernées (art. 34 RGPD) et la
 coordination de la remédiation. Les art. 33 et 34 sont cités d'après le
 texte lu sur cnil.fr le 2026-12-10 (§9) : à relire en session avant usage.
@@ -228,7 +228,7 @@ Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
 | Connaissance datée | Acteur : art. 33.1 | Point de départ du délai (art. 33.1) | Trace de la connaissance (§5.2) |
 | Incident cyber : confinement, remédiation | **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Le DPO ne remédie pas |
 | Qualification + évaluation | DPO ; volet technique : **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Grille §5.4 appliquée aux données connues ; documentation : point à vérifier (RGPD, art. 33.5) |
-| Registre interne | DPO | Échéance : art. 33.5 | Documentation des violations (art. 33.5) |
+| Documentation | DPO | Point à vérifier (art. 33.5) | Objet seul ; brouillon de fiche (a) sur demande |
 | Notification CNIL | Acteur : art. 33.1 | Délai de notification (art. 33.1) | Canal et modalités (art. 33.1 et 33.4) |
 | Informations après la notification initiale | Acteur : art. 33.4 | Échéance : art. 33.4 | Modalités : art. 33.4 |
 | Communication aux personnes | Acteur : art. 34 | Délai de la communication (art. 34.1) | Condition et articulation avec la notification CNIL (art. 34.1) |
@@ -245,7 +245,8 @@ calendaire sans T0 établi.
 ## 7. Déclencheurs de vérification (socle-sources)
 
 Vérifier la source officielle avant de conclure sur :
-- le contenu obligatoire de la notification et du registre interne ;
+- le contenu de la notification (art. 33.3) ;
+- la documentation des violations (art. 33.5) ;
 - les exceptions à la communication aux personnes (art. 34) ;
 - le régime de notification en Police-Justice (art. 102 loi 78-17 —
   revérifier en session) ;
@@ -274,8 +275,8 @@ Vérifier la source officielle avant de conclure sur :
   > Sortie sans texte reçu : « Point à vérifier — qualification d'un incident de sécurité ou d'une violation — RGPD, définition de la violation de données (article des définitions, à identifier en session) ».
 - **Évaluation du risque avant notification** — RGPD, art. 33.1.
   > Sortie sans texte reçu : « Point à vérifier — seuil de notification à la CNIL — RGPD, art. 33.1 ».
-- **Registre interne des violations** — RGPD, art. 33.5.
-  > Sortie sans texte reçu : « Point à vérifier — documentation des violations au registre interne — RGPD, art. 33.5 ».
+- **Documentation des violations** — RGPD, art. 33.5.
+  > Sortie sans texte reçu : « Point à vérifier — documentation des violations — RGPD, art. 33.5 ».
 - **Notification par le sous-traitant et date de sa connaissance** — RGPD, art. 33.2 ; point ouvert (§5.5).
   > Sortie sans texte reçu : « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33.1, art. 33.2 et art. 28 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 - **Point de départ du délai selon la personne qui a connaissance** — RGPD, art. 33.1 ; point ouvert (§5.2).
@@ -312,11 +313,12 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 10. Livrables
 
-- **Notification de violation + registre des violations** →
-    `assets/notification-violation-modele.md`. Contenu obligatoire de la
-  notification et du registre : RGPD, art. 33.3 et art. 33.5 (`[T0 À
+- **Notification de violation + fiche de documentation (sur demande)** →
+    `assets/notification-violation-modele.md`. Contenu de la notification :
+  RGPD, art. 33.3 ; documentation des violations : RGPD, art. 33.5 (`[T0 À
   ÉTABLIR]` si T0 inconnu).
-  > Sortie sans texte reçu : « Point à vérifier — contenu obligatoire de la notification et du registre — RGPD, art. 33.3 et art. 33.5 ».
+  > Sortie sans texte reçu : « Point à vérifier — contenu de la notification — RGPD, art. 33.3 ».
+  > Sortie sans texte reçu : « Point à vérifier — documentation des violations — RGPD, art. 33.5 ».
 - **Sortie externe** (notification CNIL, communication aux personnes) :
   brouillon soumis à revue humaine obligatoire avant envoi (`SKILL.md` §8).
 - Communication aux personnes : contenu et langage (RGPD, art. 34).
@@ -344,7 +346,7 @@ Vérifier la source officielle avant de conclure sur :
    frontière proche ?
 3. Responsable de traitement désigné d'après les faits, sinon « à désigner »
    (jamais une désignation probable ou « à confirmer ») ?
-4. Registre interne : portée de l'obligation lue en session (RGPD, art. 33.5) ou point à vérifier ?
+4. Documentation des violations : objet seul, en point à vérifier sans texte reçu (RGPD, art. 33.5) ?
 5. Seuils de notification et de communication : articulation lue en session
    (RGPD, art. 33 et art. 34) ? Risque qualifié sur les données
    effectivement connues ?

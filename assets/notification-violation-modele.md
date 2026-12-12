@@ -1,4 +1,4 @@
-# Générateur — Violation de données : registre interne, notification CNIL, communication aux personnes
+# Générateur — Violation de données : fiche de documentation, notification CNIL, communication aux personnes
 
 > **Revue humaine obligatoire avant envoi : relecture et validation par le DPO
 > humain ; la décision appartient au responsable de traitement ; ce document
@@ -20,7 +20,7 @@
 ## 1. Objet et cas d'usage
 
 Produire, en situation de violation de données (art. 33 et 34 RGPD), jusqu'à
-trois livrables : **(a)** la fiche du registre interne des violations
+trois livrables : **(a)** une fiche de documentation de la violation
 (brouillon sur demande ; sa tenue n'est pas présentée comme une obligation
 sans texte reçu : point à vérifier, RGPD, art. 33.5),
 **(b)** le contenu de la notification à la CNIL, **(c)** le squelette de
@@ -71,7 +71,7 @@ vérifier.
    présumée (« données sociales » ne prouve pas à lui seul la présence de
    données de santé).
 7. **Quelles mesures ont été prises ou sont proposées ?** (confinement,
-   correction, prévention) — *Pourquoi* : registre + notification. —
+   correction, prévention) — *Pourquoi* : fiche (a) + notification. —
    *Défaut* : « aucune mesure communiquée » = constat signalé, pas invention.
 8. **Un sous-traitant est-il à l'origine ou informé ?** — *Pourquoi* : rôle
    et délai du sous-traitant à lire à l'art. 33.2 RGPD en session (texte lu
@@ -83,10 +83,10 @@ vérifier.
 
 ## 3. Gabarits des documents finaux
 
-### (a) Fiche de registre interne des violations
+### (a) Fiche de documentation de la violation (brouillon sur demande)
 
 ```
-REGISTRE DES VIOLATIONS — FICHE N° [N°] — [COLLECTIVITÉ]
+DOCUMENTATION D'UNE VIOLATION — FICHE N° [N°] — [COLLECTIVITÉ]
 Faits et nature : [DESCRIPTION — confidentialité / intégrité / disponibilité]
 Date des faits : [DATE] — Date de découverte : [DATE]
 T0 — date de PRISE DE CONNAISSANCE par le responsable de traitement :
@@ -179,7 +179,7 @@ absence de détail technique exploitable.
   l'art. 33.1 (à lire en session).
 - **Rôle consultatif** : le DPO recommande ; la **décision de notifier ou non,
   et de communiquer ou non, appartient au responsable de traitement**.
-- Fiche de registre (a) : portée de l'obligation de documentation à lire à
+- Fiche de documentation (a) : portée de l'obligation de documentation à lire à
   l'art. 33.5 RGPD en session (texte lu sur cnil.fr le 2026-12-10 par
   l'auteur — à relire avant usage) ; sans texte reçu, point à vérifier
   (documentation des violations — RGPD, art. 33.5).

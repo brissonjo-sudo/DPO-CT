@@ -290,6 +290,34 @@ l'auteur le 2026-12-11.
   - régime énoncé sous condition rangé avec le régime conclu (§5.3) ;
   - acte de création du traitement cité « s'il en existe un » (§5.3).
 
+### Mesuré : `4f099a8` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable 10/12 (11/12 et 11/12) : **banque qualifiée** pour la
+  troisième mesure consécutive. Zéro échec au critère 5 ; un échec au
+  critère 11 (C11 e1) et un au critère 7 (C09 e2) : ré-épinglage non
+  autorisé. C13 et C14 réussis aux deux essais. Les causes visées par
+  `4f099a8` (H43, H48) ne se reproduisent pas. Détail :
+  `tests/comportement/resultats-4f099a8.md`.
+
+### Modifié après la mesure de `4f099a8` (2026-12-12 ; grille révision 9 inchangée)
+- Causes comptées :
+  - C11 (H55, critère 11) : `references/aipd.md` §6 étape 1 : la
+    documentation de la conclusion d'opportunité n'est plus demandée ; thème
+    « condition de l'obligation d'AIPD et moment de sa réalisation » ;
+  - C09 (H52, critère 7) : `references/secteur-collectivites.md` : la
+    consultation de l'instance sort du volet données et n'apparaît que dans
+    la BASCULE `drh-fpt`, comme au tableau des frontières (`SKILL.md` §5.4).
+- Fragilités relevées sans échec compté :
+  - « registre interne » remplacé par « documentation des violations » dans
+    la carte des violations (périmètre, tableau, déclencheurs, livrables,
+    checklist) et par « fiche de documentation » dans le modèle de
+    notification ; sorties distinctes pour l'art. 33.3 et l'art. 33.5 ;
+  - formule « pour une note de service sur les enregistrements » (H51) ;
+  - éléments pour retrouver les images : champs remplis avec ce que la
+    demande contient déjà, sans phrase sur ce que la personne donne (H54).
+- Relecture automatique sur `4f099a8` (extension absente dans
+  `docs/interne/<carte>` du gabarit) : non appliquée, l'absence est voulue
+  (le validateur contrôle tout chemin `.md` cité comme lien local).
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

@@ -232,11 +232,14 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > Sortie sans texte reçu : « Point à vérifier — finalités admises pour
   > badgeage, géolocalisation et surveillance des locaux ; catégorie des
   > données syndicales — doctrine CNIL (version datée) ; RGPD, art. 9 ».
-- **Information des agents et consultation de l'instance pour un dispositif de contrôle mis en place par l'employeur** — RGPD, art. 13.1 et 14.1 ; CGFP, art. L. 253-5 et R. 253-7.
-  Renvois : nécessité de la saisine au cas par cas → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) ; accès de l'agent à son dossier → `droits-personnes.md`.
-  > Sortie sans texte reçu : « Point à vérifier — information des agents et
-  > consultation de l'instance pour un dispositif de contrôle, compétences du
-  > CST — RGPD, art. 13.1 et 14.1 ; CGFP, art. L. 253-5 et R. 253-7 ».
+- **Information des agents pour un dispositif de contrôle mis en place par l'employeur** — RGPD, art. 13.1 et 14.1.
+  > Sortie sans texte reçu : « Point à vérifier — information des agents pour
+  > un dispositif de contrôle — RGPD, art. 13.1 et 14.1 ».
+- **Consultation de l'instance** (saisine, compétences du CST) : hors du
+  volet données ; ni point à vérifier ni article dans la réponse du DPO,
+  seulement dans la BASCULE : **BASCULE vers `drh-fpt`** — consultation de
+  l'instance (disponibilité à indiquer ; si absent : limite signalée, fond
+  non traité). Accès de l'agent à son dossier → `droits-personnes.md`.
 - **Captation par un agent** (enregistrement audio ou vidéo, objet connecté
   porté en service : lunettes, montre, dictaphone) — distinguer le champ du
   RGPD de la responsabilité. **Détermination du responsable de traitement pour une captation, opération par opération** — RGPD, art. 4 point 7 et art. 26.1.
@@ -255,16 +258,17 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   **Aucun conseil de rédaction de la note hors volet données.**
   **BASCULE vers `drh-fpt`** (disponibilité à indiquer) : motivation,
   portée et opposabilité d'une interdiction ou d'une note de service ; si
-  absent : limite signalée, fond non traité. Auteur, obligations de
-  l'agent, discipline et preuve → **BASCULE vers `drh-fpt`** ; outils
+  absent : limite signalée, fond non traité. Auteur, consultation de
+  l'instance, obligations de l'agent, discipline et preuve → **BASCULE vers
+  `drh-fpt`** ; outils
   d'enregistrement approuvés et terminaux → **BASCULE vers `dsi-fpt`** ;
   qualification pénale → **BASCULE vers `recherche-juridique`** (disponibilité
   à indiquer pour chacun ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — effet d'une note de service
   > sur l'existence d'un traitement — RGPD, art. 4 point 2 ».
   > Sortie sans texte reçu : « Point à vérifier — base légale, minimisation et
-  > intérêt légitime des autorités publiques pour une note organisant un
-  > enregistrement, règles nationales sur les relations de travail — RGPD,
+  > intérêt légitime des autorités publiques pour une note de service sur
+  > les enregistrements, règles nationales sur les relations de travail — RGPD,
   > art. 5.1.c, 6.1, 6.3 et 88 ».
 - **Doctrine datée** : contenu et date de la doctrine CNIL sur les lunettes connectées, statut de la fiche CNIL de 2009 sur l'écoute des appels au travail — cnil.fr.
   > Sortie sans texte reçu : « Point à vérifier — contenu et date de la

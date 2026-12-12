@@ -124,9 +124,9 @@ Confronter chaque cas aux listes CNIL en vigueur avant de conclure.
 
 ## 6. Procédures et délais
 
-1. **Opportunité** : dérouler §5.1-§5.3 ; documentation de la conclusion
-   d'opportunité : point à vérifier (RGPD, art. 5.2 et art. 35 ; doctrine
-   CNIL datée) → `gouvernance-registre.md`.
+1. **Opportunité** : dérouler §5.1-§5.3, sans dire que la conclusion doit
+   être documentée ; forme de la conclusion : sortie de la règle par
+   catégorie (`SKILL.md` §5.3).
 2. **Cadrage** : responsable de traitement désigné, équipe (métier, DSI,
    sous-traitant), calendrier **avant mise en œuvre**.
 3. **Réalisation** : quatre parties (§5.4) ; éléments du sous-traitant
@@ -176,7 +176,7 @@ conclure sur :
   > Sortie sans texte reçu : « Point à vérifier — analyse d'impact et consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631) ».
 - **DPO rédacteur-valideur** — répartition des rôles dans l'AIPD (§5.2.a).
   > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO et responsable de traitement dans l'AIPD — RGPD, art. 35.2 et art. 38.6 ».
-- **Absence d'AIPD et documentation de la conclusion** — RGPD, art. 35.1.
+- **Condition de l'obligation d'AIPD et moment de sa réalisation** — RGPD, art. 35.1.
   > Sortie sans texte reçu : « Point à vérifier — condition de l'obligation d'AIPD et moment de sa réalisation — RGPD, art. 35.1 ».
 
 ## 9. Données / références à vérifier

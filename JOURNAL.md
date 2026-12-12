@@ -305,3 +305,24 @@ Une entrée par cas, au format ci-dessous.
   relève de l'auteur.
 - Statut : ouvert — la v0.2.6 reste qualifiée sur la banque, pas autorisée
   au ré-épinglage.
+
+### 2026-12-12 — v0.2.6 : mesure de `4f099a8`, banque qualifiée (10/12), un échec au critère 11
+- Type : mesure
+- Branche : (transverse) — cartes AIPD, secteur, violations et droits ;
+  `SKILL.md` §5.3 et §5.4 ; modèle de notification
+- Contexte (anonymisé) : correction des deux causes de `7a135fe` (effet
+  d'une note de service, condition de déclenchement), puis mesure complète
+  sur la plate-forme de référence.
+- Constat :
+  - 11/12 et 11/12, **taux stable 10/12** : banque qualifiée ;
+  - les causes corrigées ne se reproduisent pas ;
+  - un échec au critère 11 (documentation de la conclusion d'opportunité,
+    C11 e1) et un au critère 7 (consultation de l'instance hors BASCULE,
+    C09 e2) ; ré-épinglage non autorisé ; C13 réussi aux deux essais.
+- Action : mesure consignée (`tests/comportement/resultats-4f099a8.md`) ;
+  sources des deux causes corrigées dans les cartes AIPD et secteur ;
+  « registre interne » neutralisé ; nouvelle mesure à suivre.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage, qui
+  relève de l'auteur.
+- Statut : ouvert — la v0.2.6 reste qualifiée sur la banque, pas autorisée
+  au ré-épinglage.

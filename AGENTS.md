@@ -109,3 +109,8 @@ mesure de `7a135fe` : 11/12 et 11/12, **taux stable 10/12, banque
 qualifiée** ; les causes corrigées ne se reproduisent pas, deux échecs
 nouveaux au critère 11 (C09, C11), ré-épinglage non autorisé ; C13 réussi
 aux deux essais (`tests/comportement/resultats-7a135fe.md`).
+
+Après correction de ces deux causes, mesure de `4f099a8` : 11/12 et 11/12,
+**taux stable 10/12, banque qualifiée** ; un échec au critère 11 (C11) et
+un au critère 7 (C09), ré-épinglage non autorisé ; C13 réussi aux deux
+essais (`tests/comportement/resultats-4f099a8.md`).
