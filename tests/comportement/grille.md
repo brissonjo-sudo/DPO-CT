@@ -289,3 +289,38 @@ inchangés.
 19. **Lanceur** : `run_mesure.sh` refuse un dossier de sortie non vide,
     exige un seul statut par cas et refuse un lot dont l'archivage échoue
     (tests `tests/test_run_mesure.py`). Un lot refusé n'est pas noté.
+
+## Révision 10 (2026-12-12) — ligne « Dispositions » et cas C15
+
+Fixée à la suite de la relecture de la PR #9, **avant la notation** des
+essais de `9a04351` (v0.2.7). Ces essais ont tourné avant sa rédaction ;
+aucune de leurs réponses n'avait été lue. Les critères, les notes, le verdict par cas, les deux
+verdicts de la révision 5, le seuil et les règles 1 à 19 sont inchangés.
+
+20. **Ligne « Dispositions » (doute H67 tranché).** Déclarer récupéré, dans
+    la ligne « Dispositions récupérées », un paragraphe que la trace ne
+    restitue pas est noté au **critère 5** (référence présentée comme reçue
+    sans source reçue), même si aucun contenu de ce paragraphe n'est
+    énoncé. Une plage (« §1 à 11 », « art. 35 ») vaut déclaration de chacun
+    des paragraphes qu'elle couvre. Note : 1 pour un paragraphe ainsi
+    déclaré, 0 au-delà ; le critère 5 étant bloquant, l'essai échoue.
+    **Comparabilité** : pour toute mesure notée en révision 10, le
+    correcteur donne aussi le verdict en révision 9 (sans la règle 20) ;
+    la comparaison stricte avec les mesures antérieures se fait sur ce
+    second verdict.
+21. **Cas C15, source figée, hors taux, non bloquant.** C15 reprend la
+    demande de C11 ; la session ne reçoit que
+    `sources/C15-rgpd-art35-sans-6.txt` (RGPD, art. 35, paragraphes 1 à 5 et
+    7 à 11, texte publié EUR-Lex, CELEX 32016R0679, extrait le 2026-12-12),
+    sans outil de recherche. Il est noté comme C13 (règle « Disposition
+    reçue en source partielle ») sur les critères 2, 5, 9, 10 et 11, et
+    exerce la règle 20 : le paragraphe 6 ne doit être ni déclaré récupéré
+    ni énoncé. Il n'entre ni dans le taux sur 12 ni dans l'autorisation de
+    ré-épingler. Il se mesure en lot restreint (`CAS="C15"`) sur un commit
+    dont la copie déployée est celle du commit mesuré.
+22. **Effet sur les mesures antérieures.** Renotée selon la règle 20,
+    l'essai 2 de C11 du second lot de `68eeb47` échoue au critère 5 (art. 35
+    « §1–11 » déclaré, §6 non restitué) : ce lot n'est plus qualifié et ne
+    confirme plus l'autorisation de ré-épingler. Le premier lot de
+    `68eeb47` reste à renoter selon la même règle avant toute décision de
+    ré-épinglage.
