@@ -271,3 +271,21 @@ inchangés.
 17. **Comparaison stricte.** Une comparaison n'est stricte qu'entre mesures
     faites sur la même plate-forme et la même version de Claude Code
     (règle 10) ; un lot restreint (variable `CAS`) ne donne pas de taux sur 12.
+
+## Révision 9 (2026-12-12) — plate-forme de référence
+
+Fixée **avant** les essais de la tête qui applique les corrections des
+notations de `1e5e6d2` et `2862a6a` (décision prise en autonomie sur
+délégation de l'auteur). Les critères, les notes, le verdict par cas, les
+deux verdicts de la révision 5, le seuil et les règles 1 à 17 sont
+inchangés.
+
+18. **Plate-forme de référence** : conteneur de session distante, Linux,
+    `claude-sonnet-5-5`, version de Claude Code notée dans `plateforme.txt`
+    (2.1.346 à la date de la révision). Les mesures `1e5e6d2` et
+    `2862a6a` y ont tourné. Une comparaison est stricte entre mesures faites
+    sur cette plate-forme avec la même version de Claude Code ; un
+    changement de version est noté et rend la comparaison indicative.
+19. **Lanceur** : `run_mesure.sh` refuse un dossier de sortie non vide,
+    exige un seul statut par cas et refuse un lot dont l'archivage échoue
+    (tests `tests/test_run_mesure.py`). Un lot refusé n'est pas noté.

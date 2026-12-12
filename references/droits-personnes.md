@@ -37,9 +37,11 @@ le 2026-12-10 : à relire en session avant usage.
 
 ```
 1. QUALIFIER LA DEMANDE — quel(s) droit(s) invoqué(s) ? Demande RGPD,
-   demande CADA/CRPA, ou les deux (§5.8) ?
-2. DATER LA RÉCEPTION — notion de réception de la demande et point de
-   départ du délai : RGPD, art. 12.3.
+   demande CADA/CRPA, ou les deux (§5.8) ? Données visées (images, fichiers,
+   enregistrements) : fait.
+   (Sortie sans texte reçu : « Point à vérifier — notion de donnée à
+   caractère personnel appliquée aux données visées — RGPD, art. 4 point 1 ».)
+2. RÉCEPTION — faits : date, canal, service (`[À ÉTABLIR]` si inconnus).
    (Sortie sans texte reçu : « Point à vérifier — notion de réception de la
    demande et point de départ du délai — RGPD, art. 12.3 ».)
 3. IDENTIFIER — régime applicable (RGPD / Police-Justice), responsable
@@ -52,9 +54,10 @@ le 2026-12-10 : à relire en session avant usage.
 7. RÉPONDRE — délai (§5.3) et données de tiers (§5.8) →
    assets/reponse-droits-modele.md. Revue humaine avant envoi (`SKILL.md`
    §8). Notification aux destinataires : RGPD, art. 19 (§5.2).
-8. TRACER — registre des demandes, RETEX si lacune d'information.
+8. REGISTRE DES DEMANDES — faits : date, objet, issue ; forme de la
+   décision : sortie de la règle par catégorie (`SKILL.md` §5.3).
 ```
-> Sortie sans texte reçu : « Point à vérifier — délai d'un mois à compter de la réception de la demande — RGPD, art. 12.3 ».
+> Sortie sans texte reçu : « Point à vérifier — délai de réponse et son point de départ — RGPD, art. 12.3 ».
 
 ---
 

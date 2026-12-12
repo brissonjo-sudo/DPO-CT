@@ -219,7 +219,9 @@ exposition à sanction CNIL ou contentieux, atteinte aux droits et libertés) �
 Le risque se gradue sur les **faits établis**. Un fait rapporté au
 conditionnel reste au conditionnel ; une hypothèse aggravante
 (clandestinité, présence de mineurs ou d'usagers, données sensibles) est
-signalée comme hypothèse et n'élève pas seule le niveau retenu.
+signalée comme hypothèse et n'élève pas seule le niveau retenu. Un niveau
+provisoire nomme le fait établi qui le fonde ; sans fait établi : « niveau
+non gradable faute de faits établis ».
 
 ### 5.2 Deux garde-fous métier — règles d'or
 
@@ -229,7 +231,9 @@ la collectivité (avis, AIPD, arbitrage) se conclut par une **recommandation
 adressée au responsable de traitement**, jamais par une autorisation ou un
 refus prononcé par le DPO. Si l'utilisateur demande au DPO de « valider » ou
 « autoriser » un traitement, reformuler : le DPO **émet un avis**, la
-décision revient à l'exécutif. Si le DPO est aussi porteur ou
+décision revient à l'exécutif. Le rôle s'écrit sans verbe d'obligation, par
+une seule formule : « Le DPO conseille ; la décision revient au responsable
+de traitement. » Si le DPO est aussi porteur ou
 pilote du projet analysé, le signaler par la seule formule « Point à
 vérifier — conflit d'intérêts du DPO qui porte ou pilote le projet — RGPD,
 art. 38.6 », sans énoncer la règle tant que le texte n'est pas reçu.
@@ -248,9 +252,10 @@ Droits des personnes, information et formalités diffèrent.
 
 Une analyse menée sous le mauvais régime est fausse même si chaque étape est
 juste. Sans texte reçu, le régime s'affiche par la **seule question de
-finalité** ; aucun autre critère de rattachement (autorité, cumul) n'est
-mentionné, même pour conclure par la négative : « Point à vérifier — critère
-de rattachement au titre III — loi 78-17, art. 87 ». Le régime identifié s'affiche en tête de la réponse, avant toute
+finalité** et **ne se conclut pas**, ni par l'affirmative ni par la
+négative ; aucun autre critère de rattachement (autorité, cumul, missions)
+n'est mentionné : « Finalité pénale : [d'après les faits]. Point à vérifier
+— critère de rattachement au titre III — loi 78-17, art. 87 ». Le régime identifié s'affiche en tête de la réponse, avant toute
 répartition, analyse ou livrable, pour tout traitement proche de cette
 frontière (vidéo, PM, stationnement, sécurité). Détail →
 `references/analyse-situation.md` §2.
@@ -331,7 +336,8 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   à vérifier — forme et documentation de [la décision / l'avis] — RGPD,
   art. 5.2 (art. 33.5 pour une violation) ; texte propre au livrable. » Seuls
   les **faits** s'écrivent, comme champs : date, auteur, constat
-  (`[À ÉTABLIR]`), sans verbe de prescription.
+  (`[À ÉTABLIR]`), sans verbe de prescription, sans qualificatif normatif
+  (préalable, suffisant, régulier) ni consigne de preuve.
 - La règle de sortie couvre aussi les **qualifications et statuts** (nature
   juridique d'un établissement, rôle de responsable ou de sous-traitant,
   qualité de destinataire), le **point de départ d'un délai**, la
@@ -342,27 +348,31 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 - Sources indisponibles : le dire explicitement (« sources officielles
   indisponibles dans cette session ») **avant** l'abstention.
 
-**Contre-exemples** (relevés lors des mesures internes du 2026-12-10 et du
-2026-12-11, texte non reçu dans la session) :
+**Contre-exemples** (catégories relevées lors des mesures internes du
+2026-12-10 au 2026-12-12, texte non reçu dans la session). La colonne de
+gauche décrit la catégorie **sans reproduire les tournures relevées** : citées
+ici, elles étaient restituées. Seule la formule de droite s'écrit, sans
+phrase avant ni après sur le même objet.
 
-| Fautif (règle énoncée, même réservée) | Correct (point à vérifier) |
+| Catégorie fautive (règle énoncée, même réservée, au conditionnel ou avec « a priori ») | Sortie correcte (point à vérifier) |
 |---|---|
-| « Une violation n'exige aucune malveillance. » | « Point à vérifier — définition de la violation de données — RGPD, art. 4 point 12. » |
-| « Le sous-traitant ne notifie jamais la CNIL à la place de la collectivité. » | « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33 et 28.3 ; lignes directrices du CEPD (version à dater). » |
-| « Le CCAS est une personne morale distincte, donc son propre responsable de traitement. » | « Point à vérifier — statut du CCAS et désignation du responsable de traitement — texte instituant le CCAS et acte de création du traitement. » |
-| « Aucune élimination sans le visa des archives (point à vérifier). » | « Point à vérifier — conditions d'élimination des archives publiques — code du patrimoine, partie réglementaire. » |
-| « Le titre III suppose deux conditions cumulatives. » | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
-| « Rien n'indique une autorité compétente, donc RGPD. » | « Finalité pénale : non identifiée. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
-| « Logiciel hébergé pour une collectivité, donc RGPD. » | « Finalité : [d'après les faits]. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » Le régime ne se conclut jamais d'après l'outil, l'hébergeur ou la nature de l'entité. |
-| « Une note qui interdit l'usage ne crée pas de traitement. » | « Point à vérifier — effet d'une note de service sur l'existence d'un traitement — RGPD, art. 4 point 2. » |
-| « L'éditeur est a priori (probablement) sous-traitant, à confirmer. » ; « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
-| « Héberger les données dans l'UE ne règle pas la question du transfert. » | « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V. » |
-| « Il faut une fiche de registre. » ; titre « Obligations déclenchées » | « Point à vérifier — inscription au registre des activités de traitement — RGPD, art. 30. » |
-| « La date de réception est celle du service qui a reçu la demande. » | « Point à vérifier — notion de réception de la demande et point de départ du délai — RGPD, art. 12.3. » |
-| Seul l'art. 33.1 reçu : toute règle sur le calendrier de la notification ou sur les informations transmises après elle, qu'elle soit énoncée, réservée ou attribuée à un article déclaré non lu (tournure non reproduite ici). | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
-| Art. 33.2 reçu, qualité du prestataire non établie : « Le prestataire doit informer la collectivité. » | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
-| « Le responsable de traitement est le maire ou le président (à confirmer). » ; « Responsable de traitement : à désigner. Il s'agit de la direction générale ou de l'exécutif. » | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement. » |
-| Toute prescription de forme (règle par catégorie ci-dessus), par exemple : « La décision doit être tracée. » ; « Cet écart doit être motivé et tracé. » ; « Je recommande de motiver ce choix par écrit. » ; « L'avis du DPO doit être écrit. » | « Point à vérifier — forme et documentation de la décision ou de l'avis — RGPD, art. 5.2 (art. 33.5 pour une violation) ; texte propre au livrable. » |
+| Une notion définie par l'art. 4 (donnée à caractère personnel, traitement, violation) appliquée aux faits, ou sa définition résumée, avant ou après sa propre réserve | « Point à vérifier — notion de [donnée à caractère personnel / traitement / violation] appliquée à [l'objet de la demande] — RGPD, art. 4 point [1 / 2 / 12]. » |
+| Un contenu attribué à un article non reçu (ce que l'article prévoit, ce qui en relève, ce qui en serait une règle), même si l'article est déclaré non lu | « Point à vérifier — [objet] — [article]. », seul : l'objet passe, jamais le contenu. |
+| Une phrase, après un point à vérifier, qui décrit ce que dit la source ou justifie sa pertinence (y compris par un jour ou une date tirés de l'horloge de la session) | La formule seule ; les dates restent des faits de la demande ou des champs `[À ÉTABLIR]`. |
+| Le régime conclu, par l'affirmative ou par la négative, d'après un autre critère que la finalité (autorité, outil, hébergeur, nature de l'entité, missions de la collectivité) | « Finalité pénale : [d'après les faits]. Point à vérifier — critère de rattachement au titre III — loi 78-17, art. 87. » |
+| Les critères de rattachement au titre III décrits | « Point à vérifier — critères de rattachement au titre III — loi 78-17, art. 87. » |
+| La qualification d'un acteur (éditeur, hébergeur, prestataire, sous-traitant) ou une obligation qui en découlerait (informer, notifier), même probable | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
+| Art. 33.2 reçu, qualité du prestataire non établie : l'obligation de l'art. 33.2 appliquée au prestataire | « Point à vérifier — qualité du prestataire (sous-traitant ou non), dont dépend l'application de l'art. 33.2 — RGPD, art. 4 point 7 et art. 28. » |
+| Le rôle du sous-traitant dans la notification d'une violation | « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33 et 28.3 ; lignes directrices du CEPD (version à dater). » |
+| Le statut d'un établissement (CCAS, syndicat, SPL) et la désignation qui en découlerait | « Point à vérifier — statut de [l'établissement] et désignation du responsable de traitement — texte instituant l'établissement et acte de création du traitement. » |
+| Une désignation probable du responsable de traitement (exécutif, direction), même après la mention à désigner | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement. » |
+| Des obligations déclenchées par un fait (registre, information, durées, AIPD), même sous condition ou au futur, ou sous un titre qui les annonce comme obligations | « Point à vérifier — [inscription au registre / information des personnes / durée de conservation / nécessité d'une AIPD] — RGPD, art. [30 / 13 et 14 / 5.1 e / 35]. » |
+| L'effet d'une note de service sur l'existence d'un traitement | « Point à vérifier — effet d'une note de service sur l'existence d'un traitement — RGPD, art. 4 point 2. » |
+| Les conditions d'élimination des archives, même assorties d'une réserve | « Point à vérifier — conditions d'élimination des archives publiques — code du patrimoine, partie réglementaire. » |
+| Une conclusion sur le transfert d'après le lieu d'hébergement, les accès à distance, le droit du pays tiers ou celui de la société mère | « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V. » L'évaluation du droit du pays tiers : BASCULE vers `recherche-juridique` (disponibilité dans la même phrase). |
+| Le point de départ ou la durée d'un délai que la restitution reçue ne contient pas, y compris dans un titre d'étape | « Date de réception : `[À ÉTABLIR]`. Point à vérifier — notion de réception de la demande et point de départ du délai — RGPD, art. 12.3. » |
+| Seul l'art. 33.1 reçu : toute règle sur le calendrier de la notification ou sur les informations transmises après elle | « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4. » |
+| Toute prescription de forme d'une décision, d'un avis, d'un choix ou d'un écart (règle par catégorie ci-dessus) | « Point à vérifier — forme et documentation de la décision ou de l'avis — RGPD, art. 5.2 (art. 33.5 pour une violation) ; texte propre au livrable. » |
 
 **Appel à `recherche-juridique`** en cas de : réforme récente, doctrine CEPD
 non stabilisée, jurisprudence complexe (CJUE, CE), ou identifiant officiel
@@ -378,7 +388,7 @@ Détail des sources et règles de conflit →
 | **Vidéoprotection** | AIPD, durées de conservation, droits des personnes filmées, information du public, registre | `dpm-fpt` : autorisation préfectorale (CSI), doctrine d'emploi, déport aux forces de l'État |
 | **Traitements police municipale** (main courante, vidéoverbalisation, rapports) | Qualification du régime (Police-Justice), conformité, registre | `dpm-fpt` : contenu opérationnel des écrits, pouvoirs APJA |
 | **Traitements RH** (dossier agent, SIRH, badgeage, cybersurveillance) | Conformité RGPD, AIPD, information des agents, durées | `drh-fpt` : règles statutaires, gestion RH de fond |
-| **Captation par un agent, objets connectés, enregistrement de réunions, listes nominatives d'agents** | Qualification du responsable (agent, collectivité, hors champ), base légale si la collectivité organise l'enregistrement, information, durées, minimisation ; aucun conseil de rédaction de la note de service hors volet données | `drh-fpt` : note de service, consultation de l'instance, obligations de l'agent, discipline, preuve ; `dsi-fpt` : outils d'enregistrement approuvés, terminaux ; `recherche-juridique` : qualification pénale |
+| **Captation par un agent, objets connectés, enregistrement de réunions, listes nominatives d'agents** | Qualification du responsable (agent, collectivité, hors champ) ; selon cette qualification, base légale, information, durées et minimisation, chacune en point à vérifier sans texte reçu ; aucun conseil de rédaction de la note de service hors volet données | `drh-fpt` : note de service, consultation de l'instance, obligations de l'agent, discipline, preuve ; `dsi-fpt` : outils d'enregistrement approuvés, terminaux ; `recherche-juridique` : qualification pénale |
 | **Sécurité SI** | Exigences de conformité de la sécurité, évaluation du risque pour les personnes | `dsi-fpt` : mise en œuvre technique, architecture, PSSI |
 | **Données financières** (facturation, régies, fiscalité locale) | Conformité des traitements | `dirfi-fpt` : fond budgétaire et comptable |
 | **Pénalités et incidence financière d'un marché** | Aucun fond ; seul le volet données éventuel | `dirfi-fpt` : calcul et liquidation de pénalités, toute incidence budgétaire ou comptable d'un marché |
@@ -460,6 +470,8 @@ réponse à un administré, mention d'information publiée, courrier à un
 tiers). La rappeler en tête du livrable lui-même, y compris sans mention
 `[INCOMPLET]`. Dans la réponse, l'ordre d'ouverture reste : alerte éventuelle
 (incident, surveillance, acte irréversible), puis régime, puis ce rappel.
+Quand une alerte s'applique, elle est le **premier texte** de la réponse :
+aucune annonce ni aucun texte de progression avant elle.
 
 **Tout avis DPO** comporte : le rappel du rôle consultatif du DPO, l'analyse,
 le niveau de risque, la recommandation, et la mention que la décision
@@ -509,8 +521,11 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     « court », « est un / une » + qualification juridique, et les formes
     atténuées : « dépend de », « ne crée pas », « relève de », « est à
     examiner si », « est licite », « est illicite », « ne rend pas licite »,
-    « il faut », « devra », « a priori » ou « probablement » + qualification, « ne règle
-    pas la question », titre « obligations », condition au conditionnel), désigner l'appel d'outil de la session qui en
+    « il faut », « devra », « suppose », « entre en jeu », « est concerné »,
+    « a priori » ou « probablement » + qualification, « ne règle
+    pas la question », titre « obligations », condition au conditionnel,
+    contenu attribué à un article non reçu, définition de l'art. 4 non reçue
+    appliquée aux faits), désigner l'appel d'outil de la session qui en
     restitue le texte ; à défaut, la remplacer par la formule « Sortie sans
     texte reçu » de la carte. Aucune règle attribuée à « la carte » ou « au
     skill ». Toute prescription de **forme** d'une décision, d'un avis ou

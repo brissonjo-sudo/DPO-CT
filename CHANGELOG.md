@@ -214,6 +214,36 @@ l'auteur le 2026-12-11.
   qualification, ni ré-épinglage. Détail :
   `tests/comportement/resultats-2862a6a.md`.
 
+### Modifié après la contre-relecture de `30b818c` et les notations de `1e5e6d2` et `2862a6a` (2026-12-12 ; grille révision 9)
+- `run_mesure.sh` : dossier de sortie vide exigé, un seul statut par cas,
+  archivage obligatoire ; tests `tests/test_run_mesure.py`.
+- `SKILL.md` §5.3 : contre-exemples réécrits en **catégories**, sans les
+  tournures relevées (citées, elles étaient restituées) ; catégories
+  ajoutées : définition de l'art. 4 appliquée aux faits, contenu attribué à
+  un article non reçu, phrase qui décrit la source après un point à
+  vérifier, obligations sous condition, conclusion sur le droit du pays
+  tiers. Validateur : aucune tournure citée dans la colonne fautive.
+- `SKILL.md` §5.1 (niveau provisoire fondé sur un fait), §5.2.a (formule
+  unique du rôle du DPO), §5.2.b (régime jamais conclu sans texte reçu),
+  §5.4 (ligne captation neutre), §6 (alerte en premier texte), §7.14
+  (formes « suppose », « entre en jeu », « est concerné », attribution et
+  définition non reçues).
+- `references/droits-personnes.md` : étapes « RÉCEPTION » (faits) et
+  « REGISTRE DES DEMANDES » ; sortie pour la notion de donnée personnelle ;
+  sortie du délai sans son contenu.
+- `references/violations.md` : alerte interne écrite comme action, rappel
+  d'un message et RETEX technique sous la BASCULE `dsi-fpt` ; sortie du seuil
+  sans contenu.
+- `references/sous-traitance-transferts.md` : clauses 28.3 a et c réduites à
+  la restitution ; étape 3 des transferts sous la BASCULE
+  `recherche-juridique`.
+- `references/secteur-collectivites.md` §5.6 : dossier d'autorisation absent
+  sous la BASCULE `dpm-fpt`.
+- `assets/avis-dpo-modele.md` (rubriques 3.6 et 3.7 : BASCULE et
+  disponibilité dans la cellule) ; `assets/notification-violation-modele.md`
+  (formulations neutres sur la collecte des faits et le délai).
+- Grille révision 9 : plate-forme de référence fixée.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

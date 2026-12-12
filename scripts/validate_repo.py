@@ -414,6 +414,23 @@ def validate_primed_phrases(validation: Validation, root: Path) -> None:
             )
 
 
+def validate_counter_examples(validation: Validation, root: Path) -> None:
+    """Contre-exemples du §5.3 : la colonne fautive décrit une catégorie, sans tournure citée."""
+    text = read_text(root / "SKILL.md")
+    start = text.find("**Contre-exemples**")
+    end = text.find("**Appel à `recherche-juridique`**", start)
+    validation.require(start >= 0 and end > start, "SKILL.md §5.3 : tableau des contre-exemples introuvable")
+    if start < 0 or end <= start:
+        return
+    rows = [line for line in text[start:end].splitlines() if line.startswith("|") and not line.startswith("|---")]
+    for row in rows[1:]:
+        cells = [cell.strip() for cell in row.strip("|").split("|")]
+        validation.require(
+            "«" not in cells[0],
+            f"SKILL.md §5.3 : contre-exemple qui cite une tournure fautive : {cells[0][:60]}",
+        )
+
+
 def validate_exit_rule(validation: Validation, root: Path) -> None:
     """Règle de sortie : §5.3 outillé, formules dans les cartes, blocs internes rangés dans docs/interne/ hors de la copie déployée, aucun dans les modèles."""
     rule = section(read_text(root / "SKILL.md"), "### 5.3", "### 5.4")
@@ -559,6 +576,7 @@ def validate(root: Path = ROOT) -> Validation:
     validate_human_review(validation, root)
     validate_exit_rule(validation, root)
     validate_primed_phrases(validation, root)
+    validate_counter_examples(validation, root)
     validate_referrals(validation, root)
     validate_dates(validation, root)
     validate_agents_state(validation, root, version)

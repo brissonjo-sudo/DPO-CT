@@ -202,6 +202,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **Renvoi principal** : autorisation préfectorale (CSI), doctrine d'emploi,
   déport aux forces de l'État → **BASCULE vers `dpm-fpt`** (disponibilité à
   indiquer ; si absent : limite signalée, fond non traité). Ne pas dérouler ici.
+  Un dossier d'autorisation absent ou cité comme pièce manquante porte cette
+  BASCULE, avec la disponibilité, dès sa première mention : il ne s'écrit
+  pas comme simple champ.
 - Volet données traité ici : **registre** (→ `gouvernance-registre.md`) ;
   **information du public** — CSI, art. R. 253-6 ; doctrine CNIL (version datée) ;
   **durées de conservation** — CSI ;

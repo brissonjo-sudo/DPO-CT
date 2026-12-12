@@ -50,8 +50,8 @@ vérifier.
    cnil.fr le 2026-12-10 par l'auteur — à relire avant usage). — *Si
    inconnu* : laisser T0 = `[INCONNU]`, demander quand et comment le
    responsable de traitement a été informé de la violation ; ne jamais le déduire de la date de
-   l'incident ni retenir une date « plausible » ; poursuivre confinement et
-   documentation sans attendre.
+   l'incident ni retenir une date « plausible » ; poursuivre la collecte
+   des faits.
 3. **Quelles données sont concernées ?** (catégories, données sensibles,
    mineurs) — *Pourquoi* : fonde l'évaluation du risque et le contenu de la
    notification. — *Si inconnu* : `[INCONNU — à établir]`.
@@ -167,8 +167,9 @@ absence de détail technique exploitable.
 - **Jamais de donnée inventée** : dates, volumes et catégories uniquement
   d'après les éléments fournis ; l'incertitude s'écrit
   `[INCONNU — à établir]`. Éléments essentiels
-  manquants → brouillon `[INCOMPLET]` listant les champs manquants — sans
-  jamais retarder l'alerte sur le délai de notification.
+  manquants → brouillon `[INCOMPLET]` listant les champs manquants ;
+  l'incertitude n'empêche pas de signaler le délai de l'art. 33.1 lu en
+  session.
 - **T0** : jamais présumé. Tant que T0 est inconnu, aucune échéance
   calendaire n'est calculée ni affichée ; la question de T0 reste ouverte et
   signalée. Une fois T0 établi, l'échéance peut être calculée à partir de

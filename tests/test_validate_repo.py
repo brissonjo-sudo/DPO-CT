@@ -149,10 +149,18 @@ class ValidateRepoTests(unittest.TestCase):
     def test_tournure_fautive_dans_la_copie_deployee(self) -> None:
         self.edit(
             "SKILL.md",
-            "(tournure non reproduite ici)",
-            "(« Ne retardez pas la notification. »)",
+            "Seul l'art. 33.1 reçu : toute règle",
+            "Seul l'art. 33.1 reçu : retardez pas la notification ; toute règle",
         )
         self.assertTrue(any("tournure fautive" in error for error in self.errors()))
+
+    def test_contre_exemple_qui_cite_une_tournure(self) -> None:
+        self.edit(
+            "SKILL.md",
+            "| L'effet d'une note de service sur l'existence d'un traitement |",
+            "| « Une note ne crée pas de traitement. » |",
+        )
+        self.assertTrue(any("contre-exemple" in error for error in self.errors()))
 
     def test_bloc_interne_dans_une_carte(self) -> None:
         path = self.root / "references" / "aipd.md"

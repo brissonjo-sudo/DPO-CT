@@ -51,10 +51,13 @@ de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
 
 ```
 0. INCIDENT CYBER EN COURS (ransomware, intrusion, exfiltration) ?
-   Alerte conservatoire immédiate, puis BASCULE vers `dsi-fpt`
-   (disponibilité à indiquer) pour le confinement, la remédiation et
-   l'investigation technique — annoncée avant toute phrase qui traite ce
-   volet. Le DPO ne remédie pas : il qualifie la violation, conseille le
+   Alerte conservatoire immédiate, écrite comme action (« Alerter :
+   responsable de traitement, direction du service — date et heure :
+   [À ÉTABLIR] »), puis BASCULE vers `dsi-fpt` (disponibilité dans la même
+   phrase) pour le confinement, la remédiation, l'investigation technique
+   et tout rappel ou blocage d'un message envoyé par erreur — annoncée avant
+   toute phrase qui traite ce volet, qui n'apparaît qu'une fois, dans cette
+   BASCULE. Le DPO ne remédie pas : il qualifie la violation, conseille le
    responsable de traitement. Si `dsi-fpt` n'est pas
    disponible : le dire et s'arrêter sur ce fond technique.
 1. FIGER LES FAITS — que s'est-il passé, quand, sur quelles données,
@@ -71,8 +74,9 @@ de l'art. 33.1 ; ne jamais compléter la restitution par la carte.
    `dsi-fpt` (disponibilité à indiquer ; si absent : limite signalée, fond
    non traité) et responsable de traitement ; le DPO coordonne les
    articulations ANSSI / plainte / assurance (§5.6).
-8. RETEX — retour d'expérience, mise à jour des mesures (renvoi
-   securite-traitements.md), entrée JOURNAL.md.
+8. RETEX — volet organisationnel (carte securite-traitements.md) ; mise en
+   œuvre technique : BASCULE vers `dsi-fpt` (disponibilité dans la même
+   phrase).
 ```
 > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification (T0) — RGPD, art. 33.1 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 
@@ -147,7 +151,7 @@ T0 :
 ### 5.3 Seuils de notification et de communication
 - **Seuil de notification à la CNIL et documentation des violations** —
   RGPD, art. 33.1 et art. 33.5.
-  > Sortie sans texte reçu : « Point à vérifier — seuil de notification à la CNIL et obligation de documenter toute violation — RGPD, art. 33.1 et art. 33.5 ».
+  > Sortie sans texte reçu : « Point à vérifier — seuil de notification à la CNIL et documentation des violations — RGPD, art. 33.1 et art. 33.5 ».
 - **Seuil et exceptions de la communication aux personnes** — RGPD,
   art. 34.1, 34.3 et 34.4.
   > Sortie sans texte reçu : « Point à vérifier — seuil et exceptions de la communication aux personnes — RGPD, art. 34.1, 34.3 et 34.4 ».

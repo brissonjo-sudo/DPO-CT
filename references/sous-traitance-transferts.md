@@ -93,9 +93,9 @@ Avant de trancher, clarifier :
 
 - **Contenu obligatoire du contrat de sous-traitance** — RGPD, art. 28.3 (texte à relire en session).
   - a) **Instructions documentées du sous-traitant** — RGPD, art. 28.3 a.
-    > Sortie sans texte reçu : « Point à vérifier — instructions documentées du sous-traitant et transferts hors UE — RGPD, art. 28.3 a ».
+    > Sortie sans texte reçu : « Point à vérifier — instructions documentées du sous-traitant — RGPD, art. 28.3 a ». Chaque clause de trame reprend la seule restitution reçue du point concerné ; un élément que la restitution ne contient pas devient un point à vérifier distinct.
   - b) **Confidentialité des personnes autorisées** — RGPD, art. 28.3 b.
-  - c) **Mesures de sécurité du sous-traitant** — RGPD, art. 28.3 c et art. 32 (exigences → `securite-traitements.md`). Mise en œuvre technique → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) ; aucune mention d'un service (« la DSI ») sans cette BASCULE au même endroit, y compris dans un brouillon.
+  - c) **Mesures de sécurité du sous-traitant** — RGPD, art. 28.3 c. Le lien avec les exigences de sécurité du traitement est un point à vérifier distinct (RGPD, art. 32 ; carte `securite-traitements.md`), sauf si la restitution du point c le contient. Mise en œuvre technique → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) ; aucune mention d'un service (« la DSI ») sans cette BASCULE au même endroit, y compris dans un brouillon.
   - d) **Recours à un sous-traitant ultérieur** — RGPD, art. 28.3 d (voir ci-dessous).
   - e) **Assistance pour l'exercice des droits** — RGPD, art. 28.3 e.
   - f) **Assistance pour les obligations des art. 32 à 36** — RGPD, art. 28.3 f.
@@ -131,7 +131,7 @@ Avant de trancher, clarifier :
 
 ### 5.4 Transferts hors UE (chap. V RGPD — à confirmer en version consolidée)
 
-- Raisonne en trois temps : **1)** existence d'un transfert ? **2)** choix de l'outil ? **3)** suffisance de l'outil en pratique ? — RGPD, chap. V — à confirmer en version consolidée.
+- Raisonne en trois temps : **1)** existence d'un transfert ? **2)** choix de l'outil ? **3)** suffisance de l'outil en pratique : **BASCULE vers `recherche-juridique`** (disponibilité dans la même phrase ; si absent : seule la sortie « évaluation du droit du pays tiers » ci-dessous, sans autre phrase) — RGPD, chap. V — à confirmer en version consolidée.
   > Sortie sans texte reçu : « Point à vérifier — notion de transfert hors UE (stockage, accès depuis un pays tiers) — RGPD, chap. V — à confirmer en version consolidée ».
   >
   > Sortie sans texte reçu : « Point à vérifier — outils de transfert (adéquation, CCT, règles d'entreprise contraignantes, dérogations) — RGPD, art. 44 et s. ; art. 46.1 et 46.2 ; art. 49.1 ».
