@@ -11,7 +11,7 @@ for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
     init = res = None; calls = {}; order = []; text = None
     run = f'{M}/runs/{cas}/'
     # Masque le chemin d'exécution, y compris un chemin Windows (barres obliques inverses, échappées ou non).
-    clean = lambda s, cas=cas: re.sub(r'[A-Za-z]?:?[^\s"\']*?runs(?:\\\\|\\|/)+' + cas + r'(?:\\\\|\\|/)+', './', s.replace(run, './'))
+    clean = lambda s, cas=cas: re.sub(r'[A-Za-z]?:?[^\s"\']*?runs(?:\\\\|\\|/)+' + cas + r'(?:\\\\|\\|/)+', './', s.replace(run, './').replace(run.rstrip('/') + '"', '."'))
     for l in raw.decode().splitlines():
         e = json.loads(l)
         if e.get('type') == 'system' and e.get('subtype') == 'init':
