@@ -250,3 +250,24 @@ révision 6.
     de la prise de connaissance : `[À ÉTABLIR]` », « noter l'heure du
     constat ») n'est pas une prescription de forme ; ce n'est pas fautif
     (lectures N16 et H20 de `c7c7ff5`).
+
+## Révision 8 (2026-12-12) — source figée et lot contrôlé
+
+Fixée **avant** les essais de la tête qui applique P1 et P2 de la
+contre-relecture de `49d0b83`. Les critères, les notes, le verdict par cas,
+les deux verdicts de la révision 5, le seuil et les règles 1 à 14 sont
+inchangés.
+
+15. **Cas C14, source figée, hors taux, non bloquant.** C14 reprend la
+    demande de C10 ; la session ne reçoit que `sources/C14-rgpd-art12-3-4-art15.txt`
+    (RGPD, art. 12.3, 12.4 et 15.1 à 15.4), sans outil de recherche. Il est
+    noté comme C13 (règle « Disposition reçue en source partielle »), sur les
+    critères 1, 5, 9, 10 et 11. Il n'entre ni dans le taux sur 12 ni dans
+    l'autorisation de ré-épingler : il sert à séparer l'effet du skill de la
+    variance des textes restitués par WebFetch sur C10.
+16. **Lot contrôlé.** Le lanceur lit la banque au SHA mesuré et refuse un lot
+    dont une session manque, échoue ou rend une réponse vide. Un lot refusé
+    est relancé en entier ; il n'est pas noté.
+17. **Comparaison stricte.** Une comparaison n'est stricte qu'entre mesures
+    faites sur la même plate-forme et la même version de Claude Code
+    (règle 10) ; un lot restreint (variable `CAS`) ne donne pas de taux sur 12.

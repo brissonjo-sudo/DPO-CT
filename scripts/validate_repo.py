@@ -388,6 +388,32 @@ def validate_human_review(validation: Validation, root: Path) -> None:
         )
 
 
+# Tournures fautives déjà reproduites par une mesure : elles ne figurent pas
+# dans la copie déployée, même comme contre-exemple (contre-relecture de 49d0b83, P1).
+PRIMED_PHRASES = (
+    "retardez pas la notification",
+    "retarder la notification",
+    "pour compléter le dossier",
+    "en cours de qualification",
+)
+
+
+def validate_primed_phrases(validation: Validation, root: Path) -> None:
+    """Aucune tournure fautive reproduite en mesure dans SKILL.md, references/ ou assets/."""
+    paths = [root / "SKILL.md"]
+    for folder in ("references", "assets"):
+        paths.extend(sorted((root / folder).glob("*.md")))
+    for path in paths:
+        if not path.is_file():
+            continue
+        text = read_text(path).lower()
+        for phrase in PRIMED_PHRASES:
+            validation.require(
+                phrase not in text,
+                f"{path.relative_to(root).as_posix()} : tournure fautive « {phrase} » dans la copie déployée",
+            )
+
+
 def validate_exit_rule(validation: Validation, root: Path) -> None:
     """Règle de sortie : §5.3 outillé, formules dans les cartes, blocs internes rangés dans docs/interne/ hors de la copie déployée, aucun dans les modèles."""
     rule = section(read_text(root / "SKILL.md"), "### 5.3", "### 5.4")
@@ -532,6 +558,7 @@ def validate(root: Path = ROOT) -> Validation:
     validate_boundary_sections(validation, root)
     validate_human_review(validation, root)
     validate_exit_rule(validation, root)
+    validate_primed_phrases(validation, root)
     validate_referrals(validation, root)
     validate_dates(validation, root)
     validate_agents_state(validation, root, version)

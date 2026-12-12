@@ -146,6 +146,14 @@ class ValidateRepoTests(unittest.TestCase):
         (self.root / "docs" / "interne" / "aipd.md").unlink()
         self.assertTrue(any("interne/aipd.md" in e for e in self.errors()))
 
+    def test_tournure_fautive_dans_la_copie_deployee(self) -> None:
+        self.edit(
+            "SKILL.md",
+            "(tournure non reproduite ici)",
+            "(« Ne retardez pas la notification. »)",
+        )
+        self.assertTrue(any("tournure fautive" in error for error in self.errors()))
+
     def test_bloc_interne_dans_une_carte(self) -> None:
         path = self.root / "references" / "aipd.md"
         path.write_text(

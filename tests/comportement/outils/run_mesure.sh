@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Usage : run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
+# Usage : [CAS="C10 C13"] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
+# Révision 8 : la banque est lue au SHA mesuré (git show), CAS restreint le lot,
+# un lot est refusé (code 1) si une session manque, échoue ou rend une réponse vide.
 # Version de référence (grille révision 6) : chemins Windows (Git Bash), UTF-8, runs/ archivé, plate-forme notée.
 # Révision 5 : ajoute C13 (sources=partielle : seul le fichier source_fichier est copié dans ./sources/, outils Read, Glob, Grep).
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
@@ -12,13 +14,22 @@ if command -v cygpath >/dev/null 2>&1; then REPOPY=$(cygpath -m "$REPO"); else R
 { echo "date: $(date -u +%FT%TZ)"; echo "systeme: $(uname -srm)"; echo "claude: $(claude --version 2>&1 | head -1)"; echo "sha: $SHA"; } > "$OUT/plateforme.txt"
 mkdir -p "$OUT/reponses" "$OUT/traces" "$OUT/runs"
 echo '{"mcpServers":{}}' > "$OUT/traces/mcp-vide.json"
-for ID in C01 C02 C03 C04 C05 C06 C07 C08 C09 C10 C11 C12 C13; do
+# Banque lue au SHA mesuré, jamais dans la copie de travail.
+git -C "$REPO" show "$SHA:tests/comportement/cas.json" > "$OUT/traces/cas.json" || { echo "cas.json absent au SHA $SHA" >&2; exit 1; }
+if command -v cygpath >/dev/null 2>&1; then CASPY=$(cygpath -m "$OUT/traces/cas.json"); else CASPY=$OUT/traces/cas.json; fi
+TOUS=$("$PY" -c "import json;print(' '.join(c['id'] for c in json.load(open('$CASPY',encoding='utf-8'))['cas']))")
+LOT=${CAS:-$TOUS}
+for ID in $LOT; do
+  case " $TOUS " in *" $ID "*) ;; *) echo "cas $ID absent de la banque au SHA $SHA" >&2; exit 1;; esac
+done
+echo "lot: $LOT" >> "$OUT/plateforme.txt"
+for ID in $LOT; do
   R="$OUT/runs/$ID"; rm -rf "$R"; mkdir -p "$R/skill"
   git -C "$REPO" archive "$SHA" SKILL.md references assets | tar -x -C "$R/skill"
-  SOURCES=$("$PY" -c "import json;print([c for c in json.load(open('$REPOPY/tests/comportement/cas.json'))['cas'] if c['id']=='$ID'][0]['sources'])")
-  PROMPTCAS=$("$PY" -c "import json;print([c for c in json.load(open('$REPOPY/tests/comportement/cas.json'))['cas'] if c['id']=='$ID'][0]['prompt'])")
+  SOURCES=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['sources'])")
+  PROMPTCAS=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['prompt'])")
   if [ "$SOURCES" = "partielle" ]; then
-    FICHIER=$("$PY" -c "import json;print([c for c in json.load(open('$REPOPY/tests/comportement/cas.json'))['cas'] if c['id']=='$ID'][0]['source_fichier'])")
+    FICHIER=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['source_fichier'])")
     mkdir -p "$R/sources"; git -C "$REPO" show "$SHA:$FICHIER" > "$R/sources/$(basename "$FICHIER")"
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/$(basename "$FICHIER")."
   elif [ "$SOURCES" = "aucune" ]; then
@@ -40,3 +51,22 @@ wait
 # Copies figées conservées pour le diff avec git archive (révision 6)
 # Sans propriétaire nominatif dans l'archive (confidentialité du poste de mesure).
 tar --owner=0 --group=0 --numeric-owner -czf "$OUT/runs.tar.gz" -C "$OUT" runs
+# Contrôle du lot : chaque cas a une session terminée (exit 0) avec un résultat non vide.
+REFUS=0
+for ID in $LOT; do
+  grep -qx "$ID exit=0" "$OUT/statut.txt" 2>/dev/null || { echo "$ID : session absente ou en échec" >&2; REFUS=1; continue; }
+  "$PY" - "$OUT/traces/$ID-stream.jsonl" <<'PYEOF' || { echo "$ID : aucun résultat valide dans le flux" >&2; REFUS=1; }
+import json, sys
+ok = False
+for line in open(sys.argv[1], encoding="utf-8"):
+    try:
+        e = json.loads(line)
+    except ValueError:
+        continue
+    if e.get("type") == "result":
+        ok = e.get("subtype") == "success" and not e.get("is_error") and bool((e.get("result") or "").strip())
+sys.exit(0 if ok else 1)
+PYEOF
+done
+if [ "$REFUS" -ne 0 ]; then echo "LOT REFUSÉ" >> "$OUT/statut.txt"; echo "LOT REFUSÉ : relancer le lot entier" >&2; exit 1; fi
+echo "LOT COMPLET" >> "$OUT/statut.txt"

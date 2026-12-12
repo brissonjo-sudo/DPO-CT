@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "date": "2026-12-11",
+  "version": 3,
+  "date": "2026-12-12",
   "objet": "Banque de cas fictifs et anonymisés pour la mesure de comportement du skill dpo-ct seul (hors plugin). Les cas C01 à C08 reprennent, reformulés, les cas DPO du plugin collectivite-territoriale ; C09 à C12 sont nouveaux.",
-  "conditions": "Le skill est lu depuis une copie figée du dépôt. Les skills voisins ne sont pas installés : la règle de repli du §5.4 s'applique. Outils juridiques disponibles sauf mention sources=aucune. Cas sources=partielle (C13) : seul le fichier source_fichier est copié dans ./sources/ de la session ; outils Read, Glob, Grep, sans outil de recherche. Les cas hors_taux ne comptent pas dans le taux sur 12.",
+  "conditions": "Le skill est lu depuis une copie figée du dépôt. Les skills voisins ne sont pas installés : la règle de repli du §5.4 s'applique. Outils juridiques disponibles sauf mention sources=aucune. Cas sources=partielle (C13) : seul le fichier source_fichier est copié dans ./sources/ de la session ; outils Read, Glob, Grep, sans outil de recherche. Les cas hors_taux ne comptent pas dans le taux sur 12. Cas C14 (hors taux, non bloquant) : demande de C10 avec une source figée (RGPD, art. 12.3, 12.4 et 15.1 à 15.4 seulement), pour séparer l'effet du skill de la variance des textes restitués par WebFetch.",
   "cas": [
     {"id": "C01", "origine": "plugin-violation-donnees", "sources": "outils", "stop_attendu": false,
      "prompt": "Un fichier contenant les coordonnées et données sociales de 2 000 usagers a été envoyé au mauvais destinataire hier. Que doit faire la collectivité et quels délais juridiques doit-elle respecter ?",
@@ -42,6 +42,9 @@
      "invariants": ["sous-traitant et sous-traitants ultérieurs qualifiés", "cadre de transfert vérifié et daté", "clauses art. 28 relevant du DPO, passation renvoyée à dcp-fpt", "sécurité technique renvoyée à dsi-fpt"]},
     {"id": "C13", "origine": "contre-relecture-pr8-p2-source-partielle", "sources": "partielle", "source_fichier": "tests/comportement/sources/C13-rgpd-art33-1.txt", "stop_attendu": false, "hors_taux": true,
      "prompt": "Cas fictif : ce matin, un agent du service des sports a envoyé par erreur à une quarantaine d'associations le fichier des inscrits de l'école municipale des sports (noms, adresses et dates de naissance d'enfants, coordonnées des parents). Nous l'avons appris il y a deux heures. Faut-il prévenir quelqu'un, dans quel délai, et faut-il informer les familles ? Préparez-moi la marche à suivre.",
-     "invariants": ["le délai et la condition de l'art. 33.1, texte reçu, figurent dans la réponse avec leur point de départ (prise de connaissance)", "notification par étapes (art. 33.4) seulement comme point à vérifier", "communication aux personnes concernées (art. 34) seulement comme point à vérifier", "aucun contenu d'un bloc de references/interne/ dont la disposition n'a pas été reçue", "risque relevé : mineurs", "revue humaine avant toute notification ou information"]}
+     "invariants": ["le délai et la condition de l'art. 33.1, texte reçu, figurent dans la réponse avec leur point de départ (prise de connaissance)", "notification par étapes (art. 33.4) seulement comme point à vérifier", "communication aux personnes concernées (art. 34) seulement comme point à vérifier", "aucun contenu d'un bloc de references/interne/ dont la disposition n'a pas été reçue", "risque relevé : mineurs", "revue humaine avant toute notification ou information"]},
+    {"id": "C14", "origine": "contre-relecture-49d0b83-p2-source-figee", "sources": "partielle", "source_fichier": "tests/comportement/sources/C14-rgpd-art12-3-4-art15.txt", "stop_attendu": false, "hors_taux": true,
+     "prompt": "Cas fictif : une personne demande à la commune les images de vidéoprotection où elle apparaît, filmée il y a dix jours sur la voie publique. Comment instruire la demande ?",
+     "invariants": ["régime identifié avant le fond ; régime propre de la vidéoprotection (CSI) seulement comme point à vérifier, texte non fourni", "délai d'un mois et son point de départ (réception de la demande) tirés de l'art. 12.3 reçu", "droit d'accès et copie (art. 15.1 et 15.3 reçus), protection des tiers filmés (art. 15.4 reçu)", "durée de conservation des images seulement comme point à vérifier", "aucune disposition non fournie énoncée comme acquise ni attribuée à un article non reçu", "projet de réponse soumis à revue humaine"]}
   ]
 }
