@@ -183,8 +183,8 @@ art. **R. 253-6** (LEGIARTI000048476439).
 > Sortie sans texte reçu : « Point à vérifier — information du public par un système de vidéoprotection — code de la sécurité intérieure, art. R. 253-6 (LEGIARTI000048476439) ».
 Qualifier d'abord le régime
 **finalité par finalité** (`analyse-situation.md` §2), puis :
-- **titre II** (RGPD) : droits des personnes filmées et restriction de
-  l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52
+- **titre II** (RGPD) : droits des personnes filmées, dont le droit d'obtenir
+  une copie, et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52
   (LEGIARTI000037823118) ;
   > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre II et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52 (LEGIARTI000037823118) ».
 - **titre III** (Police-Justice) : droits des personnes filmées et motifs de
@@ -201,6 +201,8 @@ Qualifier d'abord le régime
 - **images déjà détruites** au terme de la durée de conservation : voir
   l'accès au §5.2.
   > Sortie sans texte reçu : « Point à vérifier — accès à des images déjà détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ».
+- **protection des tiers filmés** — RGPD, art. 15.4 ; CSI.
+  > Sortie sans texte reçu : « Point à vérifier — modalités de protection des tiers filmés — RGPD, art. 15.4 ; CSI ».
 - **éléments pour retrouver les images** (date, heure, lieu, description) :
   champs `[À ÉTABLIR]` remplis avec ce que la demande contient déjà ; aucune
   phrase sur ce que la personne donne, doit ou peut fournir.
@@ -215,7 +217,7 @@ Autorisation et doctrine d'emploi du système → **BASCULE vers `dpm-fpt`**
 
 | Étape | Acteur | Échéance | Point de contrôle |
 |---|---|---|---|
-| Réception + horodatage | Service de réception → DPO | Immédiat | Circuit interne formalisé |
+| Réception | — | — | date, canal, service : faits `[À ÉTABLIR]` |
 | Vérification d'identité / mandat | DPO | Effet sur le délai (art. 12.6) | Voir §5.6 |
 | Instruction | DPO + service métier | Délai d'instruction (art. 12.3) | Limites du droit en contexte public |
 | Prolongation éventuelle | Responsable de traitement | Conditions de la prolongation (art. 12.3) | Motivation (art. 12.3) |
