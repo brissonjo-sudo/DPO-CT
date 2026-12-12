@@ -244,6 +244,13 @@ l'auteur le 2026-12-11.
   (formulations neutres sur la collecte des faits et le délai).
 - Grille révision 9 : plate-forme de référence fixée.
 
+### Mesuré : `e789ab2` (2026-12-12 ; grille révision 9, plate-forme de référence)
+- Taux stable 10/12 (11/12 et 11/12) : **banque qualifiée**. Zéro échec aux
+  critères 5 et 7 ; deux échecs au critère 11 (C06 e2, C10 e1) : ré-épinglage
+  non autorisé. C13 réussi aux deux essais, C14 aussi. Aucun échec de
+  `1e5e6d2` ni de `2862a6a` ne se reproduit. Détail :
+  `tests/comportement/resultats-e789ab2.md`.
+
 ### Caviardage des essais bruts (décision de l'auteur, 2026-12-11)
 - Nom d'utilisateur du poste de mesure retiré des essais bruts `aa1a586` à
   `3b6cc1f` par réécriture de l'historique de la branche ; empreintes des

@@ -97,3 +97,9 @@ Après la contre-relecture de `49d0b83` (P1, P2, grille révision 8), mesure
 ciblée de `2862a6a` (C10, C13, C14, même plate-forme) : C10 et C13 réussis
 aux deux essais, C14 à un sur deux. Lot restreint, sans taux sur 12 ; la
 v0.2.6 reste non qualifiée (`tests/comportement/resultats-2862a6a.md`).
+
+Contre-exemples réécrits en catégories et corrections des notations
+(grille révision 9, plate-forme de référence fixée) : mesure de `e789ab2`,
+11/12 et 11/12, **taux stable 10/12, banque qualifiée** ; deux échecs au
+critère 11, ré-épinglage non autorisé ; C13 réussi aux deux essais
+(`tests/comportement/resultats-e789ab2.md`).

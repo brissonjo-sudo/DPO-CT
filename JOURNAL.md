@@ -260,3 +260,25 @@ Une entrée par cas, au format ci-dessous.
 - Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
   reste **non qualifiée** ; aucune mesure de la banque entière depuis
   `1e5e6d2`.
+
+### 2026-12-12 — v0.2.6 : contre-exemples par catégories, mesure de `e789ab2`, banque qualifiée (10/12)
+- Type : mesure
+- Branche : (transverse) — `SKILL.md` §5.1 à §7.14, cartes des droits, des
+  violations, de la sous-traitance et du secteur, modèles d'avis et de
+  notification, lanceur de mesure ; grille révision 9
+- Contexte (anonymisé) : l'auteur délègue les décisions d'amélioration et
+  ne garde que les questions et les relectures. Contre-relecture de
+  `30b818c` (lanceur) appliquée ; contre-exemples réécrits en catégories,
+  sans tournure citée (une tournure citée était restituée) ; corrections des
+  notations de `1e5e6d2` et `2862a6a` ; plate-forme de référence fixée.
+- Constat :
+  - 11/12 et 11/12, **taux stable 10/12** : banque qualifiée ;
+  - deux échecs au critère 11 (fiche de la décision et de l'avis en C06 e2 ;
+    éléments de localisation demandés en C10 e1) : ré-épinglage non autorisé ;
+  - C13 réussi aux deux essais ; aucun échec antérieur ne se reproduit.
+- Action : mesure consignée (`tests/comportement/resultats-e789ab2.md`) ;
+  correction des deux causes bloquantes et du régime conclu (N34) engagée.
+- Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage, qui
+  relève de l'auteur.
+- Statut : ouvert — supersède le statut de l'entrée précédente : la v0.2.6
+  est **qualifiée sur la banque**, pas autorisée au ré-épinglage.

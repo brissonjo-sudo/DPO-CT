@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.6
-  statut: candidate 0.2.6 non qualifiée — dernière mesure (1e5e6d2), taux stable 8/12 pour un seuil de 9/12 (grille révision 7, mesure interne du 2026-12-12 sur une autre plate-forme, comparaison indicative, voir tests/comportement) ; non mesurée dans le plugin
+  statut: candidate 0.2.6 — banque qualifiée à la dernière mesure (e789ab2), taux stable 10/12 pour un seuil de 9/12 (grille révision 9, mesure interne du 2026-12-12, plate-forme de référence, voir tests/comportement) ; ré-épinglage non autorisé (deux échecs au critère 11) ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-11
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
