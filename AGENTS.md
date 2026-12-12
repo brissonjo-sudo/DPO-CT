@@ -56,7 +56,10 @@ Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
   cartes réduites au thème et à la formule de sortie,
   renvois contrôlés ; seuil de qualification fixé (grille révision 4).
   Mesure de `99d9170` : 9/12 et 9/12, taux stable 8/12 pour un seuil de
-  9/12 ; non qualifiée (`tests/comportement/resultats-99d9170.md`).
+  9/12 ; non qualifiée (`tests/comportement/resultats-99d9170.md`) ;
+- **v0.2.7 (2026-12-12)** : corrections reportées des notations des deux
+  mesures de `68eeb47` (règle de sortie, BASCULE, livrables, violations,
+  droits, sous-traitance, secteur, AIPD) ; non mesurée.
 
 Mesure : une banque interne de 12 cas fictifs et sa grille
 (`tests/comportement/`) mesurent le skill **seul**, hors plugin. Aucune
@@ -130,3 +133,10 @@ non bloquant). L'autorisation de ré-épingler au sens de la grille est
 **confirmée** ; la décision reste à l'auteur, après relecture du DPO
 humain. Corrections proposées reportées à la version suivante
 (`tests/comportement/resultats-68eeb47-b.md`).
+
+v0.2.7 (2026-12-12, qui supersède pour la version courante) : corrections
+reportées des notations de `68eeb47` appliquées (`CHANGELOG.md` [0.2.7]).
+Non mesurée ; la grille reste en révision 9 pour une comparaison stricte avec
+les deux lots de `68eeb47`. La 0.2.6 (`68eeb47`) reste la seule version
+autorisée au ré-épinglage au sens de la grille ; la note
+`docs/note-plugin-0.2.6.md` vaut pour elle seule.

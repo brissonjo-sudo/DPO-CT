@@ -99,7 +99,7 @@ T0 — date de PRISE DE CONNAISSANCE par le responsable de traitement :
     l'art. 33.1 lu en session]
   → Échéance calendaire : [NON CALCULÉE tant que T0 est inconnu ou que
     l'art. 33.1 n'a pas été lu en session / DATE + HEURE sinon]
-Origine : [interne / sous-traitant [NOM], informé le [DATE] / externe / indéterminée]
+Origine : [interne / prestataire [NOM], informé le [DATE] / externe / indéterminée]
 Données concernées : [CATÉGORIES, dont sensibles : OUI/NON]
 Personnes concernées : [CATÉGORIES — VOLUME APPROXIMATIF]
 Conséquences probables : [ANALYSE sur données connues]

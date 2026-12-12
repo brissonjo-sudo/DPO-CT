@@ -239,10 +239,10 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   opérations nouvelles sur les données : collecte, consultation, extraction,
   communication. La liste de ce qu'il faut arrêter ne vise que ces opérations :
   ni décision, ni façon dont la surveillance pourrait être conduite. Aucune
-  phrase n'annonce ni ne résume les renvois hors de la ligne de BASCULE (pas de
-  « services compétents », « volets confiés », « ci-dessous »). Éléments déjà
-  recueillis : champ « Collecte déjà commencée : `[À ÉTABLIR]` (qui, quoi,
-  quand) » ; ni « conserver » ni « détruire ».
+  phrase n'annonce ni ne résume les renvois hors de la ligne de BASCULE
+  (`SKILL.md` §5.4). Éléments déjà recueillis : champ « Collecte déjà
+  commencée : `[À ÉTABLIR]` (qui, quoi, quand) » ; leur sort ne s'écrit que
+  par la formule ci-dessous, sans autre consigne.
   > Sortie sans texte reçu : « Point à vérifier — sort des données déjà
   > recueillies — RGPD, art. 5.1 e et 17 ».
 - **Information des agents pour un dispositif de contrôle mis en place par l'employeur** — RGPD, art. 13.1 et 14.1.

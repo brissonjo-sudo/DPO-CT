@@ -390,3 +390,20 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
 - Statut : ouvert — la décision de ré-épingler et de fusionner revient à
   l'auteur.
+
+### 2026-12-12 — v0.2.7 : corrections reportées des notations de `68eeb47`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, violations, droits des personnes,
+  sous-traitance et transferts, secteur, AIPD, socle-sources, trois modèles
+- Contexte (anonymisé) : PR #8 fusionnée ; demande de l'auteur de préparer
+  la 0.2.7 avec les corrections reportées pendant les deux mesures de
+  `68eeb47`.
+- Constat : les formes relevées (ligne « Dispositions », rubrique
+  conditionnelle de l'identité, démarches externes, traces, T0, fiche
+  produite sans demande, thèmes plus affirmatifs que leur sortie) viennent
+  de consignes ou de rubriques de la copie déployée.
+- Action : corrections appliquées à la source, détail dans `CHANGELOG.md`
+  [0.2.7] ; grille laissée en révision 9 ; doutes de notation non tranchés.
+- Relecture : le DPO humain relit la 0.2.7 avant tout ré-épinglage.
+- Statut : ouvert — 0.2.7 non mesurée ; la 0.2.6 (`68eeb47`) reste la seule
+  version autorisée au ré-épinglage au sens de la grille.

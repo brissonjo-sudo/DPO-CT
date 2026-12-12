@@ -2,6 +2,87 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.7] — 2026-12-12
+
+### Contexte
+Corrections reportées pendant les deux mesures de `68eeb47` (v0.2.6),
+pour ne pas changer la copie mesurée : tableaux « AH » et « AI » des
+notations (`tests/comportement/mesure-68eeb47/` et `mesure-68eeb47-b/`) et
+remarques de la relecture automatique. La 0.2.6 (`68eeb47`) reste la version
+qualifiée et autorisée au ré-épinglage au sens de la grille.
+
+### Modifié
+- `SKILL.md` :
+  - l. 51 : « acte de création du traitement, s'il en existe un » ;
+  - §5.1 : une intention déclarée par la demande est un fait établi qui
+    fonde un niveau provisoire ;
+  - §5.2.a : réponse à « peut-on … ? » écrite comme recommandation ;
+  - §5.3 : ligne « Dispositions » limitée aux paragraphes effectivement
+    restitués ; formule de sortie recopiée mot pour mot, sans condition,
+    avec objet et source ; formule de statut seulement si l'établissement
+    est nommé ; aucune rubrique conditionnelle tirée d'un article non reçu ;
+    termes d'une restitution conservés (« l'autorité de contrôle ») ;
+    guillemets réservés aux extraits restitués ; faits en champs, sans
+    formule recopiable ; qualification d'un acteur interdite aussi comme
+    valeur de champ ou exemple ;
+  - §5.4 : aucune annonce ni résumé des renvois hors de la ligne de
+    BASCULE ; service demandeur destinataire d'une demande de pièces ;
+  - §6 : alerte avant tout texte de progression ; livrable proposé en une
+    phrase, ou produit, jamais annoncé sans être produit ; revue humaine
+    rappelée dès qu'un livrable est proposé ;
+  - §7 : items 13 (`JOURNAL.md` seulement s'il est lisible), 14 et 16.
+- `references/violations.md` et `assets/notification-violation-modele.md` :
+  - relance neutre de la lecture de l'art. 33.1, sans les mots attendus ;
+    relance non faite signalée ;
+  - textes reçus restitués sans application tant que la qualification
+    reste ouverte ; sortie « rattachement d'un indice nouveau à un incident
+    antérieur » ;
+  - conservation des traces (recommandation du DPO) distinguée de leur
+    traitement technique (BASCULE vers `dsi-fpt`) ;
+  - plainte et assurance : décisions du responsable de traitement, sans
+    coordination attribuée au DPO ; contenus sans source retirés ;
+  - destinataire erroné et connaissance des faits en champs ; T0 sans
+    phrase sur ce dont dépend le calendrier ;
+  - régime de notification par la seule finalité ; canal et autorité
+    compétente en point à vérifier (RGPD, art. 55) ;
+  - fiche (a) proposée, produite seulement sur demande ; rubriques de
+    décision et d'avis remplacées par la date de la décision et la formule
+    de forme ; gabarit (b) sans trame ni « contenu minimal » sans texte reçu.
+- `references/droits-personnes.md` et `assets/reponse-droits-modele.md` :
+  signataire en champ ; art. 15.4 cité avec son sujet et formule de
+  protection des tiers ; rubriques conditionnelles tirées d'articles non
+  reçus neutralisées (identité, art. 15.1 g et h, transfert, portabilité,
+  archives) ; règles d'identité, de protection des tiers et d'effacement
+  en points à vérifier ; ligne « Réception » du tableau en faits.
+- `references/sous-traitance-transferts.md` et `assets/avis-dpo-modele.md` :
+  thèmes alignés sur leur sortie (SecNumCloud et trois autres) ; stade du
+  marché en question seule ; pièces du marché avec la BASCULE vers
+  `dcp-fpt` ; une seule formule de transfert, identique à `SKILL.md` ;
+  écart contractuel en champ, sans méthode de notation ; acteurs de l'avis
+  sans rôle.
+- `references/secteur-collectivites.md` : mesures conservatoires d'une
+  surveillance limitées aux opérations nouvelles, sort des données déjà
+  recueillies en point à vérifier ; « opération par opération » dans la
+  formule de la captation par un agent ; formule de statut sans condition.
+- `references/aipd.md` : « AIPD à instruire » tant que les listes CNIL ne
+  sont pas lues ; §5.5 « Consultation préalable de l'autorité de contrôle ».
+- `references/socle-sources-verification.md` : citation d'une restitution
+  d'outil.
+
+### Non appliqué
+- Doutes de notation à trancher (D5, D30, D31, D37, D48 à D52, D57, N7, H2,
+  H30, H39, H56, H63, H66, H67, G7) : la grille reste en **révision 9**,
+  pour comparer strictement la 0.2.7 aux deux lots de `68eeb47`.
+- URL de chapitre du RGPD dans les cartes et source figée de C09 (AH9 de
+  C09-C14) : question de protocole, à décider avec la grille.
+- Ligne de régime pour tout avis (AI12, AH11) : à surveiller, sans
+  changement.
+
+### Mesure
+- Aucune à la date de la version. Une mesure en deux essais isolés par cas,
+  grille révision 9, plate-forme de référence, est requise avant toute
+  qualification de la 0.2.7.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

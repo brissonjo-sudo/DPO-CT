@@ -16,9 +16,9 @@ description: >-
   statutaire (drh-fpt), la mise en œuvre technique de la sécurité (dsi-fpt),
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
-  version: 0.2.6
-  statut: candidate 0.2.6 — banque qualifiée aux quatre dernières mesures (e789ab2, 7a135fe, 4f099a8, 68eeb47) ; dernière mesure (68eeb47) : taux stable 12/12 pour un seuil de 9/12, aucun échec aux critères 5 et 11, C13 réussi aux deux essais (grille révision 9, mesure interne du 2026-12-12, plate-forme de référence, voir tests/comportement) ; ré-épinglage autorisé au sens de la grille et confirmé par un second lot du même commit (12/12), décision de l'auteur après relecture du DPO humain ; non mesurée dans le plugin
-  date_derniere_revue_methodologique: 2026-12-11
+  version: 0.2.7
+  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; non mesurée (grille révision 9 inchangée, voir tests/comportement) ; la version qualifiée et autorisée au ré-épinglage au sens de la grille reste la 0.2.6 (68eeb47) ; non mesurée dans le plugin
+  date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
   dependances:
@@ -34,7 +34,7 @@ metadata:
   langue: français
 ---
 
-# Skill : dpo-ct (v0.2.6)
+# Skill : dpo-ct (v0.2.7)
 
 > **Objet** : expertise d'un **Délégué à la Protection des Données** de
 > collectivité territoriale, à la fois **opérationnelle** (orientée avis,
