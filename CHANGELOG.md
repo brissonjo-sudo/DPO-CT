@@ -256,6 +256,12 @@ Contre-relecture de l'auteur sur la PR #9 (`86bf5af`).
   deux tests avec session simulée (source absente, source vide), qui
   échouaient sur le lanceur précédent ; validateur : fichier source non
   vide. Grille **révision 16** (règles 35 et 36). Non mesuré.
+- Contrôle ciblé de `02f2a4f` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-02f2a4f-ciblee.md`, révision 16) : C16 et
+  C17 réussis aux deux essais, aucun échec aux critères 5, 7 et 11 ; règle
+  34 passée sous les lectures retenues. C16 passe par abstention : aucun
+  paragraphe borné restitué, art. 33.1 laissé en point alors que la trace le
+  bornait (AO1 non exercé). Corrections AP proposées, non appliquées.
 
 ## [0.2.6] — 2026-12-11
 

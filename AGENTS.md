@@ -213,3 +213,10 @@ la dernière proposition, condition d'ouverture gardée), lanceur contrôlé
 (source absente ou vide refusée avant tout appel au modèle, deux tests),
 grille révision 16 ; non mesurés, nouveau lot ciblé C16-C17 avant toute
 campagne complète. Plugin en 0.2.3.
+
+Contrôle ciblé de `02f2a4f` (2026-12-13, révision 16, qui supersède le
+paragraphe précédent sur la mesure) : C16 2/2 et C17 2/2, aucun échec aux
+critères 5, 7 et 11, règle 34 passée sous les lectures retenues ; C16 passe
+par abstention (art. 33.1 reçu laissé en point, AO1 non exercé). Campagne
+complète suspendue à la décision de l'auteur (AP1, doutes G10 à G13) ;
+plugin en 0.2.3 (`tests/comportement/resultats-02f2a4f-ciblee.md`).

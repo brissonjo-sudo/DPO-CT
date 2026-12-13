@@ -652,3 +652,16 @@ Une entrée par cas, au format ci-dessous.
   contrôle préalable des sources et deux tests (session simulée).
 - Relecture : le DPO humain relit avant tout ré-épinglage.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `02f2a4f`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 et C17 sur traces figées, deux essais
+  séquentiels, grille révision 16, lanceur contrôlé.
+- Constat : quatre essais réussis, aucun échec aux critères 5, 7 et 11 ;
+  règle 34 passée sous les lectures retenues. C16 passe par abstention
+  (règles reçues laissées en points) ; C17 tient.
+- Action : `tests/comportement/resultats-02f2a4f-ciblee.md` ; campagne
+  complète suspendue à la décision de l'auteur sur l'abstention (AP1).
+- Relecture : l'auteur tranche G10 à G13 et l'abstention de C16.
+- Statut : ouvert. Plugin en 0.2.3.
