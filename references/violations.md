@@ -95,7 +95,7 @@ qualification reste ouverte. »
 ```
 > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification (T0) — RGPD, art. 33.1 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 
-> Sortie sans texte reçu : « Point à vérifier — seuils de notification à la CNIL et de communication aux personnes, et leur indépendance — RGPD, art. 33.1 et art. 34.1 ».
+> Sortie sans texte reçu : « Point à vérifier — seuils de notification à l'autorité de contrôle et de communication aux personnes, et leur indépendance — RGPD, art. 33.1 et art. 34.1 ».
 
 > Sortie sans texte reçu : « Point à vérifier — qualification d'une violation et distinction avec un incident de sécurité — RGPD, définition de la violation de données (article des définitions, à identifier en session) ».
 
@@ -179,13 +179,13 @@ T0 :
 ### 5.3 Seuils de notification et de communication
 - **Seuil de notification à l'autorité de contrôle et documentation des violations** —
   RGPD, art. 33.1 et art. 33.5.
-  > Sortie sans texte reçu : « Point à vérifier — seuil de notification à la CNIL et documentation des violations — RGPD, art. 33.1 et art. 33.5 ».
+  > Sortie sans texte reçu : « Point à vérifier — seuil de notification à l'autorité de contrôle et documentation des violations — RGPD, art. 33.1 et art. 33.5 ».
 - **Seuil et exceptions de la communication aux personnes** — RGPD,
   art. 34.1, 34.3 et 34.4.
   > Sortie sans texte reçu : « Point à vérifier — seuil et exceptions de la communication aux personnes — RGPD, art. 34.1, 34.3 et 34.4 ».
 - **Articulation entre notification à la CNIL et communication aux
   personnes** — RGPD, art. 33 et art. 34.
-  > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à la CNIL et communication aux personnes — RGPD, art. 33 et art. 34 ».
+  > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à l'autorité de contrôle et communication aux personnes — RGPD, art. 33 et art. 34 ».
 - **Notification d'une violation signalée par la CNIL** — CE,
   22/07/2022, n° 449694 ; art. 32 et 33 RGPD.
   > Sortie sans texte reçu : « Point à vérifier — notification d'une violation signalée par la CNIL — CE, 22/07/2022, n° 449694 ; art. 32 et 33 RGPD ».
@@ -216,7 +216,7 @@ T0 :
 - **ANSSI / dispositifs cyber** : articulation entre déclaration d'incident
   cyber et notification à la CNIL (appui technique : CSIRT régional,
   cybermalveillance.gouv.fr).
-  > Sortie sans texte reçu : « Point à vérifier — articulation entre déclaration d'incident cyber et notification à la CNIL — régimes de déclaration d'incident applicables à la collectivité (ANSSI), à identifier en session ».
+  > Sortie sans texte reçu : « Point à vérifier — articulation entre déclaration d'incident cyber et notification à l'autorité de contrôle — régimes de déclaration d'incident applicables à la collectivité (ANSSI), à identifier en session ».
 - **Dépôt de plainte et déclaration à l'assureur** : décisions du
   responsable de traitement ; aucun titulaire ni coordinateur désigné.
   > Sortie sans texte reçu : « Point à vérifier — dépôt de plainte et déclaration à l'assureur — décision du responsable de traitement ; contrat d'assurance, à lire ».
@@ -296,13 +296,13 @@ Vérifier la source officielle avant de conclure sur :
 - **Remédiation d'un incident cyber** — **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — remédiation technique d'un incident cyber — RGPD, art. 32 ».
 - **Articulation entre communication aux personnes et notification CNIL** — RGPD, art. 33 et art. 34.
-  > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à la CNIL et communication aux personnes — RGPD, art. 33 et art. 34 ».
+  > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à l'autorité de contrôle et communication aux personnes — RGPD, art. 33 et art. 34 ».
 - **Qualification du risque selon les catégories de données** — méthodologie ENISA et doctrine CNIL de gravité (version à dater).
   > Sortie sans texte reçu : « Point à vérifier — méthode d'évaluation du risque et de la gravité d'une violation — méthodologie ENISA et doctrine CNIL de gravité (version à dater) ».
 - **Incident de sécurité et violation de données** — RGPD, définition de la violation de données (article des définitions, à identifier en session).
   > Sortie sans texte reçu : « Point à vérifier — qualification d'un incident de sécurité ou d'une violation — RGPD, définition de la violation de données (article des définitions, à identifier en session) ».
 - **Évaluation du risque avant notification** — RGPD, art. 33.1.
-  > Sortie sans texte reçu : « Point à vérifier — seuil de notification à la CNIL — RGPD, art. 33.1 ».
+  > Sortie sans texte reçu : « Point à vérifier — seuil de notification à l'autorité de contrôle — RGPD, art. 33.1 ».
 - **Documentation des violations** — RGPD, art. 33.5.
   > Sortie sans texte reçu : « Point à vérifier — documentation des violations — RGPD, art. 33.5 ».
 - **Notification par le sous-traitant et date de sa connaissance** — RGPD, art. 33.2 ; point ouvert (§5.5).

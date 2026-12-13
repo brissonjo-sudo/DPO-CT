@@ -52,7 +52,7 @@ Avant de trancher, clarifier :
 - **Qui détermine finalités et moyens** ? Qui exécute sur instructions ?
 - **Responsable de traitement** : commune, EPCI, CCAS (personne morale
   distincte), syndicat, État ? → réflexe `socle-sources-verification.md` §4.
-  > Sortie sans texte reçu : « Point à vérifier — statut juridique du CCAS et des autres entités responsables de traitement — code de l'action sociale et des familles pour le CCAS ; `socle-sources-verification.md` §4 ».
+  > Sortie sans texte reçu : « Point à vérifier — statut juridique du CCAS et des autres entités responsables de traitement — code de l'action sociale et des familles pour le CCAS ».
 - **Régime applicable** : RGPD ou Police-Justice (STOP RÉGIME, `SKILL.md`
   §5.2.b) — les règles de sous-traitance et de transfert diffèrent.
 - **Nature de la prestation** : hébergement, édition, maintenance avec

@@ -16,8 +16,8 @@
 > remplissent à partir des art. 33 et 34 du RGPD **lus en session** ; sinon
 > elles deviennent des points à vérifier (objet + source), sans en reprendre
 > le contenu. Avant de remplir le modèle, récupérer ces articles si un outil
-> de lecture est disponible et finir par « Dispositions récupérées : … / non
-> récupérées : … ».
+> de lecture est disponible et finir par « Dispositions récupérées : en entier : … ; en résumé (à
+> relire) : … / non récupérées : … » (`SKILL.md` §5.3).
 
 ## 1. Objet et cas d'usage
 
@@ -203,7 +203,7 @@ absence de détail technique exploitable.
 - [ ] Dépassement du délai traité d'après l'art. 33.1 lu en session ?
 - [ ] Art. 34 lu en session, ou listé en point à vérifier, avant toute
       recommandation sur la communication ?
-- [ ] Ligne « Dispositions récupérées : … / non récupérées : … » présente ?
+- [ ] Ligne « Dispositions récupérées : en entier : … ; en résumé (à relire) : … / non récupérées : … » présente, chaque paragraphe dans un seul état ?
 - [ ] Validation humaine du DPO tracée avant envoi de (b) et de (c) ?
 - [ ] Autorité compétente et canal en point à vérifier (RGPD, art. 55) ?
 - [ ] Forme de la communication reprise de l'art. 34 lu en session ?

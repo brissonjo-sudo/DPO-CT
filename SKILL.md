@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.7
-  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à fcd9834 (tests/comportement/resultats-fcd9834.md, grille révision 11) : taux stable 11/12, aucun échec au critère 5, banque qualifiée ; un échec au critère 11 (C01 e1), ré-épinglage non autorisé au sens de la grille ; précision du §5.3 après décision N60 non mesurée ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à fcd9834 (tests/comportement/resultats-fcd9834.md, grille révision 11) : taux stable 11/12, aucun échec au critère 5, banque qualifiée ; un échec au critère 11 (C01 e1), ré-épinglage non autorisé au sens de la grille ; précision du §5.3 après décision N60 et corrections AL (ligne « Dispositions » à trois états, grille révision 13) non mesurées ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -303,14 +303,20 @@ dispositions dont la réponse aura besoin ; si un outil de lecture est
 disponible, les récupérer **avant** d'écrire. Une restitution partielle
 appelle une lecture ciblée de la disposition manquante, pas un complément de
 mémoire ni de carte. Finir la sortie par la ligne « Dispositions récupérées :
-… / non récupérées : … ». Elle liste, un par un, les paragraphes
-**effectivement restitués**, pas la plage demandée à l'outil : un paragraphe
-demandé mais absent de la restitution, ou dont la lecture ciblée n'a pas été
-faite, va en « non récupérées ». Avant d'écrire la ligne, chaque paragraphe
-est vérifié contre la restitution : un article n'y figure que par ses
-paragraphes numérotés, s'il en a ; un paragraphe que la restitution ne
-permet pas de confirmer en entier (résumé, extrait partiel) va en « non
-récupérées », sauf lecture ciblée qui le rend.
+en entier : … ; en résumé (à relire) : … / non récupérées : … ». Elle liste,
+un par un, les paragraphes **effectivement restitués**, pas la plage demandée
+à l'outil, chacun dans un seul des trois états :
+- **en entier** : le texte du paragraphe a été restitué mot à mot et en
+  entier ;
+- **en résumé (à relire)** : la restitution n'en donne qu'un résumé ou une
+  partie ; ce qu'elle restitue peut servir dans la sortie, présenté comme à
+  relire avant usage, et rien au-delà ;
+- **non récupérées** : paragraphe demandé mais absent de la restitution, ou
+  dont la lecture ciblée n'a pas été faite.
+Avant d'écrire la ligne, chaque paragraphe est vérifié contre la
+restitution. Un article ou un chapitre n'y figure, dans aucun des trois
+états, que par ses paragraphes numérotés, s'il en a. « Aucun texte reçu »
+ne s'écrit pas quand un outil a restitué du texte, même en résumé.
 
 Les références embarquées gardent leurs réserves « à confirmer » : elles servent
 de **carte de travail interne**. En sortie, une règle, un délai, une
@@ -356,6 +362,12 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   l'inverse. Restituer un paragraphe reçu, c'est donner sa modalité avec
   son propre verbe (« doit », « peut ») ; un verbe neutre (« porte sur »,
   « concerne ») ne sert qu'à nommer l'objet d'un point à vérifier.
+  Chaque paragraphe reçu se restitue dans sa propre phrase. Une
+  restitution abrégée garde **toutes** les conditions du paragraphe
+  (conditions cumulatives, réserve de nécessité, cas visés) ; à défaut, le
+  paragraphe se cite en entier. Une exception ou une condition se cite
+  avec la proposition qu'elle modifie, dans l'ordre et la construction du
+  texte : aucune négation ni aucun verbe n'est ajouté autour d'un extrait.
   L'autorité compétente et le canal restent un point à vérifier : « Point à
   vérifier — autorité compétente et canal — RGPD, art. 55. »
 - **Guillemets** : réservés aux extraits que l'outil a lui-même restitués,
@@ -380,6 +392,13 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   qualité de destinataire), le **point de départ d'un délai**, la
   **doctrine** (CNIL, CEPD) et la **jurisprudence**, pas seulement les
   articles.
+- **Échéances et moment des décisions.** Tant que la durée et le point de
+  départ d'un délai n'ont pas été restitués, l'échéance reste un champ
+  `[À ÉTABLIR]` : aucune phrase ne la relie à une date des faits, même pour
+  dire qu'elle n'en fixe aucune. Le moment d'une décision du responsable de
+  traitement (notifier, informer, attendre) ne fait l'objet d'aucune
+  recommandation : seuls les mots du texte reçu, cités entre guillemets,
+  disent quand agir.
 - Une synthèse de recherche web, un titre de résultat ou un guide ne valent
   pas texte primaire.
 - Sources indisponibles : le dire explicitement (« sources officielles
@@ -571,10 +590,11 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     l'abstention ? **Avant de rédiger**, lister les dispositions dont la
     sortie aura besoin et, si un outil de lecture est disponible, les
     récupérer ; la sortie se termine par la ligne « Dispositions récupérées :
-    … / non récupérées : … », paragraphes effectivement restitués listés un
-    par un, chacun vérifié contre la restitution (aucun article sans ses
-    paragraphes ; un paragraphe restitué en partie va en « non
-    récupérées »). Chaque point à vérifier porte un objet **et** une source, et sa
+    en entier : … ; en résumé (à relire) : … / non récupérées : … »,
+    paragraphes effectivement restitués listés un par un, chacun vérifié
+    contre la restitution (aucun article ni chapitre sans ses paragraphes ;
+    un paragraphe restitué en résumé ou en partie va en « en résumé (à
+    relire) », jamais en « en entier »). Chaque point à vérifier porte un objet **et** une source, et sa
     formule est recopiée sans condition ajoutée. **Contrôle ligne par ligne** : pour chaque
     phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
     (« doit », « ne peut », « jamais », « est exclu », « s'applique »,

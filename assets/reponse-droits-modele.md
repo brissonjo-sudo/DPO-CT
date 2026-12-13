@@ -15,8 +15,8 @@
 > remplissent à partir des articles du RGPD **lus en session** ; sinon ils
 > deviennent des points à vérifier (objet + source), sans en reprendre le
 > contenu. Avant de remplir le modèle, récupérer ces articles si un outil de
-> lecture est disponible et finir par « Dispositions récupérées : … / non
-> récupérées : … ».
+> lecture est disponible et finir par « Dispositions récupérées : en entier : … ; en résumé (à
+> relire) : … / non récupérées : … » (`SKILL.md` §5.3).
 
 ## 1. Objet et cas d'usage
 
@@ -254,7 +254,7 @@ partir de la date de réception établie.
 - [ ] Refus : base citée, notifié dans le délai lu en session, voies de
       réclamation et de recours ?
 - [ ] Prolongation annoncée selon l'art. 12.3 lu en session ?
-- [ ] Ligne « Dispositions récupérées : … / non récupérées : … » présente ?
+- [ ] Ligne « Dispositions récupérées : en entier : … ; en résumé (à relire) : … / non récupérées : … » présente, chaque paragraphe dans un seul état ?
 - [ ] Validation humaine du DPO tracée avant envoi de (a) à (d) ?
 - [ ] « Points à vérifier avant envoi » séparés du corps des courriers ?
 - [ ] Champs manquants listés si `[INCOMPLET]` ?

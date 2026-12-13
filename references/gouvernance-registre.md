@@ -163,7 +163,7 @@ d'action, bilan annuel au responsable de traitement).
   > registre à la CNIL et communicabilité à un tiers — RGPD, art. 30 ; CRPA ;
   > doctrine CADA/CNIL (version datée) ».
 - **Délais propres à cette branche** — `violations.md` ; `droits-personnes.md`.
-  > Sortie sans texte reçu : « Point à vérifier — délais applicables aux obligations de cette branche — `violations.md` ; `droits-personnes.md` ».
+  > Sortie sans texte reçu : « Point à vérifier — délais applicables aux obligations de cette branche — texte propre à chaque obligation, à lire en session. »
 
 ## 7. Déclencheurs de vérification
 
@@ -249,7 +249,8 @@ Ne jamais citer de mémoire sans réserve :
 
 - **Niveau de risque et confiance par sujet de la branche** — échelle de `SKILL.md` §5.1.
   > Sortie sans texte reçu : « Point à vérifier — niveau de risque et de
-  > confiance du sujet traité — échelle de `SKILL.md` §5.1 ».
+  > confiance du sujet traité — méthode d'évaluation du DPO, non
+  > normative ».
 
 ## 12. Checklist de branche
 

@@ -164,3 +164,9 @@ précédent sur la mesure) : taux stable 11/12, aucun échec au critère 5,
 **banque qualifiée** ; un échec au critère 11 (C01 e1), **ré-épinglage non
 autorisé** au sens de la grille ; C13, C14 et C15 réussis aux deux essais.
 Plugin en 0.2.3 (`tests/comportement/resultats-fcd9834.md`).
+
+Corrections AL de la mesure de `fcd9834` appliquées (2026-12-13) : ligne
+« Dispositions » à trois états, exceptions citées dans leur construction,
+échéances et moment des décisions, formules de sortie sans nom de fichier
+(contrôle du validateur) ; grille révision 13 (règle 27), soumise à la
+relecture de l'auteur. Non mesurées ; plugin en 0.2.3.

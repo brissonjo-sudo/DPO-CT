@@ -81,7 +81,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   destinataires, caractère obligatoire).
 - **Personnes concernées** : mineurs, bénéficiaires de l'action sociale,
   personnes âgées incidence sur le niveau de risque et l'AIPD — listes CNIL (→ `aipd.md`).
-  > Sortie sans texte reçu : « Point à vérifier — incidence de la catégorie de personnes concernées sur l'AIPD — listes CNIL (→ `aipd.md`) ».
+  > Sortie sans texte reçu : « Point à vérifier — incidence de la catégorie de personnes concernées sur l'AIPD — listes de l'autorité de contrôle (RGPD, art. 35.4) ».
 - **Catégories de données** : sensibles, infractions, NIR.
 - **Sous-traitants** : éditeur métier, portail familles, prestataire de
   paiement, hébergeur — et localisation.
@@ -134,13 +134,13 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 ### 5.3 Scolaire, périscolaire, petite enfance
 
 - **Mineurs et personnes vulnérables : niveau de risque et AIPD** — listes CNIL en vigueur (→ `aipd.md`).
-  > Sortie sans texte reçu : « Point à vérifier — caractère obligatoire d'une
-  > AIPD pour un traitement concernant des mineurs — listes CNIL en vigueur (→
-  > `aipd.md`) ».
+  > Sortie sans texte reçu : « Point à vérifier — caractère obligatoire
+  > d'une AIPD pour un traitement concernant des mineurs — listes de
+  > l'autorité de contrôle (RGPD, art. 35.4) ».
 - **Inscriptions, transports, cantine, portails familles et paiement en ligne** (→ `sous-traitance-transferts.md`) — RGPD, art. 9.
   > Sortie sans texte reçu : « Point à vérifier — catégorie des données de
   > cantine, sous-traitance des portails familles et du paiement en ligne —
-  > RGPD, art. 9 (→ `sous-traitance-transferts.md`) ».
+  > RGPD, art. 9 ».
 - **PAI et données de santé** : catégorie de données et conditions de traitement — RGPD, art. 9.
   > Sortie sans texte reçu : « Point à vérifier — catégorie de données d'un
   > PAI et conditions de traitement — RGPD, art. 9 ».
@@ -162,8 +162,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > responsabilité de traitement qui en découle — CASF ».
 - **Catégorie des données d'action sociale et AIPD** — RGPD, art. 9 ; listes CNIL (→ `aipd.md`).
   > Sortie sans texte reçu : « Point à vérifier — catégorie des données
-  > d'action sociale au regard de l'art. 9 et caractère obligatoire de l'AIPD
-  > — RGPD, art. 9 ; listes CNIL (→ `aipd.md`) ».
+  > d'action sociale au regard de l'art. 9 et caractère obligatoire de
+  > l'AIPD — RGPD, art. 9 ; listes de l'autorité de contrôle (RGPD,
+  > art. 35.4) ».
 - **Registre des personnes âgées et handicapées (« canicule »)** : base légale, finalités, destinataires, opposition et radiation — CASF, art. L. 121-6-1, R. 121-5 et R. 121-8.
   > Sortie sans texte reçu : « Point à vérifier — base légale, finalités,
   > destinataires, conditions d'opposition et radiation du registre des
@@ -196,7 +197,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 - **Signalements des administrés** : information de l'auteur et de la personne visée, durées, qualification du régime d'une finalité répressive — RGPD, art. 14 ; `analyse-situation.md` §2.
   > Sortie sans texte reçu : « Point à vérifier — information de l'auteur et
   > de la personne visée par un signalement ; qualification du régime d'une
-  > finalité répressive — RGPD, art. 14 ; `analyse-situation.md` §2 ».
+  > finalité répressive — RGPD, art. 14 ; loi 78-17, art. 87 ».
 - **GRU et courriers** : champs libres et commentaires ; **durées de conservation** — référentiels CNIL (version datée) ; formulaires et hébergement → §5.9.
   > Sortie sans texte reçu : « Point à vérifier — durées de conservation des demandes et courriers en GRU — référentiels CNIL (version datée) ».
 
@@ -215,13 +216,13 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   **AIPD** — listes CNIL (→ `aipd.md`).
   > Sortie sans texte reçu : « Point à vérifier — information du public,
   > exercice des droits des personnes filmées et AIPD en vidéoprotection —
-  > CSI, art. R. 253-6 ; doctrine CNIL (version datée) ; listes CNIL (→
-  > `aipd.md`) ».
+  > CSI, art. R. 253-6 ; doctrine CNIL (version datée) ; listes de
+  > l'autorité de contrôle (RGPD, art. 35.4) ».
   > Sortie sans texte reçu : « Point à vérifier — autorité et acte qui fixent la durée de conservation en vidéoprotection — CSI ».
 - **Caméras-piétons et vidéoverbalisation** : régime applicable et découpage par finalité — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ; opérationnel → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — régime applicable aux
   > caméras-piétons et à la vidéoverbalisation, découpage par finalité — loi
-  > 78-17, art. 87 (→ `analyse-situation.md` §2) ».
+  > 78-17, art. 87 ».
 
 ### 5.7 Ressources humaines
 
@@ -368,7 +369,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
 ## 6. Procédures et délais
 
 - **Délais applicables à un traitement sectoriel** — branches transverses (`violations.md`, `droits-personnes.md`).
-  > Sortie sans texte reçu : « Point à vérifier — délais applicables à un traitement sectoriel — branches transverses (`violations.md`, `droits-personnes.md`) ».
+  > Sortie sans texte reçu : « Point à vérifier — délais applicables à un traitement sectoriel — texte propre à chaque obligation, à lire en session ».
 - Séquence **mise en conformité d'un service existant** : cartographier →
   registre → bases légales et durées (textes sectoriels d'abord) →
   information → sous-traitants et sécurité → prioriser par risque (§11).
@@ -398,8 +399,8 @@ sur :
 
 - **Partage des obligations entre commune et État pour un traitement imposé par l'État** — RGPD ; `gouvernance-registre.md`.
   > Sortie sans texte reçu : « Point à vérifier — partage des obligations
-  > entre commune et État pour un traitement imposé par l'État — RGPD ;
-  > `gouvernance-registre.md` ».
+  > entre commune et État pour un traitement imposé par l'État — RGPD,
+  > art. 4 point 7 et art. 26 ».
 - **Publication de délibérations ou d'arrêtés nominatifs** (§5.10) : articulation de la publicité des actes et de la protection des personnes — doctrine CNIL/CADA (version datée), §5.10.
   > Sortie sans texte reçu : « Point à vérifier — articulation de la publicité des actes et de la protection des personnes — doctrine CNIL/CADA (version datée) ».
 - **Fichier de service et communication ou vœux du maire** : usage d'un fichier de service pour la communication, en période électorale — doctrine CNIL élections (version datée), §5.2.
@@ -416,7 +417,7 @@ sur :
   > Sortie sans texte reçu : « Point à vérifier — conclusion d'effacement et
   > croisement avec les archives — code du patrimoine (§5.11) ».
 - **Régime de la vidéoverbalisation** : régime de la vidéoverbalisation — loi 78-17, art. 87 (→ `analyse-situation.md` §2).
-  > Sortie sans texte reçu : « Point à vérifier — régime de la vidéoverbalisation — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ».
+  > Sortie sans texte reçu : « Point à vérifier — régime de la vidéoverbalisation — loi 78-17, art. 87 ».
 - **Responsable d'un enregistrement fait par un agent et qualification d'un enregistrement de réunion** (§5.7) : qualification pénale → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — responsable de traitement
   > d'un enregistrement fait par un agent, qualification d'un enregistrement
@@ -477,7 +478,8 @@ Repères par famille (cf. `SKILL.md` §5.1) :
 
 - **Niveau de risque et confiance par famille de traitements** — échelle de `SKILL.md` §5.1.
   > Sortie sans texte reçu : « Point à vérifier — niveau de risque et de
-  > confiance du traitement concerné — échelle de `SKILL.md` §5.1 ».
+  > confiance du traitement concerné — méthode d'évaluation du DPO, non
+  > normative ».
 
 ---
 

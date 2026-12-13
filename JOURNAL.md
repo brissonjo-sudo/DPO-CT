@@ -506,3 +506,21 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : —
 - Statut : clos pour K1 et N60 ; supersède le statut « ouvert pour N60 »
   de l'entrée précédente.
+
+### 2026-12-13 — corrections AL après la mesure de `fcd9834`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, cartes, modèles, grille, validateur
+- Contexte (anonymisé) : échec de C01 e1 (exception de l'art. 33.1 inversée
+  par la phrase qui encadre l'extrait) ; effet de bord de P1 (résumés
+  déclarés non récupérés et inutilisés) ; noms de fichier de la carte dans
+  les formules de sortie ; échéance reliée à une date sans point de départ
+  restitué ; recommandation sur le moment d'une décision.
+- Constat : causes relevées par les quatre notations de `fcd9834` (AL).
+- Action : ligne « Dispositions » à trois états (`SKILL.md` §5.3, §7
+  item 14, modèles) ; exceptions citées dans la construction du texte ;
+  restitution abrégée avec toutes ses conditions ; échéances et moment des
+  décisions ; formules de sortie sans fichier ni renvoi, contrôle du
+  validateur ; grille révision 13 (règle 27). Mesure engagée.
+- Relecture : l'auteur relit la règle 27 ; le DPO humain relit avant tout
+  ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.

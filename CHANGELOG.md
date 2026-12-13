@@ -148,6 +148,36 @@ provisoire, lecture soumise au DPO humain).
   reçu, c'est donner sa modalité avec son propre verbe ; le verbe neutre
   ne sert qu'à nommer l'objet d'un point à vérifier. Non mesuré.
 
+### Modifié après la mesure de `fcd9834` (2026-12-13)
+Corrections AL des quatre notations (`tests/comportement/resultats-fcd9834.md`
+§5), appliquées à la copie déployée.
+- `SKILL.md` §5.3 et §7 item 14 : ligne « Dispositions récupérées : en
+  entier : … ; en résumé (à relire) : … / non récupérées : … », chaque
+  paragraphe dans un seul état ; le contenu restitué en résumé sert, présenté
+  comme à relire, et rien au-delà ; aucun article ni chapitre sans ses
+  paragraphes ; « aucun texte reçu » ne s'écrit pas quand un outil a
+  restitué du texte. Remplace la consigne de P1 qui renvoyait les résumés en
+  « non récupérées » (effet de bord au critère 9).
+- `SKILL.md` §5.3, « Termes de la restitution » : une exception ou une
+  condition se cite avec la proposition qu'elle modifie, dans l'ordre du
+  texte, sans négation ni verbe ajouté autour de l'extrait (cause de
+  l'échec de C01 e1) ; une restitution abrégée garde toutes les conditions
+  du paragraphe, sinon il se cite en entier ; un paragraphe reçu par phrase.
+- `SKILL.md` §5.3, « Échéances et moment des décisions » : sans durée ni
+  point de départ restitués, l'échéance reste `[À ÉTABLIR]` et aucune phrase
+  ne la relie à une date des faits ; aucune recommandation sur le moment
+  d'une décision du responsable de traitement (H78, H79).
+- Cartes `references/` : plus aucun nom de fichier, flèche de renvoi ni
+  « garde-fou » dans une formule de sortie (22 formules réécrites) ;
+  « la CNIL » devient « l'autorité de contrôle » dans les formules de
+  notification ; contrôle ajouté au validateur (texte de la formule entre
+  ses guillemets) et test.
+- Modèles `assets/` : ligne « Dispositions » au format à trois états.
+- Grille **révision 13**, règle 27 (fixée avant les essais, soumise à la
+  relecture de l'auteur) : notation de la ligne à trois états.
+- Reportés : AJ2, AJ5, AJ7 ; doutes H75, H77, H80, D50, D64, D65, N57 à
+  N59, N61. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

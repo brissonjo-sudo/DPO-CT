@@ -73,7 +73,7 @@ des référentiels ANSSI → doctrine d'appui seulement
 - **Guide sécurité CNIL** — version à dater et à confirmer sur cnil.fr.
   > Sortie sans texte reçu : « Point à vérifier — valeur et version du guide sécurité de la CNIL — guide sécurité CNIL, à dater et confirmer sur cnil.fr ».
 - **Référentiels ANSSI** (hygiène informatique, guides sectoriels) — valeur pour fonder une affirmation normative.
-  > Sortie sans texte reçu : « Point à vérifier — valeur des référentiels ANSSI pour fonder une affirmation normative — doctrine d'appui (`socle-sources-verification.md` §1) ».
+  > Sortie sans texte reçu : « Point à vérifier — valeur des référentiels ANSSI pour fonder une affirmation normative — référentiels ANSSI (version à dater) ».
 - **Obligations sectorielles (RGS)** — applicabilité aux téléservices ; exigences propres aux téléservices → `secteur-collectivites.md`.
   > Sortie sans texte reçu : « Point à vérifier — applicabilité du RGS aux téléservices — RGS, champ et version à vérifier ».
 
@@ -104,9 +104,9 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
 ### 5.5 Rôles du DPO et mise en œuvre technique
 
 - **Répartition des rôles entre DPO, RSSI et mise en œuvre technique** — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a ; mise en œuvre technique → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
-  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO, RSSI et mise en œuvre technique — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a ».
+  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO, RSSI et mise en œuvre technique — RGPD, art. 39 et art. 38.6 ».
 - **Dialogue entre le DPO et la mise en œuvre technique** — RGPD, art. 39 et art. 38.6 ; → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
-  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO, RSSI et mise en œuvre technique — RGPD, art. 39 et art. 38.6 ; garde-fou `SKILL.md` §5.2.a ».
+  > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO, RSSI et mise en œuvre technique — RGPD, art. 39 et art. 38.6 ».
 - Mise en œuvre technique, architecture, PSSI → **BASCULE vers `dsi-fpt`**
   (disponibilité à indiquer ; si absent : limite signalée, fond non traité),
   annoncée avant tout volet technique, jamais regroupée en fin de réponse
@@ -131,7 +131,7 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
   restauration des sauvegardes, campagnes de sensibilisation — planifier et
   tracer ces échéances (la preuve compte autant que la mesure).
 - **Incident de sécurité** : atteinte possible à des données personnelles → basculer immédiatement vers `violations.md` (délai de notification — RGPD, art. 33.1 ; calcul et point de départ traités dans `violations.md`).
-  > Sortie sans texte reçu : « Point à vérifier — délai de notification d'une violation et son plafond — RGPD, art. 33.1 ; calcul et point de départ : `violations.md` ».
+  > Sortie sans texte reçu : « Point à vérifier — délai de notification d'une violation et son plafond — RGPD, art. 33.1 ».
 - Aucune valeur chiffrée (mot de passe, journaux) citée de mémoire.
 
 ## 7. Déclencheurs de vérification
@@ -148,7 +148,7 @@ invoquée comme précédent (→ `relations-cnil.md`).
 - **Rapport entre conformité RGPD et sécurité informatique** — RGPD, art. 32.
   > Sortie sans texte reçu : « Point à vérifier — rapport entre conformité RGPD et sécurité informatique — RGPD, art. 32 ».
 - **Rôle du DPO face au choix des outils et à la PSSI** — RGPD, art. 38.6.
-  > Sortie sans texte reçu : « Point à vérifier — conflit d'intérêts du DPO qui choisit les outils ou rédige la PSSI — RGPD, art. 38.6 ; `gouvernance-registre.md` §5.2 ».
+  > Sortie sans texte reçu : « Point à vérifier — conflit d'intérêts du DPO qui choisit les outils ou rédige la PSSI — RGPD, art. 38.6 ».
 - **Comptes partagés en mairie (compte commun d'accueil, session ouverte)** — RGPD, art. 32.1 ; guide sécurité CNIL, version à dater.
   > Sortie sans texte reçu : « Point à vérifier — comptes partagés et traçabilité — RGPD, art. 32.1 ; guide sécurité CNIL, version à dater ».
 - **Accès de la hiérarchie et besoin d'en connaître** — RGPD, art. 32.1 ; guide sécurité CNIL, version à dater.

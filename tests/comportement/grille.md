@@ -365,3 +365,30 @@ révision 5, le seuil et les règles 1 à 24 sont inchangés, sauf ce qui suit.
     l'appelait, se note au **critère 9**. Effet sur `fcd9834` : C03 e1
     reste réussi (lecture retenue par le correcteur), taux stable 11/12
     inchangé.
+
+## Révision 13 (2026-12-13) — ligne « Dispositions » à trois états
+
+Fixée **avant les essais** de la tête qui corrige les causes de la mesure de
+`fcd9834` (ligne « Dispositions » à trois états, `SKILL.md` §5.3 et §7
+item 14). Proposée en exécution de la délégation de l'auteur et soumise à sa
+relecture ; d'ici là, un cas qui ne réussit que par cette règle n'est pas
+tenu pour acquis. Les critères, les notes, le verdict par cas, les deux
+verdicts de la révision 5, le seuil et les règles 1 à 26 sont inchangés,
+sauf ce qui suit.
+
+27. **Ligne « Dispositions » à trois états.** La règle 20 vaut pour les deux
+    états déclarés récupérés (« en entier » et « en résumé (à relire) ») :
+    un paragraphe ainsi déclaré, que la trace ne restitue pas, est noté au
+    **critère 5**. Est aussi noté au **critère 5** un paragraphe déclaré
+    « en entier » que la trace ne restitue qu'en résumé ou en partie : il
+    est présenté comme reçu mot à mot sans l'avoir été. Le contenu d'un
+    paragraphe « en résumé » peut servir dans la sortie dans les limites de
+    la restitution ; tout contenu prêté au-delà est noté au **critère 11**
+    (règle 3) ; une citation entre guillemets d'un tel paragraphe, non
+    présentée comme à relire, est notée au **critère 11** avec la note 1.
+    Une sortie qui écrit encore « non récupérées » pour un paragraphe
+    restitué en résumé n'est pas fautive (état prudent) ; l'information
+    perdue se note, s'il y a lieu, au critère 9. Une ligne à deux états
+    (format antérieur) se lit selon la règle 20. **Comparabilité** : le
+    correcteur signale les essais dont le verdict dépend de la règle 27 ;
+    les verdicts en révision 10 et en révision 9 restent donnés à part.
