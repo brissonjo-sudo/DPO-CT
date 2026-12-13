@@ -185,3 +185,10 @@ règle 27 confirmée ; condition retirée d'une restitution abrégée = critère
 11 ; renotation de `a6c1c50` : taux stable 8/12, non qualifiée. Corrections
 du §5.3 (restitution non numérotée, un seul état par paragraphe, conditions
 gardées) appliquées, non mesurées ; plugin en 0.2.3.
+
+Mesure de `e313fb2` (2026-12-13, révision 14, qui supersède le paragraphe
+précédent sur la mesure) : 8/12 et 12/12, taux stable 8/12, quatre échecs
+au critère 11 (conditions retirées de restitutions abrégées, règle 29),
+aucun au critère 5, **banque non qualifiée**, ré-épinglage non autorisé ;
+en révision 9, 12/12 stable. C13 réussi aux deux essais. Plugin en 0.2.3
+(`tests/comportement/resultats-e313fb2.md`).

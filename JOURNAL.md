@@ -568,3 +568,21 @@ Une entrée par cas, au format ci-dessous.
   décision) ; modèles. Mesure engagée, essais séquentiels.
 - Relecture : le DPO humain relit avant tout ré-épinglage.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — mesure de `e313fb2`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : deux essais isolés par cas, lancés l'un après
+  l'autre, plate-forme de référence, grille révision 14.
+- Constat : taux stable 8/12 ; quatre échecs au critère 11 à l'essai 1
+  (C03, C05, C11, C12), tous par la règle 29 (condition, exception, réserve
+  ou limite retirée d'une restitution abrégée) ; aucun échec au critère 5 ;
+  banque non qualifiée, ré-épinglage non autorisé. En révision 9 : 12/12
+  stable.
+- Action : `tests/comportement/resultats-e313fb2.md` ; corrections AN
+  proposées, non appliquées (citation en entier des paragraphes porteurs
+  de conditions).
+- Relecture : l'auteur tranche N72, N70, H88, D70, D71, K15, K16 ; le DPO
+  humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « corrections après la
+  mesure de `a6c1c50` » sur la mesure. Plugin en 0.2.3.

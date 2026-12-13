@@ -203,6 +203,13 @@ Décisions de l'auteur sur les recommandations de
   du responsable de traitement.
 - Modèles `assets/` : case de contrôle de la ligne « Dispositions »
   complétée. Non mesuré.
+- Mesure de `e313fb2` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-e313fb2.md`, révision 14) : 8/12 et 12/12,
+  taux stable 8/12, aucun échec aux critères 5 et 7, quatre au critère 11
+  (C03, C05, C11, C12 à l'essai 1 : conditions retirées de restitutions
+  abrégées, règle 29), **banque non qualifiée**, ré-épinglage non
+  autorisé ; révision 9 : 12/12 stable. C13 et C14 réussis aux deux
+  essais, C15 à un sur deux. Corrections AN reportées.
 
 ## [0.2.6] — 2026-12-11
 
