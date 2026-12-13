@@ -199,3 +199,10 @@ cités en entier, règle et exception dans la même phrase, guillemets
 harmonisés, formules de l'art. 33), non mesurées ; grille révision 15 :
 contrôle ciblé sur traces figées (C16 pour C05, C17 pour C10, hors taux)
 avant toute campagne complète. Plugin en 0.2.3.
+
+Contrôle ciblé de `6937d72` (2026-12-13, révision 15, qui supersède le
+paragraphe précédent sur la mesure) : C16 1/2 (essai 2 : art. 33.4 sans sa
+condition d'ouverture, critère 11), C17 2/2 ; règle 34 non passée, pas de
+campagne complète. P1 tient pour l'art. 33.1, P2 tient. Corrections AO et
+doutes G2, G5, G6, G9 soumis à l'auteur ; plugin en 0.2.3
+(`tests/comportement/resultats-6937d72-ciblee.md`).

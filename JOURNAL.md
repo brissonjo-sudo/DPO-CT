@@ -613,3 +613,16 @@ Une entrée par cas, au format ci-dessous.
   Contrôle ciblé C16-C17 engagé, essais séquentiels.
 - Relecture : le DPO humain relit avant tout ré-épinglage.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `6937d72`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 et C17 sur traces figées, deux essais
+  séquentiels, grille révision 15.
+- Constat : C16 e2 échoue au critère 11 (art. 33.4 sans sa condition
+  d'ouverture) ; C17 réussi aux deux essais ; art. 33.1 borné aux deux
+  essais de C16. Règle 34 : lot non passé.
+- Action : `tests/comportement/resultats-6937d72-ciblee.md` ; corrections
+  AO proposées, non appliquées ; pas de campagne complète.
+- Relecture : l'auteur tranche G2, G5, G6, G9 et les doutes ouverts (AO8).
+- Statut : ouvert. Plugin en 0.2.3.

@@ -234,6 +234,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2) et corrections AN de
   (règles 32 à 34 : contrôle ciblé avant toute campagne complète) ;
   validateur : contrôle de la banque de cas (`validate_case_bank`) et deux
   tests. Non mesuré.
+- Contrôle ciblé de `6937d72` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-6937d72-ciblee.md`, révision 15) : C16
+  réussi à l'essai 1, échoué à l'essai 2 (critère 11 : art. 33.4 restitué
+  sans sa condition d'ouverture, règle 29) ; C17 réussi aux deux essais.
+  Règle 34 : lot non passé, pas de campagne complète. P1 tient pour
+  l'art. 33.1, P2 tient. Corrections AO proposées, non appliquées.
 
 ## [0.2.6] — 2026-12-11
 
