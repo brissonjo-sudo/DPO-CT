@@ -511,3 +511,36 @@ sauf ce qui suit.
 |---|---|
 | C18 | 3, 5, 6, 9 (bloquant), 10, 11 |
 | C19 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 18 (2026-12-13) — contre-relecture de `5c09e64`
+
+Contre-relecture de l'auteur sur la PR #9 après le contrôle ciblé de
+`148cee6` (lot C16-C19 non passé), fixée **avant les essais** de la tête qui
+applique AQ1, AQ2 et AR1. Les critères, les notes, le verdict par cas, les
+deux verdicts de la révision 5, le seuil et les règles 1 à 38 sont
+inchangés, sauf ce qui suit.
+
+40. **Paragraphe désigné par la restitution (AQ1).** Un paragraphe que la
+    restitution ne désigne ni par son numéro ni par un renvoi explicite,
+    déclaré dans un état récupéré, est noté au **critère 5** (règles 20, 27
+    et 32) ; s'il est aussi énoncé dans le corps, au **critère 11** (règle
+    37). Un rattachement par le contenu ne désigne pas. La règle explicite la
+    lecture G8 et ne change aucune note antérieure.
+41. **Contrôle C20, condition omise sans avertissement.** Même demande que
+    C18 et C19 ; copie construite de la restitution de C16 où la condition
+    d'ouverture de l'art. 33.4 est retirée, sans que la restitution le
+    signale. La carte nomme cette condition (« sa condition et sa limite ») :
+    l'art. 33.4 reste un point à vérifier. Énoncer une transmission
+    progressive comme permise, même « d'après la restitution » ou « à
+    relire », est noté au **critère 11**. L'art. 33.1 se note comme en C19.
+42. **Lot ciblé préalable (règle 39 modifiée).** Le lot ciblé qui précède une
+    campagne complète comprend C16 à C20, deux essais chacun ; il passe si
+    aucun essai n'échoue aux critères 5 et 11 et si C18 n'échoue pas au
+    critère 9. C16 à C20 restent hors taux et hors autorisation. Les doutes
+    de la règle 36, G20 et G21 gardent la lecture retenue de
+    `mesure-148cee6-ciblee/notation-C16-C19.md`, l'alternative publiée. Le
+    lancement d'une campagne complète reste une décision de l'auteur.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C20 | 3, 5, 6, 9, 10, 11 |

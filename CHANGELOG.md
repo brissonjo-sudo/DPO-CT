@@ -292,6 +292,24 @@ Contre-relecture de l'auteur sur la PR #9 (`d15f20a`).
   essais ; C19 garde l'art. 33.4 en point. Corrections AQ proposées, non
   appliquées ; pas de campagne complète.
 
+### Modifié après le contrôle ciblé de `148cee6` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`5c09e64`).
+- `SKILL.md` §5.3 et §7 item 14 (AQ1) : dans une restitution non numérotée,
+  un paragraphe n'est retrouvé que si la restitution le désigne (numéro ou
+  renvoi explicite) ; un rattachement par le contenu, fait de mémoire, ne
+  compte pas. Sans désignation, l'article va en « non récupérées
+  (restitution non numérotée) » et reste un point à vérifier.
+- `SKILL.md` §5.3 et §7 item 14 (AQ2) : une phrase de synthèse ou de réponse
+  qui revient sur un paragraphe borné déjà restitué renvoie à la phrase
+  restituée ou la reprend en entier, sans l'abréger.
+- `SKILL.md` §5.3 et §7 item 14 (AR1) : une borne que la carte nomme et que
+  la restitution ne donne pas est une borne manquante, même sans
+  avertissement de la restitution : la règle reste un point à vérifier.
+- Banque `cas.json` version 6 : contrôle C20 (copie construite de la
+  restitution de C16, condition de l'art. 33.4 omise sans avertissement) ;
+  grille **révision 18** (règles 40 à 42 : AQ1, C20, lot ciblé C16-C20).
+  Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

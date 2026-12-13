@@ -237,3 +237,12 @@ C18 e1 au critère 11 (art. 33.4 repris sans sa condition). AP1 corrige
 l'abstention (art. 33.1 restitué avec ses bornes 8/8) ; C19 garde l'art.
 33.4 en point. Corrections AQ1 à AQ7 soumises à l'auteur, pas de campagne
 complète ; plugin en 0.2.3 (`tests/comportement/resultats-148cee6-ciblee.md`).
+
+Contre-relecture de `5c09e64` (2026-12-13, qui supersède le paragraphe
+précédent sur les suites) : AQ1 (paragraphe retrouvé seulement s'il est
+désigné par la restitution), AQ2 (synthèse qui renvoie au paragraphe borné
+restitué ou le reprend en entier) et AR1 (borne nommée par la carte et
+absente de la restitution = borne manquante) appliqués ; contrôle C20
+(condition de l'art. 33.4 omise sans avertissement) ; grille révision 18,
+lot ciblé C16-C20 avant toute campagne complète. Non mesurés ; plugin en
+0.2.3.

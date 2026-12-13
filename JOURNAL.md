@@ -703,3 +703,29 @@ Une entrée par cas, au format ci-dessous.
   AQ1 à AQ7 proposées, non appliquées ; pas de campagne complète.
 - Relecture : l'auteur tranche AQ et les doutes (D50, H72, D64, G21).
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `5c09e64`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `148cee6`.
+- Constat : P1 sur C17 e1 (paragraphes attribués par le contenu) et sur
+  C18 e1 (art. 33.4 repris sans sa condition) ; P2 : garder C19 et ajouter
+  une variante où la condition est omise sans avertissement.
+- Action : AQ1 et AQ2 appliqués en priorité ; variante C20 ; nouveau lot
+  ciblé avant toute campagne complète.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — AQ1, AQ2, AR1 et contrôle C20
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, banque de cas
+- Contexte (anonymisé) : suite de la contre-relecture de `5c09e64`.
+- Constat : la règle « paragraphes qu'on y retrouve » laissait un
+  rattachement par le contenu ; la règle des bornes visait la phrase qui
+  restitue, pas la phrase de synthèse ; une borne omise sans avertissement
+  n'était pas repérable sans indice.
+- Action : `SKILL.md` §5.3 et §7 item 14 (AQ1, AQ2, AR1 : la carte nomme
+  la borne) ; `cas.json` version 6 (C20) ; grille révision 18.
+- Relecture : lot ciblé C16-C20, puis l'auteur.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

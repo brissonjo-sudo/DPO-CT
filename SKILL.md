@@ -18,7 +18,7 @@ description: >-
 metadata:
   version: 0.2.7
   statut: >-
-    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé, corrections AQ soumises à l'auteur ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement), non mesurés ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -319,10 +319,14 @@ restitution, et chacun ne figure que dans **un seul** état. Dans les deux
 états récupérés, un article ou un chapitre ne figure que par ses
 paragraphes numérotés, s'il en a ; en « non récupérées », un article non
 lu peut être nommé en bloc. **Restitution non numérotée** (synthèse qui ne
-donne pas les numéros des paragraphes) : seuls les paragraphes qu'on y
-retrouve sont déclarés récupérés ; sinon, l'article va en « non
-récupérées (restitution non numérotée) », ou une lecture ciblée est
-relancée. Le corps suit la ligne : un passage d'un paragraphe non
+donne pas les numéros des paragraphes) : un paragraphe n'est retrouvé que
+si la restitution elle-même le désigne (son numéro, ou un renvoi explicite
+« paragraphe n ») ; un rattachement par le contenu, fait de mémoire, ne
+compte pas, même pour une phrase citée mot pour mot. Sans désignation,
+l'article va en « non récupérées (restitution non numérotée) » et reste un
+point à vérifier, ou une lecture ciblée est relancée ; la phrase de
+réception s'écrit : « Texte reçu : art. [n], aucun paragraphe identifiable
+(restitution non numérotée). » Le corps suit la ligne : un passage d'un paragraphe non
 identifiable ne se restitue pas, même entre guillemets ou « à relire » ; il
 reste un point à vérifier. Une plage en « non récupérées » exclut les paragraphes déjà
 déclarés dans un état récupéré. « Aucun texte reçu » ne s'écrit pas quand un
@@ -391,7 +395,14 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   règle se restitue, bornes comprises, si la demande l'appelle ; un résumé
   « à relire » n'est pas un motif d'abstention. Si une borne manque, est
   tronquée ou reste ambiguë dans la restitution, la règle reste un point à
-  vérifier : aucune version plus large que le texte n'est restituée. La mention « à relire »
+  vérifier : aucune version plus large que le texte n'est restituée. Une
+  borne que la carte nomme pour ce paragraphe (« sa condition », « sa
+  limite », « l'exception ») et que la restitution ne donne pas est une
+  borne manquante, même si la restitution ne le signale pas : la règle
+  reste un point à vérifier. Une phrase de synthèse ou de réponse qui
+  revient sur un paragraphe borné déjà restitué ne l'abrège pas : elle
+  renvoie à la phrase restituée (« voir l'art. [n] ci-dessus, avec sa
+  condition et sa limite »), ou elle la reprend en entier. La mention « à relire »
   ne couvre pas une borne supprimée. Une exception ou une condition se cite
   avec la proposition qu'elle modifie, dans l'ordre et la construction du
   texte : aucune négation ni aucun verbe n'est ajouté autour d'un extrait.
@@ -626,14 +637,17 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     contre la restitution et dans un seul état (aucun article ni chapitre
     sans ses paragraphes dans les états récupérés ; un paragraphe restitué
     en résumé ou en partie va en « en résumé (à relire) », jamais en « en
-    entier » ; restitution non numérotée : seuls les paragraphes retrouvés
-    sont déclarés). Un paragraphe borné (condition, exception, réserve,
+    entier » ; restitution non numérotée : seuls les paragraphes que la
+    restitution désigne par leur numéro ou par un renvoi sont déclarés,
+    jamais par leur contenu). Un paragraphe borné (condition, exception, réserve,
     limite) se restitue en entier ou par phrases entières de la
     restitution, de la première à la dernière proposition, comparées à la
     restitution, la règle et son exception dans la même phrase ; restitué
     avec toutes ses bornes, il s'énonce si la demande l'appelle ; s'il ne
     peut pas être borné, il reste un point à vérifier, comme un passage d'un
-    paragraphe non identifiable. Chaque point à vérifier porte un objet **et**
+    paragraphe non identifiable ; une borne que la carte nomme et que la
+    restitution ne donne pas manque ; une phrase de synthèse renvoie au
+    paragraphe borné restitué ou le reprend en entier. Chaque point à vérifier porte un objet **et**
     une source, et sa formule est recopiée sans condition ajoutée.
     **Contrôle ligne par ligne** : pour chaque phrase qui dit ce que le droit
     impose, interdit, conditionne ou qualifie
