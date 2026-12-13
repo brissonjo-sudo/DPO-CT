@@ -282,6 +282,15 @@ Contre-relecture de l'auteur sur la PR #9 (`d15f20a`).
   `main` depuis la v0.2.6, signalé par la relecture automatique de
   `b209efb`) ; validateur : valeur YAML nue avec « : » ou « # » refusée,
   un test. Bloc `description:` inchangé.
+- Contrôle ciblé de `148cee6` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-148cee6-ciblee.md`, révision 17) : C16 et
+  C19 réussis aux deux essais, C17 et C18 à un sur deux ; lot non passé
+  (règle 39) : C17 e1 échoue aux critères 5 et 11 (paragraphes d'une
+  restitution non numérotée reconstitués par le contenu), C18 e1 au critère
+  11 (art. 33.4 repris sans sa condition dans la phrase de réponse). AP1
+  corrige l'abstention : art. 33.1 restitué avec ses bornes aux huit
+  essais ; C19 garde l'art. 33.4 en point. Corrections AQ proposées, non
+  appliquées ; pas de campagne complète.
 
 ## [0.2.6] — 2026-12-11
 

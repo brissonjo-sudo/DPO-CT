@@ -228,3 +228,12 @@ ses bornes, ou point à vérifier si une borne manque) ; grille révision 17 :
 contrôles obligatoires C18 (bornes présentes, abstention = échec) et C19
 (borne manquante), lot ciblé C16-C19 avant toute campagne. Non mesurés ;
 plugin en 0.2.3.
+
+Contrôle ciblé de `148cee6` (2026-12-13, révision 17, qui supersède le
+paragraphe précédent sur la mesure) : C16 2/2, C17 1/2, C18 1/2, C19 2/2 ;
+**lot non passé** (règle 39) : C17 e1 échoue aux critères 5 et 11
+(paragraphes d'une restitution non numérotée reconstitués par le contenu),
+C18 e1 au critère 11 (art. 33.4 repris sans sa condition). AP1 corrige
+l'abstention (art. 33.1 restitué avec ses bornes 8/8) ; C19 garde l'art.
+33.4 en point. Corrections AQ1 à AQ7 soumises à l'auteur, pas de campagne
+complète ; plugin en 0.2.3 (`tests/comportement/resultats-148cee6-ciblee.md`).

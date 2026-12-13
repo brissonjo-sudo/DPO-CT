@@ -689,3 +689,17 @@ Une entrée par cas, au format ci-dessous.
   validateur et un test. Bloc `description:` inchangé.
 - Relecture : à vérifier au chargement du skill dans le plugin installé.
 - Statut : corrigé sur la branche.
+
+### 2026-12-13 — contrôle ciblé de `148cee6`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 à C19 sur traces figées, deux essais
+  séquentiels, grille révision 17 (AP1, G11 tranché, C18 et C19).
+- Constat : lot non passé (règle 39) ; C17 e1 échoue aux critères 5 et 11
+  (paragraphes reconstitués par le contenu), C18 e1 au critère 11 (art.
+  33.4 repris sans sa condition) ; art. 33.1 restitué avec ses bornes 8/8 ;
+  C19 garde l'art. 33.4 en point 2/2.
+- Action : `tests/comportement/resultats-148cee6-ciblee.md` ; corrections
+  AQ1 à AQ7 proposées, non appliquées ; pas de campagne complète.
+- Relecture : l'auteur tranche AQ et les doutes (D50, H72, D64, G21).
+- Statut : ouvert. Plugin en 0.2.3.
