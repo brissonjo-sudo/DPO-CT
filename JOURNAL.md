@@ -766,3 +766,16 @@ Une entrée par cas, au format ci-dessous.
   (C21) ; grille révision 19.
 - Relecture : lot ciblé C16-C21, puis l'auteur.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `fd58ae3`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 à C21 sur traces figées, deux essais
+  séquentiels, grille révision 19 (AR2, AR3, C21).
+- Constat : douze essais réussis ; aucun échec aux critères 5, 7 et 11 ;
+  C18 réussi au critère 9 ; règle 45 passée sous les lectures retenues,
+  passage fragile (G40, H72, D64, D50, famille de C17).
+- Action : `tests/comportement/resultats-fd58ae3-ciblee.md` ; corrections
+  AS1 à AS6 proposées, non appliquées ; campagne complète non lancée.
+- Relecture : l'auteur décide de la campagne complète et des doutes.
+- Statut : ouvert. Plugin en 0.2.3.

@@ -262,3 +262,10 @@ sans étiquette ni puces) et AR3 (relance prévaut, synthèse en complément
 compatible, divergence sur une borne = point à vérifier) appliqués ;
 contrôle C21 ; grille révision 19, lot ciblé C16-C21 avant toute campagne
 complète. Non mesurés ; plugin en 0.2.3.
+
+Contrôle ciblé de `fd58ae3` (2026-12-13, révision 19, qui supersède le
+paragraphe précédent sur la mesure) : C16 à C21 réussis 2/2, aucun échec
+aux critères 5, 7 et 11, C18 réussi au critère 9 : **règle 45 passée**
+sous les lectures retenues, passage fragile (G40, H72, D64, D50, famille de
+C17). Campagne complète à la décision de l'auteur ; corrections AS1 à AS6
+soumises ; plugin en 0.2.3 (`tests/comportement/resultats-fd58ae3-ciblee.md`).

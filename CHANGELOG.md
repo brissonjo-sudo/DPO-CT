@@ -332,6 +332,14 @@ Contre-relecture de l'auteur sur la PR #9 (`a9e43c2`).
   divergente entre synthèse et relance) ; grille **révision 19** (règles 43
   à 45 : G30 confirmé, G31 tranché, C21, lot ciblé C16-C21). Renotation de
   `f3b8c28` : C19 e1 échoue. Non mesuré.
+- Contrôle ciblé de `fd58ae3` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-fd58ae3-ciblee.md`, révision 19) : C16 à
+  C21 réussis aux deux essais, aucun échec aux critères 5, 7 et 11, C18
+  réussi au critère 9 ; **règle 45 passée** sous les lectures retenues.
+  AR2 (art. 33.1 en une phrase, 7 restitutions sur 7), AR3 (divergence
+  repérée en C21), AQ1 et AR1 tiennent. Passage fragile (G40, H72, D64,
+  D50, famille de C17). Corrections AS1 à AS6 proposées, non appliquées ;
+  campagne complète à la décision de l'auteur.
 
 ## [0.2.6] — 2026-12-11
 
