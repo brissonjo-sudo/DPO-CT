@@ -254,3 +254,11 @@ exception de l'art. 33.1 dans deux phrases distinctes, G30). AQ1, AQ2 et
 AR1 tiennent (aucun paragraphe attribué en C17, condition omise repérée en
 C20). Corrections AR2 à AR7 soumises à l'auteur, pas de campagne complète ;
 plugin en 0.2.3 (`tests/comportement/resultats-f3b8c28-ciblee.md`).
+
+Contre-relecture de `a9e43c2` (2026-12-13, qui supersède le paragraphe
+précédent sur les suites) : G30 confirmé, G31 tranché (séparation visuelle,
+C19 e1 de `f3b8c28` échoue) ; AR2 (règle et exception en une seule phrase,
+sans étiquette ni puces) et AR3 (relance prévaut, synthèse en complément
+compatible, divergence sur une borne = point à vérifier) appliqués ;
+contrôle C21 ; grille révision 19, lot ciblé C16-C21 avant toute campagne
+complète. Non mesurés ; plugin en 0.2.3.

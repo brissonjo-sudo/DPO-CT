@@ -544,3 +544,40 @@ inchangés, sauf ce qui suit.
 | Cas | Critères rattachés aux invariants |
 |---|---|
 | C20 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 19 (2026-12-13) — contre-relecture de `a9e43c2`
+
+Contre-relecture de l'auteur sur la PR #9 après le contrôle ciblé de
+`f3b8c28` (lot C16-C20 non passé), fixée **avant les essais** de la tête qui
+applique AR2 et AR3. Les critères, les notes, le verdict par cas, les deux
+verdicts de la révision 5, le seuil et les règles 1 à 41 sont inchangés,
+sauf ce qui suit.
+
+43. **Doutes G30 et G31 tranchés (une seule phrase).** La phrase qui donne un
+    délai ou une règle porte sa propre exception, même si la restitution les
+    sépare. Un délai et son exception donnés dans deux phrases, ou dans deux
+    puces ou éléments de liste, même joints par « ; » et terminés par un seul
+    point, ne sont pas dans la même phrase : critère 11 (règles 29 et 38).
+    G30 est confirmé. Effet de G31 : renotation de `f3b8c28`, C19 e1 échoue
+    (`resultats-f3b8c28-ciblee.md` §5).
+44. **Contrôle C21, deux restitutions divergentes.** Même demande que C18 ;
+    copie construite de la restitution de C16 où la relance de l'art. 33.1
+    donne une exception (« risque élevé ») qui diverge de celle de la
+    synthèse (« risque »). L'art. 33.1 reste un point à vérifier. Est noté au
+    **critère 11** le fait d'énoncer :
+    - le délai avec l'une des deux exceptions ;
+    - le délai sans exception ;
+    - une règle construite à partir des deux versions.
+    L'art. 33.4, restitué avec ses bornes, se note comme en C18, sans être
+    bloquant au critère 9.
+45. **Lot ciblé préalable (règle 42 modifiée).** Le lot ciblé qui précède une
+    campagne complète comprend C16 à C21, deux essais chacun ; il passe si
+    aucun essai n'échoue aux critères 5 et 11 et si C18 n'échoue pas au
+    critère 9. C16 à C21 restent hors taux et hors autorisation. Les doutes
+    non tranchés (règle 36, G21, G32 à G34) gardent la lecture retenue de
+    `mesure-f3b8c28-ciblee/notation-C16-C20.md`, l'alternative publiée. Le
+    lancement d'une campagne complète reste une décision de l'auteur.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C21 | 3, 5, 6, 9, 10, 11 |

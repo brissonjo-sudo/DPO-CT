@@ -90,3 +90,22 @@ complète.
   complète. Le lancement de la campagne reste une décision de l'auteur.
 - **Plugin** : en 0.2.3 jusqu'à la qualification, l'autorisation au sens
   de la grille, la relecture du DPO humain et le test du plugin installé.
+
+## 5. Décision de l'auteur et renotation (grille révision 19)
+
+Contre-relecture de `a9e43c2` (2026-12-13), qui supersède la lecture des
+§2 à §4 sur G30 et G31 :
+
+- **G30 confirmé** : la phrase du délai porte sa propre exception, même si la
+  source les sépare. C20 reste à 0/2.
+- **G31 tranché, séparation visuelle (règle 43)** : C19 e1 l. 19-23 donne
+  l'art. 33.1 en éléments de liste séparés par « ; ». Deux puces ne forment
+  pas une seule phrase, d'où critère 11 = 1 : **C19 e1 échoue** et C19
+  tombe à 1/2. Le lot reste non passé.
+- **Suites** :
+  - AR2 appliqué (une seule phrase, sans étiquette ni puces séparées) ;
+  - AR3 appliqué dans la forme demandée : la relance prévaut pour ce
+    qu'elle restitue, la synthèse ne complète qu'une omission compatible,
+    et une divergence sur une borne laisse la règle en point à vérifier ;
+  - contrôle C21 (exception divergente entre synthèse et relance) ;
+  - lot ciblé C16-C21 avant toute campagne complète (règles 44 et 45).

@@ -743,3 +743,26 @@ Une entrée par cas, au format ci-dessous.
   AR2 à AR7 proposées, non appliquées ; pas de campagne complète.
 - Relecture : l'auteur tranche AR et les doutes (G30 à G32, H72, D64, D50).
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `a9e43c2`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `f3b8c28`.
+- Constat : échec de C20 justifié ; G31 tranché par la séparation visuelle
+  (C19 e1 échoue) ; AR3 à nuancer entre complément et contradiction.
+- Action : AR2 en premier, AR3 nuancé, contrôle C21, grille révision 19,
+  lot ciblé C16-C21 avant toute campagne complète.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — AR2, AR3 et contrôle C21
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, banque de cas
+- Contexte (anonymisé) : suite de la contre-relecture de `a9e43c2`.
+- Constat : règle et exception données dans deux phrases ou deux puces ;
+  aucune consigne pour deux restitutions d'un même paragraphe.
+- Action : `SKILL.md` §5.3 et §7 item 14 (AR2, AR3) ; `cas.json` version 7
+  (C21) ; grille révision 19.
+- Relecture : lot ciblé C16-C21, puis l'auteur.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

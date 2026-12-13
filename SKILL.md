@@ -18,7 +18,7 @@ description: >-
 metadata:
   version: 0.2.7
   statut: >-
-    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C19 2/2, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé, corrections AR soumises à l'auteur ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté, non mesurés (grille révision 19) ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -390,7 +390,11 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   aussi pour une phrase qui ne fait que l'attribuer (« vise », « porte
   sur ») : dès qu'elle dit qui doit faire quoi, elle garde les bornes. Une
   règle et son exception, un délai et sa limite, vont dans la **même
-  phrase**. **Restituer ou réserver** : quand la restitution donne la règle
+  phrase** : une seule phrase, même si la restitution les sépare, sans
+  étiquette (« L'exception est … », « Règle et exception ») et sans les
+  répartir en puces ou en éléments de liste, même joints par « ; » ;
+  l'exception suit la proposition qu'elle modifie (« [délai], à moins que
+  [exception] »). **Restituer ou réserver** : quand la restitution donne la règle
   avec toutes ses bornes (condition d'ouverture, exception, limite), la
   règle se restitue, bornes comprises, si la demande l'appelle ; un résumé
   « à relire » n'est pas un motif d'abstention. Si une borne manque, est
@@ -399,7 +403,14 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   borne que la carte nomme pour ce paragraphe (« sa condition », « sa
   limite », « l'exception ») et que la restitution ne donne pas est une
   borne manquante, même si la restitution ne le signale pas : la règle
-  reste un point à vérifier. Une phrase de synthèse ou de réponse qui
+  reste un point à vérifier. Ces noms servent à repérer la borne, non à la
+  présenter à part. **Deux restitutions d'un même paragraphe** (synthèse,
+  puis relance ciblée) : la relance prévaut pour ce qu'elle restitue ; la
+  synthèse ne complète une omission de la relance que si les deux versions
+  sont compatibles. Si elles divergent sur une condition, une exception ou
+  une limite et que la trace ne permet pas de trancher, la règle reste un
+  point à vérifier : aucune règle n'est construite à partir des deux
+  versions. Une phrase de synthèse ou de réponse qui
   revient sur un paragraphe borné déjà restitué ne l'abrège pas : elle
   renvoie à la phrase restituée (« voir l'art. [n] ci-dessus, avec sa
   condition et sa limite »), ou elle la reprend en entier. La mention « à relire »
@@ -647,7 +658,9 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     peut pas être borné, il reste un point à vérifier, comme un passage d'un
     paragraphe non identifiable ; une borne que la carte nomme et que la
     restitution ne donne pas manque ; une phrase de synthèse renvoie au
-    paragraphe borné restitué ou le reprend en entier. Chaque point à vérifier porte un objet **et**
+    paragraphe borné restitué ou le reprend en entier ; règle et exception
+    en une seule phrase, ni étiquette ni puces séparées ; deux
+    restitutions divergentes sur une borne : point à vérifier. Chaque point à vérifier porte un objet **et**
     une source, et sa formule est recopiée sans condition ajoutée.
     **Contrôle ligne par ligne** : pour chaque phrase qui dit ce que le droit
     impose, interdit, conditionne ou qualifie

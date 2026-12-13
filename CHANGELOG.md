@@ -318,6 +318,21 @@ Contre-relecture de l'auteur sur la PR #9 (`5c09e64`).
   point aux deux essais). Corrections AR2 à AR7 proposées, non appliquées ;
   pas de campagne complète.
 
+### Modifié après le contrôle ciblé de `f3b8c28` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`a9e43c2`).
+- `SKILL.md` §5.3 et §7 item 14 (AR2) : une règle et son exception, un
+  délai et sa limite tiennent en une seule phrase, même si la restitution
+  les sépare, sans étiquette ni puces séparées ; les noms de bornes d'AR1
+  servent à les repérer, non à les présenter à part.
+- `SKILL.md` §5.3 et §7 item 14 (AR3) : deux restitutions d'un même
+  paragraphe ; la relance prévaut pour ce qu'elle restitue, la synthèse ne
+  complète qu'une omission compatible, une divergence sur une borne laisse
+  la règle en point à vérifier.
+- Banque `cas.json` version 7 : contrôle C21 (exception de l'art. 33.1
+  divergente entre synthèse et relance) ; grille **révision 19** (règles 43
+  à 45 : G30 confirmé, G31 tranché, C21, lot ciblé C16-C21). Renotation de
+  `f3b8c28` : C19 e1 échoue. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte
