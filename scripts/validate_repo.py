@@ -611,8 +611,8 @@ def validate_case_bank(validation: Validation, root: Path) -> None:
         if sources in CASE_FILE_SOURCES:
             fichier = case.get("source_fichier") or ""
             validation.require(
-                bool(fichier) and (root / fichier).is_file(),
-                f"cas {ident} : fichier source absent « {fichier} »",
+                bool(fichier) and (root / fichier).is_file() and (root / fichier).stat().st_size > 0,
+                f"cas {ident} : fichier source absent ou vide « {fichier} »",
             )
 
 

@@ -206,3 +206,10 @@ condition d'ouverture, critère 11), C17 2/2 ; règle 34 non passée, pas de
 campagne complète. P1 tient pour l'art. 33.1, P2 tient. Corrections AO et
 doutes G2, G5, G6, G9 soumis à l'auteur ; plugin en 0.2.3
 (`tests/comportement/resultats-6937d72-ciblee.md`).
+
+Contre-relecture de `86bf5af` (2026-12-13, qui supersède le paragraphe
+précédent sur les suites) : AO1 appliqué (phrase vérifiée de la première à
+la dernière proposition, condition d'ouverture gardée), lanceur contrôlé
+(source absente ou vide refusée avant tout appel au modèle, deux tests),
+grille révision 16 ; non mesurés, nouveau lot ciblé C16-C17 avant toute
+campagne complète. Plugin en 0.2.3.

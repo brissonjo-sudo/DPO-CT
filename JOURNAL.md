@@ -626,3 +626,29 @@ Une entrée par cas, au format ci-dessous.
   AO proposées, non appliquées ; pas de campagne complète.
 - Relecture : l'auteur tranche G2, G5, G6, G9 et les doutes ouverts (AO8).
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `86bf5af`
+- Type : décision
+- Branche : (transverse) — banque de cas, lanceur
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `6937d72`.
+- Constat : échec de C16 e2 justifié (condition d'ouverture de l'art. 33.4
+  retirée) ; le lanceur ne vérifiait pas la copie des sources `partielle`
+  et `figee` (défaut non observé dans les essais publiés).
+- Action : AO1 ; lanceur contrôlé ; grille révision 16 ; nouveau lot ciblé
+  C16-C17 avant toute campagne complète.
+- Relecture : l'auteur.
+- Statut : ouvert.
+
+### 2026-12-13 — AO1 et lanceur contrôlé
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, `references/violations.md`,
+  `run_mesure.sh`, tests
+- Contexte (anonymisé) : condition en tête de phrase perdue (C16 e2) ;
+  source fournie non contrôlée au lancement.
+- Constat : la consigne du paragraphe borné visait la fin de la phrase ; le
+  retour de la copie de la source n'était pas vérifié.
+- Action : phrase vérifiée de la première à la dernière proposition ;
+  contrôle préalable des sources et deux tests (session simulée).
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.

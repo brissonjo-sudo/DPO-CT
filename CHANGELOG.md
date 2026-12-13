@@ -241,6 +241,22 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2) et corrections AN de
   Règle 34 : lot non passé, pas de campagne complète. P1 tient pour
   l'art. 33.1, P2 tient. Corrections AO proposées, non appliquées.
 
+### Modifié après le contrôle ciblé de `6937d72` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`86bf5af`).
+- `SKILL.md` §5.3 et §7 item 14 (AO1) : un paragraphe borné se restitue en
+  entier ou par phrases entières, de la première à la dernière
+  proposition ; une proposition qui ouvre la phrase (si, lorsque, en cas
+  de) est une borne ; première et dernière propositions comparées à la
+  restitution avant d'écrire.
+- `references/violations.md` : intitulé et formule de sortie de l'art. 33.4
+  (condition et limite nommées comme objets).
+- Lanceur `run_mesure.sh` : contrôle préalable des sources `partielle` et
+  `figee` (absente ou vide au SHA : refus avant tout appel au modèle),
+  copie vérifiée, lecture des champs de la banque sans interpolation ;
+  deux tests avec session simulée (source absente, source vide), qui
+  échouaient sur le lanceur précédent ; validateur : fichier source non
+  vide. Grille **révision 16** (règles 35 et 36). Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

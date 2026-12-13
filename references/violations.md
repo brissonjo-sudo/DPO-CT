@@ -169,8 +169,9 @@ T0 :
   poursuivre la qualification. La date de prise de connaissance reste un
   champ distinct.
 
-- **Informations transmises après la notification initiale** — RGPD, art. 33.4.
-  > Sortie sans texte reçu : « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4 ».
+- **Informations transmises après la notification initiale, condition et
+  limite** — RGPD, art. 33.4.
+  > Sortie sans texte reçu : « Point à vérifier — transmission d'informations après la notification initiale, sa condition et sa limite — RGPD, art. 33.4 ».
 
 - **Week-ends et jours fériés dans le décompte du délai** — RGPD, art. 33 ;
   règlement (CEE, Euratom) n° 1182/71 ; lignes directrices du CEPD (non lus).
@@ -287,8 +288,9 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 8. Pièges & confusions fréquentes
 
-- **Informations transmises après la notification initiale** — RGPD, art. 33.4.
-  > Sortie sans texte reçu : « Point à vérifier — transmission d'informations après la notification initiale — RGPD, art. 33.4 ».
+- **Informations transmises après la notification initiale, condition et
+  limite** — RGPD, art. 33.4.
+  > Sortie sans texte reçu : « Point à vérifier — transmission d'informations après la notification initiale, sa condition et sa limite — RGPD, art. 33.4 ».
 - **Établissement de T0 et échéance calendaire** — RGPD, art. 33.1.
   > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification (T0) — RGPD, art. 33.1 ».
 - **Date de l'incident et date de connaissance** — RGPD, art. 33.1.

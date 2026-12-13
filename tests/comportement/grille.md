@@ -453,3 +453,21 @@ la révision 14 reste applicable à C01-C15, sauf ce qui suit.
 |---|---|
 | C16 | ceux de C05, plus 5 et 11 |
 | C17 | ceux de C10, plus 5 et 11 |
+
+## Révision 16 (2026-12-13) — contre-relecture de `86bf5af`
+
+Contre-relecture de l'auteur sur la PR #9 après le contrôle ciblé de
+`6937d72` (P1 : condition en tête de phrase, AO1 ; P1 : lanceur), fixée
+**avant les essais** de la tête qui applique AO1. Les critères, les notes,
+le verdict par cas, les deux verdicts de la révision 5, le seuil et les
+règles 1 à 34 sont inchangés.
+
+35. **Lanceur contrôlé.** `run_mesure.sh` refuse, avant tout appel au
+    modèle, un lot dont une source `partielle` ou `figee` est absente ou
+    vide au SHA mesuré ; une copie en échec ou vide refuse le lot. Sans
+    effet sur la notation.
+36. **Doutes non tranchés.** G2, G5, G6, G9 et D50, D1, D2, F3, F4, G4, H46
+    restent à l'auteur : la notation applique la lecture retenue de
+    `mesure-6937d72-ciblee/notation-C16-C17.md` et publie la lecture
+    alternative. La règle 34 reste la condition du lancement d'une campagne
+    complète ; C17 reste dans le lot ciblé.
