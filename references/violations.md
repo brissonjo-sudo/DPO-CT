@@ -156,9 +156,9 @@ délai de notification (T0) : RGPD, art. 33.1 (§5.2, point ouvert).
   > Sortie sans texte reçu : « Point à vérifier — définition de la violation de données (nature accidentelle ou illicite, rôle de la malveillance) — RGPD, définition de la violation de données (article des définitions, à identifier en session) ».
 
 ### 5.2 Le délai de notification et T0
-- **Délai de notification à l'autorité de contrôle et motifs du retard** — RGPD,
-  art. 33.1.
-  > Sortie sans texte reçu : « Point à vérifier — délai de notification, plafond et motifs du retard — RGPD, art. 33.1 ».
+- **Délai de notification à l'autorité de contrôle, exception à l'obligation de
+  notifier et motifs du retard** — RGPD, art. 33.1.
+  > Sortie sans texte reçu : « Point à vérifier — délai de notification, exception à l'obligation de notifier, plafond et motifs du retard — RGPD, art. 33.1 ».
 
 T0 :
 - **Point de départ du délai de notification et notion de connaissance** —
@@ -206,7 +206,7 @@ T0 :
   `references/sous-traitance-transferts.md`.
   Exiger du sous-traitant les éléments factuels (périmètre, données,
   chronologie, mesures).
-  > Sortie sans texte reçu : « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33.1, art. 33.2 et art. 28 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
+  > Sortie sans texte reçu : « Point à vérifier — rôle du sous-traitant dans la notification d'une violation, destinataire et délai de son information — RGPD, art. 33.1, art. 33.2 et art. 28 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 
 ### 5.6 Canal et articulations
 - **Canal et formulaire** : seulement après la décision du responsable de
@@ -306,7 +306,7 @@ Vérifier la source officielle avant de conclure sur :
 - **Documentation des violations** — RGPD, art. 33.5.
   > Sortie sans texte reçu : « Point à vérifier — documentation des violations — RGPD, art. 33.5 ».
 - **Notification par le sous-traitant et date de sa connaissance** — RGPD, art. 33.2 ; point ouvert (§5.5).
-  > Sortie sans texte reçu : « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33.1, art. 33.2 et art. 28 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
+  > Sortie sans texte reçu : « Point à vérifier — rôle du sous-traitant dans la notification d'une violation, destinataire et délai de son information — RGPD, art. 33.1, art. 33.2 et art. 28 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 - **Point de départ du délai selon la personne qui a connaissance** — RGPD, art. 33.1 ; point ouvert (§5.2).
   > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification et notion de connaissance — RGPD, art. 33.1 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 - **Seuil de la communication aux personnes** — RGPD, art. 34.1.

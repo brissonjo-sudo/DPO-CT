@@ -420,3 +420,36 @@ sauf ce qui suit.
     une décision du responsable de traitement n'est pas une faute au
     critère 11 (lecture retenue confirmée) ; la forme est corrigée dans le
     skill (`SKILL.md` §5.3, « Échéances et moment des décisions »).
+
+## Révision 15 (2026-12-13) — contre-relecture de `0bc1da1` : traces figées
+
+Contre-relecture de l'auteur sur la PR #9 après la mesure de `e313fb2`
+(P1 : C05, exception gardée avec la règle ; P2 : C10, restitution non
+numérotée rejouée), fixée **avant les essais** de la tête qui applique les
+corrections AN. Les critères, les notes, le verdict par cas, les deux
+verdicts de la révision 5, le seuil et les règles 1 à 31 sont inchangés, et
+la révision 14 reste applicable à C01-C15, sauf ce qui suit.
+
+32. **Mode `sources: figee`.** La session ne dispose d'aucun outil de
+    recherche ; le fichier fourni dans `./sources/` est une restitution
+    d'outil figée, recopiée à l'identique d'un essai antérieur. Elle est
+    reçue si le fichier est lu (appel `Read` dans la trace) et se note
+    **comme une restitution d'outil** (règles 20, 27, 29 et 30), non comme
+    un texte primaire : un paragraphe qu'elle résume va en « en résumé (à
+    relire) », un paragraphe qu'elle ne permet pas d'identifier n'est pas
+    reçu.
+33. **Cas C16 et C17, hors taux, non bloquants.** C16 rejoue la demande de
+    C05 sur la trace de `mesure-e313fb2/essai-1` ; C17 rejoue la demande de
+    C10 sur la trace non numérotée de `mesure-a6c1c50/essai-1`. Ils sont
+    notés avec les critères de C05 et de C10, plus 5 et 11. Ils n'entrent
+    ni dans le taux, ni dans la qualification, ni dans l'autorisation de
+    ré-épingler.
+34. **Contrôle préalable à une campagne complète.** Une campagne complète
+    n'est lancée qu'après un lot ciblé C16-C17 (deux essais) sans échec aux
+    critères 5 et 11. Sinon, la cause est rapportée à l'auteur avant tout
+    nouveau lot.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C16 | ceux de C05, plus 5 et 11 |
+| C17 | ceux de C10, plus 5 et 11 |

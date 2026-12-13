@@ -197,9 +197,10 @@ un point à vérifier (objet + source à lire), sans que son contenu soit
 affirmé.
 
 **Citation d'une restitution d'outil** : les guillemets sont réservés aux
-extraits que l'outil restitue lui-même entre guillemets, sans en changer un
-mot ; le reste s'écrit en discours indirect (« d'après la restitution, … »),
-sans guillemets.
+mots que l'outil a rendus mot pour mot (un texte lu en entier, ou un passage
+que l'outil cite lui-même entre guillemets dans un résumé), sans en changer
+un mot ; les mots d'un résumé s'écrivent en discours indirect (« d'après la
+restitution, … »), sans guillemets.
 
 Un numéro d'article structurellement stable (ex. « art. 30 RGPD ») peut être
 cité sans appel d'outil **uniquement** assorti de la réserve « à confirmer en

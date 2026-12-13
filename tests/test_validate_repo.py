@@ -59,6 +59,26 @@ class ValidateRepoTests(unittest.TestCase):
     def test_copie_intacte_valide(self) -> None:
         self.assertEqual(self.errors(), [])
 
+    def copier_banque(self) -> None:
+        for name in ("tests/comportement/cas.json", "tests/comportement/sources"):
+            source, target = REPO / name, self.root / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if source.is_dir():
+                shutil.copytree(source, target)
+            else:
+                shutil.copy2(source, target)
+
+    def test_banque_mode_de_sources_inconnu(self) -> None:
+        self.copier_banque()
+        self.assertEqual(self.errors(), [])
+        self.edit("tests/comportement/cas.json", '"sources": "figee"', '"sources": "gelee"')
+        self.assertTrue(any("mode de sources inconnu" in error for error in self.errors()))
+
+    def test_banque_fichier_source_absent(self) -> None:
+        self.copier_banque()
+        (self.root / "tests/comportement/sources/C17-trace-C10-a6c1c50-e1.txt").unlink()
+        self.assertTrue(any("fichier source absent" in error for error in self.errors()))
+
     def test_futur_skill_reintroduit(self) -> None:
         self.edit("references/securite-traitements.md", "skill `dsi-fpt`", "futur skill DSI")
         self.assertTrue(any("futur" in e for e in self.errors()))

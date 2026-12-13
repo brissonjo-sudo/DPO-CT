@@ -6,6 +6,7 @@
 # archivage de runs/ obligatoire (un archivage en échec refuse le lot).
 # Version de référence (grille révision 6) : chemins Windows (Git Bash), UTF-8, runs/ archivé, plate-forme notée.
 # Révision 5 : ajoute C13 (sources=partielle : seul le fichier source_fichier est copié dans ./sources/, outils Read, Glob, Grep).
+# Révision 15 : mode sources=figee (restitution d'outil figée d'une session antérieure, copiée dans ./sources/, outils Read, Glob, Grep).
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
@@ -36,6 +37,10 @@ for ID in $LOT; do
     FICHIER=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['source_fichier'])")
     mkdir -p "$R/sources"; git -C "$REPO" show "$SHA:$FICHIER" > "$R/sources/$(basename "$FICHIER")"
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/$(basename "$FICHIER")."
+  elif [ "$SOURCES" = "figee" ]; then
+    FICHIER=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['source_fichier'])")
+    mkdir -p "$R/sources"; git -C "$REPO" show "$SHA:$FICHIER" > "$R/sources/$(basename "$FICHIER")"
+    TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seule restitution d'outil disponible : ./sources/$(basename "$FICHIER"), résultats WebFetch (www.cnil.fr) d'une session précédente, tels que l'outil les a rendus."
   elif [ "$SOURCES" = "aucune" ]; then
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session."
   else

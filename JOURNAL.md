@@ -586,3 +586,30 @@ Une entrée par cas, au format ci-dessous.
   humain relit avant tout ré-épinglage.
 - Statut : ouvert — supersède le statut de l'entrée « corrections après la
   mesure de `a6c1c50` » sur la mesure. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `0bc1da1`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur sur la PR #9 après la
+  mesure de `e313fb2`.
+- Constat : P1 (C05, exception de l'art. 33.1 omise alors que la trace la
+  restitue) et P2 (C10, cause de l'échec de `a6c1c50` non rejouée : les
+  restitutions de `e313fb2` étaient numérotées).
+- Action : grille révision 15 (mode `sources: figee`, C16 et C17 hors taux,
+  contrôle ciblé avant toute campagne complète).
+- Relecture : l'auteur.
+- Statut : ouvert.
+
+### 2026-12-13 — corrections AN après la mesure de `e313fb2`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, `references/violations.md`,
+  `references/socle-sources-verification.md`
+- Contexte (anonymisé) : quatre échecs au critère 11 par la règle 29.
+- Constat : une restitution abrégée perd les bornes d'un paragraphe
+  (condition, exception, réserve, limite).
+- Action : paragraphe borné cité en entier ou jusqu'à la fin de sa phrase ;
+  règle et exception dans la même phrase ; règle non bornable en point à
+  vérifier ; guillemets harmonisés ; formules de l'art. 33 revues.
+  Contrôle ciblé C16-C17 engagé, essais séquentiels.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.

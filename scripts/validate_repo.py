@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -11,6 +12,8 @@ RUNTIME_DIRS = ("references", "assets")
 EXPECTED_REFERENCE_FILES = 11  # dont _gabarit-branche.md
 EXPECTED_ASSET_FILES = 6
 DESCRIPTION_MAX = 1024
+CASE_SOURCES = ("outils", "aucune", "partielle", "figee")
+CASE_FILE_SOURCES = ("partielle", "figee")
 FRONTMATTER_KEYS = ("name", "description", "metadata")
 ANCHOR = "## 1. Déclenchement"
 
@@ -590,6 +593,29 @@ def validate_agents_state(validation: Validation, root: Path, version: str | Non
     )
 
 
+def validate_case_bank(validation: Validation, root: Path) -> None:
+    """Banque de cas : modes de sources connus, fichier fourni présent, identifiants uniques."""
+    path = root / "tests" / "comportement" / "cas.json"
+    if not path.is_file():
+        return
+    try:
+        cases = json.loads(read_text(path)).get("cas", [])
+    except ValueError as error:
+        validation.require(False, f"tests/comportement/cas.json illisible : {error}")
+        return
+    ids = [case.get("id") for case in cases]
+    validation.require(len(ids) == len(set(ids)), "tests/comportement/cas.json : identifiant de cas en double")
+    for case in cases:
+        ident, sources = case.get("id"), case.get("sources")
+        validation.require(sources in CASE_SOURCES, f"cas {ident} : mode de sources inconnu « {sources} »")
+        if sources in CASE_FILE_SOURCES:
+            fichier = case.get("source_fichier") or ""
+            validation.require(
+                bool(fichier) and (root / fichier).is_file(),
+                f"cas {ident} : fichier source absent « {fichier} »",
+            )
+
+
 def validate(root: Path = ROOT) -> Validation:
     """Exécute tous les contrôles sur le dépôt `root`."""
     validation = Validation()
@@ -606,6 +632,7 @@ def validate(root: Path = ROOT) -> Validation:
     validate_counter_examples(validation, root)
     validate_referrals(validation, root)
     validate_dates(validation, root)
+    validate_case_bank(validation, root)
     validate_agents_state(validation, root, version)
     return validation
 

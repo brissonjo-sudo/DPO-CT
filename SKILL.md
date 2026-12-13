@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.7
-  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées, non mesurées, contrôle ciblé C16-C17 sur traces figées (grille révision 15) avant toute campagne ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -321,9 +321,11 @@ lu peut être nommé en bloc. **Restitution non numérotée** (synthèse qui ne
 donne pas les numéros des paragraphes) : seuls les paragraphes qu'on y
 retrouve sont déclarés récupérés ; sinon, l'article va en « non
 récupérées (restitution non numérotée) », ou une lecture ciblée est
-relancée. « Aucun texte reçu » ne s'écrit pas quand un outil a restitué du
-texte, même en résumé. Toute phrase qui dit ce qui a été reçu nomme les
-paragraphes reçus, comme la ligne.
+relancée. Une plage en « non récupérées » exclut les paragraphes déjà
+déclarés dans un état récupéré. « Aucun texte reçu » ne s'écrit pas quand un
+outil a restitué du texte, même en résumé. Toute phrase qui dit ce qui a été
+reçu nomme les paragraphes reçus, comme la ligne, sous la forme : « Texte
+reçu : art. [n], paragraphes [x] à [y] (en résumé). »
 
 Les références embarquées gardent leurs réserves « à confirmer » : elles servent
 de **carte de travail interne**. En sortie, une règle, un délai, une
@@ -369,19 +371,26 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   l'inverse. Restituer un paragraphe reçu, c'est donner sa modalité avec
   son propre verbe (« doit », « peut ») ; un verbe neutre (« porte sur »,
   « concerne ») ne sert qu'à nommer l'objet d'un point à vérifier.
-  Chaque paragraphe reçu se restitue dans sa propre phrase. Une
-  restitution abrégée garde **toutes** les conditions du paragraphe
-  (conditions cumulatives, réserve de nécessité, cas visés) ; à défaut, le
-  paragraphe se cite en entier : avant d'abréger, relever les conditions
-  du paragraphe (si, lorsque, en cas de, sauf, à moins que, sans préjudice,
-  selon, sans retard) et les garder toutes. La mention « à relire » ne
-  couvre pas une condition supprimée. Une exception ou une condition se cite
+  Chaque paragraphe reçu se restitue dans sa propre phrase. **Paragraphe
+  borné** : un paragraphe qui porte une condition, une exception, une
+  réserve ou un qualificatif restrictif (si, lorsque, en cas de, sauf, à
+  moins que, sans préjudice, selon, sans retard, dès que) se restitue en
+  entier, ou jusqu'à la fin de sa phrase ; il ne s'abrège pas. Cela vaut
+  aussi pour une phrase qui ne fait que l'attribuer (« vise », « porte
+  sur ») : dès qu'elle dit qui doit faire quoi, elle garde les bornes. Une
+  règle et son exception, un délai et sa limite, vont dans la **même
+  phrase**. Si la restitution ne permet pas de borner la règle (exception
+  absente, tronquée ou ambiguë), la règle reste un point à vérifier : aucune
+  version plus large que le texte n'est restituée. La mention « à relire »
+  ne couvre pas une borne supprimée. Une exception ou une condition se cite
   avec la proposition qu'elle modifie, dans l'ordre et la construction du
   texte : aucune négation ni aucun verbe n'est ajouté autour d'un extrait.
   L'autorité compétente et le canal restent un point à vérifier : « Point à
   vérifier — autorité compétente et canal — RGPD, art. 55. »
-- **Guillemets** : réservés aux extraits que l'outil a lui-même restitués,
-  sans en changer un mot ; le reste s'écrit en discours indirect
+- **Guillemets** : réservés aux mots que l'outil a rendus mot pour mot (un
+  texte lu en entier, ou un passage que l'outil cite lui-même entre
+  guillemets dans un résumé), sans en changer un mot ; les mots d'un résumé
+  ne se mettent pas entre guillemets et s'écrivent en discours indirect
   (« d'après la restitution, … »).
 - Ne pas attribuer une règle à la carte ou au skill (« selon la carte »,
   « selon le skill », « d'après les références ») : ce n'est pas une source.
@@ -408,9 +417,9 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   dire qu'elle n'en fixe aucune. Le moment d'une décision du responsable de
   traitement (notifier, informer, attendre) ne fait l'objet d'aucune
   recommandation : seuls les mots du texte reçu, cités entre guillemets,
-  disent quand agir. Aucune lecture n'est posée comme préalable à une
-  décision du responsable de traitement : les textes à lire restent des
-  points à vérifier, menés en parallèle.
+  disent quand agir. Les textes à lire restent des points à vérifier, à
+  mener en même temps que la décision du responsable de traitement, et non
+  avant elle.
 - Une synthèse de recherche web, un titre de résultat ou un guide ne valent
   pas texte primaire.
 - Sources indisponibles : le dire explicitement (« sources officielles
@@ -608,10 +617,13 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     sans ses paragraphes dans les états récupérés ; un paragraphe restitué
     en résumé ou en partie va en « en résumé (à relire) », jamais en « en
     entier » ; restitution non numérotée : seuls les paragraphes retrouvés
-    sont déclarés). Une restitution abrégée garde toutes les conditions du
-    paragraphe. Chaque point à vérifier porte un objet **et** une source, et sa
-    formule est recopiée sans condition ajoutée. **Contrôle ligne par ligne** : pour chaque
-    phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
+    sont déclarés). Un paragraphe borné (condition, exception, réserve,
+    limite) se restitue en entier ou jusqu'à la fin de sa phrase, la règle
+    et son exception dans la même phrase ; s'il ne peut pas être borné, il
+    reste un point à vérifier. Chaque point à vérifier porte un objet **et**
+    une source, et sa formule est recopiée sans condition ajoutée.
+    **Contrôle ligne par ligne** : pour chaque phrase qui dit ce que le droit
+    impose, interdit, conditionne ou qualifie
     (« doit », « ne peut », « jamais », « est exclu », « s'applique »,
     « court », « est un / une » + qualification juridique, et les formes
     atténuées : « dépend de », « ne crée pas », « relève de », « est à

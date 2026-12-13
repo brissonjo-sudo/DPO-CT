@@ -211,6 +211,30 @@ Décisions de l'auteur sur les recommandations de
   autorisé ; révision 9 : 12/12 stable. C13 et C14 réussis aux deux
   essais, C15 à un sur deux. Corrections AN reportées.
 
+### Modifié après la mesure de `e313fb2` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (P1, P2) et corrections AN de
+`tests/comportement/resultats-e313fb2.md` §5.
+- `SKILL.md` §5.3 et §7 item 14 : **paragraphe borné** (condition,
+  exception, réserve, limite) restitué en entier ou jusqu'à la fin de sa
+  phrase, y compris dans une phrase d'attribution ; règle et exception,
+  délai et limite dans la même phrase ; règle non bornable laissée en point
+  à vérifier, jamais restituée plus large (AN1, P1). Plage en « non
+  récupérées » excluant les paragraphes déjà déclarés ; forme nominative de
+  la phrase « Texte reçu » ; consigne sur les lectures et le moment des
+  décisions reformulée.
+- Guillemets harmonisés entre `SKILL.md` §5.3 et
+  `references/socle-sources-verification.md` : mots rendus mot pour mot
+  seulement, aucun guillemet autour des mots d'un résumé.
+- `references/violations.md` : formules de sortie de l'art. 33.1
+  (exception à l'obligation de notifier) et de l'art. 33.2 (destinataire et
+  délai de l'information par le sous-traitant).
+- Banc : mode `sources: figee` (`run_mesure.sh`), cas hors taux C16 (C05
+  sur la trace de `e313fb2` essai 1) et C17 (C10 sur la trace non numérotée
+  de `a6c1c50` essai 1), `cas.json` version 4 ; grille **révision 15**
+  (règles 32 à 34 : contrôle ciblé avant toute campagne complète) ;
+  validateur : contrôle de la banque de cas (`validate_case_bank`) et deux
+  tests. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

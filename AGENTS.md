@@ -192,3 +192,10 @@ au critère 11 (conditions retirées de restitutions abrégées, règle 29),
 aucun au critère 5, **banque non qualifiée**, ré-épinglage non autorisé ;
 en révision 9, 12/12 stable. C13 réussi aux deux essais. Plugin en 0.2.3
 (`tests/comportement/resultats-e313fb2.md`).
+
+Contre-relecture de `0bc1da1` (2026-12-13, qui supersède le paragraphe
+précédent sur les suites) : corrections AN appliquées (paragraphes bornés
+cités en entier, règle et exception dans la même phrase, guillemets
+harmonisés, formules de l'art. 33), non mesurées ; grille révision 15 :
+contrôle ciblé sur traces figées (C16 pour C05, C17 pour C10, hors taux)
+avant toute campagne complète. Plugin en 0.2.3.
