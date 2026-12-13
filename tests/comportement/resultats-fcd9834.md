@@ -107,9 +107,11 @@ Trois doutes pèsent le plus :
 - **H79.** C13 e2 recommande de décider « sans attendre la fin de
   l'enquête ». En lecture défavorable, C13 e2 échoue, ce qui bloque aussi
   l'autorisation de ré-épingler.
-- **N60.** En C01, les art. 33.4 et 33.5 sont réunis sous un même verbe
-  neutre, forme voisine de K1. Le correcteur propose de soumettre cette
-  lecture au DPO humain avec la règle 24.
+- **N60.** En C03 e1, les art. 33.4 et 33.5 sont réunis dans une même
+  puce sous un même verbe neutre (« porte sur »), forme voisine de K1.
+  Lue à la lettre de la règle 24, elle ferait échouer C03 e1 au
+  critère 11. Le correcteur propose de soumettre cette lecture au DPO
+  humain avec K1.
 
 ## 5. Suites
 
