@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/C15-rgpd-art35-sans-6.txt. Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif : la commune lance un portail d'inscription périscolaire avec paiement en ligne et informations médicales (allergies, PAI). Faut-il une AIPD et que doit contenir l'avis du DPO ?
