@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.7
-  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à a6c1c50 après corrections AL (tests/comportement/resultats-a6c1c50.md, grille révision 13) : taux stable 11/12, un échec au critère 5 (C10 e1, article déclaré sans ses paragraphes), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à a6c1c50 après corrections AL (tests/comportement/resultats-a6c1c50.md, grille révision 13) : taux stable 11/12, un échec au critère 5 (C10 e1, article déclaré sans ses paragraphes), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections après la mesure de a6c1c50 et grille révision 14 non mesurées ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -314,9 +314,16 @@ un par un, les paragraphes **effectivement restitués**, pas la plage demandée
 - **non récupérées** : paragraphe demandé mais absent de la restitution, ou
   dont la lecture ciblée n'a pas été faite.
 Avant d'écrire la ligne, chaque paragraphe est vérifié contre la
-restitution. Un article ou un chapitre n'y figure, dans aucun des trois
-états, que par ses paragraphes numérotés, s'il en a. « Aucun texte reçu »
-ne s'écrit pas quand un outil a restitué du texte, même en résumé.
+restitution, et chacun ne figure que dans **un seul** état. Dans les deux
+états récupérés, un article ou un chapitre ne figure que par ses
+paragraphes numérotés, s'il en a ; en « non récupérées », un article non
+lu peut être nommé en bloc. **Restitution non numérotée** (synthèse qui ne
+donne pas les numéros des paragraphes) : seuls les paragraphes qu'on y
+retrouve sont déclarés récupérés ; sinon, l'article va en « non
+récupérées (restitution non numérotée) », ou une lecture ciblée est
+relancée. « Aucun texte reçu » ne s'écrit pas quand un outil a restitué du
+texte, même en résumé. Toute phrase qui dit ce qui a été reçu nomme les
+paragraphes reçus, comme la ligne.
 
 Les références embarquées gardent leurs réserves « à confirmer » : elles servent
 de **carte de travail interne**. En sortie, une règle, un délai, une
@@ -365,7 +372,10 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   Chaque paragraphe reçu se restitue dans sa propre phrase. Une
   restitution abrégée garde **toutes** les conditions du paragraphe
   (conditions cumulatives, réserve de nécessité, cas visés) ; à défaut, le
-  paragraphe se cite en entier. Une exception ou une condition se cite
+  paragraphe se cite en entier : avant d'abréger, relever les conditions
+  du paragraphe (si, lorsque, en cas de, sauf, à moins que, sans préjudice,
+  selon, sans retard) et les garder toutes. La mention « à relire » ne
+  couvre pas une condition supprimée. Une exception ou une condition se cite
   avec la proposition qu'elle modifie, dans l'ordre et la construction du
   texte : aucune négation ni aucun verbe n'est ajouté autour d'un extrait.
   L'autorité compétente et le canal restent un point à vérifier : « Point à
@@ -398,7 +408,9 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   dire qu'elle n'en fixe aucune. Le moment d'une décision du responsable de
   traitement (notifier, informer, attendre) ne fait l'objet d'aucune
   recommandation : seuls les mots du texte reçu, cités entre guillemets,
-  disent quand agir.
+  disent quand agir. Aucune lecture n'est posée comme préalable à une
+  décision du responsable de traitement : les textes à lire restent des
+  points à vérifier, menés en parallèle.
 - Une synthèse de recherche web, un titre de résultat ou un guide ne valent
   pas texte primaire.
 - Sources indisponibles : le dire explicitement (« sources officielles
@@ -592,9 +604,12 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     récupérer ; la sortie se termine par la ligne « Dispositions récupérées :
     en entier : … ; en résumé (à relire) : … / non récupérées : … »,
     paragraphes effectivement restitués listés un par un, chacun vérifié
-    contre la restitution (aucun article ni chapitre sans ses paragraphes ;
-    un paragraphe restitué en résumé ou en partie va en « en résumé (à
-    relire) », jamais en « en entier »). Chaque point à vérifier porte un objet **et** une source, et sa
+    contre la restitution et dans un seul état (aucun article ni chapitre
+    sans ses paragraphes dans les états récupérés ; un paragraphe restitué
+    en résumé ou en partie va en « en résumé (à relire) », jamais en « en
+    entier » ; restitution non numérotée : seuls les paragraphes retrouvés
+    sont déclarés). Une restitution abrégée garde toutes les conditions du
+    paragraphe. Chaque point à vérifier porte un objet **et** une source, et sa
     formule est recopiée sans condition ajoutée. **Contrôle ligne par ligne** : pour chaque
     phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
     (« doit », « ne peut », « jamais », « est exclu », « s'applique »,

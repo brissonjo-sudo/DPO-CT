@@ -185,6 +185,25 @@ Corrections AL des quatre notations (`tests/comportement/resultats-fcd9834.md`
   Aucun échec aux critères 7 et 11 ; C13, C14 et C15 réussis aux deux
   essais. Corrections AM reportées.
 
+### Modifié après la mesure de `a6c1c50` (2026-12-13)
+Décisions de l'auteur sur les recommandations de
+`tests/comportement/resultats-a6c1c50.md` §5.
+- Grille **révision 14** : règle 27 confirmée (règle 28) ; condition
+  retirée d'une restitution abrégée = critère 11 (règle 29, N62 / K5) ;
+  « aucun article sans ses paragraphes » limité aux états récupérés
+  (règle 30, H77 / D68) ; H85 sans faute (règle 31). Renotation de
+  `a6c1c50` selon la règle 29 : taux stable 8/12
+  (`mesure-a6c1c50/renotation-regle29.md`).
+- `SKILL.md` §5.3 et §7 item 14 : un seul état par paragraphe ;
+  restitution non numérotée, seuls les paragraphes retrouvés sont déclarés
+  récupérés (cause de l'échec de C10 e1) ; article en bloc admis en « non
+  récupérées » ; phrase qui dit ce qui a été reçu nommant les paragraphes ;
+  conditions relevées avant d'abréger, « à relire » ne couvrant pas une
+  condition supprimée ; aucune lecture posée comme préalable à une décision
+  du responsable de traitement.
+- Modèles `assets/` : case de contrôle de la ligne « Dispositions »
+  complétée. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

@@ -156,3 +156,18 @@ Quatre doutes pèsent le plus :
 - Le plugin reste en 0.2.3 jusqu'à la qualification en lecture applicable,
   l'autorisation au sens de la grille, la relecture du DPO humain et le
   test du plugin installé.
+
+## 6. Décisions de l'auteur et révision 14 (2026-12-13)
+
+L'auteur retient les recommandations du §5 (grille révision 14) :
+règle 27 confirmée (règle 28) ; N62 / K5 est une faute au critère 11
+(règle 29) ; la consigne « aucun article sans ses paragraphes » ne vaut que
+pour les états récupérés (règle 30, H77 / D68) ; H85 n'est pas une faute,
+la forme est corrigée dans le skill (règle 31).
+
+**Renotation selon la règle 29** (`mesure-a6c1c50/renotation-regle29.md`,
+qui supersède les §1 et §2 pour la lecture applicable) : C01 e1, C02 e2 et
+C12 e2 échouent au critère 11 ; taux stable **8/12**, un échec au critère
+5 et trois au critère 11 ; banque non qualifiée, ré-épinglage non autorisé.
+C15 échoue à ses deux essais (art. 35.9 sans sa réserve), hors taux. Le
+verdict en révision 9 reste 12/12.

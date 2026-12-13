@@ -541,3 +541,30 @@ Une entrée par cas, au format ci-dessous.
   humain relit avant tout ré-épinglage.
 - Statut : ouvert — supersède le statut de l'entrée « corrections AL » sur
   la mesure. Plugin en 0.2.3.
+
+### 2026-12-13 — grille révision 14 : décisions sur la mesure de `a6c1c50`
+- Type : décision
+- Branche : (transverse) — grille
+- Contexte (anonymisé) : doutes N62 / K5 (condition retirée d'une
+  restitution abrégée), H77 / D68 (articles non lus nommés en bloc), H85
+  (lecture préalable à une décision), règle 27 soumise à relecture.
+- Constat : l'auteur retient les recommandations.
+- Action : règles 28 à 31 ; renotation de `a6c1c50` selon la règle 29
+  (C01 e1, C02 e2, C12 e2 et C15 aux deux essais échouent au critère 11 ;
+  taux stable 8/12).
+- Relecture : —
+- Statut : clos pour ces doutes ; supersède le statut « ouvert » de
+  l'entrée « mesure de `a6c1c50` » sur ces points.
+
+### 2026-12-13 — corrections après la mesure de `a6c1c50`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, modèles
+- Contexte (anonymisé) : échec de C10 e1 (article déclaré en résumé sans
+  ses paragraphes, restitution non numérotée) et doutes tranchés.
+- Constat : la consigne « par ses paragraphes numérotés » ne disait pas
+  quoi faire quand la restitution n'est pas numérotée.
+- Action : `SKILL.md` §5.3 et §7 item 14 (un seul état par paragraphe,
+  restitution non numérotée, conditions gardées, pas de préalable à une
+  décision) ; modèles. Mesure engagée, essais séquentiels.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.

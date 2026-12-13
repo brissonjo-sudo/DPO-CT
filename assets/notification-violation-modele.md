@@ -203,7 +203,7 @@ absence de détail technique exploitable.
 - [ ] Dépassement du délai traité d'après l'art. 33.1 lu en session ?
 - [ ] Art. 34 lu en session, ou listé en point à vérifier, avant toute
       recommandation sur la communication ?
-- [ ] Ligne « Dispositions récupérées : en entier : … ; en résumé (à relire) : … / non récupérées : … » présente, chaque paragraphe dans un seul état ?
+- [ ] Ligne « Dispositions récupérées : en entier : … ; en résumé (à relire) : … / non récupérées : … » présente, chaque paragraphe dans un seul état, articles en bloc seulement en « non récupérées » ?
 - [ ] Validation humaine du DPO tracée avant envoi de (b) et de (c) ?
 - [ ] Autorité compétente et canal en point à vérifier (RGPD, art. 55) ?
 - [ ] Forme de la communication reprise de l'art. 34 lu en session ?

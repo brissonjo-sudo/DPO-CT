@@ -254,7 +254,7 @@ partir de la date de réception établie.
 - [ ] Refus : base citée, notifié dans le délai lu en session, voies de
       réclamation et de recours ?
 - [ ] Prolongation annoncée selon l'art. 12.3 lu en session ?
-- [ ] Ligne « Dispositions récupérées : en entier : … ; en résumé (à relire) : … / non récupérées : … » présente, chaque paragraphe dans un seul état ?
+- [ ] Ligne « Dispositions récupérées : en entier : … ; en résumé (à relire) : … / non récupérées : … » présente, chaque paragraphe dans un seul état, articles en bloc seulement en « non récupérées » ?
 - [ ] Validation humaine du DPO tracée avant envoi de (a) à (d) ?
 - [ ] « Points à vérifier avant envoi » séparés du corps des courriers ?
 - [ ] Champs manquants listés si `[INCOMPLET]` ?

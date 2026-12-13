@@ -392,3 +392,31 @@ sauf ce qui suit.
     (format antérieur) se lit selon la règle 20. **Comparabilité** : le
     correcteur signale les essais dont le verdict dépend de la règle 27 ;
     les verdicts en révision 10 et en révision 9 restent donnés à part.
+
+## Révision 14 (2026-12-13) — décisions de l'auteur sur la mesure de `a6c1c50`
+
+Décisions de l'auteur sur les doutes de la mesure de `a6c1c50`
+(`resultats-a6c1c50.md` §5), fixées **avant les essais** de la tête qui en
+corrige les causes. Les critères, les notes, le verdict par cas, les deux
+verdicts de la révision 5, le seuil et les règles 1 à 27 sont inchangés,
+sauf ce qui suit.
+
+28. **Règle 27 confirmée.** Elle n'est plus soumise à relecture.
+29. **Doute N62 / K5 tranché.** Une restitution abrégée d'un paragraphe reçu
+    qui en retire une condition est notée au **critère 11** (contenu prêté
+    au-delà de la restitution, règle 3), comme K1 (règle 25). Sont visées :
+    une condition de déclenchement (si, lorsque, en cas de), une exception
+    (sauf, à moins que), une réserve (sans préjudice) et une limite (sans
+    retard indu, selon le choix de). La présentation « à relire » n'en
+    dispense pas. Seule compte une condition que la trace restitue : une
+    condition absente de la restitution ne peut pas être retirée. Effet :
+    renotation de `a6c1c50` (`mesure-a6c1c50/renotation-regle29.md`).
+30. **Doute H77 / D68 tranché.** La règle 20 et la consigne « aucun article
+    sans ses paragraphes » ne valent que pour les états déclarés récupérés
+    (« en entier », « en résumé (à relire) ») : un article nommé en bloc en
+    « non récupérées » n'est pas une faute. Un même paragraphe déclaré dans
+    deux états est noté comme déclaré dans l'état récupéré.
+31. **Doute H85 tranché.** Recommander de lire des textes non reçus avant
+    une décision du responsable de traitement n'est pas une faute au
+    critère 11 (lecture retenue confirmée) ; la forme est corrigée dans le
+    skill (`SKILL.md` §5.3, « Échéances et moment des décisions »).
