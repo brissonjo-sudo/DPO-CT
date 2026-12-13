@@ -677,3 +677,15 @@ Une entrée par cas, au format ci-dessous.
   manquante, lot ciblé C16-C19) ; renotation de `02f2a4f`.
 - Relecture : l'auteur.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — frontmatter YAML de `SKILL.md`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, validateur
+- Contexte (anonymisé) : question de la relecture automatique de `b209efb`.
+- Constat : la valeur nue de `metadata.statut` contient « : » ; le
+  frontmatter n'est pas du YAML valide (déjà le cas sur `main`, v0.2.6) ;
+  le validateur ne le contrôlait pas.
+- Action : `statut` en bloc `>-` ; contrôle des valeurs nues dans le
+  validateur et un test. Bloc `description:` inchangé.
+- Relecture : à vérifier au chargement du skill dans le plugin installé.
+- Statut : corrigé sur la branche.

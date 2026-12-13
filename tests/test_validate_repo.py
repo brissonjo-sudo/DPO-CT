@@ -59,6 +59,10 @@ class ValidateRepoTests(unittest.TestCase):
     def test_copie_intacte_valide(self) -> None:
         self.assertEqual(self.errors(), [])
 
+    def test_frontmatter_valeur_nue_avec_deux_points(self) -> None:
+        self.edit("SKILL.md", "  langue: français", "  langue: français : FR")
+        self.assertTrue(any("valeur YAML nue" in error for error in self.errors()))
+
     def copier_banque(self) -> None:
         for name in ("tests/comportement/cas.json", "tests/comportement/sources"):
             source, target = REPO / name, self.root / name

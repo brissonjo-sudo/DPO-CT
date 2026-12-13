@@ -167,6 +167,30 @@ def frontmatter_version(front: str) -> str | None:
     return match.group(1) if match else None
 
 
+def plain_scalar_errors(front: str) -> list[str]:
+    """Valeurs nues du frontmatter qui casseraient le YAML (« : » ou « # » non protégés)."""
+    errors: list[str] = []
+    block_indent: int | None = None
+    for line in front.splitlines():
+        if not line.strip():
+            continue
+        indent = len(line) - len(line.lstrip(" "))
+        if block_indent is not None:
+            if indent > block_indent:
+                continue
+            block_indent = None
+        match = re.match(r"^\s*(?:-\s+)?(?:([\w-]+):(?:\s+|$))?(.*)$", line)
+        value = match.group(2).strip() if match else ""
+        if match and match.group(1) and value in (">", ">-", "|", "|-"):
+            block_indent = indent
+            continue
+        if not value or value[0] in "\"'[{>|":
+            continue
+        if ": " in value or value.endswith(":") or " #" in value:
+            errors.append(line.strip()[:60])
+    return errors
+
+
 def runtime_markdown_files(root: Path) -> list[Path]:
     """SKILL.md et tous les fichiers Markdown du runtime."""
     files = [root / "SKILL.md"]
@@ -192,6 +216,8 @@ def validate_frontmatter(validation: Validation, root: Path) -> str | None:
         re.search(r"(?m)^name:\s*dpo-ct\s*$", front) is not None,
         "SKILL.md : `name: dpo-ct` attendu",
     )
+    for line in plain_scalar_errors(front):
+        validation.require(False, f"SKILL.md : valeur YAML nue avec « : » ou « # », à mettre en bloc `>-` : {line}")
     description = frontmatter_description(front)
     validation.require(bool(description), "SKILL.md : description absente")
     validation.require(

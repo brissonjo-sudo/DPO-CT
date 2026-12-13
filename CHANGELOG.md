@@ -277,6 +277,11 @@ Contre-relecture de l'auteur sur la PR #9 (`d15f20a`).
   construite) ; grille **révision 17** (règles 37 à 39 : G11 tranché, C18
   et C19, lot ciblé C16-C19). Renotation de `02f2a4f` : C17 e1 échoue, lot
   non passé. Non mesuré.
+- Frontmatter de `SKILL.md` : `metadata.statut` passé en bloc `>-`. La
+  valeur nue contenait « : » et rendait le YAML invalide (défaut présent sur
+  `main` depuis la v0.2.6, signalé par la relecture automatique de
+  `b209efb`) ; validateur : valeur YAML nue avec « : » ou « # » refusée,
+  un test. Bloc `description:` inchangé.
 
 ## [0.2.6] — 2026-12-11
 
