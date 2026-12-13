@@ -524,3 +524,20 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : l'auteur relit la règle 27 ; le DPO humain relit avant tout
   ré-épinglage.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — mesure de `a6c1c50` (corrections AL)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : deux essais isolés par cas, plate-forme de
+  référence, grille révision 13.
+- Constat : taux stable 11/12 ; un échec au critère 5 (C10 e1 : « art. 12 »
+  déclaré « en résumé » sans ses paragraphes, l'art. 12.8 n'étant pas
+  restitué) ; banque non qualifiée, ré-épinglage non autorisé. En révision
+  9 : 12/12 stable. Les causes corrigées (exception inversée, effet de bord
+  de P1, fichiers dans les formules) ne reviennent pas.
+- Action : `tests/comportement/resultats-a6c1c50.md` ; corrections AM
+  proposées, non appliquées.
+- Relecture : l'auteur tranche la règle 27, N62 / K5 et H77 / D68 ; le DPO
+  humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « corrections AL » sur
+  la mesure. Plugin en 0.2.3.

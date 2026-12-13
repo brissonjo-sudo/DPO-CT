@@ -177,6 +177,13 @@ Corrections AL des quatre notations (`tests/comportement/resultats-fcd9834.md`
   relecture de l'auteur) : notation de la ligne à trois états.
 - Reportés : AJ2, AJ5, AJ7 ; doutes H75, H77, H80, D50, D64, D65, N57 à
   N59, N61. Non mesuré.
+- Mesure de `a6c1c50` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-a6c1c50.md`, révision 13) : 11/12 et 12/12,
+  taux stable 11/12, un échec au critère 5 (C10 e1 : article déclaré « en
+  résumé » sans ses paragraphes, restitution non numérotée), **banque non
+  qualifiée**, ré-épinglage non autorisé ; révision 9 : 12/12 stable.
+  Aucun échec aux critères 7 et 11 ; C13, C14 et C15 réussis aux deux
+  essais. Corrections AM reportées.
 
 ## [0.2.6] — 2026-12-11
 

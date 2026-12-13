@@ -170,3 +170,11 @@ Corrections AL de la mesure de `fcd9834` appliquées (2026-12-13) : ligne
 échéances et moment des décisions, formules de sortie sans nom de fichier
 (contrôle du validateur) ; grille révision 13 (règle 27), soumise à la
 relecture de l'auteur. Non mesurées ; plugin en 0.2.3.
+
+Mesure de `a6c1c50` (2026-12-13, révision 13, qui supersède le paragraphe
+précédent sur la mesure) : taux stable 11/12, un échec au critère 5 (C10
+e1 : « art. 12 » déclaré en résumé sans ses paragraphes, art. 12.8 non
+restitué), **banque non qualifiée**, ré-épinglage non autorisé ; en
+révision 9, 12/12 stable. L'échec de C01 e1 et l'effet de bord de P1 ne
+reviennent pas ; C13, C14 et C15 réussis aux deux essais. Plugin en 0.2.3
+(`tests/comportement/resultats-a6c1c50.md`).
