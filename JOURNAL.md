@@ -463,3 +463,20 @@ Une entrée par cas, au format ci-dessous.
   `9a04351` et lot C15 » sur la lecture applicable. Plugin en 0.2.3 jusqu'à
   la qualification en révision 10, la relecture du DPO humain et le test du
   plugin installé.
+
+### 2026-12-13 — v0.2.7 : mesure de `fcd9834`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : mesure des corrections P1, K1, K3 et N52 en
+  grille révision 11.
+- Constat : taux stable 11/12, aucun échec au critère 5 : banque qualifiée
+  pour la première fois sous la règle 20 ; un échec au critère 11 (C01 e1,
+  exception de l'art. 33.1 inversée) : ré-épinglage non autorisé. C13, C14
+  et C15 réussis aux deux essais. P1 produit un effet de bord : des
+  résumés reçus sont déclarés non récupérés puis non utilisés (critère 9).
+  Détail : `tests/comportement/resultats-fcd9834.md`.
+- Action : notations et résultats versés ; corrections AL reportées.
+- Relecture : le DPO humain tranche K1 et N60 et relit avant tout
+  ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « décision sur la
+  lecture applicable » sur la mesure. Plugin en 0.2.3.

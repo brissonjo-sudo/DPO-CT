@@ -130,6 +130,14 @@ provisoire, lecture soumise au DPO humain).
   aucun fichier de la carte comme source d'une formule.
 - Autres corrections AJ et AK : non appliquées, doutes à trancher dans la
   grille. Non mesuré.
+- Mesure de `fcd9834` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-fcd9834.md`, révision 11) : 11/12 et 12/12,
+  taux stable 11/12, aucun échec aux critères 5 et 7, **banque qualifiée** ;
+  un échec au critère 11 (C01 e1 : exception de l'art. 33.1 inversée par
+  la phrase qui encadre l'extrait), **ré-épinglage non autorisé** ; C13,
+  C14 et C15 réussis aux deux essais ; P1, K1, K3 et N52 ne reviennent pas ;
+  effet de bord de P1 au critère 9 (résumés déclarés non récupérés).
+  Corrections AL reportées.
 
 ## [0.2.6] — 2026-12-11
 

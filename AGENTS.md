@@ -158,3 +158,9 @@ sert à la comparaison historique (grille révision 11). La v0.2.7 à
 causes relevées (P1, K1, K3, N52) sont corrigées sur la branche, non
 mesurées ; plugin en 0.2.3 jusqu'à la qualification en révision 10, la
 relecture du DPO humain et le test du plugin installé.
+
+Mesure de `fcd9834` (2026-12-13, révision 11, qui supersède le paragraphe
+précédent sur la mesure) : taux stable 11/12, aucun échec au critère 5,
+**banque qualifiée** ; un échec au critère 11 (C01 e1), **ré-épinglage non
+autorisé** au sens de la grille ; C13, C14 et C15 réussis aux deux essais.
+Plugin en 0.2.3 (`tests/comportement/resultats-fcd9834.md`).
