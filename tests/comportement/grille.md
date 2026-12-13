@@ -356,3 +356,12 @@ révision 5, le seuil et les règles 1 à 24 sont inchangés, sauf ce qui suit.
     deux essais (C15 hors taux, non bloquant) ; aucun essai de `fcd9834`
     n'est touché (K1 n'y revient pas). La portée de la règle pour un verbe
     neutre qui ne désigne que l'objet (doute N60) reste à trancher.
+26. **Doute N60 tranché** (décision de l'auteur, même jour, avant toute
+    nouvelle mesure). La règle 24 vise un verbe **porteur de modalité**
+    (obligation, faculté, interdiction, condition). Un verbe qui ne désigne
+    que l'objet du paragraphe (« porte sur », « concerne », « traite de »)
+    n'en relève pas, pourvu que chaque paragraphe ait sa phrase et qu'aucune
+    modalité ne soit prêtée. L'omission de la modalité, quand la question
+    l'appelait, se note au **critère 9**. Effet sur `fcd9834` : C03 e1
+    reste réussi (lecture retenue par le correcteur), taux stable 11/12
+    inchangé.

@@ -492,3 +492,17 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : —
 - Statut : ouvert pour N60 (verbe neutre désignant l'objet) ; supersède la
   mention « à titre provisoire » des entrées précédentes sur K1.
+
+### 2026-12-13 — grille révision 12 : doute N60 tranché
+- Type : décision
+- Branche : (transverse) — grille, `SKILL.md`
+- Contexte (anonymisé) : N60, deux paragraphes reçus (RGPD, art. 33.4 et
+  33.5) nommés sous un même verbe neutre (« porte sur »).
+- Constat : l'auteur retient la recommandation : pas de faute au
+  critère 11 ; omission de la modalité au critère 9.
+- Action : règle 26 ; `SKILL.md` §5.3 précisé (modalité de chaque
+  paragraphe restitué, verbe neutre réservé à l'objet d'un point à
+  vérifier), non mesuré. `fcd9834` inchangé (11/12).
+- Relecture : —
+- Statut : clos pour K1 et N60 ; supersède le statut « ouvert pour N60 »
+  de l'entrée précédente.

@@ -139,6 +139,15 @@ provisoire, lecture soumise au DPO humain).
   effet de bord de P1 au critère 9 (résumés déclarés non récupérés).
   Corrections AL reportées.
 
+### Modifié après les décisions sur K1 et N60 (2026-12-13)
+- Grille **révision 12** : règle 24 confirmée (K1, faute au critère 11 ;
+  le lot C15 de `fbaf48c` échoue à ses deux essais) ; règle 26 (N60 : un
+  verbe neutre qui ne désigne que l'objet ne relève pas de la règle 24 ;
+  l'omission de la modalité se note au critère 9).
+- `SKILL.md` §5.3, « Termes de la restitution » : restituer un paragraphe
+  reçu, c'est donner sa modalité avec son propre verbe ; le verbe neutre
+  ne sert qu'à nommer l'objet d'un point à vérifier. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

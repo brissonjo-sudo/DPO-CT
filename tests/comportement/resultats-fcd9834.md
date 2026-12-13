@@ -143,3 +143,12 @@ Trois doutes pèsent le plus :
   - **Reports** : AJ2, AJ3, AJ5 et AJ7 de `9a04351`, et les doutes à
     trancher dans la grille (H75, H77, H79, H80, D50, D64, D65, N57 à
     N61).
+
+## 6. Décisions de l'auteur sur K1 et N60 (2026-12-13)
+
+- **K1** : faute au critère 11 (grille révision 12, règle 25). Aucun essai
+  de cette mesure n'est touché.
+- **N60** : un verbe neutre qui ne désigne que l'objet ne relève pas de la
+  règle 24 (règle 26). C03 e1 reste réussi ; le taux stable reste 11/12.
+  Le §5.3 de `SKILL.md` demande désormais la modalité de chaque paragraphe
+  restitué (correction non mesurée).
