@@ -246,3 +246,11 @@ absente de la restitution = borne manquante) appliqués ; contrôle C20
 (condition de l'art. 33.4 omise sans avertissement) ; grille révision 18,
 lot ciblé C16-C20 avant toute campagne complète. Non mesurés ; plugin en
 0.2.3.
+
+Contrôle ciblé de `f3b8c28` (2026-12-13, révision 18, qui supersède le
+paragraphe précédent sur la mesure) : C16 à C19 réussis 2/2, C20 0/2 ;
+**lot non passé** (règle 42) : critère 11 aux deux essais de C20 (délai et
+exception de l'art. 33.1 dans deux phrases distinctes, G30). AQ1, AQ2 et
+AR1 tiennent (aucun paragraphe attribué en C17, condition omise repérée en
+C20). Corrections AR2 à AR7 soumises à l'auteur, pas de campagne complète ;
+plugin en 0.2.3 (`tests/comportement/resultats-f3b8c28-ciblee.md`).

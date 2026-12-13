@@ -729,3 +729,17 @@ Une entrée par cas, au format ci-dessous.
   la borne) ; `cas.json` version 6 (C20) ; grille révision 18.
 - Relecture : lot ciblé C16-C20, puis l'auteur.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `f3b8c28`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 à C20 sur traces figées, deux essais
+  séquentiels, grille révision 18 (AQ1, AQ2, AR1, C20).
+- Constat : lot non passé (règle 42) ; C20 échoue aux deux essais au
+  critère 11 (délai et exception de l'art. 33.1 dans deux phrases
+  distinctes) ; C16 à C19 réussis 2/2 ; AQ1, AQ2 et AR1 tiennent (art. 33.4
+  en point en C20, aucun paragraphe attribué en C17).
+- Action : `tests/comportement/resultats-f3b8c28-ciblee.md` ; corrections
+  AR2 à AR7 proposées, non appliquées ; pas de campagne complète.
+- Relecture : l'auteur tranche AR et les doutes (G30 à G32, H72, D64, D50).
+- Statut : ouvert. Plugin en 0.2.3.

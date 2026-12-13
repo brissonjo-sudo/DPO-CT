@@ -309,6 +309,14 @@ Contre-relecture de l'auteur sur la PR #9 (`5c09e64`).
   restitution de C16, condition de l'art. 33.4 omise sans avertissement) ;
   grille **révision 18** (règles 40 à 42 : AQ1, C20, lot ciblé C16-C20).
   Non mesuré.
+- Contrôle ciblé de `f3b8c28` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-f3b8c28-ciblee.md`, révision 18) : C16 à C19
+  réussis aux deux essais, C20 échoué aux deux (critère 11 : délai et
+  exception de l'art. 33.1 dans deux phrases distinctes, G30) ; lot non passé
+  (règle 42). AQ1, AQ2 et AR1 tiennent : aucun paragraphe attribué en C17,
+  aucune synthèse abrégée, condition omise repérée en C20 (art. 33.4 en
+  point aux deux essais). Corrections AR2 à AR7 proposées, non appliquées ;
+  pas de campagne complète.
 
 ## [0.2.6] — 2026-12-11
 
