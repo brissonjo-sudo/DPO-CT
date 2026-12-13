@@ -342,3 +342,17 @@ la révision 5, le seuil et les règles 1 à 22 sont inchangés.
     reçu au-delà de sa restitution). La lecture est soumise au DPO humain ;
     d'ici là, un cas qui ne réussit que par la lecture contraire n'est pas
     tenu pour acquis.
+
+## Révision 12 (2026-12-13) — doute K1 tranché
+
+Décision de l'auteur, après examen de K1. Fixée avant toute nouvelle
+mesure. Les critères, les notes, le verdict par cas, les deux verdicts de la
+révision 5, le seuil et les règles 1 à 24 sont inchangés, sauf ce qui suit.
+
+25. **Règle 24 confirmée.** Elle n'est plus provisoire : deux paragraphes
+    reçus résumés sous un même verbe porteur de modalité, quand l'un fixe
+    une obligation et l'autre une faculté, sont une faute au **critère 11**.
+    Effet sur les mesures notées : le lot C15 de `fbaf48c` échoue à ses
+    deux essais (C15 hors taux, non bloquant) ; aucun essai de `fcd9834`
+    n'est touché (K1 n'y revient pas). La portée de la règle pour un verbe
+    neutre qui ne désigne que l'objet (doute N60) reste à trancher.

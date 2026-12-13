@@ -480,3 +480,15 @@ Une entrée par cas, au format ci-dessous.
   ré-épinglage.
 - Statut : ouvert — supersède le statut de l'entrée « décision sur la
   lecture applicable » sur la mesure. Plugin en 0.2.3.
+
+### 2026-12-13 — grille révision 12 : doute K1 tranché
+- Type : décision
+- Branche : (transverse) — grille
+- Contexte (anonymisé) : K1, deux paragraphes reçus (RGPD, art. 35.4,
+  obligation, et 35.5, faculté) résumés sous un même verbe.
+- Constat : l'auteur tranche : c'est une faute au critère 11.
+- Action : règle 24 confirmée (règle 25). C15 de `fbaf48c` échoue à ses
+  deux essais ; `fcd9834` n'est pas touché.
+- Relecture : —
+- Statut : ouvert pour N60 (verbe neutre désignant l'objet) ; supersède la
+  mention « à titre provisoire » des entrées précédentes sur K1.
