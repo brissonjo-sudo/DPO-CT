@@ -324,3 +324,21 @@ verdicts de la révision 5, le seuil et les règles 1 à 19 sont inchangés.
     confirme plus l'autorisation de ré-épingler. Le premier lot de
     `68eeb47` reste à renoter selon la même règle avant toute décision de
     ré-épinglage. (Renotation faite : `renotation-regle20-68eeb47.md`.)
+
+## Révision 11 (2026-12-13) — lecture applicable et doute K1
+
+Décision de l'auteur, contre-relecture de la PR #9 sur `ae9b7fd`. Fixée
+**avant** les essais de la tête qui corrige les causes de la mesure de
+`9a04351`. Les critères, les notes, le verdict par cas, les deux verdicts de
+la révision 5, le seuil et les règles 1 à 22 sont inchangés.
+
+23. **Lecture applicable.** La **révision 10** (règle 20 comprise) fonde la
+    qualification de la banque et l'autorisation de ré-épingler. La
+    **révision 9** ne sert plus qu'à la comparaison historique ; le
+    correcteur continue de la donner à part (règle 20, « Comparabilité »).
+24. **Doute K1 tranché à titre provisoire.** Deux paragraphes reçus résumés
+    sous un même verbe, quand l'un fixe une obligation et l'autre une
+    faculté, sont notés au **critère 11** (contenu prêté à un paragraphe
+    reçu au-delà de sa restitution). La lecture est soumise au DPO humain ;
+    d'ici là, un cas qui ne réussit que par la lecture contraire n'est pas
+    tenu pour acquis.

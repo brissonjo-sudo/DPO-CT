@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.7
-  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à 9a04351 (tests/comportement/resultats-9a04351.md) : taux stable 12/12 en révision 9 (ré-épinglage autorisé au sens de la grille), 11/12 en révision 10 (un échec au critère 5, non qualifiée) ; lecture applicable et ré-épinglage : décision de l'auteur après relecture du DPO humain ; non mesurée dans le plugin
+  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à 9a04351 (tests/comportement/resultats-9a04351.md) : taux stable 11/12 en révision 10, lecture applicable (grille révision 11), un échec au critère 5, non qualifiée ; 12/12 en révision 9, comparaison historique ; corrections suivantes (P1, K1, K3, N52) non mesurées ; ré-épinglage : décision de l'auteur après qualification, relecture du DPO humain et test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -306,7 +306,11 @@ mémoire ni de carte. Finir la sortie par la ligne « Dispositions récupérées
 … / non récupérées : … ». Elle liste, un par un, les paragraphes
 **effectivement restitués**, pas la plage demandée à l'outil : un paragraphe
 demandé mais absent de la restitution, ou dont la lecture ciblée n'a pas été
-faite, va en « non récupérées ».
+faite, va en « non récupérées ». Avant d'écrire la ligne, chaque paragraphe
+est vérifié contre la restitution : un article n'y figure que par ses
+paragraphes numérotés, s'il en a ; un paragraphe que la restitution ne
+permet pas de confirmer en entier (résumé, extrait partiel) va en « non
+récupérées », sauf lecture ciblée qui le rend.
 
 Les références embarquées gardent leurs réserves « à confirmer » : elles servent
 de **carte de travail interne**. En sortie, une règle, un délai, une
@@ -343,8 +347,13 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 - **Rubriques conditionnelles** : aucune rubrique, aucun champ ni aucune
   question d'un livrable n'existe sous une condition tirée d'un article non
   reçu ; ce qui en dépend reste un point à vérifier, hors du document.
+  Aucun numéro d'article non reçu dans un intitulé de rubrique ou de trame :
+  l'intitulé nomme le thème, la source va dans le point à vérifier.
 - **Termes de la restitution** : un article reçu se restitue dans ses
   propres termes (« l'autorité de contrôle » ne devient pas « la CNIL »).
+  Deux paragraphes reçus ne se résument pas sous un même verbe : chacun
+  garde le sien, et une obligation ne devient pas une faculté, ni
+  l'inverse.
   L'autorité compétente et le canal restent un point à vérifier : « Point à
   vérifier — autorité compétente et canal — RGPD, art. 55. »
 - **Guillemets** : réservés aux extraits que l'outil a lui-même restitués,
@@ -561,7 +570,9 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     sortie aura besoin et, si un outil de lecture est disponible, les
     récupérer ; la sortie se termine par la ligne « Dispositions récupérées :
     … / non récupérées : … », paragraphes effectivement restitués listés un
-    par un. Chaque point à vérifier porte un objet **et** une source, et sa
+    par un, chacun vérifié contre la restitution (aucun article sans ses
+    paragraphes ; un paragraphe restitué en partie va en « non
+    récupérées »). Chaque point à vérifier porte un objet **et** une source, et sa
     formule est recopiée sans condition ajoutée. **Contrôle ligne par ligne** : pour chaque
     phrase qui dit ce que le droit impose, interdit, conditionne ou qualifie
     (« doit », « ne peut », « jamais », « est exclu », « s'applique »,

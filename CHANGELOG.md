@@ -110,6 +110,27 @@ qualifiée et autorisée au ré-épinglage au sens de la grille.
   révision 10** ; verdicts en révision 9 inchangés.
   `docs/note-plugin-0.2.6.md` porte la réserve.
 
+### Modifié après la mesure de `9a04351` (2026-12-13)
+Contre-relecture de `ae9b7fd` par l'auteur : la révision 10 décide du
+ré-épinglage, la révision 9 sert à la comparaison historique (grille
+**révision 11**, règles 23 et 24 ; K1 compté au critère 11 à titre
+provisoire, lecture soumise au DPO humain).
+- `SKILL.md` §5.3 et §7 item 14 (P1, C12 e2 ; D60) : chaque paragraphe de
+  la ligne « Dispositions » est vérifié contre la restitution ; aucun
+  article sans ses paragraphes numérotés ; un paragraphe restitué en partie
+  (résumé, extrait) va en « non récupérées », sauf lecture ciblée.
+- `SKILL.md` §5.3, « Termes de la restitution » (P2, K1) : deux paragraphes
+  reçus ne se résument pas sous un même verbe ; une obligation ne devient
+  pas une faculté, ni l'inverse.
+- `SKILL.md` §5.3, « Rubriques conditionnelles » (K3) : aucun numéro
+  d'article non reçu dans un intitulé de rubrique ou de trame.
+- `references/violations.md` (N52) : la formule « statut du CCAS » n'est
+  plus la sortie générique du responsable de traitement (remplacée par
+  « responsable de traitement concerné — RGPD, art. 4 point 7 et art. 26 ») ;
+  aucun fichier de la carte comme source d'une formule.
+- Autres corrections AJ et AK : non appliquées, doutes à trancher dans la
+  grille. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

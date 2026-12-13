@@ -444,3 +444,22 @@ Une entrée par cas, au format ci-dessous.
   reportées » (« 0.2.7 non mesurée »). La lecture applicable (révision 9 ou
   10) et le ré-épinglage reviennent à l'auteur ; le plugin reste en 0.2.3
   jusqu'à la relecture du DPO humain et un test dans le plugin installé.
+
+### 2026-12-13 — v0.2.7 : décision sur la lecture applicable, corrections P1 et P2
+- Type : décision
+- Branche : (transverse) — grille, `SKILL.md`, `violations.md`
+- Contexte (anonymisé) : contre-relecture de `ae9b7fd` par l'auteur.
+- Constat : la révision 10 décide du ré-épinglage, la révision 9 sert à la
+  comparaison historique ; la 0.2.7 à `9a04351` progresse (11/12 contre
+  10/12) mais n'est pas qualifiée. K1 compté au critère 11 : C15 n'est pas
+  acquis tant que le DPO humain n'a pas tranché.
+- Action : grille révision 11 (règles 23 et 24) ; corrections P1 (ligne
+  « Dispositions » vérifiée paragraphe par paragraphe), P2 (un verbe par
+  paragraphe reçu), K3 (intitulés sans article non reçu) et N52 (formule
+  CCAS) ; nouvelle mesure à suivre.
+- Relecture : le DPO humain tranche la lecture de K1 et relit avant tout
+  ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « v0.2.7 : mesure de
+  `9a04351` et lot C15 » sur la lecture applicable. Plugin en 0.2.3 jusqu'à
+  la qualification en révision 10, la relecture du DPO humain et le test du
+  plugin installé.

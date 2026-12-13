@@ -150,3 +150,11 @@ critère 5 (C12 e2) : non qualifiée. C14 et C15 réussis aux deux essais.
 La lecture applicable et le ré-épinglage restent des décisions de
 l'auteur, après relecture du DPO humain ; le plugin reste en 0.2.3
 d'ici là (`tests/comportement/resultats-9a04351.md`).
+
+Décision de l'auteur (2026-12-13, qui supersède le paragraphe précédent sur
+la lecture applicable) : la révision 10 décide du ré-épinglage, la révision 9
+sert à la comparaison historique (grille révision 11). La v0.2.7 à
+`9a04351` n'est donc pas qualifiée (11/12, un échec au critère 5). Les
+causes relevées (P1, K1, K3, N52) sont corrigées sur la branche, non
+mesurées ; plugin en 0.2.3 jusqu'à la qualification en révision 10, la
+relecture du DPO humain et le test du plugin installé.

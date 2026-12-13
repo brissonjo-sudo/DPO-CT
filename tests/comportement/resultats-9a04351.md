@@ -175,3 +175,24 @@ voisines des échecs passés.
     (K3).
   - **À trancher dans la grille** : D50, D3, D10, D15, D16, D31, D61, la
     ligne de régime et la gradation du risque.
+
+## 6. Décision de l'auteur (2026-12-13, contre-relecture de `ae9b7fd`)
+
+Cette section supersède, pour la décision, la lecture ouverte du §2.
+
+- **Lecture applicable** (grille révision 11, règle 23) : la révision 10
+  décide du ré-épinglage ; la révision 9 sert à la comparaison historique.
+  La v0.2.7 à `9a04351` n'est donc **pas qualifiée** : taux stable 11/12,
+  avec un échec au critère 5 en C12 e2. C'est une progression par rapport
+  aux deux lots de `68eeb47`, renotés à 10/12.
+- **C15** (règle 24, K1 compté au critère 11 à titre provisoire) : les deux
+  essais échouent au critère 11. C15 est hors taux et non bloquant. Il
+  n'est pas tenu pour acquis tant que le DPO humain n'a pas tranché cette
+  lecture.
+- **Plugin** : il reste en 0.2.3 jusqu'à trois conditions : la
+  qualification en révision 10, la relecture du DPO humain et le test du
+  plugin installé.
+- **Suite** : les causes P1 (C12 e2, ligne « Dispositions ») et P2 (K1), K3
+  et N52 sont corrigées sur la branche (`CHANGELOG.md` [0.2.7], « Modifié
+  après la mesure de `9a04351` »). Une nouvelle mesure suivra, de C01 à
+  C14 et de C15, en révision 11.
