@@ -69,7 +69,7 @@ mesure : `tests/comportement/resultats-e313fb2.md`, v0.2.7, deux essais
 par cas, révision 14 : taux stable 8/12, quatre échecs au critère 11,
 banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; contrôle
 ciblé suivant sur traces figées : `tests/comportement/resultats-02f2a4f-ciblee.md`,
-lot passé par abstention de C16 ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
+lot non passé après décision G11 ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
 
 ## Licence
 

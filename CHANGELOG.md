@@ -263,6 +263,21 @@ Contre-relecture de l'auteur sur la PR #9 (`86bf5af`).
   paragraphe borné restitué, art. 33.1 laissé en point alors que la trace le
   bornait (AO1 non exercé). Corrections AP proposées, non appliquées.
 
+### Modifié après le contrôle ciblé de `02f2a4f` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`d15f20a`).
+- `SKILL.md` §5.3 et §7 item 14 (AP1) : « phrases entières » de la
+  restitution ; une règle restituée avec toutes ses bornes s'énonce si la
+  demande l'appelle, un résumé « à relire » n'étant pas un motif
+  d'abstention ; une borne manquante, tronquée ou ambiguë laisse la règle en
+  point à vérifier. Restitution non numérotée : le corps suit la ligne
+  « Dispositions », un passage d'un paragraphe non identifiable reste un
+  point à vérifier (G11).
+- Banque `cas.json` version 5 : contrôles obligatoires C18 (bornes
+  présentes, restitution figée de C16) et C19 (borne manquante, copie
+  construite) ; grille **révision 17** (règles 37 à 39 : G11 tranché, C18
+  et C19, lot ciblé C16-C19). Renotation de `02f2a4f` : C17 e1 échoue, lot
+  non passé. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

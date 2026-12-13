@@ -220,3 +220,11 @@ critères 5, 7 et 11, règle 34 passée sous les lectures retenues ; C16 passe
 par abstention (art. 33.1 reçu laissé en point, AO1 non exercé). Campagne
 complète suspendue à la décision de l'auteur (AP1, doutes G10 à G13) ;
 plugin en 0.2.3 (`tests/comportement/resultats-02f2a4f-ciblee.md`).
+
+Contre-relecture de `d15f20a` (2026-12-13, qui supersède le paragraphe
+précédent) : G11 tranché en lecture stricte, renotation de `02f2a4f` (C17
+e1 échoue, lot ciblé non passé) ; AP1 appliqué (règle restituée avec toutes
+ses bornes, ou point à vérifier si une borne manque) ; grille révision 17 :
+contrôles obligatoires C18 (bornes présentes, abstention = échec) et C19
+(borne manquante), lot ciblé C16-C19 avant toute campagne. Non mesurés ;
+plugin en 0.2.3.

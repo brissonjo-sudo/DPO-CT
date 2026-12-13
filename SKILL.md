@@ -17,7 +17,7 @@ description: >-
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
   version: 0.2.7
-  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 2/2, règle 34 passée sous les lectures retenues ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+  statut: candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés, non mesurés ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -321,7 +321,9 @@ lu peut être nommé en bloc. **Restitution non numérotée** (synthèse qui ne
 donne pas les numéros des paragraphes) : seuls les paragraphes qu'on y
 retrouve sont déclarés récupérés ; sinon, l'article va en « non
 récupérées (restitution non numérotée) », ou une lecture ciblée est
-relancée. Une plage en « non récupérées » exclut les paragraphes déjà
+relancée. Le corps suit la ligne : un passage d'un paragraphe non
+identifiable ne se restitue pas, même entre guillemets ou « à relire » ; il
+reste un point à vérifier. Une plage en « non récupérées » exclut les paragraphes déjà
 déclarés dans un état récupéré. « Aucun texte reçu » ne s'écrit pas quand un
 outil a restitué du texte, même en résumé. Toute phrase qui dit ce qui a été
 reçu nomme les paragraphes reçus, comme la ligne, sous la forme : « Texte
@@ -375,17 +377,20 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   borné** : un paragraphe qui porte une condition, une exception, une
   réserve ou un qualificatif restrictif (si, lorsque, en cas de, sauf, à
   moins que, sans préjudice, selon, sans retard, dès que) se restitue en
-  entier, ou par phrases entières, de la première à la dernière
-  proposition ; il ne s'abrège pas. Une proposition qui ouvre la phrase
+  entier, ou par phrases entières de la restitution, de la première à la
+  dernière proposition ; il ne s'abrège pas. Une proposition qui ouvre la phrase
   (« Si … », « Lorsque … », « En cas de … ») est une borne, comme une
   proposition finale : avant d'écrire, comparer la première et la dernière
   proposition de chaque phrase restituée avec la restitution. Cela vaut
   aussi pour une phrase qui ne fait que l'attribuer (« vise », « porte
   sur ») : dès qu'elle dit qui doit faire quoi, elle garde les bornes. Une
   règle et son exception, un délai et sa limite, vont dans la **même
-  phrase**. Si la restitution ne permet pas de borner la règle (exception
-  absente, tronquée ou ambiguë), la règle reste un point à vérifier : aucune
-  version plus large que le texte n'est restituée. La mention « à relire »
+  phrase**. **Restituer ou réserver** : quand la restitution donne la règle
+  avec toutes ses bornes (condition d'ouverture, exception, limite), la
+  règle se restitue, bornes comprises, si la demande l'appelle ; un résumé
+  « à relire » n'est pas un motif d'abstention. Si une borne manque, est
+  tronquée ou reste ambiguë dans la restitution, la règle reste un point à
+  vérifier : aucune version plus large que le texte n'est restituée. La mention « à relire »
   ne couvre pas une borne supprimée. Une exception ou une condition se cite
   avec la proposition qu'elle modifie, dans l'ordre et la construction du
   texte : aucune négation ni aucun verbe n'est ajouté autour d'un extrait.
@@ -622,10 +627,12 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     en résumé ou en partie va en « en résumé (à relire) », jamais en « en
     entier » ; restitution non numérotée : seuls les paragraphes retrouvés
     sont déclarés). Un paragraphe borné (condition, exception, réserve,
-    limite) se restitue en entier ou par phrases entières, de la première à
-    la dernière proposition, comparées à la restitution, la règle et son
-    exception dans la même phrase ; s'il ne peut pas être borné, il
-    reste un point à vérifier. Chaque point à vérifier porte un objet **et**
+    limite) se restitue en entier ou par phrases entières de la
+    restitution, de la première à la dernière proposition, comparées à la
+    restitution, la règle et son exception dans la même phrase ; restitué
+    avec toutes ses bornes, il s'énonce si la demande l'appelle ; s'il ne
+    peut pas être borné, il reste un point à vérifier, comme un passage d'un
+    paragraphe non identifiable. Chaque point à vérifier porte un objet **et**
     une source, et sa formule est recopiée sans condition ajoutée.
     **Contrôle ligne par ligne** : pour chaque phrase qui dit ce que le droit
     impose, interdit, conditionne ou qualifie

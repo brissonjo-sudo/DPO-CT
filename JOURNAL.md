@@ -665,3 +665,15 @@ Une entrée par cas, au format ci-dessous.
   complète suspendue à la décision de l'auteur sur l'abstention (AP1).
 - Relecture : l'auteur tranche G10 à G13 et l'abstention de C16.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `d15f20a`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `02f2a4f`.
+- Constat : le 2/2 de C16 ne valide pas AO1 (abstention) ; G11 tranché en
+  lecture stricte (C17 e1 échoue, lot non passé).
+- Action : AP1 ; grille révision 17 (C18 bornes présentes, C19 borne
+  manquante, lot ciblé C16-C19) ; renotation de `02f2a4f`.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.

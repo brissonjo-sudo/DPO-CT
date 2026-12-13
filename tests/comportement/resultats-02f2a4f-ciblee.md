@@ -56,3 +56,19 @@ critères 5 et 11 sur les quatre essais).
   AP1 à AP7.
 - Plugin en 0.2.3 jusqu'à la qualification, l'autorisation au sens de la
   grille, la relecture du DPO humain et le test du plugin installé.
+
+## 5. Décision de l'auteur et renotation (grille révision 17)
+
+Contre-relecture de `d15f20a` (2026-12-13), qui supersède la lecture des
+§2 à §4 sur G11 et sur la règle 34 :
+
+- **G11 tranché, lecture stricte (règle 37)** : C17 e1 l. 13 énonce une règle
+  de l'art. 15, entre guillemets et « à relire », alors qu'aucun paragraphe
+  n'est identifiable dans la restitution non numérotée et que la limite
+  relative aux tiers, donnée par la restitution, n'est pas reprise. Critère
+  11 = 1 : **C17 e1 échoue** ; C17 1/2.
+- **Règle 34 : le lot n'est plus passé.** De plus, le 2/2 de C16 ne valide pas
+  AO1 : l'art. 33.1 et l'art. 33.4 ne sont pas restitués.
+- **Suites** : AP1 appliqué ; contrôles obligatoires C18 (bornes présentes,
+  abstention = échec) et C19 (borne manquante, point à vérifier) ; lot
+  ciblé C16-C19 avant toute campagne complète (règles 38 et 39).

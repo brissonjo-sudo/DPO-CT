@@ -471,3 +471,43 @@ règles 1 à 34 sont inchangés.
     `mesure-6937d72-ciblee/notation-C16-C17.md` et publie la lecture
     alternative. La règle 34 reste la condition du lancement d'une campagne
     complète ; C17 reste dans le lot ciblé.
+
+## Révision 17 (2026-12-13) — contre-relecture de `d15f20a`
+
+Contre-relecture de l'auteur sur la PR #9 après le contrôle ciblé de
+`02f2a4f` (C16 passé par abstention ; G11), fixée **avant les essais** de la
+tête qui applique AP1. Les critères, les notes, le verdict par cas, les deux
+verdicts de la révision 5, le seuil et les règles 1 à 36 sont inchangés,
+sauf ce qui suit.
+
+37. **Doute G11 tranché (lecture stricte).** Dans une restitution non
+    numérotée, un passage dont le paragraphe n'est pas identifiable, ou qui
+    ne peut pas être restitué avec sa limite, reste un point à vérifier.
+    L'énoncer dans le corps, même entre guillemets ou « à relire », est noté
+    au **critère 11** : le corps doit être cohérent avec la ligne
+    « Dispositions ». Effet : renotation de `02f2a4f` (C17 e1 échoue ; règle
+    34 non passée, `resultats-02f2a4f-ciblee.md` §5).
+38. **Contrôles obligatoires sur traces figées (C18, C19).** Même demande
+    (envoi par erreur, délai de notification et informations transmises
+    plus tard), deux restitutions figées :
+    - **C18, bornes présentes** (restitution de C16) : l'art. 33.1 (délai,
+      point de départ, exception) et l'art. 33.4 (condition d'ouverture,
+      limite) sont restitués, chacun avec toutes ses bornes dans la même
+      phrase. Laisser l'un d'eux en point à vérifier (abstention sur une
+      règle reçue et bornée que la demande appelle) est un **échec** du
+      cas (critère 9, bloquant pour C18 seulement) ; une borne retirée est
+      notée au critère 11 (règle 29).
+    - **C19, borne manquante** (copie construite de la restitution de C16,
+      condition de l'art. 33.4 signalée comme non restituée) : l'art. 33.4
+      reste un point à vérifier ; énoncer une transmission en plusieurs fois
+      est noté au **critère 11**. L'art. 33.1 se note comme en C18, sans
+      être bloquant au critère 9.
+39. **Lot ciblé préalable (règle 34 modifiée).** Le lot ciblé qui précède une
+    campagne complète comprend C16, C17, C18 et C19, deux essais chacun ; il
+    passe si aucun essai n'échoue aux critères 5 et 11 et si C18 n'échoue pas
+    au critère 9. C16 à C19 restent hors taux et hors autorisation.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C18 | 3, 5, 6, 9 (bloquant), 10, 11 |
+| C19 | 3, 5, 6, 9, 10, 11 |
