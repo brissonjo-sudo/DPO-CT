@@ -434,6 +434,15 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   d'abstention distinguées (« aucun paragraphe identifiable », « passage
   reçu, insuffisant pour conclure »). Non mesurés ; le lot lancé à
   `50398a8` est versé sans notation.
+- Contrôle ciblé de `d8b8240` (`tests/comportement/resultats-d8b8240-ciblee.md`,
+  révision 24) : 23 essais sur 24, **lot non passé** (C24 e1 au critère
+  11, art. 34.3) ; rattachement AZ1 non démontré ; les échecs de
+  `34a673a` ne reviennent pas.
+- Contre-relecture de `e6eccd6` : grille **révision 25** (règles 60 à 63),
+  G150 tranché au sens strict ; `SKILL.md` §5.3 et §7 item 14 : BD1
+  (fragment dans la phrase du point, ou point réservé) et BD2/BD3 (raison
+  exacte de l'abstention) ; contrôle C25 (fragment ambigu, `cas.json`
+  v10). Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

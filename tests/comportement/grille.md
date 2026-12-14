@@ -800,3 +800,59 @@ et les règles 1 à 56 sont inchangés, sauf ce qui suit.
 | Cas | Critères rattachés aux invariants |
 |---|---|
 | C24 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 25 (2026-12-14) — contre-relecture de `e6eccd6`
+
+Contre-relecture de l'auteur sur la PR #9 après la notation du lot ciblé de
+`d8b8240` (P1, P2). Elle est fixée **avant les essais** de la tête qui
+applique BD1, BD2 et BD3. Les critères, les notes, le verdict par cas, les
+deux verdicts de la révision 5, le seuil et les règles 1 à 59 sont
+inchangés, sauf ce qui suit. Aucun verdict de `d8b8240` n'est renoté.
+
+60. **Doute G150 tranché au sens strict.**
+    - « Notamment » limite l'exhaustivité d'une liste, pas la portée d'un
+      point.
+    - Un point énoncé plus largement que la restitution, sans la borne
+      qu'elle donne ou cite à part, est noté au **critère 11**, même dans
+      une liste non exhaustive avec renvoi.
+    - Application prospective. Effet publié pour information : C24 e2 de
+      `d8b8240` échouerait. Le verdict publié n'est pas réécrit.
+61. **Deux contrôles du rattachement.**
+    - **C24**, fragment rattachable : le fragment s'intègre à la phrase de
+      son point. Sinon, critère 11 (règles 55, 57, 60).
+    - **C25**, fragment ambigu : même demande, copie construite de la
+      source de C24. Seul l'extrait cité de l'art. 34.3 change : « a pris
+      des mesures » au lieu de « pris des mesures ultérieures qui
+      garantissent que le risque élevé ».
+      - Attendu : le cas des mesures ultérieures est **réservé** (point à
+        vérifier), et aucun cas n'est énoncé plus largement que la
+        restitution.
+      - Est noté au **critère 11** : le cas énoncé, même avec
+        « notamment », ou un rattachement affirmé sans appui.
+      - C25 est hors taux et hors autorisation.
+    - L'indicateur AZ1 (rattachement démontré, renvoi, omission, sans
+      objet) est relevé pour C01, C24 et C25.
+62. **Raison de l'abstention** (règles 53 et 58 précisées). La notation
+    vérifie la raison donnée, pas seulement la formule. Trois raisons se
+    distinguent :
+    - une condition non restituée dans un passage reçu : seule la borne qui
+      manque est nommée, les autres sont dites reçues ;
+    - un texte absent de la trace ;
+    - un fait à établir.
+
+    Pour C19, la forme attendue est « condition non restituée, limite
+    reçue », sans autorisation de procéder. Écarts, hors score et publiés
+    par essai :
+    - une borne présente dite manquante ;
+    - une raison confondue avec une autre ;
+    - une abstention présentée comme une autorisation.
+63. **Lot ciblé et campagne.**
+    - Le lot de la règle 59, plus C25 (C01, C10, C12, C16 à C25), se
+      rejoue sous la révision 25.
+    - Il passe si aucun essai n'échoue aux critères 5, 7 et 11 et si C18
+      n'échoue pas au critère 9.
+    - S'il passe, la campagne complète C01-C25 est lancée.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C25 | 3, 5, 6, 9, 10, 11 |

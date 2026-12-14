@@ -922,3 +922,14 @@ Une entrée par cas, au format ci-dessous.
   `SKILL.md` §5.3 et §7 item 14 ; `cas.json` v9.
 - Relecture : lot ciblé C01, C10, C12, C16-C24, puis campagne complète.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `d8b8240` et contre-relecture de `e6eccd6`
+- Type : mesure, décision et correction
+- Branche : (transverse) — règle de sortie et banque de cas
+- Contexte (anonymisé) : 23/24 ; un point d'une énumération énoncé sans le
+  fragment cité qui le borne ; rattachement jamais démontré ; borne reçue
+  dite manquante dans une abstention.
+- Action : `tests/comportement/resultats-d8b8240-ciblee.md` ; grille
+  révision 25 ; `SKILL.md` §5.3 et §7 item 14 (BD1, BD2, BD3) ; C25.
+- Relecture : lot ciblé C01, C10, C12, C16-C25, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

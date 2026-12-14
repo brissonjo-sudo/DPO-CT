@@ -341,3 +341,12 @@ de `13a994b` ; ligne de confiance à deux situations d'abstention) ;
 corrections non mesurées ; lot lancé à `50398a8` versé sans notation.
 Suite : lot ciblé C01, C10, C12, C16-C24, puis campagne complète C01-C24
 s'il passe. Plugin en 0.2.3.
+
+Contrôle ciblé de `d8b8240` (2026-12-14, révision 24, qui supersède les
+paragraphes précédents sur la mesure et les suites) : 23 essais sur 24,
+**lot non passé** (C24 e1 au critère 11, art. 34.3 ; rattachement non
+démontré) ; puis contre-relecture de `e6eccd6` : grille révision 25 (G150
+strict, C25 à fragment ambigu, raison exacte de l'abstention), BD1 à BD3
+appliqués, non mesurés. Suite : lot ciblé C01, C10, C12, C16-C25, puis
+campagne complète s'il passe. Plugin en 0.2.3
+(`tests/comportement/resultats-d8b8240-ciblee.md`).
