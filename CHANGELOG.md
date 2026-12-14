@@ -378,6 +378,13 @@ Décision de l'utilisateur (« Je confirme la règle 43 »).
 - `SKILL.md` §5.3 et §7 item 14 (AT1) : obligation, délai, point de départ
   et exception en une seule phrase, même quand la restitution les donne en
   deux phrases ; ce découpage n'est pas recopié. Non mesuré.
+- Contrôle ciblé de `34a673a` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-34a673a-ciblee.md`, révision 21) : C16 à
+  C21 réussis aux deux essais, aucun échec aux critères 5, 7 et 11, C18
+  réussi au critère 9 ; **règle 45 passée** sous les lectures retenues.
+  AT1 tient (art. 33.1 en une phrase avec l'obligation, 8 restitutions sur
+  8). Passage fragile (G60, G61, G62, G64, D64). Corrections AU1 à AU7
+  proposées, non appliquées ; campagne complète C01-C21 lancée.
 
 ## [0.2.6] — 2026-12-11
 

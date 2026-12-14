@@ -839,3 +839,15 @@ Une entrée par cas, au format ci-dessous.
 - Action : `SKILL.md` §5.3 et §7 item 14.
 - Relecture : lot ciblé C16-C21, puis campagne complète.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `34a673a`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot ciblé C16-C21 sous la grille révision 21,
+  après AT1.
+- Constat : 12/12 sous les lectures retenues ; AT1 tient (8/8) ; passage
+  fragile (G60, G61, G62, G64, D64).
+- Action : `tests/comportement/resultats-34a673a-ciblee.md` ; corrections
+  AU1 à AU7 proposées, non appliquées ; campagne complète C01-C21 lancée.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.

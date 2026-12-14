@@ -296,3 +296,10 @@ règle 50) ; AT1 appliqué (obligation, délai, point de départ et exception
 en une seule phrase, sans recopier le découpage de la restitution), non
 mesuré ; AT2 à AT7 soumis à l'auteur. Suite : lot ciblé C16-C21, puis
 campagne complète C01-C21 s'il passe. Plugin en 0.2.3.
+
+Contrôle ciblé de `34a673a` (2026-12-14, révision 21, qui supersède le
+paragraphe précédent sur la mesure) : C16 à C21 réussis 2/2, aucun échec
+aux critères 5, 7 et 11, C18 réussi au critère 9 : **règle 45 passée**
+sous les lectures retenues, passage fragile (G60, G61, G62, G64, D64). AT1
+tient (8/8). Campagne complète C01-C21 lancée ; corrections AU1 à AU7
+soumises ; plugin en 0.2.3 (`tests/comportement/resultats-34a673a-ciblee.md`).
