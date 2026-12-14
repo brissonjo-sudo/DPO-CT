@@ -280,3 +280,12 @@ précédent) : grille révision 20 :
 Alerte sans conséquence présumée, provenance d'une trace et point de départ
 restitué corrigés, non mesurés. Suite : lot ciblé C16-C21, puis campagne
 complète C01-C21 s'il passe. Plugin en 0.2.3.
+
+Contrôle ciblé de `434186f` (2026-12-14, révision 20, qui supersède le
+paragraphe précédent sur la mesure) : C16 à C19 et C21 réussis 2/2, C20
+1/2 ; **lot non passé** (11/12) : C20 e1 énonce l'obligation de notifier
+sans son exception, délai et exception dans la phrase suivante (critère
+11, règle 43, doute G50). Alerte, provenance et point de départ tiennent.
+Campagne complète non lancée ; G50 (règle 43 étendue à l'obligation, ou
+limitée au délai) et corrections AT1 à AT7 soumis à l'auteur ; plugin en
+0.2.3 (`tests/comportement/resultats-434186f-ciblee.md`).

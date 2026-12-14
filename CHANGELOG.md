@@ -360,6 +360,14 @@ l'utilisateur.
   - règle 49 : lot ciblé puis campagne complète.
 
   Renotation de `fd58ae3` : C17 e1 échoue, lot non passé (11/12). Non mesuré.
+- Contrôle ciblé de `434186f` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-434186f-ciblee.md`, révision 20) : C16 à
+  C19 et C21 réussis aux deux essais, C20 1/2 ; **lot non passé** (11/12) :
+  C20 e1 énonce l'obligation de notifier dans une phrase, et le délai avec
+  son exception dans la suivante (critère 11, règle 43, doute G50). Alerte,
+  provenance et point de départ tiennent (aucune alerte avec conséquence,
+  aucun écart de provenance, aucune remise en doute). Corrections AT1 à AT7
+  proposées, non appliquées ; campagne complète non lancée.
 
 ## [0.2.6] — 2026-12-11
 

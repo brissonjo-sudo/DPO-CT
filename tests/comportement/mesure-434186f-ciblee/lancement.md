@@ -23,7 +23,7 @@ recherche, restitution copiée dans `./sources/`, outils `Read`, `Glob`,
 - Extraction : `PYTHONUTF8=1 python3 -I traces_stream.py <chemin absolu de
   l'essai>`, puis `gzip -n` des flux ; `runs/` supprimé, `runs.tar.gz`
   conservé. Chaque session a lu son fichier `./sources/` (`Read`) ; outils
-  appelés : `Read`, `Glob` dans six sessions et `Grep` dans une ; aucun
+  appelés : `Read`, `Glob` dans sept sessions et `Grep` dans une ; aucun
   WebFetch.
 - Confidentialité : aucun nom d'utilisateur ni chemin de profil dans les
   fichiers versés.

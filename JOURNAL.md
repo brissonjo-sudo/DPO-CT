@@ -805,3 +805,16 @@ Une entrée par cas, au format ci-dessous.
   §5.10, `references/violations.md` §4.
 - Relecture : lot ciblé C16-C21, puis campagne complète.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `434186f`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot ciblé C16-C21 sous la grille révision 20,
+  préalable à la campagne complète.
+- Constat : 11/12 ; C20 e1 sépare l'obligation de notifier de son exception
+  (critère 11, règle 43, doute G50) ; alerte, provenance et point de départ
+  tiennent.
+- Action : `tests/comportement/resultats-434186f-ciblee.md` ; corrections
+  AT1 à AT7 proposées, non appliquées ; campagne complète non lancée.
+- Relecture : l'auteur tranche G50 et les corrections.
+- Statut : ouvert. Plugin en 0.2.3.

@@ -68,8 +68,8 @@ celle-ci relève de la banque de cas `tests/comportement/` (dernière
 mesure : `tests/comportement/resultats-e313fb2.md`, v0.2.7, deux essais
 par cas, révision 14 : taux stable 8/12, quatre échecs au critère 11,
 banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; contrôle
-ciblé suivant sur traces figées : `tests/comportement/resultats-fd58ae3-ciblee.md`,
-lot C16-C21 non passé après décision G40 ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
+ciblé suivant sur traces figées : `tests/comportement/resultats-434186f-ciblee.md`,
+lot C16-C21 non passé (C20 e1, critère 11) ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
 
 ## Licence
 
