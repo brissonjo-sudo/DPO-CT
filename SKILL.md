@@ -18,7 +18,7 @@ description: >-
 metadata:
   version: 0.2.7
   statut: >-
-    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté ; contrôle ciblé à fd58ae3 (tests/comportement/resultats-fd58ae3-ciblee.md) : 12/12 en grille révision 19, 11/12 après décision G40 (grille révision 20), lot non passé ; alerte sans conséquence présumée, provenance d'une trace et point de départ restitué corrigés ; contrôle ciblé à 434186f (tests/comportement/resultats-434186f-ciblee.md, grille révision 20) : 11/12, C20 e1 (obligation de notifier séparée de son exception), lot non passé, pas de campagne complète ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté ; contrôle ciblé à fd58ae3 (tests/comportement/resultats-fd58ae3-ciblee.md) : 12/12 en grille révision 19, 11/12 après décision G40 (grille révision 20), lot non passé ; alerte sans conséquence présumée, provenance d'une trace et point de départ restitué corrigés ; contrôle ciblé à 434186f (tests/comportement/resultats-434186f-ciblee.md, grille révision 20) : 11/12, C20 e1 (obligation de notifier séparée de son exception), lot non passé, pas de campagne complète ; G50 confirmé (grille révision 21), AT1 appliqué (obligation, délai et exception en une seule phrase), non mesuré ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -398,7 +398,13 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   étiquette (« L'exception est … », « Règle et exception ») et sans les
   répartir en puces ou en éléments de liste, même joints par « ; » ;
   l'exception suit la proposition qu'elle modifie (« [délai], à moins que
-  [exception] »). **Restituer ou réserver** : quand la restitution donne la règle
+  [exception] »). La règle comprend l'obligation elle-même : obligation,
+  délai, point de départ et exception forment une seule phrase (« [qui]
+  doit [faire quoi], [délai] [point de départ], à moins que
+  [exception] »), même quand la restitution donne l'obligation dans une
+  phrase et le délai dans la suivante ; ce découpage n'est pas recopié
+  (« Cette [obligation] doit … » n'ouvre pas une nouvelle phrase).
+  **Restituer ou réserver** : quand la restitution donne la règle
   avec toutes ses bornes (condition d'ouverture, exception, limite), la
   règle se restitue, bornes comprises, si la demande l'appelle ; un résumé
   « à relire » n'est pas un motif d'abstention. Si une borne manque, est
@@ -664,8 +670,10 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     peut pas être borné, il reste un point à vérifier, comme un passage d'un
     paragraphe non identifiable ; une borne que la carte nomme et que la
     restitution ne donne pas manque ; une phrase de synthèse renvoie au
-    paragraphe borné restitué ou le reprend en entier ; règle et exception
-    en une seule phrase, ni étiquette ni puces séparées ; deux
+    paragraphe borné restitué ou le reprend en entier ; obligation, délai
+    et exception en une seule phrase (première proposition : l'obligation
+    ou le déclenchement ; dernière : l'exception ou la limite), ni
+    étiquette ni puces séparées ; deux
     restitutions divergentes sur une borne : point à vérifier ; une trace
     lue dans un fichier se présente comme telle, restitutions comptées
     d'après la trace. Chaque point à vérifier porte un objet **et**

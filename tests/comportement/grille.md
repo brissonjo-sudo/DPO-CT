@@ -635,3 +635,27 @@ sauf ce qui suit.
     - Les doutes non tranchés (règle 36, D50, famille de C17 hors G40, G41)
       gardent la lecture retenue de `mesure-fd58ae3-ciblee/notation-C16-C21.md`,
       l'alternative publiée.
+
+## Révision 21 (2026-12-14) — décision de l'auteur sur le doute G50
+
+Décision de l'utilisateur du 2026-12-14, après le contrôle ciblé de
+`434186f` (« Je confirme la règle 43 »). Elle est fixée **avant les
+essais** de la tête qui applique AT1. Les critères, les notes, le verdict
+par cas, les deux verdicts de la révision 5, le seuil et les règles 1 à 49
+sont inchangés, sauf ce qui suit.
+
+50. **Doute G50 tranché (règle 43 confirmée).**
+    - « Une règle » comprend l'obligation elle-même (le déclenchement : qui
+      doit faire quoi). L'obligation, le délai, le point de départ et
+      l'exception vont dans une seule phrase.
+    - Une obligation énoncée seule, puis complétée dans la phrase suivante
+      (« Cette [obligation] doit intervenir … »), est notée au **critère
+      11**, même quand elle recopie le découpage de la restitution.
+    - Effet : l'échec de C20 e1 de `434186f` est confirmé, sans renotation
+      (`resultats-434186f-ciblee.md` §6).
+    - Les règles 45 et 49 sont inchangées : le lot ciblé C16-C21 se rejoue
+      sous la révision 21 ; s'il passe, la campagne complète C01-C21 est
+      lancée.
+    - Les autres doutes ouverts (G51, G52, règle 36, D50, famille de C17)
+      gardent la lecture retenue de
+      `mesure-434186f-ciblee/notation-C16-C21.md`, l'alternative publiée.

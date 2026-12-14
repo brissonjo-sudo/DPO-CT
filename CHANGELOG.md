@@ -369,6 +369,16 @@ l'utilisateur.
   aucun écart de provenance, aucune remise en doute). Corrections AT1 à AT7
   proposées, non appliquées ; campagne complète non lancée.
 
+### Modifié après le contrôle ciblé de `434186f` (2026-12-14)
+Décision de l'utilisateur (« Je confirme la règle 43 »).
+- Grille **révision 21** (règle 50) : G50 tranché, l'obligation elle-même
+  est une règle au sens de la règle 43 ; une obligation énoncée seule puis
+  complétée dans la phrase suivante = critère 11. Échec de C20 e1 de
+  `434186f` confirmé, sans renotation.
+- `SKILL.md` §5.3 et §7 item 14 (AT1) : obligation, délai, point de départ
+  et exception en une seule phrase, même quand la restitution les donne en
+  deux phrases ; ce découpage n'est pas recopié. Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

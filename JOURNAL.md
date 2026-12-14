@@ -818,3 +818,24 @@ Une entrée par cas, au format ci-dessous.
   AT1 à AT7 proposées, non appliquées ; campagne complète non lancée.
 - Relecture : l'auteur tranche G50 et les corrections.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — doute G50 tranché
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : échec de C20 e1 au contrôle ciblé de `434186f`.
+- Constat : la règle 43 visait-elle l'obligation de notifier, ou le seul
+  délai ?
+- Action : règle 43 confirmée (« Je confirme la règle 43 ») ; grille
+  révision 21, règle 50 ; échec de C20 e1 confirmé.
+- Relecture : l'auteur.
+- Statut : tranché. Plugin en 0.2.3.
+
+### 2026-12-14 — obligation, délai et exception en une phrase (AT1)
+- Type : correction
+- Branche : (transverse) — `SKILL.md`
+- Contexte (anonymisé) : suite de la décision G50.
+- Constat : une réponse recopie le découpage de la restitution (obligation
+  dans une phrase, délai et exception dans la suivante).
+- Action : `SKILL.md` §5.3 et §7 item 14.
+- Relecture : lot ciblé C16-C21, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

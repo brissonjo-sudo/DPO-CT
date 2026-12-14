@@ -289,3 +289,10 @@ sans son exception, délai et exception dans la phrase suivante (critère
 Campagne complète non lancée ; G50 (règle 43 étendue à l'obligation, ou
 limitée au délai) et corrections AT1 à AT7 soumis à l'auteur ; plugin en
 0.2.3 (`tests/comportement/resultats-434186f-ciblee.md`).
+
+Décision de l'utilisateur sur G50 (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : règle 43 confirmée (grille révision 21,
+règle 50) ; AT1 appliqué (obligation, délai, point de départ et exception
+en une seule phrase, sans recopier le découpage de la restitution), non
+mesuré ; AT2 à AT7 soumis à l'auteur. Suite : lot ciblé C16-C21, puis
+campagne complète C01-C21 s'il passe. Plugin en 0.2.3.

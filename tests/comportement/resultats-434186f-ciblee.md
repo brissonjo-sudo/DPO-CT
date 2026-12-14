@@ -104,3 +104,16 @@ passerait (12/12) ; la notation propose de confirmer G50 (AT1, AT7).
 - **Plugin** : en 0.2.3 jusqu'à la qualification sur une campagne complète,
   l'autorisation au sens de la grille, la relecture du DPO humain et le
   test du plugin installé.
+
+## 6. Décision de l'auteur (grille révision 21)
+
+Décision de l'utilisateur du 2026-12-14 (« Je confirme la règle 43 ») :
+**G50 tranché** (règle 50). L'obligation de notifier est une règle au sens
+de la règle 43 : elle porte son exception dans la même phrase. L'échec de
+C20 e1 au critère 11 est confirmé ; le lot reste non passé (11/12).
+
+Suites : AT1 appliqué au skill (obligation, délai, point de départ et
+exception en une seule phrase, sans recopier le découpage de la
+restitution) ; AT2 à AT7 restent soumis à l'auteur ; lot ciblé C16-C21
+rejoué sous la révision 21, puis campagne complète s'il passe. Plugin en
+0.2.3.
