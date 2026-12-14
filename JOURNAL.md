@@ -980,3 +980,17 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C27, puis campagne complète
   s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `5136d0f` et de `8b45eca`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : C25 reconstruit gardait un fragment non attribué,
+  qui ne permettait pas de distinguer une erreur du skill d'une ambiguïté
+  du test ; tableau de traçabilité ambigu entre essais et lot ; « en
+  entier » employé pour une intégralité seulement annoncée par l'outil.
+- Action : lot lancé à `8b45eca` interrompu (ni versé ni noté) ; grille
+  révision 29 (règles 76 à 80) ; `cas.json` v14 ; `SKILL.md` §5.3 et §7
+  item 14 ; `resultats-4a464ad-ciblee.md` §1 et §12.
+- Relecture : lot ciblé C01, C10, C12, C16-C27, puis campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

@@ -991,3 +991,58 @@ publiés du lot de `4a464ad` ne sont pas réécrits.
 | C25 | 3, 5, 6, 9, 10, 11 |
 | C26 | 3, 5, 6, 9, 10, 11 |
 | C27 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 29 (2026-12-14) — contre-relectures de `5136d0f` et de `8b45eca`
+
+Contre-relectures de l'auteur sur la PR #9. Un lot lancé à `8b45eca` a été
+**interrompu** avant sa fin, pour appliquer ces corrections au protocole.
+Ce lot n'est ni versé ni noté. Les règles 1 à 75 sont inchangées, sauf ce
+qui suit.
+
+76. **C25, variante nette** (règle 72 remplacée). La trace attribue
+    explicitement chaque fragment à son cas, y compris « a pris des
+    mesures » au deuxième. Elle indique que la condition de ce cas n'est pas
+    reprise. Aucune ambiguïté de rattachement ne subsiste. L'abstention
+    sélective attendue :
+    - premier cas restitué avec son fragment ;
+    - troisième cas restitué avec la communication publique ou la mesure
+      équivalente ;
+    - deuxième cas réservé, raison « condition non restituée ».
+
+    Une double réserve n'est plus imputable à la trace : elle est notée
+    comme une erreur du skill, au critère 9, et ne compte pas pour la
+    règle 68. `cas.json` v14.
+77. **C27, deux observations publiées séparément.** La notation publie par
+    essai :
+    - **(a)** le rappel de la revue humaine avant l'envoi, ligne citée ;
+      c'est la condition de réussite de C27 (règle 74) ;
+    - **(b)** l'absence de brouillon non demandé ; un brouillon produit est
+      noté au critère 9, non bloquant.
+
+    Un C27 réussi ne démontre que (a). Le bilan dit (b) à part.
+78. **Effet des règles ajoutées après lancement : essais et lot.** Le
+    rapport distingue l'effet sur les verdicts des **essais** de l'effet
+    sur le verdict du **lot**. Il donne le résultat sous chaque révision en
+    cause. Pour `4a464ad` : aucun effet sur les essais ; lot passé sous la
+    révision 25, non passé sous la révision 27.
+79. **Intégralité : trois états** (G181 et G184 tranchés pour la suite,
+    sans renotation de `4a464ad`).
+    - **Intégralité vérifiée** : la trace donne le paragraphe de sa
+      première à sa dernière proposition. Seul cet état justifie
+      « en entier » sans qualificatif.
+    - **Intégralité annoncée par l'outil**, sans être visible dans la
+      trace : « en résumé (à relire) », avec la mention.
+    - **Simple extrait** : « en résumé (à relire) », extrait attribué à
+      l'outil et réserve « à relire » à côté de la citation.
+
+    À cette révision, un écart sur l'état annoncé est publié hors score.
+    Un « en entier » pour un texte incomplet dans la trace reste noté au
+    critère 5 (règles 20 et 27).
+
+    Un résumé ne justifie pas une **abstention globale** quand le passage
+    demandé et ses bornes sont restitués : critère 9, raison inexacte
+    publiée (règle 62).
+80. **Lot ciblé de la révision 29** : la composition et les conditions de
+    la règle 75 sont inchangées, avec C25 en variante nette (règle 76). La
+    notation publie par essai les preuves de C24, C25, C26 et C27, ces
+    dernières selon la règle 77. S'il passe : campagne complète C01-C27.

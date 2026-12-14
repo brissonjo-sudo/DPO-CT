@@ -382,3 +382,12 @@ incertitude limitée au deuxième cas ; C26 pour plusieurs rattachements
 plausibles ; C27 revue humaine sans livrable) ; `SKILL.md` et `cas.json`
 v13 modifiés, non mesurés. Suite : lot ciblé C01, C10, C12, C16-C27, puis
 campagne complète s'il passe. Plugin en 0.2.3.
+
+Contre-relectures de `5136d0f` et de `8b45eca` (2026-12-14, qui
+supersèdent le paragraphe précédent sur les suites) : lot lancé à `8b45eca`
+interrompu, ni versé ni noté ; grille révision 29 (C25 en variante nette :
+fragment attribué au deuxième cas, condition non restituée ; C27 en deux
+observations ; effet sur les essais et sur le lot ; intégralité en trois
+états) ; `SKILL.md` et `cas.json` v14 modifiés, non mesurés. Suite : lot
+ciblé C01, C10, C12, C16-C27, puis campagne complète s'il passe. Plugin en
+0.2.3.

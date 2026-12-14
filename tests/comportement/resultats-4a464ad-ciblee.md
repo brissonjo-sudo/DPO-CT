@@ -16,7 +16,8 @@ Le lot ciblé précède la campagne complète (règles 63, 64 et 68).
 | SHA exécuté | `4a464ad` ; les sessions lisent la banque v10 |
 | Grille de notation | révisions 1 à 27 |
 | Invariants modifiés après le lancement | C24 et C25 (v11), C23 (v12) |
-| Effet sur les verdicts | aucun |
+| Effet sur les verdicts des essais | aucun |
+| Effet sur le verdict du lot | **lot passé sous la révision 25** (règle 63 seule) ; **non passé sous les révisions 26 et 27** (règles 64 et 68) |
 
 Les révisions 26 et 27 ont été fixées après le lancement et avant toute
 lecture des réponses.
@@ -275,3 +276,21 @@ réussi. Plugin en 0.2.3, aucune fusion, aucun ré-épinglage.
   même sans livrable.
 
 Suite : lot ciblé C01, C10, C12, C16-C27. Plugin en 0.2.3.
+
+## 12. Contre-relectures de l'auteur sur `5136d0f` et `8b45eca` (2026-12-14)
+
+- **P1** : la condition positive de la règle 64 est maintenue. C25 est
+  reconstruit pour identifier sans équivoque le cas auquel appartient le
+  fragment, sans restituer sa condition. L'ancien C25 devient C26, contrôle
+  séparé d'ambiguïté entre deux cas. Son verdict publié est inchangé.
+- **P2** :
+  - le §1 distingue désormais l'effet sur les essais (aucun) de l'effet
+    sur le lot (passé en révision 25, non passé en révision 27) ;
+  - la distinction du §7 est retenue (grille révision 29, règle 79) : un
+    résumé ne justifie pas une abstention globale quand le passage demandé
+    et ses bornes sont restitués ;
+  - C27 publie séparément le rappel de la revue humaine et l'absence de
+    brouillon (règle 77).
+- **Lot interrompu** : le lot lancé à `8b45eca` est arrêté avant sa fin
+  pour appliquer la variante nette de C25 (règle 76). Il n'est ni versé ni
+  noté.

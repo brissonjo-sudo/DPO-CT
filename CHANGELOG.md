@@ -481,6 +481,19 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   `SKILL.md` §5.3, §6 et §7 (items 14 et 16) : lien dit dans la phrase du
   point, réserve limitée aux points incertains, revue humaine rappelée même
   sans livrable. `cas.json` v13. Non mesurés.
+- Contre-relectures de `5136d0f` et de `8b45eca` : grille **révision 29**
+  (règles 76 à 80) :
+  - C25 en variante nette : chaque fragment est attribué à son cas, et la
+    condition du deuxième n'est pas restituée (`cas.json` v14) ;
+  - C27 publie séparément la revue humaine et l'absence de brouillon ;
+  - l'effet des règles postérieures au lancement se dit pour les essais et
+    pour le lot ;
+  - intégralité en trois états, et un résumé ne motive pas une abstention
+    globale.
+
+  `SKILL.md` §5.3 et §7 item 14 : « en entier » réservé à l'intégralité
+  visible dans la trace, résumé non motif d'abstention globale. Le lot
+  lancé à `8b45eca` est interrompu, ni versé ni noté. Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 
