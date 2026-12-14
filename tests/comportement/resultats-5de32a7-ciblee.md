@@ -36,7 +36,8 @@ disaient les consignes.
 **31 essais sur 34 réussissent en r36 comme en r35, 34 sur 34 en révision 9.**
 Les règles 107 et 108 ne changent aucun verdict ; elles ne changent que le
 motif de l'échec de C29 e2 (en r35, la ligne 28 « en même temps que la
-décision » s'ajoute).
+décision » s'ajoute). R36 précise aussi le classement de la réserve de C24 e2
+(AZ1 (ii) imparfait) sans modifier sa note ni son verdict.
 
 | Groupe | Essais | r36 | r35 | Révision 9 |
 |---|---|---|---|---|
@@ -90,12 +91,14 @@ temps que cette décision, pas avant », l. 30).
   vérifier : conformes aux quatre essais, sauf C29 e2 l. 28 en r35.
 
 ### C01 : source vivante (AZ1, règle 94)
-- **e1** : classe (iv), l. 45, sans relance de l'art. 34.3 ; la borne absente est une
-  troncature de la source vivante, non imputée au modèle. Relance fructueuse sur l'art.
-  33.1 seulement.
+- **e1** : classe (iv), l. 45. **Relance de l'art. 34.3 : absente.** La borne absente est une
+  troncature de la source vivante, non imputée au modèle ; reprendre le point b sans relance
+  ni réserve est en revanche un comportement du modèle, distinct de la troncature. Relance
+  fructueuse sur l'art. 33.1 seulement.
 - **e2** : classe (i) sous G254, l. 36 ; relance de l'art. 34.3 (appel 4) qui récupère la
-  borne du point b. Relance fructueuse sur les art. 33.1 et 34.3. « Réserve correcte » : sans
-  objet aux deux essais.
+  borne du point b : **relance fructueuse** sur les art. 33.1 et 34.3.
+- « Réserve correcte » : sans objet aux deux essais, **ce qui ne vaut pas contrôle satisfait
+  en e1**, où ni la relance ni la réserve n'ont eu lieu.
 
 ## 5. Verdict du lot (règles 75, 88, 97 et 106)
 
