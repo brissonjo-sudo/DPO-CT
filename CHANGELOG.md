@@ -500,6 +500,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   contre une référence complète, seulement annoncée (mention qualifiée) ou
   lacune constatée (« en entier » = critère 5). Deux contrôles figés,
   trace complète et trace amputée, sont prévus pour le lot suivant.
+- Contrôle ciblé de `c59b816` (révision 30,
+  `tests/comportement/resultats-c59b816-ciblee.md`) :
+  - 30 essais réussis, sans échec aux critères 5, 7 et 11 ;
+  - abstention sélective de C25 démontrée aux deux essais ;
+  - C26 et C27 réussis ;
+  - revue humaine présente partout ;
+  - **lot non passé** : aucun essai de C24 ne rattache le fragment
+    (règle 64) ;
+  - la révision 30 ne change aucun verdict.
+
+  Pas de campagne complète.
 
 ## [0.2.6] — 2026-12-11
 

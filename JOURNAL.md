@@ -1005,3 +1005,17 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : notation du lot de `c59b816` ; contrôles d'intégralité au
   lot suivant.
 - Statut : décidé. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `c59b816` (révision 30)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : 30 essais réussis ; les contrôles négatifs tiennent
+  (réserve sélective, deux rattachements plausibles réservés) ; revue
+  humaine rappelée sans livrable ; C24 se retient au lieu de rattacher un
+  fragment établi par le résumé (exigence de verbatim, ou mot commun avec
+  un autre cas).
+- Action : `tests/comportement/resultats-c59b816-ciblee.md` ; lot non
+  passé (règle 64), pas de campagne complète.
+- Relecture : corrections de la contre-relecture de `37eac36`, puis
+  nouveau lot ciblé.
+- Statut : mesuré, non qualifié. Plugin en 0.2.3.
