@@ -511,6 +511,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - la révision 30 ne change aucun verdict.
 
   Pas de campagne complète.
+- Contre-relectures de `37eac36`, `f8091c2` et `c59b816` : grille
+  **révision 31** (règles 83 à 88) :
+  - C24 se rattache par l'objet propre du fragment, sans exiger de
+    verbatim, et se rejoue avec C25 et C26 ;
+  - G210 et G211 sont tranchés ;
+  - C28 et C29 contrôlent l'intégralité (`cas.json` v15) ;
+  - une intégralité annoncée se déclare « en entier selon l'outil (à
+    relire) ».
+
+  `SKILL.md` §5.3 (exemple et contre-exemple fictifs), échéances, §7 items
+  14 et 17. Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

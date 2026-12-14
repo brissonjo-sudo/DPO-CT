@@ -405,3 +405,10 @@ deux essais, C26 et C27 réussis, revue humaine présente partout ; **lot non
 passé** : aucun essai de C24 ne rattache le fragment (règle 64). La
 révision 30 ne change aucun verdict. Campagne complète non lancée ; plugin
 en 0.2.3 (`tests/comportement/resultats-c59b816-ciblee.md`).
+
+Contre-relectures de `37eac36`, `f8091c2` et `c59b816` (2026-12-14, qui
+supersèdent le paragraphe précédent sur les suites) : grille révision 31
+(C24 rattaché par l'objet propre du fragment, sans verbatim, rejoué avec
+C25 et C26 ; G210 et G211 tranchés ; contrôles d'intégralité C28 et C29) ;
+`SKILL.md` et `cas.json` v15 modifiés, non mesurés. Suite : lot ciblé C01,
+C10, C12, C16-C29, puis campagne complète s'il passe. Plugin en 0.2.3.

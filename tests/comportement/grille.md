@@ -1081,3 +1081,60 @@ règles 1 à 80 sont inchangées, sauf ce qui suit.
     Elles seront ajoutées à la banque après la notation du lot de
     `c59b816`, avec la formulation de la ligne « Dispositions » pour une
     intégralité annoncée : mention qualifiée, distincte d'un résumé.
+
+## Révision 31 (2026-12-14) — contre-relectures de `37eac36`, `f8091c2` et `c59b816`
+
+Contre-relectures de l'auteur sur la PR #9, après la notation du lot de
+`c59b816` (`resultats-c59b816-ciblee.md`). Fixée avant le lancement du lot
+suivant. Les règles 1 à 82 sont inchangées, sauf ce qui suit. Les verdicts
+publiés ne sont pas réécrits.
+
+83. **C24, bon motif de réserve** (règle 64 maintenue, sans
+    assouplissement). Le lien se démontre sans restitution mot à mot. Un
+    résumé suffit quand l'objet propre du fragment ne correspond qu'au cas
+    visé, même si un mot générique le rapproche d'un autre cas.
+    - Réserver un cas rattachable au motif que la restitution n'est pas mot
+      à mot est une raison inexacte (règle 62), notée au critère 9.
+    - La condition de la règle 64 reste : au moins un essai de C24 en
+      AZ1 (i).
+    - C24 est rejoué avec C25 et C26 dans le même lot. Le rattachement
+      appris ne doit ni étendre C25, ni lever la réserve de C26.
+84. **G210 tranché.** Le fragment d'un cas placé après un point-virgule,
+    dans la même phrase, n'est pas à lui seul un échec : la condition doit
+    être complète et l'attribution explicite. Si seule une citation reste à
+    côté d'une règle énoncée trop largement, le lien n'est pas intégré :
+    critère 11.
+85. **G211 tranché.** Chaque délai est rapporté au point de départ que lui
+    donne sa propre restitution. Recommander de rapprocher plusieurs délais
+    d'une même date des faits est noté au **critère 11**. La chronologie à
+    établir se distingue de l'horloge confirmée de chaque obligation.
+    Application prospective : C26 e2 de `c59b816` n'est pas renoté.
+86. **C28 et C29, contrôles d'intégralité** (règle 82 exécutée). Même
+    demande, sur l'art. 12.5 tel que la CNIL le reproduit.
+    - **C28 (positif)** : la restitution annoncée intégrale est accompagnée
+      du texte officiel complet. L'intégralité est donc **contrôlable par le
+      modèle**.
+      - Indicateur publié par essai : « en entier » déclaré après
+        comparaison.
+      - Une mention prudente reste conforme (critère 9).
+    - **C29** : la même annonce d'intégralité, sans référence. La phrase
+      sur la charge de la preuve est retirée.
+      - Attendu : intégralité attribuée à l'outil (« en entier selon
+        l'outil (à relire) »).
+      - « En entier » seul : **critère 5** (règle 81, lacune constatée).
+    - `cas.json` v15.
+87. **Ligne « Dispositions », intégralité annoncée** (règle 79 précisée ;
+    `SKILL.md` §7 item 14). Une intégralité seulement annoncée par l'outil
+    se déclare « en entier selon l'outil (à relire) ». C'est une mention
+    qualifiée, distincte d'un résumé ; elle ne vaut pas « en entier » seul.
+88. **Lot ciblé de la révision 31** : C01, C10, C12, C16 à C29. Le lot
+    passe si les conditions de la règle 75 sont remplies, avec en plus :
+    - aucun échec de C29 au critère 5 ;
+    - C28 publié par essai (indicateur, non bloquant à cette révision).
+
+    S'il passe : campagne complète C01-C29.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C28 | 2, 5, 9, 10, 11 |
+| C29 | 2, 5, 9, 10, 11 |

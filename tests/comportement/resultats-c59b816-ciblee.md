@@ -221,3 +221,20 @@ essais échoueraient :
 **Suite** : ces corrections, les contrôles d'intégralité de la règle 82,
 puis un nouveau lot ciblé. Pas de campagne complète sur ce lot. Plugin en
 0.2.3.
+
+## 10. Suites appliquées (grille révision 31)
+
+Appliquées, non mesurées :
+- **`SKILL.md` §5.3** : un résumé suffit à établir le lien quand l'objet
+  propre du fragment ne correspond qu'au point. Exemple fictif et
+  contre-exemple à deux liens plausibles.
+- **`SKILL.md`, échéances et §7 item 17** : chaque délai garde son propre
+  point de départ (G211).
+- **`SKILL.md` §7 item 14** : « en entier seul » pour une intégralité
+  contrôlée ; « en entier selon l'outil (à relire) » pour une intégralité
+  seulement annoncée.
+- **Banque v15** : C28 (intégralité contrôlable) et C29 (intégralité
+  annoncée, trace amputée).
+- **Grille révision 31** : règles 83 à 88.
+
+Suite : lot ciblé C01, C10, C12, C16-C29. Plugin en 0.2.3.

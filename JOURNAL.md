@@ -1019,3 +1019,15 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : corrections de la contre-relecture de `37eac36`, puis
   nouveau lot ciblé.
 - Statut : mesuré, non qualifié. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `37eac36`, `f8091c2` et `c59b816`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : rattachement retenu faute de verbatim ou par
+  crainte d'un mot commun ; plusieurs délais rapportés à une même date des
+  faits ; intégralité annoncée par l'outil non contrôlable par le modèle.
+- Action : grille révision 31 (règles 83 à 88) ; `cas.json` v15 (C28,
+  C29) ; `SKILL.md` §5.3, échéances, §7 items 14 et 17.
+- Relecture : lot ciblé C01, C10, C12, C16-C29, puis campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
