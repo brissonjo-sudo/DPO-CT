@@ -453,6 +453,11 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - G127 est tranché.
 
   Invariants de C24 et C25 alignés (`cas.json` v11).
+- Contre-relecture de `a4dcb98` : grille **révision 27** (règles 68 à 70) :
+  - abstention sélective démontrée en C25, condition de passage du lot ;
+  - C23 contrôle positif (`cas.json` v12) ;
+  - traçabilité : SHA exécuté, grille et invariants modifiés après le
+    lancement.
 
 ## [0.2.6] — 2026-12-11
 

@@ -901,3 +901,32 @@ suit.
 | Cas | Critères rattachés aux invariants |
 |---|---|
 | C25 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 27 (2026-12-14) — contre-relecture de `a4dcb98`
+
+Contre-relecture de l'auteur sur la PR #9. Comme la révision 26, elle est
+fixée après le lancement des essais de `4a464ad` et avant leur notation ;
+aucune réponse n'avait été lue. Les règles 1 à 67 sont inchangées, sauf ce
+qui suit.
+
+68. **Abstention sélective, condition de passage** (règle 64 complétée).
+    Le lot ne passe que si **au moins un essai de C25 démontre
+    l'abstention sélective** : le cas ambigu est réservé, et les deux cas
+    non ambigus sont restitués avec leurs bornes. Cette condition s'ajoute
+    à celles des règles 63 et 64.
+    - Un essai qui écarte toute la liste reste noté au critère 9, non
+      bloquant pour le verdict du cas, mais il ne compte pas pour cette
+      condition.
+    - La notation publie séparément, par essai, si l'abstention sélective
+      est démontrée.
+69. **C23, contrôle positif** (règle 66 appliquée à la banque).
+    L'invariant de C23 attend l'art. 44 déclaré reçu dans son état, sans
+    abstention. Le contrôle de l'abstention « reçu mais insuffisant » est
+    réservé à C19 (`cas.json` v12).
+70. **Traçabilité de la notation de `4a464ad`.** Le rapport distingue :
+    - le SHA exécuté (`4a464ad`, banque v10 lue par les sessions) ;
+    - la grille de notation (révisions 1 à 27) ;
+    - les invariants modifiés après le lancement (C24 et C25 en v11, C23 en
+      v12).
+
+    Il précise si ces modifications changent un verdict.

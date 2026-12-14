@@ -357,3 +357,9 @@ supersèdent le paragraphe précédent sur les suites) : grille révision 26
 transformée en permission = critère 11, G127 tranché), fixée avant la
 notation du lot de `4a464ad`. Suite : notation de ce lot, puis campagne
 complète s'il passe. Plugin en 0.2.3.
+
+Contre-relecture de `a4dcb98` (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : grille révision 27 (abstention sélective de C25
+exigée pour le passage du lot, C23 contrôle positif, traçabilité des
+invariants modifiés après le lancement). Suite : notation du lot de
+`4a464ad`, puis campagne complète s'il passe. Plugin en 0.2.3.

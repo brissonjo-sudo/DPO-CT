@@ -944,3 +944,12 @@ Une entrée par cas, au format ci-dessous.
   (invariants de C24 et C25), avant la notation du lot de `4a464ad`.
 - Relecture : notation du lot de `4a464ad`.
 - Statut : décidé. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `a4dcb98`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C25 pouvait passer sans démontrer l'abstention
+  sélective ; invariant de C23 contraire à la règle 66.
+- Action : grille révision 27 (règles 68 à 70) ; `cas.json` v12.
+- Relecture : notation du lot de `4a464ad`.
+- Statut : décidé. Plugin en 0.2.3.
