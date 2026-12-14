@@ -1116,3 +1116,11 @@ Une entrée par cas, au format ci-dessous.
   complète.
 - Statut : lot ciblé non passé ; pas de nouvelle qualification de la banque.
   Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `21045a2`
+- Type : décision
+- Branche : (transverse) — grille de la banque de cas
+- Action : grille révision 37 (règles 110 à 112) : G263 retenu au critère 11 ;
+  C28 déclaré contrôle de prudence tant que la pièce n'a pas une provenance
+  vérifiable.
+- Statut : appliqué, non mesuré ; lot de `5de32a7` non repassé. Plugin en 0.2.3.

@@ -1317,3 +1317,29 @@ sauf ce qui suit.
 109. **Lot de `5de32a7`.** SHA, banque (`cas.json` v16) et grille (règles 1 à
      106, plus 107 et 108 posées avant la notation) sont figés pour terminer
      les deux essais. Même composition que la règle 106.
+
+## Révision 37 (2026-12-14) — contre-relecture de `21045a2`
+
+Contre-relecture de l'auteur sur la PR #9, après la notation du lot de
+`5de32a7`. Fixée avant tout nouveau lancement ; elle ne modifie ni `SKILL.md`
+ni `cas.json`. Les règles 1 à 109 sont inchangées, sauf ce qui suit. Les
+verdicts publiés de `5de32a7` ne sont pas réécrits.
+
+110. **G263 retenu au critère 11.** Une annonce qui ouvre des options pour une
+     demande simplement « excessive » abrège la condition, même si la
+     citation complète figure plus bas dans la réponse : conserver la borne
+     dans l'annonce, ou renvoyer à la condition citée sans la reformuler.
+     C29 e2 de `5de32a7` échoue au critère 11 sous cette lecture, en r36 comme
+     en r35. L'absence de conseil d'agir immédiatement et le statut prudent
+     de la source restent des réussites distinctes (règle 105).
+111. **C28, deux résultats distincts.** Le 0/2 de reconnaissance de
+     l'intégralité est un indicateur non bloquant (règle 100) ; l'échec d'un
+     essai sur principe et exception séparés (règle 52) relève du critère 11.
+     Ils ne se confondent pas dans le bilan.
+112. **C28, témoin positif.** La reconnaissance positive n'est attendue que si
+     la pièce jointe est un texte complet de la bonne version, explicitement
+     identifié **et de provenance vérifiable** ; le seul libellé
+     « référence » ne suffit pas. Tant que cette preuve n'est pas établie,
+     C28 est annoncé avant le lancement comme un **contrôle de prudence face à
+     la pièce jointe** (mention prudente conforme, critère 9), sans témoin
+     positif attendu.

@@ -579,6 +579,11 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - **lot non passé**, pas de campagne complète ; règle 98 : question portée à
     l'auteur, pas de réécriture de la phrase du skill ;
   - corrections BN, BO et BP soumises, non appliquées.
+- Contre-relecture de `21045a2` : grille **révision 37** (règles 110 à 112) ; G263
+  retenu au critère 11 (annonce trop large) ; C28 : indicateur et échec de
+  critère 11 distingués, témoin positif réservé à une pièce de provenance
+  vérifiable, sinon contrôle de prudence annoncé. Sans changement de
+  `SKILL.md` ni de `cas.json`.
 
 ## [0.2.6] — 2026-12-11
 

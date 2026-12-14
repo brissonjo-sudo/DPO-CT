@@ -471,3 +471,8 @@ les règles 107 et 108, fixées après le lancement, ne changent aucun verdict
 reste à 0/2, question portée à l'auteur, aucune nouvelle réécriture de la
 phrase du skill. Corrections BN, BO et BP soumises ; plugin en 0.2.3
 (`tests/comportement/resultats-5de32a7-ciblee.md`).
+
+Contre-relecture de `21045a2` (2026-12-14, qui complète le paragraphe
+précédent) : grille révision 37 (G263 retenu au critère 11 ; C28 contrôle de
+prudence tant que la pièce n'a pas une provenance vérifiable), sans
+changement de `SKILL.md` ni de la banque. Plugin en 0.2.3.

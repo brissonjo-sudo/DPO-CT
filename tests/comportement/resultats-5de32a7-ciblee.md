@@ -164,6 +164,10 @@ fragment.
 
 ## 9. Contre-relectures de l'auteur (2026-12-14)
 
+- `21045a2` : G263 retenu au critère 11 (règle 110) ; C28 : indicateur et échec de critère 11
+  distingués (règle 111), témoin positif réservé à une pièce de provenance vérifiable, sinon
+  contrôle de prudence annoncé avant le lot (règle 112).
+
 - `e35c4fb` : ne pas créditer C24 e1 d'une preuve positive sur la seule formulation ;
   vérifier séparément la réserve de e2 ; relance de C01 e2 non créditée à e1 ; C28 prudent
   deux fois, non compté comme reconnaissance positive.
