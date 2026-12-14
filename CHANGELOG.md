@@ -427,6 +427,13 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   avec le fragment cité qui le borne, ou renvoi) et BA5 (ligne de
   confiance : ni « non reçu » ni « aucune lecture » après une trace lue).
   Non mesurés.
+- Contre-relecture de `50398a8` : grille **révision 24** (règles 57 à 59) ;
+  contrôle C24 (rejeu figé de C01 e2 de `13a994b`, `cas.json` v9) ;
+  invariants de ligne de confiance ajoutés à C17, C19 et C23 ; `SKILL.md`
+  §5.3 : rattachement non confirmé = liste non exhaustive, deux situations
+  d'abstention distinguées (« aucun paragraphe identifiable », « passage
+  reçu, insuffisant pour conclure »). Non mesurés ; le lot lancé à
+  `50398a8` est versé sans notation.
 
 ## [0.2.6] — 2026-12-11
 

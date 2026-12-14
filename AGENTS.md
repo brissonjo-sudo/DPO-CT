@@ -335,3 +335,9 @@ une borne (grille révision 23) ; AZ1 et BA5 appliqués, non mesurés. Suite :
 lot ciblé C01, C10, C12, C16-C23, puis campagne complète C01-C23 s'il
 passe. Plugin en 0.2.3.
 
+Contre-relecture de `50398a8` (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : grille révision 24 (C24, rejeu figé de C01 e2
+de `13a994b` ; ligne de confiance à deux situations d'abstention) ;
+corrections non mesurées ; lot lancé à `50398a8` versé sans notation.
+Suite : lot ciblé C01, C10, C12, C16-C24, puis campagne complète C01-C24
+s'il passe. Plugin en 0.2.3.

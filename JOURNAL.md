@@ -912,3 +912,13 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C23, puis campagne complète.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
 
+### 2026-12-14 — contre-relecture de `50398a8`
+- Type : décision et correction
+- Branche : (transverse) — règle de sortie et banque de cas
+- Contexte (anonymisé) : G113 confirmé sur le texte officiel ; abstention
+  « non identifiable » employée pour un passage identifiable mais
+  insuffisant.
+- Action : grille révision 24 (C24, deux situations d'abstention) ;
+  `SKILL.md` §5.3 et §7 item 14 ; `cas.json` v9.
+- Relecture : lot ciblé C01, C10, C12, C16-C24, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

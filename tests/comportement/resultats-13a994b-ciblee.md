@@ -109,3 +109,17 @@ C01 e2 est confirmé ; le lot n'est pas passé. Suite : AZ1 et BA5
 appliqués, puis le même lot est rejoué (règle 56) ; campagne complète s'il
 passe. Les §1 à §5 sont inchangés. Plugin en 0.2.3.
 
+## 7. Contre-relecture de l'auteur sur `50398a8` (2026-12-14)
+
+L'auteur juge cohérente la décision G113, appuyée sur le texte officiel
+(art. 34.3 b : le lien entre l'exception et les mesures ultérieures prises
+par le responsable du traitement compte). Il demande :
+- **P1** : un rejeu figé de C01 e2, en gardant C01 sur source vivante. Le
+  fragment doit être rattaché au bon point ; à défaut, la réponse renvoie à
+  la restitution sans présenter la liste comme exhaustive (contrôle C24,
+  grille révision 24, règle 57) ;
+- **P2** : distinguer, dans la ligne de confiance, « aucun paragraphe
+  identifiable » et « passage reçu, insuffisant pour conclure », et tester
+  les deux situations (règle 58).
+
+Les §1 à §6 sont inchangés. Plugin en 0.2.3.

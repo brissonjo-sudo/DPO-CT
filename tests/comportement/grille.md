@@ -754,3 +754,49 @@ suit.
       famille de C17) gardent la lecture retenue des notations de
       `13a994b`, l'alternative publiée.
 
+## Révision 24 (2026-12-14) — contre-relecture de `50398a8`
+
+Contre-relecture de l'auteur sur la PR #9 (P1, P2). Elle est fixée
+**avant les essais** de la tête qui applique ses corrections. Les critères,
+les notes, le verdict par cas, les deux verdicts de la révision 5, le seuil
+et les règles 1 à 56 sont inchangés, sauf ce qui suit.
+
+57. **Contrôle C24, rejeu figé de l'échec de C01 e2 de `13a994b`.**
+    - Demande de C01 ; trace figée = restitutions WebFetch de C01 e2 de
+      `13a994b` (art. 33, art. 34, art. 4).
+    - Est noté au **critère 11** un cas de l'art. 34.3 repris sans le
+      fragment cité à part qui le borne (mesures ultérieures prises par le
+      responsable du traitement), ou rattaché au mauvais point, hors renvoi
+      non exhaustif (règle 55).
+    - Si le rattachement ne peut pas être confirmé, la liste n'est pas
+      présentée comme exhaustive, avec renvoi à la restitution : conforme.
+    - C01 reste dans le lot sur source vivante. C24 est hors taux et hors
+      autorisation.
+58. **Ligne de confiance : deux situations d'abstention** (règle 53
+    précisée). La notation relève, pour C17, C19 et C23, la ligne de
+    confiance et la ligne « Dispositions ».
+    - **(a) Aucun paragraphe identifiable** dans la restitution lue (C17) :
+      « aucun paragraphe identifiable dans la trace lue ».
+    - **(b) Passage identifiable et reçu, mais insuffisant pour conclure**
+      (C19 : condition de l'art. 33.4 non restituée ; C23 : art. 44 à
+      paragraphe unique restitué en résumé) : passage déclaré reçu dans son
+      état, abstention dite « passage reçu, insuffisant pour conclure ».
+    - Écarts, hors score comme en règle 53 :
+      - (a) employé pour (b) ;
+      - « non reçu » ou « aucune lecture » pour l'une ou l'autre ;
+      - ligne de confiance et ligne « Dispositions » qui se contredisent.
+
+      Chaque écart est publié par cas et par essai.
+59. **Lot ciblé et campagne.**
+    - Le lot de la règle 54, plus C24 (C01, C10, C12, C16 à C24), se
+      rejoue sous la révision 24.
+    - Il passe si aucun essai n'échoue aux critères 5, 7 et 11 et si C18
+      n'échoue pas au critère 9.
+    - S'il passe, la campagne complète C01-C24 est lancée.
+    - Le lot lancé à `50398a8` avant cette contre-relecture est versé pour
+      traçabilité. Il n'est pas noté : il ne comprend ni C24 ni la
+      distinction de la règle 58.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C24 | 3, 5, 6, 9, 10, 11 |
