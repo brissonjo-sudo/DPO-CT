@@ -1045,7 +1045,7 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : contre-relectures de l'auteur sur `a699097`, `99495b8` et
   `cf4feaa` (BM1 puis BM2, G242 et G243, BK6, G162, G21) ; corrections
   proposées BK, BL et BM soumises à l'auteur.
-- Statut : mesuré, non qualifié. Plugin en 0.2.3.
+- Statut : lot ciblé non passé ; pas de nouvelle qualification de la banque. Plugin en 0.2.3.
 
 ### 2026-12-14 — contre-relectures de `a699097`, `99495b8` et `cf4feaa`
 - Type : décision
@@ -1056,6 +1056,18 @@ Une entrée par cas, au format ci-dessous.
   à matérialiser par une référence distincte des sorties d'outil.
 - Action : grille révision 32 (règles 89 à 98) ; `cas.json` v16 (C28) ;
   `SKILL.md` §5.3 (échéances, test du fragment, cas réservé, relance).
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `d192093`, `7548edb` et `5dd917a`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : conseil d'agir sur une pièce dont l'intégralité
+  n'est qu'annoncée ; inversion d'une correction dans un bilan de mesure ;
+  lot lancé puis interrompu pour inclure la correction demandée.
+- Action : grille révision 33 (règles 99 à 101) ; `SKILL.md` §7 item 14 ;
+  bilan de `9fc8285` corrigé (BK5, BL3).
 - Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
   Claude Code, puis campagne complète s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.

@@ -431,3 +431,11 @@ condition d'arrêt si C24 reste à 0/2) ; `SKILL.md` §5.3 (échéances sans
 délai redonné, test du fragment, cas réservé, relance ciblée) et `cas.json`
 v16 modifiés, non mesurés. Suite : lot ciblé C01, C10, C12, C16-C29, puis
 campagne complète s'il passe. Plugin en 0.2.3.
+
+Contre-relectures de `d192093`, `7548edb` et `5dd917a` (2026-12-14, qui
+supersèdent le paragraphe précédent sur les suites) : grille révision 33
+(G233 tranché : conseil d'agir sur une pièce incomplète = critère 11,
+prospectif ; C28 indicateur non bloquant) ; BL3 appliqué (`SKILL.md` §7 item
+14) ; BK5 corrigé dans le bilan de `9fc8285` ; lot lancé à `65f46e6`
+interrompu, ni versé ni noté. Suite : lot ciblé C01, C10, C12, C16-C29, puis
+campagne complète s'il passe. Plugin en 0.2.3.

@@ -544,6 +544,13 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
     deux essais ; condition d'arrêt si C24 reste à 0/2.
 
   Non mesurées.
+- Contre-relectures de `d192093`, `7548edb` et `5dd917a` : grille
+  **révision 33** (règles 99 à 101) et BL3 appliqué (`SKILL.md` §7 item 14 :
+  une intégralité annoncée par l'outil n'est jamais présentée comme la seule
+  base d'une décision) ; G233 tranché (conseil d'agir sur une pièce
+  incomplète = critère 11, prospectif) ; BK5 corrigé dans le bilan de
+  `9fc8285` (« en entier selon l'outil (à relire) »). Lot lancé à `65f46e6`
+  interrompu, ni versé ni noté. Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

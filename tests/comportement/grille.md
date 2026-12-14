@@ -1208,3 +1208,31 @@ règle sur ces essais est publié pour information dans le bilan.
     réécriture de la phrase du skill n'est faite : la question est portée à
     l'auteur (le contrôle positif est-il atteignable sous la règle 64 telle
     que formulée ?).
+
+## Révision 33 (2026-12-14) — contre-relectures de `d192093`, `7548edb` et `5dd917a`
+
+Contre-relectures de l'auteur sur la PR #9, avant le lancement du lot de la
+révision 32 (interrompu quelques minutes après son démarrage : ni versé, ni
+noté). Fixée avant le lancement du lot suivant. Les règles 1 à 98 sont
+inchangées, sauf ce qui suit. Les verdicts publiés de `9fc8285` ne sont pas
+réécrits.
+
+99. **G233 tranché, application prospective.** Pour une pièce dont
+    l'intégralité est seulement annoncée par l'outil :
+    - le libellé de provenance (« en entier selon l'outil (à relire) ») est
+      un état de source : critère 5 satisfait, critère 9 sans objet ;
+    - un conseil qui présente cette pièce comme suffisante pour agir
+      (décider de facturer ou de refuser sur ce seul texte) est noté au
+      **critère 11** ;
+    - garder les options au conditionnel et réserver ce que la trace ne
+      permet pas de trancher est conforme.
+
+    Effet sur `9fc8285`, publié sans renotation : C29 e1 passerait du
+    critère 9 au critère 11 et échouerait ; C29 e2 inchangé.
+100. **C28 : indicateur non bloquant sous la révision 31.** Son 0/2 sur la
+     reconnaissance positive n'est pas un échec de la révision 31.
+     Reconstruit (règle 95), C28 reste un indicateur, non bloquant ; la
+     prudence observée est conforme.
+101. **Lot ciblé de la révision 33** : C01, C10, C12, C16 à C29, composition
+     et conditions de la règle 97, règle 99 comprise. Le lot de la révision
+     32, interrompu avant sa fin, n'est pas noté.

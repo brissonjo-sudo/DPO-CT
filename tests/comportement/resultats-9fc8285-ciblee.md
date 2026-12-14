@@ -155,12 +155,12 @@ passe sous aucune de ces lectures.
 | BK2 | passage reçu mais insuffisant jamais rangé en « non récupérées » |
 | BK3 | ligne de régime toujours complète (G21) |
 | BK4 | ne jamais écrire que le responsable décide « du moment » (G220) |
-| BK5 | segments sans ellipse présentés comme le paragraphe : « en résumé » |
+| BK5 | segments que l'outil présente comme le paragraphe complet : « en entier selon l'outil (à relire) » (règle 87) ; l'absence d'ellipse seule ne prouve ni l'annonce ni l'intégralité |
 | BK6 | relance ciblée sur la condition d'un point avant de l'énoncer, puis réserve |
 | BK9 | ordre pour trancher les doutes : G21, G162, G220, G221 |
 | BL1 | principe et exception d'un paragraphe en une seule phrase, ou citation entière |
 | BL2 | obligation, délai et point de départ dans une même phrase ; exemple fictif |
-| BL3 | texte annoncé « en entier selon l'outil » jamais présenté comme la seule base |
+| BL3 | texte annoncé « en entier selon l'outil » jamais présenté comme la seule base d'une décision (appliqué en révision 33) |
 | BL4 | portée non restituée (« la répétition ne suffit pas ») = point à vérifier |
 | BL5 | contradiction §7 item 14 / règle 86 sur la reconnaissance positive de C28 : tranchée par l'auteur (extrait de référence figé), appliquée en révision 32 (§10) |
 | BL6 à BL10 | abstention générale, paragraphe reçu non utilisé, formule « sans texte reçu », formes, doutes |
@@ -204,8 +204,13 @@ Corrections minimales, fixées avant le lot suivant ; `SKILL.md` passe de
 | BL5 | C28 reconstruit : texte de référence figé, distinct des sorties d'outil (`cas.json` v16) |
 | G162, G21 | tranchés dans la grille (règles 92 et 93), sans nouvelle phrase du skill : la règle des guillemets y figure déjà |
 
+Complément (révision 33, contre-relectures de `d192093`, `7548edb` et
+`5dd917a`) : BL3 appliqué (`SKILL.md` §7 item 14) ; G233 tranché (règle 99) ;
+BK5 corrigé au §8 (la formulation d'origine était inversée) ; lot lancé à
+`65f46e6` interrompu, ni versé ni noté.
+
 Non appliquées, soumises à l'auteur : BL1 et BL2 (les règles AX1 et AT1
-existent déjà : C29 e2 et C10 e2 ne les ont pas suivies), BL3, BL4, BL6 à
+existent déjà : C29 e2 et C10 e2 ne les ont pas suivies), BL4, BL6 à
 BL10, BK2 à BK5, BK7 à BK9, BM3, BM5, BM6 (protocole : règle 96).
 
 Les verdicts de `9fc8285` ne sont pas réécrits. Suite : lot ciblé C01, C10,
