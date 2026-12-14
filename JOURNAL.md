@@ -994,3 +994,14 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C27, puis campagne complète
   s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `c59b816`
+- Type : décision
+- Branche : (transverse) — grille
+- Contexte (anonymisé) : des fragments numérotés sans ellipse ne prouvent
+  pas l'intégralité d'un paragraphe.
+- Action : grille révision 30 (règles 81 et 82), fixée après le lancement
+  du lot de `c59b816` et avant sa notation ; skill et banque inchangés.
+- Relecture : notation du lot de `c59b816` ; contrôles d'intégralité au
+  lot suivant.
+- Statut : décidé. Plugin en 0.2.3.

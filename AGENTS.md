@@ -391,3 +391,9 @@ observations ; effet sur les essais et sur le lot ; intégralité en trois
 états) ; `SKILL.md` et `cas.json` v14 modifiés, non mesurés. Suite : lot
 ciblé C01, C10, C12, C16-C27, puis campagne complète s'il passe. Plugin en
 0.2.3.
+
+Contre-relecture de `c59b816` (2026-12-14, qui complète le paragraphe
+précédent) : grille révision 30 (preuve d'intégralité en trois états pour
+la notation ; contrôles figés « trace complète » et « trace amputée »
+prévus au lot suivant), fixée après le lancement du lot de `c59b816` et
+avant sa notation. Plugin en 0.2.3.

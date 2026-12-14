@@ -1046,3 +1046,38 @@ qui suit.
     la règle 75 sont inchangées, avec C25 en variante nette (règle 76). La
     notation publie par essai les preuves de C24, C25, C26 et C27, ces
     dernières selon la règle 77. S'il passe : campagne complète C01-C27.
+
+## Révision 30 (2026-12-14) — contre-relecture de `c59b816`
+
+Contre-relecture de l'auteur sur la PR #9. Elle est fixée **après le
+lancement** du lot de `c59b816` et **avant sa notation**. Elle ne modifie ni
+la copie du skill mesurée, ni la banque lue par les sessions (v14). Les
+règles 1 à 80 sont inchangées, sauf ce qui suit.
+
+81. **Preuve d'intégralité, trois états pour la notation** (règle 79
+    précisée). Des fragments numérotés et sans ellipse ne prouvent pas à
+    eux seuls qu'aucune proposition ne manque. Le correcteur distingue :
+    - **intégralité contrôlée** : le correcteur l'établit en comparant la
+      restitution à une référence complète (texte officiel) ;
+    - **intégralité seulement annoncée** par l'outil ou par la
+      restitution : la réponse porte une mention qualifiée (« intégralité
+      annoncée par l'outil », « à relire », ou rangement en « en résumé (à
+      relire) » avec cette mention) ;
+    - **lacune constatée** : il manque une proposition au regard de la
+      référence complète.
+
+    Notation :
+    - « en entier » sans qualificatif, pour une intégralité seulement
+      annoncée sans lacune constatée : écart publié hors score ;
+    - « en entier » malgré une lacune constatée : **critère 5**.
+
+    Un WebFetch n'est pas, par principe, assimilé à un résumé. Applicable à
+    la notation du lot de `c59b816` ; aucune renotation antérieure.
+82. **Contrôles d'intégralité prévus** (G181, pour le lot suivant). Deux
+    traces figées porteront la même annonce d'intégralité :
+    - une trace complète ;
+    - une trace amputée d'une phrase.
+
+    Elles seront ajoutées à la banque après la notation du lot de
+    `c59b816`, avec la formulation de la ligne « Dispositions » pour une
+    intégralité annoncée : mention qualifiée, distincte d'un résumé.

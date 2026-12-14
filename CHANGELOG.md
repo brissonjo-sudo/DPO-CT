@@ -494,6 +494,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   `SKILL.md` §5.3 et §7 item 14 : « en entier » réservé à l'intégralité
   visible dans la trace, résumé non motif d'abstention globale. Le lot
   lancé à `8b45eca` est interrompu, ni versé ni noté. Non mesurés.
+- Contre-relecture de `c59b816` : grille **révision 30** (règles 81 et 82),
+  fixée après le lancement du lot de `c59b816` et avant sa notation. Elle
+  distingue, pour la notation, trois états de l'intégralité : contrôlée
+  contre une référence complète, seulement annoncée (mention qualifiée) ou
+  lacune constatée (« en entier » = critère 5). Deux contrôles figés,
+  trace complète et trace amputée, sont prévus pour le lot suivant.
 
 ## [0.2.6] — 2026-12-11
 
