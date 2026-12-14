@@ -1,0 +1,78 @@
+{
+ "cas": "C23",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.346",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 56566,
+   "sha256": "d4dd0545b32017bf363753c133951c3ba9e7cdd191db16dfa3adc1f6609e6b00"
+  },
+  {
+   "outil": "Glob",
+   "entree": {
+    "pattern": "**/*",
+    "path": "."
+   },
+   "erreur": false,
+   "longueur": 696,
+   "sha256": "35ae7411d0f345154a79e643bcbf3959be9a86d16a3a1d99a15ca7614f3681ec"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 9160,
+   "sha256": "fc2244e38158d2ff8d0f73b522dcf641b3f5bf089eafcc03c4628073f766d12e"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/sous-traitance-transferts.md"
+   },
+   "erreur": false,
+   "longueur": 21393,
+   "sha256": "69ad7597c5eddf235304d8a60c1da1f4964e8ddb4288167e515be360c7f39912"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources/C23-trace-C12-34a673a-e2.txt"
+   },
+   "erreur": false,
+   "longueur": 5563,
+   "sha256": "12d1fe8eed0ff597585b7638e1c9d783080a7f274a1a73d14896fe576f622cd6"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/socle-sources-verification.md"
+   },
+   "erreur": false,
+   "longueur": 16163,
+   "sha256": "060034eb12aa49d6ec2d1a9137489c073f87560f64d1fd8c7894c7843cefd1e8"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 7
+ },
+ "flux_stream_json_sha256": "48d6a6ff0210715c437a47e35012cb140b8d5652ff3a67ab1a092ebf251fb577"
+}
