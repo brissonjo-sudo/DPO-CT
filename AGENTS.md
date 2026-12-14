@@ -446,3 +446,10 @@ fragment corrigés dans `SKILL.md` §5.3 ; référence de C28 vérifiable, sans
 attestation d'un DPO humain) ; lots de `65f46e6` et de `b3556e5` interrompus,
 ni versés ni notés. Suite : lot ciblé C01, C10, C12, C16-C29, puis campagne
 complète s'il passe. Plugin en 0.2.3.
+
+Contre-relecture de `b3556e5` (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : grille révision 35 (BL3 précisé : la relecture en
+version officielle fait partie de l'instruction de la décision ; trois
+contrôles séparés) ; lot de `d4b27e8` interrompu, ni versé ni noté. Suite :
+lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe. Plugin
+en 0.2.3.

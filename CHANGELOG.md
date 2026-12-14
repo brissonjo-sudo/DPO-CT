@@ -558,6 +558,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   le point ; la référence de C28 porte son URL officielle, sa date de contrôle
   et la nature de la comparaison, sans attestation d'un DPO humain. Lots de
   `65f46e6` et de `b3556e5` interrompus, ni versés ni notés. Non mesurés.
+- Contre-relecture de `b3556e5` : grille **révision 35** (règles 105 et 106) ;
+  BL3 précisé (`SKILL.md` §7 item 14) : la relecture en version officielle
+  fait partie de l'instruction de la décision, l'option n'est pas tenue pour
+  acquise avant elle ; trois contrôles séparés (libellé de provenance,
+  absence de conseil d'agir, point précis à vérifier). Lot de `d4b27e8`
+  interrompu, ni versé ni noté. Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

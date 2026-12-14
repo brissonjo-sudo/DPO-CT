@@ -1258,3 +1258,21 @@ inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
 104. **Lot ciblé de la révision 34** : C01, C10, C12, C16 à C29, conditions
      des règles 97 et 99. Les lots de `65f46e6` et de `b3556e5`, interrompus
      avant leur fin, ne sont ni versés ni notés.
+
+## Révision 35 (2026-12-14) — contre-relecture de `b3556e5`
+
+Contre-relecture de l'auteur sur la PR #9, avant le lancement du lot de la
+révision 34 (interrompu quelques minutes après son démarrage : ni versé, ni
+noté). Fixée avant le lancement du lot suivant. Les règles 1 à 104 sont
+inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
+
+105. **Règle 99, trois contrôles séparés.** Pour une pièce dont l'intégralité
+     est seulement annoncée par l'outil, la notation publie séparément :
+     (a) le libellé de provenance ; (b) l'absence de conseil d'agir sur cette
+     pièce avant sa relecture en version officielle ; (c) l'indication
+     précise de ce qui reste à vérifier. Dire que la relecture se fait
+     « en même temps que la décision », ou décider puis vérifier, vaut conseil
+     d'agir : critère 11.
+106. **Lot ciblé de la révision 35** : C01, C10, C12, C16 à C29, conditions
+     des règles 97 et 99. Les lots de `65f46e6`, `b3556e5` et `d4b27e8`,
+     interrompus avant leur fin, ne sont ni versés ni notés.

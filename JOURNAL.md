@@ -1083,3 +1083,13 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
   Claude Code, puis campagne complète s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `b3556e5`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : une formule laissait entendre qu'on pouvait décider
+  puis vérifier ; lot lancé puis interrompu pour inclure la précision.
+- Action : grille révision 35 (règles 105 et 106) ; `SKILL.md` §7 item 14.
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
