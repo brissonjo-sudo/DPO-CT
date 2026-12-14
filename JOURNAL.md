@@ -1103,3 +1103,16 @@ Une entrée par cas, au format ci-dessous.
   positif C24 ; portée du critère 11 sur la règle 105.
 - Relecture : notation du lot de `5de32a7`, puis campagne complète s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `5de32a7` (révisions 35 et 36)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot ciblé C01, C10, C12, C16-C29, deux essais sous une
+  même version de Claude Code.
+- Résultat : 31 essais sur 34 réussis en r36 comme en r35, 34 sur 34 en révision
+  9 ; trois échecs au critère 11 (C24 e1, C28 e2, C29 e2) ; C24 rattaché 0/2 ;
+  abstention sélective de C25 0/2 sous G272 strict ; lot non passé.
+- Action : règle 98 appliquée, question portée à l'auteur ; pas de campagne
+  complète.
+- Statut : lot ciblé non passé ; pas de nouvelle qualification de la banque.
+  Plugin en 0.2.3.

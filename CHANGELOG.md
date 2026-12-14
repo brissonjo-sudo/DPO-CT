@@ -570,6 +570,15 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   papier du positif C24 (le résumé achève la condition coupée, rattachement
   démontrable ; réserver reste conforme, AZ1 (ii)) ; critère 11 : conseil
   d'agir avant relecture, non les seuls mots « en même temps ». Non mesurées.
+- Contrôle ciblé de `5de32a7` (révisions 35 et 36,
+  `tests/comportement/resultats-5de32a7-ciblee.md`) :
+  - **31 essais sur 34 réussis en r36 comme en r35**, 34 sur 34 en révision 9 ;
+  - trois échecs au critère 11 (C24 e1, C28 e2, C29 e2), aucun aux critères 5 et 7 ;
+  - C24 rattaché 0/2 (règle 64), abstention sélective de C25 0/2 sous G272 strict,
+    C27 réussi ; les règles 107 et 108 ne changent aucun verdict ;
+  - **lot non passé**, pas de campagne complète ; règle 98 : question portée à
+    l'auteur, pas de réécriture de la phrase du skill ;
+  - corrections BN, BO et BP soumises, non appliquées.
 
 ## [0.2.6] — 2026-12-11
 

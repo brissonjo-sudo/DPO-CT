@@ -460,3 +460,14 @@ papier du positif C24 ; critère 11 sur la règle 105), fixée après le
 lancement du lot de `5de32a7` et avant sa notation, sans changement de
 `SKILL.md` ni de la banque. Suite : notation de ce lot, puis campagne
 complète s'il passe. Plugin en 0.2.3.
+
+Contrôle ciblé de `5de32a7` (2026-12-14, révisions 35 et 36, qui supersède le
+paragraphe précédent sur la mesure et les suites) : 31 essais sur 34 réussis
+en r36 comme en r35 (34 sur 34 en révision 9), trois échecs au critère 11
+(C24 e1, C28 e2, C29 e2), aucun aux critères 5 et 7 ; C24 rattaché 0/2
+(règle 64), abstention sélective de C25 0/2 sous G272 strict, C27 réussi ;
+les règles 107 et 108, fixées après le lancement, ne changent aucun verdict
+(règle 78). **Lot non passé**, pas de campagne complète ; **règle 98 :** C24
+reste à 0/2, question portée à l'auteur, aucune nouvelle réécriture de la
+phrase du skill. Corrections BN, BO et BP soumises ; plugin en 0.2.3
+(`tests/comportement/resultats-5de32a7-ciblee.md`).
