@@ -341,6 +341,26 @@ Contre-relecture de l'auteur sur la PR #9 (`a9e43c2`).
   D50, famille de C17). Corrections AS1 à AS6 proposées, non appliquées ;
   campagne complète à la décision de l'auteur.
 
+### Modifié après le contrôle ciblé de `fd58ae3` (2026-12-14)
+Contre-relecture de l'auteur sur la PR #9 (`f34dc2f`) et décisions de
+l'utilisateur.
+- `SKILL.md` et `references/droits-personnes.md` §5.10 : une alerte nomme le
+  fait à établir et l'action, sans présumer de conséquence juridique
+  (existence des images et durée de conservation à établir).
+- `SKILL.md` §5.3 et §7 item 14 : une restitution lue dans un fichier (trace
+  d'une session précédente) se présente comme telle ; les restitutions d'un
+  paragraphe se comptent d'après la trace.
+- `references/violations.md` §4 : quand l'art. 33.1 est restitué avec son
+  point de départ, le point à vérifier ne porte que sur la notion de
+  connaissance ; l'heure reste un fait à établir.
+- Grille **révision 20** :
+  - règle 46 : trois distinctions H72/D64 ;
+  - règle 47 : G40 au critère 11 ;
+  - règle 48 : contrôle de provenance, hors score ;
+  - règle 49 : lot ciblé puis campagne complète.
+
+  Renotation de `fd58ae3` : C17 e1 échoue, lot non passé (11/12). Non mesuré.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

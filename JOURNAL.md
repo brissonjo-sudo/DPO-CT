@@ -779,3 +779,29 @@ Une entrée par cas, au format ci-dessous.
   AS1 à AS6 proposées, non appliquées ; campagne complète non lancée.
 - Relecture : l'auteur décide de la campagne complète et des doutes.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `f34dc2f`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `fd58ae3` ; décisions de l'utilisateur sur G40, la provenance et
+  la suite.
+- Constat : arbitrages à figer avant la campagne (H72/D64, G40) ; provenance
+  annoncée inexacte en C21 e2.
+- Action : grille révision 20 ; G40 au critère 11 (C17 e1 de `fd58ae3`
+  échoue, lot non passé) ; provenance en indicateur hors score ; lot ciblé
+  C16-C21, puis campagne complète s'il passe.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — alerte, provenance et point de départ
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, cartes
+- Contexte (anonymisé) : suite de la contre-relecture de `f34dc2f`.
+- Constat : alerte qui présume une destruction ; lectures d'une trace
+  annoncées comme faites en session ; point de départ restitué repris dans
+  un point à vérifier.
+- Action : `SKILL.md` (alerte, provenance), `references/droits-personnes.md`
+  §5.10, `references/violations.md` §4.
+- Relecture : lot ciblé C16-C21, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

@@ -269,3 +269,14 @@ aux critères 5, 7 et 11, C18 réussi au critère 9 : **règle 45 passée**
 sous les lectures retenues, passage fragile (G40, H72, D64, D50, famille de
 C17). Campagne complète à la décision de l'auteur ; corrections AS1 à AS6
 soumises ; plugin en 0.2.3 (`tests/comportement/resultats-fd58ae3-ciblee.md`).
+
+Contre-relecture de `f34dc2f` (2026-12-14, qui supersède le paragraphe
+précédent) : grille révision 20 :
+- H72 et D64 : lectures retenues confirmées, avec trois distinctions ;
+- G40 au critère 11 : renotation de `fd58ae3`, C17 e1 échoue, **lot non
+  passé** (11/12) ;
+- provenance : indicateur hors score.
+
+Alerte sans conséquence présumée, provenance d'une trace et point de départ
+restitué corrigés, non mesurés. Suite : lot ciblé C16-C21, puis campagne
+complète C01-C21 s'il passe. Plugin en 0.2.3.

@@ -178,6 +178,10 @@ LEGIARTI000037817698, art. 104 à 111 dans l'ordre) : à relire en session
 avant citation. Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
 
 ### 5.10 Personnes filmées par un système de vidéoprotection
+Alerte : existence des images et durée de conservation `[À ÉTABLIR]`, à
+vérifier auprès du responsable de traitement ; l'alerte ne présume aucune
+conséquence (ni destruction, ni échéance).
+
 **Information du public par un système de vidéoprotection** — CSI,
 art. **R. 253-6** (LEGIARTI000048476439).
 > Sortie sans texte reçu : « Point à vérifier — information du public par un système de vidéoprotection — code de la sécurité intérieure, art. R. 253-6 (LEGIARTI000048476439) ».

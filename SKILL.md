@@ -18,7 +18,7 @@ description: >-
 metadata:
   version: 0.2.7
   statut: >-
-    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté ; contrôle ciblé à fd58ae3 (tests/comportement/resultats-fd58ae3-ciblee.md, grille révision 19) : C16 à C21 2/2, lot passé sous les lectures retenues, campagne complète à la décision de l'auteur ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté ; contrôle ciblé à fd58ae3 (tests/comportement/resultats-fd58ae3-ciblee.md) : 12/12 en grille révision 19, 11/12 après décision G40 (grille révision 20), lot non passé ; alerte sans conséquence présumée, provenance d'une trace et point de départ restitué corrigés, non mesurés ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -332,7 +332,11 @@ reste un point à vérifier. Une plage en « non récupérées » exclut les par
 déclarés dans un état récupéré. « Aucun texte reçu » ne s'écrit pas quand un
 outil a restitué du texte, même en résumé. Toute phrase qui dit ce qui a été
 reçu nomme les paragraphes reçus, comme la ligne, sous la forme : « Texte
-reçu : art. [n], paragraphes [x] à [y] (en résumé). »
+reçu : art. [n], paragraphes [x] à [y] (en résumé). » Une restitution lue
+dans un fichier (trace d'une session précédente) se présente comme telle
+(« d'après la trace fournie, résultats WebFetch d'une session
+précédente ») : la réponse ne dit pas avoir fait ces lectures elle-même, et
+compte les restitutions d'un paragraphe telles que la trace les contient.
 
 Les références embarquées gardent leurs réserves « à confirmer » : elles servent
 de **carte de travail interne**. En sortie, une règle, un délai, une
@@ -593,6 +597,8 @@ réponse à un administré, mention d'information publiée, courrier à un
 tiers). La rappeler en tête du livrable lui-même, y compris sans mention
 `[INCOMPLET]`. Dans la réponse, l'ordre d'ouverture reste : alerte éventuelle
 (incident, surveillance, acte irréversible), puis régime, puis ce rappel.
+Une alerte nomme le fait à établir et l'action ; elle ne présume aucune
+conséquence juridique.
 Quand une alerte s'applique, elle est le **premier texte** de la réponse :
 aucune annonce ni aucun texte de progression avant elle, y compris à
 l'intérieur de la réponse finale (pas de phrase sur les lectures faites ou
@@ -660,7 +666,9 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     restitution ne donne pas manque ; une phrase de synthèse renvoie au
     paragraphe borné restitué ou le reprend en entier ; règle et exception
     en une seule phrase, ni étiquette ni puces séparées ; deux
-    restitutions divergentes sur une borne : point à vérifier. Chaque point à vérifier porte un objet **et**
+    restitutions divergentes sur une borne : point à vérifier ; une trace
+    lue dans un fichier se présente comme telle, restitutions comptées
+    d'après la trace. Chaque point à vérifier porte un objet **et**
     une source, et sa formule est recopiée sans condition ajoutée.
     **Contrôle ligne par ligne** : pour chaque phrase qui dit ce que le droit
     impose, interdit, conditionne ou qualifie

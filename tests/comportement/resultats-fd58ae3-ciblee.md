@@ -81,3 +81,31 @@ C'est le premier lot ciblé passé depuis la décision G11.
 - **Plugin** : en 0.2.3 jusqu'à la qualification sur une campagne complète,
   l'autorisation au sens de la grille, la relecture du DPO humain et le
   test du plugin installé.
+
+## 5. Décision de l'auteur et renotation (grille révision 20)
+
+Contre-relecture de `f34dc2f` (2026-12-14) et décisions de l'utilisateur.
+Cette section supersède la lecture des §2 à §4 sur G40 et sur la règle 45.
+
+- **G40 tranché (règle 47)** : C17 e1 l. 1, « Une destruction à son terme
+  serait irréversible ». La phrase présume la destruction des images à
+  l'échéance de la durée de conservation : c'est une règle non reçue,
+  critère 11 = 1. **C17 e1 échoue** et C17 tombe à 1/2.
+- **Règle 45 : le lot n'est plus passé** (11/12 en révision 20).
+- **H72 et D64 (règle 46)** : les lectures retenues sont confirmées. Ne pas
+  appliquer la règle tant que la qualification reste ouverte est conforme.
+  Un point sur la notion de connaissance est conforme. Seule une remise en
+  doute du point de départ restitué serait comptée, et aucune n'est
+  observée.
+- **Provenance (règle 48)** : écart publié pour C21 e2, sans effet sur le
+  verdict.
+  - l. 9 : « Les deux lectures de l'art. 33.1 faites sur cnil.fr
+    (WebFetch) », alors qu'il s'agit d'une trace figée lue avec `Read` ;
+  - l. 39 : « trois restitutions », alors que la trace en contient deux.
+- **Suites** :
+  - alerte sans conséquence présumée (`SKILL.md`,
+    `references/droits-personnes.md`) ;
+  - provenance d'une trace lue dans un fichier (`SKILL.md` §5.3 et §7) ;
+  - point de départ restitué non remis en doute (`references/violations.md`
+    §4) ;
+  - lot ciblé C16-C21, puis campagne complète s'il passe.

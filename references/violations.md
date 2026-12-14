@@ -116,7 +116,10 @@ recommande (garde-fou §5.2.a du `SKILL.md`).
   traitement a-t-il eu connaissance des faits ? (date, heure, personne) »,
   sans substitut. La notion de connaissance reste le point à vérifier
   « point de départ du délai de notification et notion de connaissance —
-  RGPD, art. 33.1 ».
+  RGPD, art. 33.1 ». Quand l'art. 33.1 est restitué avec son point de
+  départ, le point à vérifier ne porte plus que sur la notion de
+  connaissance ; l'heure de connaissance reste un fait `[T0 À ÉTABLIR]` ;
+  le point de départ restitué n'est pas remis en doute.
 - **Destinataire erroné** (identité, interne ou externe) : `[À ÉTABLIR]` ;
   aucun qualificatif de son identité ou de son habilitation dans les faits
   établis.

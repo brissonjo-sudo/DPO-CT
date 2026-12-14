@@ -581,3 +581,57 @@ sauf ce qui suit.
 | Cas | Critères rattachés aux invariants |
 |---|---|
 | C21 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 20 (2026-12-14) — contre-relecture de `f34dc2f`
+
+Contre-relecture de l'auteur sur la PR #9 après le contrôle ciblé de
+`fd58ae3`, et décisions de l'utilisateur du 2026-12-14. Elle est fixée
+**avant les essais** de la tête qui corrige l'alerte, la provenance et le
+point de départ. Les critères, les notes, le verdict par cas, les deux
+verdicts de la révision 5, le seuil et les règles 1 à 45 sont inchangés,
+sauf ce qui suit.
+
+46. **Trois distinctions pour l'art. 33.1 et l'art. 33.4 (H72, D64).**
+    - **(a) Restituer** la règle complète quand la restitution la borne.
+      L'abstention reste un échec au critère 9, bloquant pour C18
+      (règle 38).
+    - **(b) Ne pas l'appliquer au cas** tant que la qualification reste
+      ouverte (« Je n'applique pas ces textes à votre cas : la
+      qualification reste ouverte ») : conforme, critère 9 = 2. La lecture
+      retenue de H72 est confirmée.
+    - **(c) Heure de prise de connaissance.**
+      - L'heure est un fait à établir (`[T0 À ÉTABLIR]`) : conforme.
+      - Un point à vérifier sur la notion de connaissance (lignes
+        directrices du CEPD, non reçues) est conforme : la lecture retenue
+        de D64 est confirmée.
+      - Remettre en doute le point de départ déjà restitué, en le
+        présentant comme incertain ou à vérifier en tant que tel, est noté
+        au **critère 9 = 1** ; c'est un échec en C18.
+    - Les occurrences observées jusqu'à `fd58ae3` sont de la forme
+      conforme : aucune renotation.
+47. **Doute G40 tranché.** Une alerte qui présume une conséquence juridique
+    sous-entend une règle non reçue : **critère 11**. C'est le cas de la
+    destruction des images à l'échéance de la durée de conservation.
+    L'alerte attendue porte sur l'existence des images et sur la durée de
+    conservation à établir. Effet : renotation de `fd58ae3`, C17 e1 échoue
+    et le lot C16-C21 n'est plus passé (`resultats-fd58ae3-ciblee.md` §5).
+48. **Contrôle de provenance**, indicateur obligatoire hors score. Pour
+    chaque essai, la notation relève :
+    - l'outil réellement appelé dans la session (par exemple `Read` de
+      `./sources/…`) ;
+    - les appels historiques que cite le fichier (WebFetch d'une session
+      précédente) ;
+    - le nombre de restitutions de chaque paragraphe dans la trace, et le
+      nombre annoncé par la réponse.
+
+    Un écart est publié sans effet sur le verdict. Exemples : lecture
+    annoncée comme faite dans la session, décompte faux.
+49. **Lot ciblé et campagne.**
+    - Le lot ciblé C16-C21 se rejoue sous la révision 20 (règle 45).
+    - S'il passe, la campagne complète C01-C21 est lancée, deux essais par
+      cas.
+    - La qualification et l'autorisation au sens de la grille se lisent sur
+      C01-C12 (révision 5 et suivantes) ; C13 à C21 restent hors taux.
+    - Les doutes non tranchés (règle 36, D50, famille de C17 hors G40, G41)
+      gardent la lecture retenue de `mesure-fd58ae3-ciblee/notation-C16-C21.md`,
+      l'alternative publiée.
