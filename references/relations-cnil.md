@@ -189,7 +189,7 @@ n° 2026-403 du 26/05/2026).
 - **Plafonds d'amende applicables aux collectivités** — loi 78-17, art. 20 IV ; RGPD, art. 83.
   > Sortie sans texte reçu : « Point à vérifier — plafonds d'amende applicables aux collectivités — loi 78-17, art. 20 IV ; RGPD, art. 83 ».
 - **Notification de violation et procédure CNIL** — renvoi `references/violations.md`.
-  > Sortie sans texte reçu : « Point à vérifier — articulation entre notification de violation et procédure de l'autorité de contrôle — RGPD, art. 33 et art. 58. »
+  > Sortie sans texte reçu : « Point à vérifier — articulation entre notification de violation et procédure de l'autorité de contrôle — RGPD, art. 33 et art. 58 ».
 - **Responsabilité personnelle du DPO** — RGPD, dispositions relatives au délégué à la protection des données, à lire en session.
   > Sortie sans texte reçu : « Point à vérifier — responsabilité personnelle du DPO — RGPD, dispositions relatives au délégué à la protection des données, à lire en session ».
 

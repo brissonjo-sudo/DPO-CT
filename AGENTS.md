@@ -312,3 +312,11 @@ e2 : règle séparée de sa borne), **ré-épinglage non autorisé** au sens de
 la grille ; C13 à C21 réussis aux deux essais ; en révision 9, 12/12
 stable. Corrections AV à AY soumises à l'auteur (AX8 appliqué à
 l'extracteur) ; plugin en 0.2.3 (`tests/comportement/resultats-34a673a.md`).
+
+Contre-relecture de `a4e3dd3` (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : grille révision 22 (G60 tranché : exception
+avant les motifs du retard ; G96 tranché en échec : chaque point d'une
+énumération garde sa borne ; provenance dans les deux sens, hors score) ;
+AU1/AV1, AX1, AX2 et AV4 appliqués, non mesurés ; contrôles C22 et C23
+(`cas.json` v8). Suite : lot ciblé C01, C10, C12, C16-C23, puis campagne
+complète C01-C23 s'il passe. Plugin en 0.2.3.

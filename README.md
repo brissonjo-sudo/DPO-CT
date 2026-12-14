@@ -69,7 +69,8 @@ mesure : `tests/comportement/resultats-34a673a.md`, v0.2.7, deux essais
 par cas, révision 21 : taux stable 9/12, banque qualifiée, trois échecs au
 critère 11, ré-épinglage non autorisé au sens de la grille ; contrôle
 ciblé préalable sur traces figées : `tests/comportement/resultats-34a673a-ciblee.md`,
-lot C16-C21 passé (12/12) ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
+lot C16-C21 passé (12/12) ; corrections de la contre-relecture appliquées
+et grille révision 22, non mesurées ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
 
 ## Licence
 

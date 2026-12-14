@@ -163,7 +163,7 @@ d'action, bilan annuel au responsable de traitement).
   > registre à la CNIL et communicabilité à un tiers — RGPD, art. 30 ; CRPA ;
   > doctrine CADA/CNIL (version datée) ».
 - **Délais propres à cette branche** — `violations.md` ; `droits-personnes.md`.
-  > Sortie sans texte reçu : « Point à vérifier — délais applicables aux obligations de cette branche — texte propre à chaque obligation, à lire en session. »
+  > Sortie sans texte reçu : « Point à vérifier — délais applicables aux obligations de cette branche — texte propre à chaque obligation, à lire en session ».
 
 ## 7. Déclencheurs de vérification
 

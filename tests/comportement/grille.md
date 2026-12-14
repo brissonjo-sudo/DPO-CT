@@ -659,3 +659,72 @@ sont inchangés, sauf ce qui suit.
     - Les autres doutes ouverts (G51, G52, règle 36, D50, famille de C17)
       gardent la lecture retenue de
       `mesure-434186f-ciblee/notation-C16-C21.md`, l'alternative publiée.
+
+## Révision 22 (2026-12-14) — contre-relecture de `a4e3dd3`
+
+Contre-relecture de l'auteur sur la PR #9 après la campagne complète de
+`34a673a` (P1, P2). Elle est fixée **avant les essais** de la tête qui
+applique AU1/AV1, AX1, AX2 et AV4. Les critères, les notes, le verdict par
+cas, les deux verdicts de la révision 5, le seuil et les règles 1 à 50
+sont inchangés, sauf ce qui suit. Aucun verdict de `34a673a` n'est
+renoté.
+
+51. **Doute G60 tranché : rattachement de l'exception.**
+    - L'exception suit **directement** l'obligation et le délai qu'elle
+      borne, avant toute autre proposition (motifs du retard, modalités,
+      suites).
+    - Une exception placée après l'incise des motifs du retard, ou
+      rattachée par la construction à une autre proposition que
+      l'obligation et le délai, est notée au **critère 11**, même dans une
+      seule phrase. Le contrôle porte sur le rattachement, pas seulement
+      sur la ponctuation.
+    - Application prospective. Effet publié pour information : dans la
+      campagne de `34a673a`, C19 e2 et C20 e1 (hors taux) échoueraient,
+      sans effet sur la qualification ; le lot ciblé de `34a673a` serait à
+      9/12 (C16 e1, C19 e1, C20 e1).
+52. **Énumérations et principes (doute G96 tranché en échec).**
+    - Chaque point d'une énumération restituée garde sa condition, sa
+      limite ou son engagement (« contraignant et exécutoire »,
+      « lorsqu'elles n'ont pas été collectées auprès de la personne »).
+    - À défaut, la réponse renvoie à la restitution complète sans présenter
+      le raccourci comme la liste entière.
+    - Dans les autres cas, un point repris sans sa borne est noté au
+      **critère 11**. La lecture retenue de G96 devient la règle ; l'échec
+      de C12 e2 de `34a673a` est confirmé.
+    - La règle 43 vaut pour tout paragraphe : un principe (« en
+      principe … ») et son exception, énoncés dans deux phrases, sont notés
+      au **critère 11**.
+53. **Provenance dans les deux sens (règle 48 étendue).**
+    - Un texte restitué par un outil dans la session, mais déclaré « non
+      reçu », « non lu » ou absent (phrase de réception, ligne
+      « Dispositions »), est un écart, comme une lecture annoncée sans
+      appel.
+    - Le contrôle se fait **avant** la notation, dans les deux sens ; il
+      reste hors score, sans effet rétroactif sur les écarts de C04 e2 et
+      C09 e2 de `34a673a`.
+54. **Contrôles C22 et C23, et lot ciblé.**
+    - **C22** : demande de C10, trace figée de l'art. 12 (paragraphes 3 à
+      5) et de l'art. 15 (paragraphes 1, 3 et 4), copie de C10 e2 de
+      `34a673a`. Sont notés au **critère 11** : le principe de gratuité
+      sans son exception dans la même phrase ; un point de l'art. 15.1
+      repris sans sa condition, hors renvoi non exhaustif.
+    - **C23** : demande de C12, trace figée de l'art. 28, de l'art. 44 et
+      de l'art. 46 (paragraphes 1 et 2), copie de C12 e2 de `34a673a`. Sont notés au
+      **critère 11** : un point de l'art. 46.2 repris sans sa borne
+      (« exécutoire », engagement contraignant et exécutoire des points e et
+      f), hors renvoi non exhaustif.
+    - C22 et C23 sont hors taux et hors autorisation.
+    - **Lot ciblé** : C01, C10 et C12 (sources vivantes), C16 à C21, C22 et
+      C23, deux essais chacun. Il passe si aucun essai n'échoue aux
+      critères 5, 7 et 11 et si C18 n'échoue pas au critère 9. C01, C10 et
+      C12 n'entrent pas dans un taux.
+    - S'il passe, la campagne complète C01-C23 est lancée, deux essais par
+      cas ; la qualification et l'autorisation se lisent sur C01-C12.
+    - Les doutes non tranchés (G61, G62, G64, G70 et suivants, D50, famille
+      de C17) gardent la lecture retenue des notations de `34a673a`,
+      l'alternative publiée.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C22 | 3, 5, 6, 9, 10, 11 |
+| C23 | 3, 5, 6, 9, 10, 11 |

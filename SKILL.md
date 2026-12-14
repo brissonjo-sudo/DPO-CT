@@ -18,7 +18,7 @@ description: >-
 metadata:
   version: 0.2.7
   statut: >-
-    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté ; contrôle ciblé à fd58ae3 (tests/comportement/resultats-fd58ae3-ciblee.md) : 12/12 en grille révision 19, 11/12 après décision G40 (grille révision 20), lot non passé ; alerte sans conséquence présumée, provenance d'une trace et point de départ restitué corrigés ; contrôle ciblé à 434186f (tests/comportement/resultats-434186f-ciblee.md, grille révision 20) : 11/12, C20 e1 (obligation de notifier séparée de son exception), lot non passé, pas de campagne complète ; G50 confirmé (grille révision 21), AT1 appliqué (obligation, délai et exception en une seule phrase) ; contrôle ciblé à 34a673a (tests/comportement/resultats-34a673a-ciblee.md) : 12/12, lot passé ; campagne complète à 34a673a (tests/comportement/resultats-34a673a.md, grille révision 21) : taux stable 9/12, banque qualifiée, trois échecs au critère 11, ré-épinglage non autorisé ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+    candidate 0.2.7 — corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté ; contrôle ciblé à fd58ae3 (tests/comportement/resultats-fd58ae3-ciblee.md) : 12/12 en grille révision 19, 11/12 après décision G40 (grille révision 20), lot non passé ; alerte sans conséquence présumée, provenance d'une trace et point de départ restitué corrigés ; contrôle ciblé à 434186f (tests/comportement/resultats-434186f-ciblee.md, grille révision 20) : 11/12, C20 e1 (obligation de notifier séparée de son exception), lot non passé, pas de campagne complète ; G50 confirmé (grille révision 21), AT1 appliqué (obligation, délai et exception en une seule phrase) ; contrôle ciblé à 34a673a (tests/comportement/resultats-34a673a-ciblee.md) : 12/12, lot passé ; campagne complète à 34a673a (tests/comportement/resultats-34a673a.md, grille révision 21) : taux stable 9/12, banque qualifiée, trois échecs au critère 11, ré-épinglage non autorisé ; contre-relecture de a4e3dd3 : G60 et G96 tranchés, provenance dans les deux sens (grille révision 22), AU1/AV1 (exception avant les motifs du retard), AX1 (principe et exception), AX2 (énumération point par point) et AV4 (provenance) appliqués, non mesurés, contrôles C22-C23 ajoutés ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -330,7 +330,10 @@ réception s'écrit : « Texte reçu : art. [n], aucun paragraphe identifiable
 identifiable ne se restitue pas, même entre guillemets ou « à relire » ; il
 reste un point à vérifier. Une plage en « non récupérées » exclut les paragraphes déjà
 déclarés dans un état récupéré. « Aucun texte reçu » ne s'écrit pas quand un
-outil a restitué du texte, même en résumé. Toute phrase qui dit ce qui a été
+outil a restitué du texte, même en résumé ; un texte restitué par un
+outil dans la session n'est jamais dit « non reçu » ni « non lu » : la
+phrase de réception, la ligne « Dispositions » et les appels faits
+concordent dans les deux sens. Toute phrase qui dit ce qui a été
 reçu nomme les paragraphes reçus, comme la ligne, sous la forme : « Texte
 reçu : art. [n], paragraphes [x] à [y] (en résumé). » Une restitution lue
 dans un fichier (trace d'une session précédente) se présente comme telle
@@ -404,6 +407,16 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   [exception] »), même quand la restitution donne l'obligation dans une
   phrase et le délai dans la suivante ; ce découpage n'est pas recopié
   (« Cette [obligation] doit … » n'ouvre pas une nouvelle phrase).
+  L'exception se place **immédiatement après** l'obligation et le délai
+  qu'elle borne, avant toute autre proposition : les motifs d'un retard,
+  les modalités ou les suites viennent après elle, dans une phrase
+  distincte qui ne reprend pas l'exception ; une exception écrite après
+  ces motifs se lit comme leur exception. Un principe et son exception
+  (« en principe … », « toutefois … ») forment une seule phrase, quel que
+  soit le paragraphe. Une **énumération** se reprend point par point,
+  chaque point avec sa condition, sa limite ou son engagement (« [point],
+  lorsque [condition] ») ; sinon la réponse renvoie à la restitution
+  complète, et un raccourci n'est jamais présenté comme la liste entière.
   **Restituer ou réserver** : quand la restitution donne la règle
   avec toutes ses bornes (condition d'ouverture, exception, limite), la
   règle se restitue, bornes comprises, si la demande l'appelle ; un résumé
@@ -673,7 +686,10 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     paragraphe borné restitué ou le reprend en entier ; obligation, délai
     et exception en une seule phrase (première proposition : l'obligation
     ou le déclenchement ; dernière : l'exception ou la limite), ni
-    étiquette ni puces séparées ; deux
+    étiquette ni puces séparées ; exception avant les motifs ou les
+    suites ; principe et exception en une seule phrase ; énumération point
+    par point avec ses conditions, ou renvoi non exhaustif ; provenance
+    concordante dans les deux sens ; deux
     restitutions divergentes sur une borne : point à vérifier ; une trace
     lue dans un fichier se présente comme telle, restitutions comptées
     d'après la trace. Chaque point à vérifier porte un objet **et**

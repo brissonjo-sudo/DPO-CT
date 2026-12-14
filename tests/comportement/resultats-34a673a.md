@@ -112,3 +112,24 @@ Numérotées par groupe de correcteurs (détail dans les notations) :
 - **Plugin** : en 0.2.3 jusqu'à l'autorisation au sens de la grille, la
   relecture du DPO humain et le test du plugin installé (STOP en tête,
   abstention sur source partielle).
+
+## 6. Contre-relecture de l'auteur et suites (2026-12-14)
+
+Contre-relecture de l'auteur sur la PR #9 (P1, P2), qui supersède le §5
+sur la suite ; les §1 à §5 sont inchangés.
+
+- **P1, C01 et G60** : le contrôle porte sur le rattachement de
+  l'exception, pas seulement sur la ponctuation. AU1 et AV1 sont retenus
+  (exception collée à l'obligation et au délai, avant les motifs du
+  retard) ; G60 est figé avant la prochaine mesure (grille révision 22,
+  règle 51).
+- **P1, C10 et C12** : chaque point d'une énumération est contrôlé
+  séparément. En C12 e2, outre « exécutoire » au point a, les engagements
+  des points e et f, présents dans la trace (`essai-2/outils/C12-outils.md`
+  l. 50 et 51), sont omis. AX1 et AX2 sont retenus ; G96 est tranché en
+  échec (règle 52).
+- **P2, provenance** : le contrôle se fait dans les deux sens, avant la
+  notation, sans changer les verdicts ci-dessus (règle 53).
+- **Suite** : corrections appliquées au skill, contrôles C22 et C23,
+  lot ciblé C01, C10, C12, C16-C23 (règle 54), puis campagne complète s'il
+  passe. Plugin en 0.2.3.

@@ -241,7 +241,7 @@ T0 :
 - **Perte de dossiers CCAS** : risque à confirmer selon les données réelles,
   le nombre de personnes et les mesures d'atténuation (§5.4) ; statut du
   CCAS et responsable de traitement concerné.
-  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles. »
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ».
 
 ### 5.8 Régime Police-Justice (titre III)
 - **Régime de notification des violations en titre III** — loi 78-17,
@@ -317,7 +317,7 @@ Vérifier la source officielle avant de conclure sur :
 - **Seuil de la communication aux personnes** — RGPD, art. 34.1.
   > Sortie sans texte reçu : « Point à vérifier — seuil et exceptions de la communication aux personnes — RGPD, art. 34.1, 34.3 et 34.4 ».
 - **Statut du CCAS** — code de l'action sociale et des familles.
-  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles. »
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ».
 
 ---
 

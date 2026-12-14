@@ -136,7 +136,7 @@ Avant de trancher, clarifier :
 ### 5.4 Transferts hors UE (chap. V RGPD — à confirmer en version consolidée)
 
 - Raisonne en trois temps : **1)** existence d'un transfert ? **2)** choix de l'outil ? **3)** suffisance de l'outil en pratique : **BASCULE vers `recherche-juridique`** (disponibilité dans la même phrase ; si absent : seule la sortie « évaluation du droit du pays tiers » ci-dessous, sans autre phrase) — RGPD, chap. V — à confirmer en version consolidée.
-  > Sortie sans texte reçu : « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V. »
+  > Sortie sans texte reçu : « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V ».
   >
   > Sortie sans texte reçu : « Point à vérifier — outils de transfert (adéquation, CCT, règles d'entreprise contraignantes, dérogations) — RGPD, art. 44 et s. ; art. 46.1 et 46.2 ; art. 49.1 ».
 - **Évaluation du droit du pays tiers et mesures supplémentaires après les CCT** — jurisprudence CJUE (Schrems II) ; recommandations CEPD 01/2020 ; guide CNIL d'analyse d'impact des transferts → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).

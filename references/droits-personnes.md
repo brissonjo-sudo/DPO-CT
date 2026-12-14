@@ -274,7 +274,7 @@ Vérifier la source officielle avant de conclure sur :
 - **Régime applicable à un fichier Police-Justice** — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698).
   > Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) ».
 - **Statut du CCAS** — code de l'action sociale et des familles.
-  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles. »
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ».
 
 ---
 
@@ -305,7 +305,7 @@ Vérifier la source officielle avant de conclure sur :
   motivée, occultation des tiers, voies de recours en cas de refus (RGPD,
   art. 12.4), signataire de la réponse (garde-fou §5.2.a du `SKILL.md`).
   Sortie externe : revue humaine obligatoire avant envoi (`SKILL.md` §8).
-  > Sortie sans texte reçu : « Point à vérifier — contenu obligatoire de la réponse à une demande d'exercice de droits — RGPD, art. 12.4. »
+  > Sortie sans texte reçu : « Point à vérifier — contenu obligatoire de la réponse à une demande d'exercice de droits — RGPD, art. 12.4 ».
 - **Mention d'information** (deux niveaux) →
   `assets/mention-information-modele.md`. Revue humaine avant publication.
 

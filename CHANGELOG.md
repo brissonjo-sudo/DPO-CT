@@ -395,6 +395,24 @@ Décision de l'utilisateur (« Je confirme la règle 43 »).
 - Extracteur `traces_stream.py` : chemins de session masqués dans les
   fichiers versés (AX8), avec un test (`tests/test_traces_stream.py`).
 
+### Modifié après la campagne de `34a673a` (2026-12-14)
+Contre-relecture de l'auteur sur la PR #9 (P1, P2).
+- Grille **révision 22** (règles 51 à 54) : G60 tranché (l'exception suit
+  directement l'obligation et le délai, avant les motifs du retard ; sinon
+  critère 11), G96 tranché en échec (chaque point d'une énumération garde
+  sa borne, ou renvoi non exhaustif), principe et exception en une phrase
+  pour tout paragraphe, provenance contrôlée dans les deux sens (hors
+  score), contrôles C22 et C23, lot ciblé C01, C10, C12, C16-C23. Aucun
+  verdict de `34a673a` renoté (`resultats-34a673a.md` §6).
+- `SKILL.md` §5.3, phrase de réception et §7 item 14 : AU1/AV1 (exception
+  avant les motifs ou les suites), AX1 (principe et exception), AX2
+  (énumération point par point, ou renvoi non exhaustif), AV4 (texte
+  restitué jamais dit non reçu ni non lu). Non mesurés.
+- Banque `cas.json` version 8 : contrôles C22 (trace figée de C10 e2 de
+  `34a673a`) et C23 (trace figée de C12 e2), hors taux.
+- Formules de sortie de cinq cartes : point final placé après le guillemet
+  fermant, comme les autres formules (relecture automatique de la PR).
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

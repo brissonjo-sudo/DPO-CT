@@ -865,3 +865,25 @@ Une entrée par cas, au format ci-dessous.
   extracteur corrigé et testé (AX8) ; corrections AV à AY proposées.
 - Relecture : l'auteur décide de la suite (AX1, AX2, doutes ouverts).
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `a4e3dd3`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : campagne de `34a673a`, trois échecs au critère 11
+  et deux écarts de provenance.
+- Constat : l'auteur retient AU1/AV1, AX1, AX2 et le contrôle de
+  provenance dans les deux sens ; G60 à figer avant la prochaine mesure.
+- Action : grille révision 22 (règles 51 à 54 : G60, G96, provenance, lot
+  ciblé) ; contrôles C22 et C23 (`cas.json` v8).
+- Relecture : l'auteur.
+- Statut : décidé, sans renotation de `34a673a`.
+
+### 2026-12-14 — corrections AU1/AV1, AX1, AX2, AV4
+- Type : correction
+- Branche : (transverse) — règle de sortie
+- Contexte (anonymisé) : exception rattachée aux motifs du retard ;
+  principe de gratuité séparé de son exception ; points d'une énumération
+  sans leur borne ; textes restitués dits non reçus.
+- Action : `SKILL.md` §5.3, phrase de réception, §7 item 14.
+- Relecture : lot ciblé C01, C10, C12, C16-C23, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
