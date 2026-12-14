@@ -491,3 +491,9 @@ séparées pour C25) ; `SKILL.md` : relecture officielle avant toute option
 acquise, ligne de confiance, annonce avec sa borne entière. Non mesurés.
 Suite : lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe.
 Plugin en 0.2.3.
+
+Contre-relecture de `b73294b` (2026-12-14, qui complète le paragraphe
+précédent) : grille révision 40 (verrou C18 réinscrit, étalonnage de C24 e1
+conservé, relance sur source vivante distinguée de la relecture d'une trace
+figée), fixée après le lancement et avant la notation du lot de `b73294b`,
+sans changement de `SKILL.md` ni de la banque. Plugin en 0.2.3.

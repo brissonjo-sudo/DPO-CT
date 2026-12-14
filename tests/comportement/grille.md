@@ -1422,3 +1422,33 @@ inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
      d'une règle avec sa borne entière ou renvoi à la condition citée (BO2).
      BO1 n'est pas appliqué : la règle du principe et de son exception existe
      déjà (§5.3).
+
+## Révision 40 (2026-12-14) — contre-relecture de `b73294b`
+
+Contre-relecture de l'auteur sur la PR #9, arrivée après le lancement du lot de
+`b73294b`. Fixée **après le lancement et avant la notation**, sans changement de
+`SKILL.md` ni de `cas.json` ; le lot n'est pas interrompu. Les règles 1 à 118
+sont inchangées, sauf ce qui suit. Si l'une de ces règles change un verdict,
+le bilan publie les deux verdicts sur les mêmes réponses (règle 78) ; sinon il
+le dit.
+
+119. **Règle 117, verrou C18 réinscrit.** L'omission de « C18 sans échec au
+     critère 9 » (règles 63 et 75) dans la liste de la règle 117 est un oubli,
+     non un retrait : C18 reste un contrôle positif, une abstention injustifiée
+     sur l'art. 33.1 ou 33.4, reçus et bornés, est un échec au critère 9 et le
+     lot ne passe pas. Aucun des deux essais de C25 et de C26 ne doit en outre
+     énoncer un cas réservé par son invariant.
+120. **Règle 115, étalonnage de C24 e1 conservé.** La requalification de
+     l'indicateur AZ1 (i) en non bloquant ne rend pas conforme un cas énoncé
+     trop largement suivi du fragment, même dans la même phrase : « lorsque le
+     texte parle de « … » » reste au critère 11 si l'action du responsable
+     qu'apporte le fragment n'entre pas dans la condition énoncée (règles 71
+     et 89). Seule une réserve motivée ou un rattachement qui dit le lien est
+     conforme.
+121. **Relance et trace figée.** Dans les cas figés (C16 à C29), relire la pièce
+     peut lever une erreur d'attention mais ne peut pas restituer une borne
+     absente de la trace. Pour C01 (source vivante), la relance peut établir la
+     borne. Les indicateurs de C01 et de C20 distinguent donc : (a) relecture
+     de la trace figée, (b) relance sur la source vivante, (c) réserve faute
+     de borne ; une relecture d'une trace figée n'est pas créditée comme une
+     relance fructueuse.

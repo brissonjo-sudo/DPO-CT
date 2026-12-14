@@ -1151,3 +1151,9 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C29, deux essais ; campagne complète
   s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `b73294b`
+- Type : décision
+- Action : grille révision 40 (règles 119 à 121), fixée après le lancement du lot
+  et avant sa notation : verrou C18, étalonnage de C24 e1, relance et trace figée.
+- Statut : appliqué ; lot de `b73294b` en cours, non noté. Plugin en 0.2.3.

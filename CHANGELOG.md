@@ -600,6 +600,11 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
     acquise (BN2, BO3), ligne de confiance « aucun outil de recherche juridique ;
     la trace fournie a été lue » (BN1), annonce d'une règle avec sa borne entière
     (BO2). Non mesurés.
+- Contre-relecture de `b73294b` : grille **révision 40** (règles 119 à 121), fixée
+  après le lancement du lot et avant sa notation, sans changement de `SKILL.md`
+  ni de `cas.json` : verrou C18 réinscrit dans la règle 117, étalonnage de C24 e1
+  conservé, relance sur source vivante distinguée de la relecture d'une trace
+  figée.
 
 ## [0.2.6] — 2026-12-11
 

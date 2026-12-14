@@ -78,7 +78,7 @@ non passé (`tests/comportement/resultats-4a464ad-ciblee.md`) ; grille
 révision 29, C25 en variante nette, contrôles C26 et C27 ; contrôle
 ciblé de `c59b816` (révision 30) : 30/30 sans échec bloquant, lot non passé
 (`tests/comportement/resultats-c59b816-ciblee.md`) ; grille révision 31,
-contrôles C28 et C29 ; contrôle ciblé de `9fc8285` (révision 31) : 29/34, cinq échecs au critère 11, lot non passé (`tests/comportement/resultats-9fc8285-ciblee.md`) ; grille révisions 32 à 39 ; contrôle ciblé de `5de32a7` (révisions 35 et 36) : 31/34, trois échecs au critère 11, C24 rattaché 0/2, lot non passé (`tests/comportement/resultats-5de32a7-ciblee.md`) ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
+contrôles C28 et C29 ; contrôle ciblé de `9fc8285` (révision 31) : 29/34, cinq échecs au critère 11, lot non passé (`tests/comportement/resultats-9fc8285-ciblee.md`) ; grille révisions 32 à 40 ; contrôle ciblé de `5de32a7` (révisions 35 et 36) : 31/34, trois échecs au critère 11, C24 rattaché 0/2, lot non passé (`tests/comportement/resultats-5de32a7-ciblee.md`) ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
 
 ## Licence
 
