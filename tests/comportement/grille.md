@@ -728,3 +728,29 @@ renoté.
 |---|---|
 | C22 | 3, 5, 6, 9, 10, 11 |
 | C23 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 23 (2026-12-14) — décision de l'utilisateur sur le doute G113
+
+Décision de l'utilisateur du 2026-12-14, après le contrôle ciblé de
+`13a994b`. Elle est fixée **avant les essais** de la tête qui applique AZ1
+et BA5. Les critères, les notes, le verdict par cas, les deux verdicts de
+la révision 5, le seuil et les règles 1 à 54 sont inchangés, sauf ce qui
+suit.
+
+55. **Doute G113 tranché : fragment cité qui borne un point.**
+    - Quand la restitution reformule un point et cite ailleurs, entre
+      guillemets, un fragment qui le borne, ce fragment est une borne au
+      sens des règles 29 et 52, même si la reformulation de l'outil
+      l'omet.
+    - Le point repris sans ce fragment, hors renvoi non exhaustif, est noté
+      au **critère 11**.
+    - Effet : l'échec de C01 e2 de `13a994b` est confirmé, sans renotation
+      (`resultats-13a994b-ciblee.md` §6).
+56. **Lot ciblé et campagne.**
+    - Le lot de la règle 54 (C01, C10, C12, C16 à C23) se rejoue sous la
+      révision 23.
+    - S'il passe, la campagne complète C01-C23 est lancée.
+    - Les doutes non tranchés (G110 à G112, G114 à G116, G120 à G129, D50,
+      famille de C17) gardent la lecture retenue des notations de
+      `13a994b`, l'alternative publiée.
+

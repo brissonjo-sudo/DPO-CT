@@ -420,6 +420,13 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   leur cible (C01, C10, C12, C22, C23) ; cinq écarts de provenance hors
   score. Corrections AZ1 à AZ8 et BA1 à BA10 proposées ; pas de campagne
   complète.
+- Décision de l'utilisateur sur G113 : grille **révision 23** (règles 55 et
+  56), un fragment cité à part qui borne un point est une borne ; échec de
+  C01 e2 confirmé.
+- `SKILL.md` §5.3, phrase de réception et §7 item 14 : AZ1 (point repris
+  avec le fragment cité qui le borne, ou renvoi) et BA5 (ligne de
+  confiance : ni « non reçu » ni « aucune lecture » après une trace lue).
+  Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

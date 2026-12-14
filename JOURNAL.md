@@ -900,3 +900,15 @@ Une entrée par cas, au format ci-dessous.
   proposées ; pas de campagne complète.
 - Relecture : l'auteur (G113, G121, G127, G128).
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — décision G113, corrections AZ1 et BA5
+- Type : décision et correction
+- Branche : (transverse) — règle de sortie
+- Contexte (anonymisé) : point d'une énumération repris d'après la
+  reformulation de l'outil, sans la condition qu'un extrait cité donne ;
+  réception niée dans la ligne de confiance.
+- Action : grille révision 23 (règles 55, 56) ; `SKILL.md` §5.3, phrase de
+  réception, §7 item 14.
+- Relecture : lot ciblé C01, C10, C12, C16-C23, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+

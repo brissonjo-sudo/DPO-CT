@@ -328,3 +328,10 @@ condition portée par un extrait cité de la restitution, doute G113). Les
 échecs de `34a673a` ne reviennent pas (C10, C12, C22, C23). Campagne
 complète non lancée ; G113, G121, G127, G128 et corrections AZ, BA soumis à
 l'auteur ; plugin en 0.2.3 (`tests/comportement/resultats-13a994b-ciblee.md`).
+
+Décision de l'utilisateur sur G113 (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : un fragment cité à part qui borne un point est
+une borne (grille révision 23) ; AZ1 et BA5 appliqués, non mesurés. Suite :
+lot ciblé C01, C10, C12, C16-C23, puis campagne complète C01-C23 s'il
+passe. Plugin en 0.2.3.
+

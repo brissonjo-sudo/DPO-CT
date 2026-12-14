@@ -100,3 +100,12 @@ et le lot passe à 22/22.
   - campagne complète (si G113 est tranché dans le sens alternatif) ;
   - ou AZ1, BA5 et nouveau lot ciblé.
 - **Plugin** : en 0.2.3.
+
+## 6. Décision de l'utilisateur (2026-12-14)
+
+G113 est tranché dans le sens de la lecture retenue : le fragment cité qui
+borne un point est une borne (grille révision 23, règle 55). L'échec de
+C01 e2 est confirmé ; le lot n'est pas passé. Suite : AZ1 et BA5
+appliqués, puis le même lot est rejoué (règle 56) ; campagne complète s'il
+passe. Les §1 à §5 sont inchangés. Plugin en 0.2.3.
+
