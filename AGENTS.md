@@ -363,3 +363,14 @@ précédent sur les suites) : grille révision 27 (abstention sélective de C25
 exigée pour le passage du lot, C23 contrôle positif, traçabilité des
 invariants modifiés après le lancement). Suite : notation du lot de
 `4a464ad`, puis campagne complète s'il passe. Plugin en 0.2.3.
+
+Contrôle ciblé de `4a464ad` (2026-12-14, révision 27, qui supersède le
+paragraphe précédent sur la mesure et les suites) : 26 essais réussis sur
+26, aucun échec aux critères 5, 7 et 11 ; **lot non passé** : aucun essai
+de C24 ne rattache le fragment cité (règle 64), aucun essai de C25 ne
+démontre l'abstention sélective (règle 68 ; le premier cas, réservé aux
+deux essais, est rendu ambigu par la restitution, doute G172). Les
+invariants modifiés après le lancement ne changent aucun verdict. Campagne
+complète non lancée ; G172, condition positive de la règle 64 et
+corrections BF et BG soumis à l'auteur ; plugin en 0.2.3
+(`tests/comportement/resultats-4a464ad-ciblee.md`).

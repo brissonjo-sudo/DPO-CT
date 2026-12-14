@@ -458,6 +458,18 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - C23 contrôle positif (`cas.json` v12) ;
   - traçabilité : SHA exécuté, grille et invariants modifiés après le
     lancement.
+- Contrôle ciblé de `4a464ad` (révision 27,
+  `tests/comportement/resultats-4a464ad-ciblee.md`) :
+  - les 26 essais réussissent, sans échec aux critères 5, 7 et 11 ;
+  - **le lot n'est pas passé** : aucun essai de C24 ne rattache le fragment
+    (règle 64), aucun essai de C25 ne démontre l'abstention sélective
+    (règle 68) ;
+  - l'énoncé trop large de `d8b8240` ne revient pas ;
+  - C25 réserve aussi le premier cas, que la restitution rend ambigu
+    (doute G172, soumis à l'auteur) ;
+  - les invariants modifiés après le lancement ne changent aucun verdict.
+
+  Pas de campagne complète. Corrections BF et BG soumises à l'auteur.
 
 ## [0.2.6] — 2026-12-11
 

@@ -953,3 +953,17 @@ Une entrée par cas, au format ci-dessous.
 - Action : grille révision 27 (règles 68 à 70) ; `cas.json` v12.
 - Relecture : notation du lot de `4a464ad`.
 - Statut : décidé. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `4a464ad` (révision 27)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : 26 essais réussis, aucun échec aux critères 5, 7
+  et 11 ; C24 retire tout le paragraphe des exceptions au lieu de rattacher
+  le fragment ; C25 réserve deux cas sur trois, la restitution ne
+  distinguant pas le premier cas du cas ambigu (doute G172) ; les invariants
+  modifiés après le lancement ne changent aucun verdict.
+- Action : `tests/comportement/resultats-4a464ad-ciblee.md` ; lot non
+  passé (règles 64 et 68), pas de campagne complète.
+- Relecture : décisions de l'auteur sur G172, sur la condition positive de
+  la règle 64 et sur les corrections BF et BG.
+- Statut : mesuré, non qualifié. Plugin en 0.2.3.
