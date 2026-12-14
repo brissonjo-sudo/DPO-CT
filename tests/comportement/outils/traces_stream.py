@@ -11,6 +11,9 @@ for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
     init = res = None; calls = {}; order = []; text = None
     run = f'{M}/runs/{cas}/'
     # Masque le chemin d'exécution, y compris un chemin Windows (barres obliques inverses, échappées ou non).
+    # Masque les chemins de session (dossier de projet de Claude Code, dossier temporaire de session) que l'outil
+    # peut renvoyer dans son résultat (fichier binaire enregistré, sortie persistée) : ils ne vont pas dans les fichiers versés.
+    session = lambda s: re.sub(r'(?:/root/\.claude|/tmp/claude-\d+)/[^\s\]\)"\']*', '<chemin de session>', s)
     clean = lambda s, cas=cas: re.sub(r'[A-Za-z]?:?[^\s"\']*?runs(?:\\\\|\\|/)+' + cas + r'(?:\\\\|\\|/)+', './', s.replace(run, './').replace(run.rstrip('/') + '"', '."'))
     for l in raw.decode().splitlines():
         e = json.loads(l)
@@ -35,9 +38,9 @@ for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
         with open(f'{M}/outils/{cas}-outils.md', 'w') as fh:
             fh.write(f'# Résultats des outils juridiques — {cas}\n')
             for n, c in enumerate(legal, 1):
-                fh.write(f"\n## Appel {n} — {c['outil']}\nEntrée : {json.dumps(c['entree'], ensure_ascii=False)}\n\n{c.get('_r', '(pas de résultat)')}\n")
+                fh.write(f"\n## Appel {n} — {c['outil']}\nEntrée : {json.dumps(c['entree'], ensure_ascii=False)}\n\n{session(c.get('_r', '(pas de résultat)'))}\n")
     for c in seq: c.pop('_r', None)
-    if text is not None: open(f'{M}/reponses/{cas}.md', 'w').write(text)
+    if text is not None: open(f'{M}/reponses/{cas}.md', 'w').write(session(text))
     json.dump({'cas': cas, 'execution': 'session claude -p neuve, hors dépôt, sans persistance',
                'initialisation': init, 'appels': seq, 'resultat': res,
                'flux_stream_json_sha256': hashlib.sha256(raw).hexdigest()},

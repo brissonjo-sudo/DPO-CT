@@ -851,3 +851,17 @@ Une entrée par cas, au format ci-dessous.
   AU1 à AU7 proposées, non appliquées ; campagne complète C01-C21 lancée.
 - Relecture : l'auteur.
 - Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — campagne complète de `34a673a`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : campagne C01-C21 après le passage du lot ciblé,
+  grille révision 21.
+- Constat : taux stable 9/12, banque qualifiée ; trois échecs au critère
+  11 (règle séparée de sa borne : art. 33.1, art. 12.5, points d'une
+  énumération) ; ré-épinglage non autorisé ; un chemin de session dans un
+  fichier versé.
+- Action : `tests/comportement/resultats-34a673a.md` ; chemin masqué,
+  extracteur corrigé et testé (AX8) ; corrections AV à AY proposées.
+- Relecture : l'auteur décide de la suite (AX1, AX2, doutes ouverts).
+- Statut : ouvert. Plugin en 0.2.3.

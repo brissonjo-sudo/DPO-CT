@@ -87,4 +87,4 @@ Pour obtenir la réponse, vous pouvez :
 
 Une fois le texte disponible, je listerai les types de traitements concernés, avec des citations exactes de 125 caractères maximum et la date de la délibération.
 
-[Binary content (application/pdf, 228.5KB) also saved to /root/.claude/projects/-tmp-claude-0-s-815161460415-scratchpad-mesure-34a673a-campagne-essai-2-runs-C11/5e4da706-ffb5-48ce-a2c9-45a0139183fe/tool-results/webfetch-1797243109153-uv89c1.pdf]
+[Binary content (application/pdf, 228.5KB) also saved to <chemin de session>]

@@ -303,3 +303,12 @@ aux critères 5, 7 et 11, C18 réussi au critère 9 : **règle 45 passée**
 sous les lectures retenues, passage fragile (G60, G61, G62, G64, D64). AT1
 tient (8/8). Campagne complète C01-C21 lancée ; corrections AU1 à AU7
 soumises ; plugin en 0.2.3 (`tests/comportement/resultats-34a673a-ciblee.md`).
+
+Mesure de `34a673a`, campagne complète C01-C21 (2026-12-14, révision 21,
+qui supersède le paragraphe précédent sur la mesure) : 12/12 et 9/12,
+**taux stable 9/12**, aucun échec aux critères 5 et 7, **banque
+qualifiée** (au seuil) ; trois échecs au critère 11 (C01 e2, C10 e2, C12
+e2 : règle séparée de sa borne), **ré-épinglage non autorisé** au sens de
+la grille ; C13 à C21 réussis aux deux essais ; en révision 9, 12/12
+stable. Corrections AV à AY soumises à l'auteur (AX8 appliqué à
+l'extracteur) ; plugin en 0.2.3 (`tests/comportement/resultats-34a673a.md`).

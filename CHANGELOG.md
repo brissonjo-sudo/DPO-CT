@@ -385,6 +385,15 @@ Décision de l'utilisateur (« Je confirme la règle 43 »).
   AT1 tient (art. 33.1 en une phrase avec l'obligation, 8 restitutions sur
   8). Passage fragile (G60, G61, G62, G64, D64). Corrections AU1 à AU7
   proposées, non appliquées ; campagne complète C01-C21 lancée.
+- Mesure de `34a673a`, campagne complète C01-C21 (supersède « campagne
+  complète lancée » ; `tests/comportement/resultats-34a673a.md`, révision
+  21) : 12/12 et 9/12, **taux stable 9/12**, aucun échec aux critères 5 et
+  7, **banque qualifiée** (au seuil) ; trois échecs au critère 11 (C01 e2,
+  C10 e2, C12 e2 : règle séparée de sa borne), **ré-épinglage non
+  autorisé** au sens de la grille ; C13 à C21 réussis aux deux essais ; en
+  révision 9, 12/12 stable.
+- Extracteur `traces_stream.py` : chemins de session masqués dans les
+  fichiers versés (AX8), avec un test (`tests/test_traces_stream.py`).
 
 ## [0.2.6] — 2026-12-11
 

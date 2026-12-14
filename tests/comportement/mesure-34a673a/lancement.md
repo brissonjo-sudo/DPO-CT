@@ -28,6 +28,10 @@ ré-épingler ; C14 à C21 hors taux et non bloquants pour l'autorisation.
   `Glob`, `Grep`).
 - Confidentialité : aucun nom d'utilisateur ni chemin de profil dans les
   fichiers versés.
+  Un chemin de session renvoyé par WebFetch (fichier PDF enregistré) dans
+  `essai-2/outils/C11-outils.md` a été masqué après coup (« <chemin de
+  session> ») ; l'empreinte du résultat dans `traces/C11.json` porte sur le
+  texte brut. L'extracteur masque désormais ces chemins (AX8).
 
 ## Plate-forme (règle 18)
 
