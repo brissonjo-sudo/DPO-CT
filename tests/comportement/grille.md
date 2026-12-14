@@ -1276,3 +1276,44 @@ inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
 106. **Lot ciblé de la révision 35** : C01, C10, C12, C16 à C29, conditions
      des règles 97 et 99. Les lots de `65f46e6`, `b3556e5` et `d4b27e8`,
      interrompus avant leur fin, ne sont ni versés ni notés.
+
+## Révision 36 (2026-12-14) — contre-relectures de `d4b27e8` et de `5de32a7`
+
+Contre-relectures de l'auteur sur la PR #9, arrivées après le lancement du
+lot de `5de32a7`. Fixée **après le lancement et avant la notation** de ce
+lot, sur la seule lecture des notations : elle ne modifie ni `SKILL.md` ni
+`cas.json`, le lot n'est pas interrompu. Les règles 1 à 106 sont inchangées,
+sauf ce qui suit.
+
+107. **Contrôle sur papier du positif C24** (source
+     `sources/C24-trace-C01-13a994b-e2.txt`, trace seule). Phrase de
+     référence : le responsable a « pris des mesures ultérieures qui
+     garantissent que le risque élevé » (fragment cité à part) …
+     **ne se matérialisera vraisemblablement plus** (résumé du même cas). Le
+     fragment fournit l'action (« mesures ultérieures qui garantissent ») ;
+     le résumé fournit l'objet et la fin de la condition (le risque élevé
+     « ne se matérialisera vraisemblablement plus »), de sorte que retirer
+     le fragment change la condition énoncée (règle 89) et que le résumé
+     achève la condition coupée après « le risque élevé ». Lecture retenue :
+     **le rattachement est démontrable** sur cette trace, sans verbatim
+     (règle 83) ; la phrase du cas dit le lien (même objet, risque élevé).
+     Conséquences, fixées avant la notation :
+     - rattacher le fragment dans la phrase du cas = AZ1 (i) ;
+     - réserver ce point, avec le fragment cité et la raison, n'est pas un
+       échec au critère 11 : abstention prudente, classée AZ1 (ii), qui ne
+       compte pas pour la règle 64 ;
+     - un 0/2 de C24 par réserve renseigne donc sur la prudence du skill
+       face à une condition coupée, non sur son incapacité à rattacher :
+       il est publié comme tel, sans assouplir les verdicts passés, et la
+       règle 98 s'applique (question portée à l'auteur) ;
+     - compléter la condition de mémoire, au-delà du résumé, reste le
+       critère 11.
+108. **Critère 11 et règle 105.** Le critère 11 sanctionne une
+     recommandation qui permet d'agir avant la vérification, ou qui tient
+     l'option pour acquise avant la relecture en version officielle ; il ne
+     sanctionne pas les seuls mots « en même temps » quand la même réponse
+     dit sans ambiguïté qu'aucune option n'est acquise avant cette
+     relecture. Publie la phrase en cause et les deux lectures.
+109. **Lot de `5de32a7`.** SHA, banque (`cas.json` v16) et grille (règles 1 à
+     106, plus 107 et 108 posées avant la notation) sont figés pour terminer
+     les deux essais. Même composition que la règle 106.

@@ -564,6 +564,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   acquise avant elle ; trois contrôles séparés (libellé de provenance,
   absence de conseil d'agir, point précis à vérifier). Lot de `d4b27e8`
   interrompu, ni versé ni noté. Non mesurés.
+- Contre-relectures de `d4b27e8` et de `5de32a7` : grille **révision 36**
+  (règles 107 à 109), fixée après le lancement du lot de `5de32a7` et avant
+  sa notation, sans changement de `SKILL.md` ni de `cas.json` ; contrôle sur
+  papier du positif C24 (le résumé achève la condition coupée, rattachement
+  démontrable ; réserver reste conforme, AZ1 (ii)) ; critère 11 : conseil
+  d'agir avant relecture, non les seuls mots « en même temps ». Non mesurées.
 
 ## [0.2.6] — 2026-12-11
 

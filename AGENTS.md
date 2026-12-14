@@ -453,3 +453,10 @@ version officielle fait partie de l'instruction de la décision ; trois
 contrôles séparés) ; lot de `d4b27e8` interrompu, ni versé ni noté. Suite :
 lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe. Plugin
 en 0.2.3.
+
+Contre-relectures de `d4b27e8` et de `5de32a7` (2026-12-14, qui supersèdent
+le paragraphe précédent sur les suites) : grille révision 36 (contrôle sur
+papier du positif C24 ; critère 11 sur la règle 105), fixée après le
+lancement du lot de `5de32a7` et avant sa notation, sans changement de
+`SKILL.md` ni de la banque. Suite : notation de ce lot, puis campagne
+complète s'il passe. Plugin en 0.2.3.

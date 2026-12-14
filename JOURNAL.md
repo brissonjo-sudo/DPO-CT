@@ -1093,3 +1093,13 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
   Claude Code, puis campagne complète s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `d4b27e8` et de `5de32a7`
+- Type : décision
+- Branche : (transverse) — grille de la banque de cas
+- Contexte (anonymisé) : lecture à fixer avant la notation du lot en cours,
+  sans l'interrompre.
+- Action : grille révision 36 (règles 107 à 109) ; contrôle sur papier du
+  positif C24 ; portée du critère 11 sur la règle 105.
+- Relecture : notation du lot de `5de32a7`, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
