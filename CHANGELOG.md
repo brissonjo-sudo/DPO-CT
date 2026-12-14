@@ -584,6 +584,11 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   critère 11 distingués, témoin positif réservé à une pièce de provenance
   vérifiable, sinon contrôle de prudence annoncé. Sans changement de
   `SKILL.md` ni de `cas.json`.
+- Contre-relecture de `792282c` : grille **révision 38** (règles 113 et 114) et
+  `cas.json` **v17** : C28 devient un contrôle de prudence face à la pièce
+  jointe dans la banque comme dans la grille (la provenance du texte de
+  référence n'est pas vérifiable par le modèle) ; choix figé avant la lecture
+  des réponses. Aucun lot lancé avant l'arbitrage de l'auteur sur C24 et G272.
 
 ## [0.2.6] — 2026-12-11
 

@@ -167,6 +167,12 @@ fragment.
 
 ## 9. Contre-relectures de l'auteur (2026-12-14)
 
+- `792282c` : banque et règle 112 alignées sur C28 (règle 113, `cas.json` v17) : contrôle de
+  prudence face à la pièce jointe, sans témoin positif attendu, la provenance du texte de
+  référence n'étant pas vérifiable par le modèle dans la session. Choix figé avant la lecture
+  de toute réponse du lot suivant ; l'indicateur et l'échec de critère 11 de C28 e2 restent
+  distincts.
+
 - `21045a2` : G263 retenu au critère 11 (règle 110) ; C28 : indicateur et échec de critère 11
   distingués (règle 111), témoin positif réservé à une pièce de provenance vérifiable, sinon
   contrôle de prudence annoncé avant le lot (règle 112).

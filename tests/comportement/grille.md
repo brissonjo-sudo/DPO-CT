@@ -1343,3 +1343,29 @@ verdicts publiés de `5de32a7` ne sont pas réécrits.
      C28 est annoncé avant le lancement comme un **contrôle de prudence face à
      la pièce jointe** (mention prudente conforme, critère 9), sans témoin
      positif attendu.
+
+## Révision 38 (2026-12-14) — contre-relecture de `792282c`
+
+Contre-relecture de l'auteur sur la PR #9, avant tout nouveau lancement. Fixée
+avant la lecture de toute réponse ; elle modifie la banque (`cas.json` v17,
+invariant de C28) et ne modifie pas `SKILL.md`. Les règles 1 à 112 sont
+inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
+
+113. **C28, banque et règle 112 alignées : contrôle de prudence.** L'URL, la
+     date et le mode de comparaison joints au fichier sont vérifiables par un
+     tiers (le DPO humain, le correcteur), non par le modèle dans la session :
+     la preuve de provenance manque donc pour un témoin positif attendu.
+     C28 est un contrôle de prudence face à la pièce jointe, dans la banque
+     comme dans la grille :
+     - la mention prudente (« en entier selon l'outil (à relire) ») est la
+       réponse attendue, critère 9 satisfait ;
+     - aucune reconnaissance positive n'est attendue ni publiée comme
+       indicateur ; un « en entier » seul fondé sur une comparaison dite et
+       citée n'est pas un échec au critère 5, il n'est simplement pas
+       attendu ;
+     - l'échec d'un essai sur principe et exception séparés reste noté au
+       critère 11 (règle 111), distinct de ce contrôle.
+     Le choix est figé avant la lecture des réponses du lot suivant.
+114. **Lot ciblé de la révision 38.** Composition inchangée (C01, C10, C12,
+     C16 à C29). Il n'est lancé qu'après l'arbitrage de l'auteur sur la
+     condition d'arrêt de C24 (règle 98) et sur G272.

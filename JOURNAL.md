@@ -1124,3 +1124,11 @@ Une entrée par cas, au format ci-dessous.
   C28 déclaré contrôle de prudence tant que la pièce n'a pas une provenance
   vérifiable.
 - Statut : appliqué, non mesuré ; lot de `5de32a7` non repassé. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `792282c`
+- Type : décision
+- Branche : (transverse) — banque de cas et grille
+- Action : grille révision 38 (règles 113 et 114) ; `cas.json` v17 : C28 contrôle
+  de prudence face à la pièce jointe, sans témoin positif attendu.
+- Relecture : lot ciblé après l'arbitrage de l'auteur sur C24 (règle 98) et G272.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

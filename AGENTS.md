@@ -476,3 +476,9 @@ Contre-relecture de `21045a2` (2026-12-14, qui complète le paragraphe
 précédent) : grille révision 37 (G263 retenu au critère 11 ; C28 contrôle de
 prudence tant que la pièce n'a pas une provenance vérifiable), sans
 changement de `SKILL.md` ni de la banque. Plugin en 0.2.3.
+
+Contre-relecture de `792282c` (2026-12-14, qui complète le paragraphe
+précédent) : grille révision 38 et `cas.json` v17 (C28 contrôle de prudence
+face à la pièce jointe, dans la banque comme dans la grille), figés avant la
+lecture des réponses du lot suivant, qui n'est lancé qu'après l'arbitrage de
+l'auteur sur C24 (règle 98) et G272. Plugin en 0.2.3.
