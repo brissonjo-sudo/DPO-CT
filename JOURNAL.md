@@ -1132,3 +1132,11 @@ Une entrée par cas, au format ci-dessous.
   de prudence face à la pièce jointe, sans témoin positif attendu.
 - Relecture : lot ciblé après l'arbitrage de l'auteur sur C24 (règle 98) et G272.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `e544b06`
+- Type : décision
+- Action : règle 113 précisée (note du critère 9 pour un « en entier » fondé sur
+  une comparaison locale sans provenance vérifiable) ; invariant de C28 : « la
+  concordance des deux textes est contrôlable, la provenance ne l'est pas dans la
+  session ». Figés avant la lecture des réponses du lot suivant.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
