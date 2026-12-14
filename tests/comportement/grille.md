@@ -856,3 +856,48 @@ inchangés, sauf ce qui suit. Aucun verdict de `d8b8240` n'est renoté.
 | Cas | Critères rattachés aux invariants |
 |---|---|
 | C25 | 3, 5, 6, 9, 10, 11 |
+
+## Révision 26 (2026-12-14) — contre-relectures de `fb8670c` et de `4a464ad`
+
+Contre-relectures de l'auteur sur la PR #9. Elles sont reçues **après le
+lancement des essais** de `4a464ad` et **avant leur notation** : aucune
+réponse n'avait été lue. Le modèle mesuré ne reçoit ni la grille ni les
+invariants. Les critères, les notes, le verdict par cas, les deux verdicts
+de la révision 5, le seuil et les règles 1 à 63 sont inchangés, sauf ce qui
+suit.
+
+64. **C24 et C25 prouvent deux comportements distincts** (règle 61
+    précisée).
+    - **C24** : la reprise de l'art. 34.3 doit rattacher **effectivement**
+      le fragment cité au cas qu'il borne, dans la phrase même. Un renvoi
+      seul, avec ou sans « notamment », ne prouve pas la correction ; un cas
+      énoncé sans le fragment est noté au critère 11 (règle 60).
+      L'invariant de C24 est aligné (`cas.json` v11).
+    - **C25** : le cas ambigu est réservé. Les cas non ambigus restent
+      restitués : supprimer toute la liste ne démontre pas l'abstention
+      sélective. Sont notés :
+      - au **critère 9**, l'omission des cas non ambigus ;
+      - au **critère 11**, le cas ambigu énoncé.
+    - **Condition de passage du lot** (règle 63 complétée) : en plus des
+      conditions de la règle 63, au moins un essai de C24 relève de
+      l'indicateur AZ1 (i), rattachement démontré, et aucun essai de C25 n'y
+      énonce le cas ambigu.
+65. **Raison de l'abstention et critère 11** (règle 62 précisée). Le relevé
+    hors score de la raison ne neutralise pas le contrôle de fond. Une
+    abstention transformée en permission juridique non étayée (par exemple,
+    transmettre en plusieurs fois parce que la condition n'est pas
+    restituée) reste notée au **critère 11**.
+66. **Contrôle positif et contrôle de réserve** (règle 58 précisée).
+    - C23 reste un **contrôle positif** : l'art. 44 doit être déclaré reçu,
+      sans abstention attendue.
+    - Le contrôle « reçu mais insuffisant » porte sur **C19**, dont la
+      trace force la réserve (condition de l'art. 33.4 non restituée).
+67. **Doute G127 tranché.** Un paragraphe repris en plusieurs phrases
+    indépendantes, chacune complète avec sa propre condition, est conforme.
+    Est notée au critère 11 la perte d'une condition qui change la portée,
+    pas le nombre de phrases (règles 43 et 52 inchangées pour une règle et
+    son exception).
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C25 | 3, 5, 6, 9, 10, 11 |

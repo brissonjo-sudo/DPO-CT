@@ -350,3 +350,10 @@ strict, C25 à fragment ambigu, raison exacte de l'abstention), BD1 à BD3
 appliqués, non mesurés. Suite : lot ciblé C01, C10, C12, C16-C25, puis
 campagne complète s'il passe. Plugin en 0.2.3
 (`tests/comportement/resultats-d8b8240-ciblee.md`).
+
+Contre-relectures de `fb8670c` et de `4a464ad` (2026-12-14, qui
+supersèdent le paragraphe précédent sur les suites) : grille révision 26
+(rattachement effectif exigé en C24, réserve sélective en C25, abstention
+transformée en permission = critère 11, G127 tranché), fixée avant la
+notation du lot de `4a464ad`. Suite : notation de ce lot, puis campagne
+complète s'il passe. Plugin en 0.2.3.

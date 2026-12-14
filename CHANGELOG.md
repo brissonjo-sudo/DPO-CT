@@ -443,6 +443,16 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   (fragment dans la phrase du point, ou point réservé) et BD2/BD3 (raison
   exacte de l'abstention) ; contrôle C25 (fragment ambigu, `cas.json`
   v10). Non mesurés.
+- Contre-relectures de `fb8670c` et de `4a464ad` : grille **révision 26**
+  (règles 64 à 67), fixée après le lancement des essais de `4a464ad` et
+  avant leur notation. Elle précise :
+  - C24 exige un rattachement effectif, C25 la réserve sélective ;
+  - le lot passe seulement avec au moins un rattachement démontré ;
+  - une abstention transformée en permission reste au critère 11 ;
+  - C23 sert de contrôle positif et C19 de contrôle de réserve ;
+  - G127 est tranché.
+
+  Invariants de C24 et C25 alignés (`cas.json` v11).
 
 ## [0.2.6] — 2026-12-11
 

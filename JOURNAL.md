@@ -933,3 +933,14 @@ Une entrée par cas, au format ci-dessous.
   révision 25 ; `SKILL.md` §5.3 et §7 item 14 (BD1, BD2, BD3) ; C25.
 - Relecture : lot ciblé C01, C10, C12, C16-C25, puis campagne complète.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `fb8670c` et de `4a464ad`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : un renvoi seul ne prouve pas le rattachement ;
+  invariant de C24 en contradiction avec la règle 61 ; risque qu'un relevé
+  hors score neutralise le contrôle de fond.
+- Action : grille révision 26 (règles 64 à 67) ; `cas.json` v11
+  (invariants de C24 et C25), avant la notation du lot de `4a464ad`.
+- Relecture : notation du lot de `4a464ad`.
+- Statut : décidé. Plugin en 0.2.3.
