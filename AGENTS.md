@@ -320,3 +320,11 @@ avant les motifs du retard ; G96 tranché en échec : chaque point d'une
 AU1/AV1, AX1, AX2 et AV4 appliqués, non mesurés ; contrôles C22 et C23
 (`cas.json` v8). Suite : lot ciblé C01, C10, C12, C16-C23, puis campagne
 complète C01-C23 s'il passe. Plugin en 0.2.3.
+
+Contrôle ciblé de `13a994b` (2026-12-14, révision 22, qui supersède le
+paragraphe précédent sur la mesure) : 21 essais sur 22 réussis, **lot non
+passé** (règle 54) : C01 e2 au critère 11 (point de l'art. 34.3 sans la
+condition portée par un extrait cité de la restitution, doute G113). Les
+échecs de `34a673a` ne reviennent pas (C10, C12, C22, C23). Campagne
+complète non lancée ; G113, G121, G127, G128 et corrections AZ, BA soumis à
+l'auteur ; plugin en 0.2.3 (`tests/comportement/resultats-13a994b-ciblee.md`).

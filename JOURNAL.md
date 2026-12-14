@@ -887,3 +887,16 @@ Une entrée par cas, au format ci-dessous.
 - Action : `SKILL.md` §5.3, phrase de réception, §7 item 14.
 - Relecture : lot ciblé C01, C10, C12, C16-C23, puis campagne complète.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `13a994b`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot C01, C10, C12, C16-C23 sous la grille
+  révision 22, après AU1/AV1, AX1, AX2 et AV4.
+- Constat : 21/22 ; C01 e2 échoue au critère 11 (art. 34.3, point sans la
+  condition que porte un extrait cité de la restitution, G113) ; les
+  échecs de `34a673a` ne reviennent pas ; cinq écarts de provenance.
+- Action : `tests/comportement/resultats-13a994b-ciblee.md` ; AZ et BA
+  proposées ; pas de campagne complète.
+- Relecture : l'auteur (G113, G121, G127, G128).
+- Statut : ouvert. Plugin en 0.2.3.

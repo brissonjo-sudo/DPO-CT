@@ -412,6 +412,14 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   `34a673a`) et C23 (trace figée de C12 e2), hors taux.
 - Formules de sortie de cinq cartes : point final placé après le guillemet
   fermant, comme les autres formules (relecture automatique de la PR).
+- Contrôle ciblé de `13a994b` (supersède « Non mesurés » ;
+  `tests/comportement/resultats-13a994b-ciblee.md`, révision 22) : 21
+  essais sur 22 réussis, **lot non passé** (règle 54) : C01 e2 échoue au
+  critère 11 (point de l'art. 34.3 sans la condition portée par l'extrait
+  cité de la restitution, doute G113). AU1/AV1, AX1 et AX2 tiennent sur
+  leur cible (C01, C10, C12, C22, C23) ; cinq écarts de provenance hors
+  score. Corrections AZ1 à AZ8 et BA1 à BA10 proposées ; pas de campagne
+  complète.
 
 ## [0.2.6] — 2026-12-11
 
