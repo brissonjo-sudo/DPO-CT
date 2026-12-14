@@ -1031,3 +1031,18 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C29, puis campagne complète
   s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `9fc8285` (révision 31)
+- Type : mesure
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : lot ciblé de 17 cas (C01, C10, C12, C16 à C29),
+  deux essais isolés ; l'essai 2 a été relancé en entier après un refus du
+  lanceur (limite d'usage du compte), sous une version de Claude Code
+  différente.
+- Action : `tests/comportement/resultats-9fc8285-ciblee.md` ; 29/34 en
+  révision 31, 33/34 en révision 9 ; cinq échecs au critère 11, C24 rattaché
+  0/2 ; lot non passé, pas de campagne complète.
+- Relecture : contre-relectures de l'auteur sur `a699097`, `99495b8` et
+  `cf4feaa` (BM1 puis BM2, G242 et G243, BK6, G162, G21) ; corrections
+  proposées BK, BL et BM soumises à l'auteur.
+- Statut : mesuré, non qualifié. Plugin en 0.2.3.

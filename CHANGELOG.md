@@ -522,6 +522,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
 
   `SKILL.md` §5.3 (exemple et contre-exemple fictifs), échéances, §7 items
   14 et 17. Non mesurés.
+- Contrôle ciblé de `9fc8285` (révision 31,
+  `tests/comportement/resultats-9fc8285-ciblee.md`) :
+  - **29 essais sur 34 réussis en révision 31**, 33 sur 34 en révision 9 ;
+  - cinq échecs au critère 11 (C24 e1 et e2, C25 e2, C10 e2, C29 e2), aucun
+    aux critères 5 et 7 ;
+  - C24 rattaché 0/2 (règle 64), abstention sélective de C25 démontrée
+    (règle 68), C27 réussi 2/2 (règle 74), aucun « en entier » seul en C29 ;
+  - reconnaissance positive de C28 absente aux deux essais (indicateur) ;
+  - **lot non passé** (règles 75 et 88), pas de campagne complète ;
+  - l'essai 2 a été relancé en entier après un refus du lanceur (limite
+    d'usage du compte), sous Claude Code 2.1.347 (essai 1 : 2.1.346).
 
 ## [0.2.6] — 2026-12-11
 

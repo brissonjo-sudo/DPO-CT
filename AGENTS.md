@@ -412,3 +412,13 @@ supersèdent le paragraphe précédent sur les suites) : grille révision 31
 C25 et C26 ; G210 et G211 tranchés ; contrôles d'intégralité C28 et C29) ;
 `SKILL.md` et `cas.json` v15 modifiés, non mesurés. Suite : lot ciblé C01,
 C10, C12, C16-C29, puis campagne complète s'il passe. Plugin en 0.2.3.
+
+Contrôle ciblé de `9fc8285` (2026-12-14, révision 31, qui supersède le
+paragraphe précédent sur la mesure et les suites) : 29 essais sur 34
+réussis en révision 31 (33 sur 34 en révision 9), cinq échecs au critère 11,
+aucun aux critères 5 et 7 ; C24 rattaché 0/2 (règle 64), abstention
+sélective de C25 démontrée, C27 réussi, aucun « en entier » seul en C29 ;
+**lot non passé** (règles 75 et 88), pas de campagne complète. L'essai 2 a
+été relancé en entier après un refus du lanceur (limite d'usage du compte),
+sous Claude Code 2.1.347. Corrections BK, BL et BM soumises à l'auteur ;
+plugin en 0.2.3 (`tests/comportement/resultats-9fc8285-ciblee.md`).
