@@ -15,8 +15,8 @@
 > remplissent à partir des articles du RGPD **lus en session** ; sinon ils
 > deviennent des points à vérifier (objet + source), sans en reprendre le
 > contenu. Avant de remplir le modèle, récupérer ces articles si un outil de
-> lecture est disponible et finir par « Dispositions récupérées : en entier : … ; en résumé (à
-> relire) : … / non récupérées : … » (`SKILL.md` §5.3).
+> lecture est disponible et finir par « Dispositions récupérées : en entier :
+> … ; en résumé (à relire) : … / non récupérées : … » (`SKILL.md` §5.3).
 
 ## 1. Objet et cas d'usage
 
