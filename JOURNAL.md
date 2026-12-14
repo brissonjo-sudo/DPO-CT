@@ -1172,7 +1172,7 @@ Une entrée par cas, au format ci-dessous.
   soumis à l'auteur. Plugin en 0.2.3.
 
 ### 2026-12-14 — contre-relecture de `d9bd5f8`
-- Type : décision
+- Type : contre-relecture
 - Action : G295 (C29 e1) : lecture stricte de la règle 108 proposée par la contre-relecture (non arbitrée) ;
   sensibilité publiée dans `tests/comportement/resultats-b73294b-ciblee.md` (13/14 sur
   le groupe, 31/34 au total) ; attribution « en version officielle » corrigée dans la
