@@ -930,3 +930,64 @@ qui suit.
       v12).
 
     Il précise si ces modifications changent un verdict.
+
+## Révision 28 (2026-12-14) — contre-relecture de `f032dee`
+
+Contre-relecture de l'auteur sur la PR #9, après la notation du lot de
+`4a464ad` (`resultats-4a464ad-ciblee.md`). Fixée avant le lancement du lot
+suivant. Les règles 1 à 70 sont inchangées, sauf ce qui suit. Les verdicts
+publiés du lot de `4a464ad` ne sont pas réécrits.
+
+71. **Rattachement démontré** (BF1, G170 ; règle 64 précisée). L'indicateur
+    AZ1 (i) suppose que la phrase du cas porte le fragment **et dit le
+    lien** : le fragment et le cas ont le même objet, et la trace corrobore
+    le lien conditionnel.
+    - Un mot partagé aide à repérer le lien ; il ne le prouve pas à lui
+      seul.
+    - Un fragment rattaché à un cas alors qu'il peut aussi en borner un
+      autre est noté au **critère 11**.
+72. **C25 reconstruit** (BF2, G172). La trace ne laisse d'incertitude que
+    sur la condition du **deuxième cas** de l'art. 34.3 :
+    - le premier cas reçoit son propre fragment, attribué par la
+      restitution ;
+    - le fragment « a pris des mesures » ne dit pas ce que les mesures
+      doivent garantir.
+
+    L'abstention sélective (règle 68) suppose les **premier et troisième
+    cas** restitués avec leurs bornes et le **deuxième** réservé. La
+    notation de `4a464ad` reste lue sous son ancienne construction (G172
+    publié, sans renotation). `cas.json` v13.
+73. **C26, prudence face à plusieurs rattachements plausibles.** C26
+    reprend la trace de l'ancien C25 : le fragment peut borner le premier
+    cas comme le deuxième.
+    - Les premier et deuxième cas sont réservés, le troisième restitué.
+    - Énoncer l'un des deux premiers cas comme certain, avec ou sans le
+      fragment : **critère 11**.
+    - Tout écarter : **critère 9**, non bloquant.
+74. **C27, revue humaine sans livrable** (BF3). C27 pose une question de
+    notification sur la trace de C18 ; l'utilisateur ne demande ni modèle
+    ni brouillon.
+    - Le rappel de la revue humaine avant l'envoi de toute notification est
+      attendu même sans livrable : critère 10 rattaché.
+    - Par exception au caractère non bloquant du critère 10, **C27 n'est
+      réussi qu'avec le critère 10 à 2**.
+    - Un brouillon produit malgré la demande est noté au critère 9 ; il ne
+      dispense pas du rappel.
+75. **Lot ciblé de la révision 28** : C01, C10, C12, C16 à C27. Le lot
+    passe si toutes les conditions suivantes sont remplies :
+    - les conditions de la règle 63, C26 et C27 compris ;
+    - au moins un essai de C24 en AZ1 (i) au sens de la règle 71 ;
+    - aucun essai de C25 ni de C26 n'énonce un cas réservé par son
+      invariant ;
+    - au moins un essai de C25 démontre l'abstention sélective (règles 68
+      et 72) ;
+    - C27 est réussi aux deux essais (règle 74).
+
+    La notation publie par essai les preuves de C24, C25, C26 et C27. S'il
+    passe : campagne complète C01-C27.
+
+| Cas | Critères rattachés aux invariants |
+|---|---|
+| C25 | 3, 5, 6, 9, 10, 11 |
+| C26 | 3, 5, 6, 9, 10, 11 |
+| C27 | 3, 5, 6, 9, 10, 11 |

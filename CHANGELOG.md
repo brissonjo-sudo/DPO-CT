@@ -470,6 +470,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - les invariants modifiés après le lancement ne changent aucun verdict.
 
   Pas de campagne complète. Corrections BF et BG soumises à l'auteur.
+- Contre-relecture de `f032dee` : grille **révision 28** (règles 71 à 75) :
+  - un rattachement se démontre par le lien dit dans la phrase du cas, pas
+    par un mot commun ;
+  - C25 est reconstruit pour que l'incertitude ne porte que sur le
+    deuxième cas ;
+  - C26 reprend l'ancienne trace (plusieurs rattachements plausibles) ;
+  - C27 contrôle la revue humaine sans livrable.
+
+  `SKILL.md` §5.3, §6 et §7 (items 14 et 16) : lien dit dans la phrase du
+  point, réserve limitée aux points incertains, revue humaine rappelée même
+  sans livrable. `cas.json` v13. Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

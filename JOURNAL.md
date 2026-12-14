@@ -967,3 +967,16 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : décisions de l'auteur sur G172, sur la condition positive de
   la règle 64 et sur les corrections BF et BG.
 - Statut : mesuré, non qualifié. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `f032dee`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : rattachement à prouver par le lien, non par un mot
+  commun ; ambiguïté de C25 étendue à deux cas par la construction de la
+  trace ; rappel de revue humaine absent d'une réponse de notification sans
+  livrable.
+- Action : grille révision 28 (règles 71 à 75) ; `cas.json` v13 (C25
+  reconstruit, C26, C27) ; `SKILL.md` §5.3, §6, §7 items 14 et 16.
+- Relecture : lot ciblé C01, C10, C12, C16-C27, puis campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

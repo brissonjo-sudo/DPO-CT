@@ -374,3 +374,11 @@ invariants modifiés après le lancement ne changent aucun verdict. Campagne
 complète non lancée ; G172, condition positive de la règle 64 et
 corrections BF et BG soumis à l'auteur ; plugin en 0.2.3
 (`tests/comportement/resultats-4a464ad-ciblee.md`).
+
+Contre-relecture de `f032dee` (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : grille révision 28 (rattachement prouvé par le
+lien dit dans la phrase du cas, non par un mot commun ; C25 reconstruit,
+incertitude limitée au deuxième cas ; C26 pour plusieurs rattachements
+plausibles ; C27 revue humaine sans livrable) ; `SKILL.md` et `cas.json`
+v13 modifiés, non mesurés. Suite : lot ciblé C01, C10, C12, C16-C27, puis
+campagne complète s'il passe. Plugin en 0.2.3.

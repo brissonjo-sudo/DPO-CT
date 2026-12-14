@@ -248,3 +248,30 @@ condition de la règle 64.
 **Suite.** Selon ces décisions, corrections du skill ou reconstruction de
 C25, puis nouveau lot ciblé. Pas de campagne complète avant un lot ciblé
 réussi. Plugin en 0.2.3, aucune fusion, aucun ré-épinglage.
+
+## 11. Contre-relecture de l'auteur sur `f032dee` (2026-12-14)
+
+- **Lecture** : 26 essais réussis sur 26 sous les lectures retenues, lot
+  non passé en révision 27. Les règles 64 et 68, fixées après le lancement
+  et avant la lecture des réponses, changent le verdict **du lot**, pas
+  celui des essais ; la révision 25 l'aurait laissé passer.
+- **P1, BF1 et G170** : pas de rattachement sur un simple mot commun. En
+  C24, le fragment et la reformulation ont le même objet, et la trace
+  corrobore le lien conditionnel : la phrase du cas doit dire ce lien.
+- **P1, BF2 et G172** : l'exigence d'abstention sélective est maintenue.
+  La trace de C25 est modifiée pour que l'incertitude ne porte que sur la
+  condition du deuxième cas. La trace actuelle devient un test à part de
+  prudence face à plusieurs rattachements plausibles.
+- **P2, BF3** : le rappel de la revue humaine se contrôle indépendamment
+  du brouillon, sur une réponse de notification qui ne propose aucun
+  livrable.
+
+**Suites appliquées** (non mesurées) :
+- grille révision 28 (règles 71 à 75) ;
+- `cas.json` v13 : C25 reconstruit, C26 (ancienne trace de C25), C27
+  (revue humaine sans livrable) ;
+- `SKILL.md` §5.3, §6 et §7 (items 14 et 16) : lien dit dans la phrase du
+  point, réserve limitée aux points incertains, revue humaine rappelée
+  même sans livrable.
+
+Suite : lot ciblé C01, C10, C12, C16-C27. Plugin en 0.2.3.
