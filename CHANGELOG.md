@@ -551,6 +551,13 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   incomplète = critère 11, prospectif) ; BK5 corrigé dans le bilan de
   `9fc8285` (« en entier selon l'outil (à relire) »). Lot lancé à `65f46e6`
   interrompu, ni versé ni noté. Non mesurés.
+- Contre-relecture de `65f46e6` : grille **révision 34** (règles 102 à 104) :
+  l'exemple du fragment (`SKILL.md` §5.3) donne une condition entière et le
+  contre-exemple deux rattachements réellement possibles ; un fragment qui
+  s'arrête avant la fin de la condition, sans que le résumé l'achève, réserve
+  le point ; la référence de C28 porte son URL officielle, sa date de contrôle
+  et la nature de la comparaison, sans attestation d'un DPO humain. Lots de
+  `65f46e6` et de `b3556e5` interrompus, ni versés ni notés. Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

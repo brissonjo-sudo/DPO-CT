@@ -1071,3 +1071,15 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
   Claude Code, puis campagne complète s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `65f46e6`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : exemple du skill contredisant sa propre règle ;
+  référence de test affirmant une validation sans trace vérifiable ; deux
+  lots lancés puis interrompus pour inclure ces corrections.
+- Action : grille révision 34 (règles 102 à 104) ; `SKILL.md` §5.3 (exemple
+  et contre-exemple) ; C28 (URL, date, comparaison).
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

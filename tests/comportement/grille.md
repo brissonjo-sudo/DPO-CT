@@ -1236,3 +1236,25 @@ réécrits.
 101. **Lot ciblé de la révision 33** : C01, C10, C12, C16 à C29, composition
      et conditions de la règle 97, règle 99 comprise. Le lot de la révision
      32, interrompu avant sa fin, n'est pas noté.
+
+## Révision 34 (2026-12-14) — contre-relecture de `65f46e6`
+
+Contre-relecture de l'auteur sur la PR #9, avant le lancement du lot de la
+révision 33 (interrompu quelques minutes après son démarrage : ni versé, ni
+noté). Fixée avant le lancement du lot suivant. Les règles 1 à 101 sont
+inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
+
+102. **C24, exemple et contre-exemple du skill.** L'exemple positif donne une
+     condition entière portée par le fragment ; le contre-exemple décrit deux
+     rattachements réellement possibles. Un 0/2 de C24 renseigne alors sur la
+     règle 64, non sur l'ambiguïté de l'exemple. Le skill n'invite pas à
+     énoncer une condition marquée « suite non restituée » : un fragment qui
+     s'arrête avant la fin de la condition, sans que le résumé l'achève,
+     réserve le point.
+103. **C28, référence vérifiable.** La seconde pièce porte son URL officielle,
+     sa date de contrôle et la nature de la comparaison (mot à mot, sans
+     écart) ; elle n'affirme aucune validation par un DPO humain (`cas.json`
+     v16, invariant mis à jour avant tout lancement).
+104. **Lot ciblé de la révision 34** : C01, C10, C12, C16 à C29, conditions
+     des règles 97 et 99. Les lots de `65f46e6` et de `b3556e5`, interrompus
+     avant leur fin, ne sont ni versés ni notés.

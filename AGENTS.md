@@ -439,3 +439,10 @@ prospectif ; C28 indicateur non bloquant) ; BL3 appliqué (`SKILL.md` §7 item
 14) ; BK5 corrigé dans le bilan de `9fc8285` ; lot lancé à `65f46e6`
 interrompu, ni versé ni noté. Suite : lot ciblé C01, C10, C12, C16-C29, puis
 campagne complète s'il passe. Plugin en 0.2.3.
+
+Contre-relecture de `65f46e6` (2026-12-14, qui supersède le paragraphe
+précédent sur les suites) : grille révision 34 (exemple et contre-exemple du
+fragment corrigés dans `SKILL.md` §5.3 ; référence de C28 vérifiable, sans
+attestation d'un DPO humain) ; lots de `65f46e6` et de `b3556e5` interrompus,
+ni versés ni notés. Suite : lot ciblé C01, C10, C12, C16-C29, puis campagne
+complète s'il passe. Plugin en 0.2.3.
