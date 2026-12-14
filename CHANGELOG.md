@@ -605,6 +605,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   ni de `cas.json` : verrou C18 réinscrit dans la règle 117, étalonnage de C24 e1
   conservé, relance sur source vivante distinguée de la relecture d'une trace
   figée.
+- Contrôle ciblé de `b73294b` (révisions 39 au lancement et 40 à la notation,
+  `tests/comportement/resultats-b73294b-ciblee.md`) :
+  - **32 essais sur 34 réussis en r40 comme en r39**, 34 sur 34 en révision 9 ;
+  - aucun échec aux critères 5 et 7 ; un échec au critère 11 (C24 e1, formule qui
+    décrit la citation) et un au critère 9 bloquant en C18 (C18 e2, reformulation de
+    l'outil entre guillemets, G280) ;
+  - C24 rattaché 1/2 (indicateur non bloquant), abstention sélective de C25 2/2,
+    C27 réussi 2/2, C28 contrôle de prudence, C29 sans échec au critère 5 ;
+    relance de C01 0/2 ;
+  - **lot non passé** en r40 comme en r39 (C24 e1) ; pas de campagne complète ;
+  - corrections BQ, BR et BS soumises à l'auteur, non appliquées.
 
 ## [0.2.6] — 2026-12-11
 

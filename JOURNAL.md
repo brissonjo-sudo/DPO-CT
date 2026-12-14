@@ -1157,3 +1157,17 @@ Une entrée par cas, au format ci-dessous.
 - Action : grille révision 40 (règles 119 à 121), fixée après le lancement du lot
   et avant sa notation : verrou C18, étalonnage de C24 e1, relance et trace figée.
 - Statut : appliqué ; lot de `b73294b` en cours, non noté. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `b73294b` (révisions 39 et 40)
+- Type : mesure
+- Branche : (transverse) — banque de cas et grille
+- Action : lot ciblé C01, C10, C12, C16-C29, deux essais, Claude Code 2.1.347 ;
+  notation par trois correcteurs en r39 au lancement et r40 à la notation ;
+  bilan dans `tests/comportement/resultats-b73294b-ciblee.md`.
+- Résultat : 32/34 en r40 et r39, 34/34 en révision 9 ; échecs C24 e1 (critère 11) et
+  C18 e2 (critère 9 bloquant en C18, G280) ; C24 rattaché 1/2, abstention sélective
+  de C25 2/2, C27 réussi, relance de C01 0/2. **Lot non passé** ; campagne complète
+  non lancée.
+- Relecture : corrections BQ, BR, BS et doutes G280, G290, G294, G295, G300 à G305
+  soumis à l'auteur. Plugin en 0.2.3.
+

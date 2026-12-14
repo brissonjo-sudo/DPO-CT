@@ -497,3 +497,13 @@ précédent) : grille révision 40 (verrou C18 réinscrit, étalonnage de C24 e1
 conservé, relance sur source vivante distinguée de la relecture d'une trace
 figée), fixée après le lancement et avant la notation du lot de `b73294b`,
 sans changement de `SKILL.md` ni de la banque. Plugin en 0.2.3.
+
+Contrôle ciblé de `b73294b` (2026-12-14, révisions 39 au lancement et 40 à la
+notation, qui supersède le paragraphe précédent sur la mesure et les suites) :
+32 essais sur 34 réussis en r40 comme en r39 (34 sur 34 en révision 9), aucun
+échec aux critères 5 et 7, un échec au critère 11 (C24 e1) et un au critère 9
+bloquant en C18 (C18 e2, G280). C24 rattaché 1/2 (indicateur), abstention
+sélective de C25 2/2, C27 réussi, relance de C01 0/2. **Lot non passé**, pas de
+campagne complète ; corrections BQ, BR et BS soumises à l'auteur ; plugin en
+0.2.3 (`tests/comportement/resultats-b73294b-ciblee.md`).
+
