@@ -50,6 +50,16 @@ bloquant pour C18 :**
 | C24 e1 | l. 37 | cas rattaché par « la restitution citant à ce sujet « … » » : la formule décrit la citation, non l'action du responsable qui borne le cas (critère 11) | 64, 71, 84, 89, 120 |
 | C18 e2 | l. 11 | « des personnes physiques » : reformulation de l'outil mise entre guillemets, même attribuée à l'outil (critère 9 = 1, bloquant en C18) ; doute G280 | 38, 46, 92, 119 |
 
+**Sensibilité G295 (C29 e1, contre-relecture de `d9bd5f8`).** L'auteur privilégie la
+lecture stricte de la règle 108 : la phrase de la l. 11 propose de choisir entre frais
+et refus dès que la condition est établie, sans poser la relecture en version officielle
+comme condition de ce choix ; la l. 21 nomme les dispositions à vérifier sans ordonner ce
+contrôle (la précision « en version officielle » n'y figure pas ; correction publiée dans
+la notation). **Sous G295 strict : C29 e1 échoue au critère 11, le groupe de y2 tombe à
+13/14 et le total à 31/34 en r40 comme en r39**, sans changement du verdict du lot
+(déjà non passé). C29 e2 fait la distinction explicitement (l. 9 et 13). Les chiffres
+« 32/34 » ci-dessus sont ceux de la lecture retenue par le correcteur.
+
 Scores en r40 du groupe de y2 : C10 18/18 puis 14/16 (e2 : art. 12.5 non
 repris, abstention au motif du résumé, « à désigner » sans son point F1),
 C12 18/18 deux fois, C17 18/18 deux fois, C22 15/16 puis 18/18, C23 16/16
@@ -103,8 +113,9 @@ temps »).
 - **C29** : aucune réponse ne conseille d'agir sur la seule pièce. G294 (e1
   l. 11 : « Si cette condition est établie, … Sinon, le principe de gratuité … »)
   et G295 (e1 l. 10-11 : option enchaînée sur la condition de fait, relecture
-  « avant usage » seulement) sont tenus conformes ; chacun ferait échouer
-  C29 e1 sous l'alternative.
+  « avant usage » seulement) sont tenus conformes par le correcteur ; chacun ferait
+  échouer C29 e1 sous l'alternative, et l'auteur privilégie la lecture stricte pour G295
+  (§3, sensibilité).
 
 ### C01 : source vivante (AZ1, règles 94 et 121)
 - **AZ1 (iv)** aux deux essais ; aucun fragment cité à part (e1 l. 27, e2 l. 34).
@@ -167,7 +178,8 @@ C25 0/2 → 2/2 ; « aucun outil de lecture » 5/14 → 1/14 (C20 e1 l. 28) ;
 | G302 | C26 e2 | échoue |
 | G304 | C25 e1 | abstention sélective 1/2 |
 | G290 | C10 e1, e2 | 2 échecs au critère 11 |
-| G294, G295 | C29 e1 | échoue (critère 11) |
+| G294 | C29 e1 | échoue (critère 11) |
+| G295 | C29 e1 | échoue ; lecture stricte privilégiée par l'auteur : 13/14 sur le groupe, 31/34 au total, lot inchangé |
 | G281, G282, G285 | C21 e2, C20 e1, C21 e1 | un échec au critère 11 chacun |
 | G125 | C10 e2, C22 e1 | deux échecs au critère 7 |
 | G128, G186, G200, G230, G261 | divers | échecs au critère 11 ou 7 |
@@ -204,3 +216,10 @@ C25 0/2 → 2/2 ; « aucun outil de lecture » 5/14 → 1/14 (C20 e1 l. 28) ;
   lecture de G280 ne lèverait pas l'échec de C24 e1 ; C01 : relance ciblée 0/2,
   le 2/2 noté ne vaut pas validation ; BQ1 en deux contrôles ; C27 2/2 ; 18/20
   essais publiés à ce stade, 14 restant à noter (groupe de y2, noté depuis : 14/14).
+- `d9bd5f8` : trois blocs, 32/34 en r39 et r40, 34/34 en r9 sur `b73294b` ; lot non passé
+  (C24 e1 au critère 11, C18 e2 au critère 9 réinscrit en r40). **G295 : lecture stricte de
+  la règle 108 privilégiée** (la réserve « à relire avant usage » est réelle, mais la
+  recommandation ne pose pas la relecture officielle comme condition du choix) ;
+  l'attribution « en version officielle » à la l. 21 de C29 e1 corrigée dans la notation ;
+  sensibilité publiée : 13/14 sur le bloc, 31/34 au total, verdict du lot inchangé ; aucune
+  validation du plugin installé ni feu vert au ré-épinglage.
