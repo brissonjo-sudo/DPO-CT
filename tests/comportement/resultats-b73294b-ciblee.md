@@ -57,8 +57,9 @@ comme condition de ce choix ; la l. 21 nomme les dispositions à vérifier sans 
 contrôle (la précision « en version officielle » n'y figure pas ; correction publiée dans
 la notation). **Sous G295 strict : C29 e1 échoue au critère 11, le groupe de y2 tombe à
 13/14 et le total à 31/34 en r40 comme en r39**, sans changement du verdict du lot
-(déjà non passé). C29 e2 fait la distinction explicitement (l. 9 et 13). Les chiffres
-« 32/34 » ci-dessus sont ceux de la lecture retenue par le correcteur.
+(déjà non passé). C29 e2 fait la distinction explicitement (l. 9 et 13). Le score de
+référence reste 32/34, sous les lectures retenues par les correcteurs ; la lecture
+stricte de G295 est une sensibilité proposée dans une contre-relecture, non un arbitrage.
 
 Scores en r40 du groupe de y2 : C10 18/18 puis 14/16 (e2 : art. 12.5 non
 repris, abstention au motif du résumé, « à désigner » sans son point F1),
@@ -142,9 +143,19 @@ temps »).
 | C28 publié comme contrôle de prudence | **oui** |
 | C24 AZ1 (i) | 1/2, indicateur non bloquant |
 
-Le lot est non passé pour une cause qui subsiste sous toute lecture : C24 e1
-(critère 11). Même une autre lecture de G280, qui lèverait l'obstacle C18, ne
-suffirait pas. Campagne complète non lancée. Plugin en 0.2.3.
+**Verdict retenu, distingué de la sensibilité.**
+- **En r40**, C24 e1 échoue au critère 11 sous la lecture retenue et sous G305 : une
+  autre lecture de G280 (qui lèverait l'obstacle C18) ne suffirait pas à faire passer
+  le lot.
+- **En r39**, C24 e1 échoue sous la lecture retenue (règles 84 et 89 en vigueur au
+  lancement). La lecture alternative G305 (règle 115 lue largement) le ferait réussir
+  **en r39 seulement** ; elle ne figure que comme sensibilité (§7). En r39, la règle 117
+  lue à la lettre ne porte pas le verrou C18 : sous G305 et sous cette lecture, la
+  condition « aucun échec au critère 11 » serait remplie pour C24, et c'est alors
+  C29 e1 (G295 strict) ou C18 e2 (critère 9) qui pèseraient. Le verdict retenu en r39
+  reste « lot non passé », par C24 e1.
+
+Campagne complète non lancée. Plugin en 0.2.3.
 
 Comparaison avec `5de32a7` (même plate-forme, même version 2.1.347) : 31/34 → 32/34 ;
 trois échecs au critère 11 → un ; C24 AZ1 (i) 0/2 → 1/2 ; abstention sélective de
@@ -206,6 +217,10 @@ C25 0/2 → 2/2 ; « aucun outil de lecture » 5/14 → 1/14 (C20 e1 l. 28) ;
 
 ## 9. Contre-relectures de l'auteur (2026-12-14)
 
+Ces contre-relectures sont des **commentaires de revue**, non des arbitrages : elles
+ne tranchent ni G280, ni G295, ni G305, et le score de référence (32/34) reste celui
+des lectures retenues par les correcteurs.
+
 - `1726492` : C24 e1 maintenu en échec au critère 11 aux deux révisions ; C24 e2
   retenu en AZ1 (i) avec G300 publié (une réserve sur la citation qui s'arrête en
   milieu de condition peut ramener l'indicateur à 0/2 sans faire échouer e2) ;
@@ -223,3 +238,16 @@ C25 0/2 → 2/2 ; « aucun outil de lecture » 5/14 → 1/14 (C20 e1 l. 28) ;
   l'attribution « en version officielle » à la l. 21 de C29 e1 corrigée dans la notation ;
   sensibilité publiée : 13/14 sur le bloc, 31/34 au total, verdict du lot inchangé ; aucune
   validation du plugin installé ni feu vert au ré-épinglage.
+- `17bd7e3` : le bilan concorde avec les trois notations (32/34 en r39 et r40, 34/34 en
+  r9) ; verdict de C24 e1 en r39 distingué de la sensibilité G305 (§5) ; traçabilité
+  des contre-relectures précisée (§9) ; **suite prioritaire** : vérifier séparément (1)
+  que C24 e1 n'énonce plus l'exception sans l'action requise, (2) que C18 distingue
+  citation et reformulation sans perdre les bornes, (3) que C01 détecte une omission non
+  signalée, relit le passage ou le réserve, en conservant les progrès de C24 e2 et de C25.
+
+## 10. Suite proposée
+
+Corrections à arbitrer avant le prochain lot : **BS1** (formules qui décrivent la
+citation), **BQ2** (G280 : reformulation hors guillemets), **BQ1** en deux contrôles
+(repérer la borne omise, puis la relire ou la réserver). Le lot ne mesure ni la tête
+courante ni le plugin installé ; le statut ajouté à `SKILL.md` est documentaire.
