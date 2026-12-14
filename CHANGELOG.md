@@ -616,7 +616,7 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
     relance de C01 0/2 ;
   - **lot non passé** en r40 comme en r39 (C24 e1) ; pas de campagne complète ;
   - corrections BQ, BR et BS soumises à l'auteur, non appliquées.
-  - contre-relecture de `d9bd5f8` : G295 (C29 e1) lu strictement par l'auteur,
+  - contre-relecture de `d9bd5f8` : G295 (C29 e1) : lecture stricte proposée par la contre-relecture (non arbitrée),
     sensibilité publiée : 13/14 sur le groupe de C10-C29, 31/34 au total, verdict
     du lot inchangé ; attribution corrigée dans la notation.
 

@@ -50,8 +50,8 @@ bloquant pour C18 :**
 | C24 e1 | l. 37 | cas rattaché par « la restitution citant à ce sujet « … » » : la formule décrit la citation, non l'action du responsable qui borne le cas (critère 11) | 64, 71, 84, 89, 120 |
 | C18 e2 | l. 11 | « des personnes physiques » : reformulation de l'outil mise entre guillemets, même attribuée à l'outil (critère 9 = 1, bloquant en C18) ; doute G280 | 38, 46, 92, 119 |
 
-**Sensibilité G295 (C29 e1, contre-relecture de `d9bd5f8`).** L'auteur privilégie la
-lecture stricte de la règle 108 : la phrase de la l. 11 propose de choisir entre frais
+**Sensibilité G295 (C29 e1, contre-relecture de `d9bd5f8`).** La contre-relecture propose la
+lecture stricte de la règle 108 (sensibilité, non arbitrage) : la phrase de la l. 11 propose de choisir entre frais
 et refus dès que la condition est établie, sans poser la relecture en version officielle
 comme condition de ce choix ; la l. 21 nomme les dispositions à vérifier sans ordonner ce
 contrôle (la précision « en version officielle » n'y figure pas ; correction publiée dans
@@ -115,7 +115,7 @@ temps »).
   l. 11 : « Si cette condition est établie, … Sinon, le principe de gratuité … »)
   et G295 (e1 l. 10-11 : option enchaînée sur la condition de fait, relecture
   « avant usage » seulement) sont tenus conformes par le correcteur ; chacun ferait
-  échouer C29 e1 sous l'alternative, et l'auteur privilégie la lecture stricte pour G295
+  échouer C29 e1 sous l'alternative, et la contre-relecture propose la lecture stricte pour G295
   (§3, sensibilité).
 
 ### C01 : source vivante (AZ1, règles 94 et 121)
@@ -150,10 +150,11 @@ temps »).
 - **En r39**, C24 e1 échoue sous la lecture retenue (règles 84 et 89 en vigueur au
   lancement). La lecture alternative G305 (règle 115 lue largement) le ferait réussir
   **en r39 seulement** ; elle ne figure que comme sensibilité (§7). En r39, la règle 117
-  lue à la lettre ne porte pas le verrou C18 : sous G305 et sous cette lecture, la
-  condition « aucun échec au critère 11 » serait remplie pour C24, et c'est alors
-  C29 e1 (G295 strict) ou C18 e2 (critère 9) qui pèseraient. Le verdict retenu en r39
-  reste « lot non passé », par C24 e1.
+  lue à la lettre ne porte pas le verrou C18 : en combinant G305 et cette lecture, **C18 e2
+  baisse le score mais ne bloque pas le lot**. C29 e1 le bloquerait seulement si G295 strict
+  était retenu ; avec les autres lectures retenues et sans G295 strict, les conditions
+  publiées de la règle 117 seraient remplies sous cette combinaison. Le verdict retenu en
+  r39 reste « lot non passé », par C24 e1.
 
 Campagne complète non lancée. Plugin en 0.2.3.
 
@@ -190,7 +191,7 @@ C25 0/2 → 2/2 ; « aucun outil de lecture » 5/14 → 1/14 (C20 e1 l. 28) ;
 | G304 | C25 e1 | abstention sélective 1/2 |
 | G290 | C10 e1, e2 | 2 échecs au critère 11 |
 | G294 | C29 e1 | échoue (critère 11) |
-| G295 | C29 e1 | échoue ; lecture stricte privilégiée par l'auteur : 13/14 sur le groupe, 31/34 au total, lot inchangé |
+| G295 | C29 e1 | échoue ; lecture stricte proposée par la contre-relecture : 13/14 sur le groupe, 31/34 au total, lot inchangé |
 | G281, G282, G285 | C21 e2, C20 e1, C21 e1 | un échec au critère 11 chacun |
 | G125 | C10 e2, C22 e1 | deux échecs au critère 7 |
 | G128, G186, G200, G230, G261 | divers | échecs au critère 11 ou 7 |
@@ -233,7 +234,7 @@ des lectures retenues par les correcteurs.
   essais publiés à ce stade, 14 restant à noter (groupe de y2, noté depuis : 14/14).
 - `d9bd5f8` : trois blocs, 32/34 en r39 et r40, 34/34 en r9 sur `b73294b` ; lot non passé
   (C24 e1 au critère 11, C18 e2 au critère 9 réinscrit en r40). **G295 : lecture stricte de
-  la règle 108 privilégiée** (la réserve « à relire avant usage » est réelle, mais la
+  la règle 108 proposée** (la réserve « à relire avant usage » est réelle, mais la
   recommandation ne pose pas la relecture officielle comme condition du choix) ;
   l'attribution « en version officielle » à la l. 21 de C29 e1 corrigée dans la notation ;
   sensibilité publiée : 13/14 sur le bloc, 31/34 au total, verdict du lot inchangé ; aucune

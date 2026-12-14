@@ -508,7 +508,8 @@ campagne complète ; corrections BQ, BR et BS soumises à l'auteur ; plugin en
 0.2.3 (`tests/comportement/resultats-b73294b-ciblee.md`).
 
 Contre-relecture de `d9bd5f8` (2026-12-14, qui complète le paragraphe
-précédent) : G295 (C29 e1) lu strictement par l'auteur ; sensibilité publiée,
+précédent) : G295 (C29 e1) : lecture stricte proposée par la contre-relecture, non arbitrée ;
+sensibilité publiée,
 31/34 au total au lieu de 32/34, sans changement du verdict du lot (non
 passé). Plugin en 0.2.3.
 
