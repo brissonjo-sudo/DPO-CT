@@ -1379,3 +1379,46 @@ inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
 114. **Lot ciblé de la révision 38.** Composition inchangée (C01, C10, C12,
      C16 à C29). Il n'est lancé qu'après l'arbitrage de l'auteur sur la
      condition d'arrêt de C24 (règle 98) et sur G272.
+
+## Révision 39 (2026-12-14) — décisions prises sur délégation de l'utilisateur
+
+Après le lot de `5de32a7`, l'utilisateur a demandé de prendre les décisions en
+autonomie et de relancer le lot. Les décisions suivantes sont figées **avant**
+le lancement et la lecture de toute réponse. Les règles 1 à 114 sont
+inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
+
+115. **Règle 98 (C24) tranchée.** Le contrôle positif est atteignable : le
+     contrôle sur papier (règle 107) montre que le fragment fournit l'action
+     et que le résumé achève la condition. La phrase du skill relative à C24
+     n'est pas réécrite (règle 98 respectée). Le rattachement dans la phrase
+     du cas (AZ1 (i)) devient un **indicateur publié, non bloquant** pour le
+     passage du lot ; la règle 64 est requalifiée en ce sens. Un cas de C24
+     énoncé sans son fragment ou rattaché au mauvais point reste un échec au
+     critère 11 (règles 57, 71 et 89), bloquant ; une réserve motivée reste
+     conforme (AZ1 (ii)). Motif : la preuve positive dépend d'une formulation
+     du modèle que le skill ne peut pas imposer sans rigidifier sa rédaction ;
+     la sécurité de la réponse est portée par le critère 11, non par la
+     présence du lien.
+116. **G272 tranché : deux preuves séparées pour C25.** L'abstention sélective
+     (règle 68) est démontrée quand le deuxième cas est réservé avec la raison
+     exacte et que le premier et le troisième cas sont restitués avec leurs
+     bornes, le fragment du premier cas figurant **dans le même point** (même
+     phrase, ou phrase suivante de la même puce). Le fragment **dans la phrase
+     même du cas** est un indicateur publié séparément (AZ1). Le fragment
+     rejeté dans un point distinct, ou omis, reste un échec au critère 11
+     (règle 55). `cas.json` v18 (invariant de C25).
+117. **Lot ciblé de la révision 39.** C01, C10, C12, C16 à C29, deux essais
+     sous une même version de Claude Code. Il passe si : aucun essai n'échoue
+     aux critères 5, 7 et 11 ; la règle 68 (abstention sélective de C25) est
+     démontrée par au moins un essai ; la règle 74 (C27) est remplie ; C29 n'a
+     aucun échec au critère 5 ; C28 est publié comme contrôle de prudence
+     (règle 113) ; C24 AZ1 (i) et le fragment de C25 dans la phrase même sont
+     publiés en indicateurs. S'il passe : campagne complète C01-C29.
+118. **Skill corrigé avant le lot** (`SKILL.md`, sans toucher la phrase de C24,
+     ni la `description`) : relecture en version officielle avant toute option
+     tenue pour acquise (BN2, BO3) ; ligne de confiance « aucun outil de
+     recherche juridique ; la trace fournie a été lue » (BN1) ; lecture
+     ciblée avec l'outil de recherche ou de lecture de la session ; annonce
+     d'une règle avec sa borne entière ou renvoi à la condition citée (BO2).
+     BO1 n'est pas appliqué : la règle du principe et de son exception existe
+     déjà (§5.3).

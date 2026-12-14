@@ -589,6 +589,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   jointe dans la banque comme dans la grille (la provenance du texte de
   référence n'est pas vérifiable par le modèle) ; choix figé avant la lecture
   des réponses. Aucun lot lancé avant l'arbitrage de l'auteur sur C24 et G272.
+- Décision de l'utilisateur (2026-12-14) : prendre les décisions en autonomie et
+  relancer le lot. Grille **révision 39** (règles 115 à 118) et `cas.json` **v18** :
+  - règle 98 tranchée : le contrôle positif de C24 est atteignable, le rattachement
+    dans la phrase du cas devient un indicateur non bloquant, le critère 11 reste
+    bloquant ; la phrase du skill relative à C24 n'est pas réécrite ;
+  - G272 tranché : deux preuves séparées pour C25 (abstention sélective ; fragment
+    dans la phrase même en indicateur) ;
+  - `SKILL.md` : relecture en version officielle avant toute option tenue pour
+    acquise (BN2, BO3), ligne de confiance « aucun outil de recherche juridique ;
+    la trace fournie a été lue » (BN1), annonce d'une règle avec sa borne entière
+    (BO2). Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

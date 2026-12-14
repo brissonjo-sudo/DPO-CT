@@ -482,3 +482,12 @@ précédent) : grille révision 38 et `cas.json` v17 (C28 contrôle de prudence
 face à la pièce jointe, dans la banque comme dans la grille), figés avant la
 lecture des réponses du lot suivant, qui n'est lancé qu'après l'arbitrage de
 l'auteur sur C24 (règle 98) et G272. Plugin en 0.2.3.
+
+Décisions sur délégation de l'utilisateur (2026-12-14, qui supersèdent le
+paragraphe précédent sur les suites) : grille révision 39 et `cas.json` v18
+(règle 98 tranchée : le rattachement de C24 devient un indicateur non
+bloquant, le critère 11 reste bloquant ; G272 tranché : deux preuves
+séparées pour C25) ; `SKILL.md` : relecture officielle avant toute option
+acquise, ligne de confiance, annonce avec sa borne entière. Non mesurés.
+Suite : lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe.
+Plugin en 0.2.3.

@@ -1140,3 +1140,14 @@ Une entrée par cas, au format ci-dessous.
   concordance des deux textes est contrôlable, la provenance ne l'est pas dans la
   session ». Figés avant la lecture des réponses du lot suivant.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — décisions sur délégation de l'utilisateur
+- Type : décision
+- Branche : (transverse) — banque de cas, grille et `SKILL.md`
+- Contexte (anonymisé) : demande de décider en autonomie et de relancer le lot
+  après un lot ciblé non passé.
+- Action : grille révision 39 (règles 115 à 118) ; `cas.json` v18 ; `SKILL.md`
+  (BN1, BN2/BO3, BO2). Règle 98 et G272 tranchés avant le lancement.
+- Relecture : lot ciblé C01, C10, C12, C16-C29, deux essais ; campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
