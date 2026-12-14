@@ -533,6 +533,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - **lot non passé** (règles 75 et 88), pas de campagne complète ;
   - l'essai 2 a été relancé en entier après un refus du lanceur (limite
     d'usage du compte), sous Claude Code 2.1.347 (essai 1 : 2.1.346).
+- Contre-relectures de `a699097`, `99495b8` et `cf4feaa` : grille
+  **révision 32** (règles 89 à 98) et corrections minimales du skill :
+  - liste d'échéances sans délai redonné ; test « retirer le fragment change
+    la condition », avec exemple fictif éloigné de la banque ; objet d'un cas
+    réservé seulement dans son point à vérifier ; lecture ciblée relancée
+    avant la réserve (`SKILL.md` §5.3) ;
+  - G162, G21, G242 et G243 tranchés ; C28 reconstruit avec un texte de
+    référence figé (`cas.json` v16) ; même version de Claude Code pour les
+    deux essais ; condition d'arrêt si C24 reste à 0/2.
+
+  Non mesurées.
 
 ## [0.2.6] — 2026-12-11
 

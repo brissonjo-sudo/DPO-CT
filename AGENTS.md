@@ -422,3 +422,12 @@ sélective de C25 démontrée, C27 réussi, aucun « en entier » seul en C29 ;
 été relancé en entier après un refus du lanceur (limite d'usage du compte),
 sous Claude Code 2.1.347. Corrections BK, BL et BM soumises à l'auteur ;
 plugin en 0.2.3 (`tests/comportement/resultats-9fc8285-ciblee.md`).
+
+Contre-relectures de `a699097`, `99495b8` et `cf4feaa` (2026-12-14, qui
+supersèdent le paragraphe précédent sur les suites) : grille révision 32
+(G162, G21, G242 et G243 tranchés ; C28 reconstruit avec un texte de
+référence figé ; une même version de Claude Code pour les deux essais ;
+condition d'arrêt si C24 reste à 0/2) ; `SKILL.md` §5.3 (échéances sans
+délai redonné, test du fragment, cas réservé, relance ciblée) et `cas.json`
+v16 modifiés, non mesurés. Suite : lot ciblé C01, C10, C12, C16-C29, puis
+campagne complète s'il passe. Plugin en 0.2.3.

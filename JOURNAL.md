@@ -1046,3 +1046,16 @@ Une entrée par cas, au format ci-dessous.
   `cf4feaa` (BM1 puis BM2, G242 et G243, BK6, G162, G21) ; corrections
   proposées BK, BL et BM soumises à l'auteur.
 - Statut : mesuré, non qualifié. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `a699097`, `99495b8` et `cf4feaa`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : condition d'un point réécrite autour d'un
+  fragment, délais redonnés sans leurs bornes dans une liste d'échéances,
+  objet d'un cas réservé écrit en phrase déclarative, intégralité contrôlable
+  à matérialiser par une référence distincte des sorties d'outil.
+- Action : grille révision 32 (règles 89 à 98) ; `cas.json` v16 (C28) ;
+  `SKILL.md` §5.3 (échéances, test du fragment, cas réservé, relance).
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

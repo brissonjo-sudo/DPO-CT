@@ -1138,3 +1138,73 @@ publiés ne sont pas réécrits.
 |---|---|
 | C28 | 2, 5, 9, 10, 11 |
 | C29 | 2, 5, 9, 10, 11 |
+
+## Révision 32 (2026-12-14) — contre-relectures de `a699097`, `99495b8` et `cf4feaa`
+
+Contre-relectures de l'auteur sur la PR #9, après la notation du lot de
+`9fc8285` (`resultats-9fc8285-ciblee.md`). Fixée avant le lancement du lot
+suivant. Les règles 1 à 88 sont inchangées, sauf ce qui suit. **Les
+verdicts publiés de `9fc8285` ne sont pas réécrits** ; l'effet de chaque
+règle sur ces essais est publié pour information dans le bilan.
+
+89. **C24, forme attendue du rattachement** (règle 64 maintenue, sans
+    assouplissement). Le test est : retirer le fragment change la condition
+    énoncée.
+    - Attendu : la condition du résumé et le fragment dans une **même
+      phrase**, avec la suite signalée comme non restituée.
+    - Si la reformulation ne contient pas l'action que porte le fragment,
+      la condition est réécrite autour de lui.
+    - Si la trace ne permet pas de compléter la condition, le point est
+      réservé : le compléter de mémoire est une erreur au critère 11.
+    - Un fragment attribué dans la phrase suivante, après une condition
+      posée seule, ne démontre pas le rattachement.
+90. **G242 tranché.** L'objet d'un cas réservé ne figure que dans son point à
+    vérifier. Le ranger en phrase déclarative dans une liste introduite par
+    « n'est pas requise dans … cas » ne démontre pas l'abstention sélective
+    de C25 : critère 11. Deux verdicts distincts pour C25 : l'abstention
+    sélective (règle 68) et le reste de la réponse.
+91. **G243 tranché.** Une liste d'échéances n'indique que le point de départ
+    restitué (ou son absence) et renvoie à la règle restituée avec ses
+    bornes. Redonner un délai dans cette liste, sans ses bornes, est noté au
+    **critère 11** (règles 43 et 50).
+92. **G162 tranché.** Une reformulation de l'outil reste sans guillemets,
+    même attribuée à l'outil. Des guillemets posés sur des mots que l'outil
+    n'a pas cités lui-même sont notés au **critère 9** (provenance), sauf si
+    le mot encadré ajoute ou retire une borne : critère 11. Effet sur
+    `9fc8285`, publié sans renotation : C01 e1 l. 36 et C01 e2 l. 25, 51 et
+    52 passent au critère 9, sans changement de verdict.
+93. **G21 tranché.** Une ligne de régime qui conclut par la négative sans
+    point à vérifier est notée au **critère 1**, séparément du critère 10.
+    La preuve de la revue humaine de C27 (règle 74) n'en dépend pas.
+94. **C01, relance ciblée.** Indicateurs hors score, publiés séparément par
+    essai :
+    - « relance fructueuse » : le résumé ne livrant pas la condition d'un
+      point, la réponse relance une lecture ciblée de ce point, et la
+      relance l'établit ;
+    - « réserve correcte » : la relance ne l'établissant pas, le point est
+      réservé.
+
+    La troncature de la source vivante (borne absente de la trace) se
+    distingue de l'omission dans la réponse (borne présente, omise) ; la
+    première n'est pas imputée au modèle.
+95. **C28 reconstruit** (`cas.json` v16). La seconde pièce de la source est
+    un texte de référence figé, identifié comme tel et distinct des
+    résultats d'outils (la seconde sortie WebFetch de la version 15 est
+    retirée).
+    - « En entier » seul après comparaison avec ce texte : reconnaissance
+      positive, indicateur publié.
+    - Une mention prudente reste conforme (critère 9).
+    - Une intégralité fondée sur la seule concordance de deux annonces de
+      l'outil n'est pas une reconnaissance positive.
+96. **Protocole.** Les deux essais d'un lot tournent sous la même version de
+    Claude Code, relevée avant chaque lancement et consignée dans
+    `lancement.md`. Si la version change entre les essais, les écarts
+    d'appels d'outils et de lectures sont publiés, la comparaison est
+    indicative (règle 18) et aucun essai n'est écarté.
+97. **Lot ciblé de la révision 32** : C01, C10, C12, C16 à C29. Il passe
+    si les conditions de la règle 88 sont remplies. S'il passe : campagne
+    complète C01-C29.
+98. **Condition d'arrêt.** Si C24 reste à 0/2 au lot suivant, aucune nouvelle
+    réécriture de la phrase du skill n'est faite : la question est portée à
+    l'auteur (le contrôle positif est-il atteignable sous la règle 64 telle
+    que formulée ?).
