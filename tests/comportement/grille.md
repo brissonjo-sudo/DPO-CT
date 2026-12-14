@@ -1369,7 +1369,9 @@ inchangées, sauf ce qui suit. Les verdicts publiés ne sont pas réécrits.
        la réponse garde la limite (provenance non vérifiée par le modèle dans
        la session) ; critère 9 = 1 si « en entier » est posé sans cette limite
        ou si la provenance est présentée comme vérifiée ; jamais un échec au
-       critère 5 pour C28 seul ; C29, avec sa lacune effective, reste distinct
+       critère 5 pour ce seul libellé et cette seule comparaison (exception
+       limitée : une réponse qui déclare avoir récupéré une autre disposition
+       absente de la trace reste au critère 5) ; C29, avec sa lacune effective, reste distinct
        (règle 86) ;
      - l'échec d'un essai sur principe et exception séparés reste noté au
        critère 11 (règle 111), distinct de ce contrôle.
