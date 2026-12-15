@@ -1,0 +1,5 @@
+C28 exit=0
+C29 exit=0
+C25 exit=0
+C24 exit=0
+LOT COMPLET
