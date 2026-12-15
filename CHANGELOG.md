@@ -711,6 +711,9 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   grille **révision 49** (règles 164 à 167), sur délégation, fixée avant la notation du
   contrôle ter bis : étape de décision en deux questions, G442, G446 et G450, décompte d'un
   essai ; notation seulement, skill et banque inchangés.
+- Contrôle ciblé de `4c67497` (révisions 49 et 50, `tests/comportement/resultats-4c67497-ciblee.md`) :
+  **28/34**, six échecs au critère 11, **lot non passé**, pas de campagne complète ;
+  question de convergence soumise à l'utilisateur.
 - Contrôle ter bis de `7783422` (révisions 48 et 49, hors score,
   `tests/comportement/resultats-7783422-controle.md`) : S1 et S3 démontrées 3/3, **passé**
   sous les lectures retenues (verdict fragile) ; non-régression : trois échecs sur douze,

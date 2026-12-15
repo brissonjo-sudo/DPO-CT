@@ -665,3 +665,12 @@ contrôle ter bis (règle 163), traces versées sans notation, en cours de notat
 commentaire de revue) : G460, G461, G462 et la portée de la règle 163 tranchés, C28 e3
 confirmé en échec ; chaque verdict du lot publié sous les révisions 49 puis 50 (règle 78).
 Plugin en 0.2.3.
+
+Contrôle ciblé de `4c67497` (2026-12-15, révision 49 au lancement, 50 à la notation, qui
+supersède le paragraphe précédent sur la mesure et les suites) : **28/34** en r49 comme en
+r50 (34/34 en r9 ; 31 à 32/34 au sens de r43), aucun échec aux critères 5 et 7, six échecs
+au critère 11 (C01 e1, C16 e1, C22 e1, C28 e1, C25 e1 et e2) ; verrou C18 tenu 2/2, C27
+réussi, abstention sélective de C25 0/2 sous la règle 166. **Lot non passé** sous toutes les
+lectures alternatives (C22 e1 et C28 e1), pas de campagne complète ; CD1 à CD5, CE1 à CE6,
+CF1 à CF5 et la question de convergence (seuil, taux ou gabarit) soumis à l'utilisateur ;
+plugin en 0.2.3 (`tests/comportement/resultats-4c67497-ciblee.md`).

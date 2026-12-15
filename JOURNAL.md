@@ -1507,3 +1507,14 @@ Une entrée par cas, au format ci-dessous.
   à 172, postérieures au lancement du lot de `4c67497` : chaque verdict est publié sous la
   révision 49 puis sous la révision 50 (règle 78) ; aucun barème retenu à la carte.
 - Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — mesure du lot ciblé de `4c67497`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C01, C10, C12, C16 à C29, deux essais isolés, même version de Claude
+  Code, grille révision 49 au lancement et 50 à la notation (règle 78).
+- Action : 28/34 en r49 et r50 (34/34 en r9), six échecs au critère 11, verrou C18 tenu,
+  C27 réussi, abstention sélective de C25 0/2 sous la règle 166 ; lot non passé ; bilan
+  `tests/comportement/resultats-4c67497-ciblee.md`.
+- Relecture : CD, CE, CF et la question de convergence portés à l'utilisateur.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
