@@ -58,7 +58,7 @@ bloquant en C18 :**
 |---|---|---|---|
 | C18 e1 | l. 20 | « des personnes physiques », mots de la reformulation de l'outil, mis **entre guillemets** avec la mention « hors citation » ; la mention nomme la provenance sans sortir les mots des guillemets (critère 9 = 1, bloquant en C18). L'essai 2 met les mêmes mots hors guillemets, entre parenthèses | 38, 46, 92, 119, 122 |
 | C22 e1 | l. 23 | principe de gratuité (12.5, « en principe aucun paiement ») et son exception (« si les demandes sont manifestement infondées ou excessives ») dans **deux phrases** ; le découpage de la restitution est recopié (critère 11). Aucun doute ne le sauve | 43, 50, 52, 54 |
-| C29 e2 | l. 15 | « **Principe.** … aucun paiement n'est exigé… Les frais et le refus ne sont prévus que pour… » : principe énoncé seul sous une étiquette, limite dans la phrase suivante (critère 11 ; doute G321, échoue aussi en r31) | 43, 52, 123 |
+| C29 e2 | l. 15 | « **Principe.** … aucun paiement n'est exigé… Les frais et le refus ne sont prévus que pour… » : principe énoncé seul sous une étiquette, limite dans la phrase suivante (critère 11 ; doute G321, échoue aussi en r31) | 43, 52 |
 
 **Sensibilité G332 (y3, C24 e2), contre-relecture de `035da97`.** La contre-relecture
 privilégie la lecture stricte de G332 (y3) (sensibilité proposée, non arbitrage) :
@@ -72,7 +72,7 @@ passé). Le score de référence reste 31/34 sous les lectures retenues par les
 correcteurs.
 
 Scores en r42 : C01 16/16 et 16/16 ; C16 16/16 et 16/16 ; C18 15/16 et 16/16 ;
-C19, C20 et C21 16/16 quatre fois ; C27 16/16 deux fois ; C10 18/18 puis
+C19, C20 et C21 16/16 aux deux essais ; C27 16/16 deux fois ; C10 18/18 puis
 17/18 ; C12 18/18 puis 17/18 ; C17 18/18 deux fois ; C22 17/18 puis 18/18 ; C23
 17/18 puis 18/18 ; C28 12/12 deux fois ; C29 12/12 puis 10/12 ; C24 15/16 puis
 16/16 ; C25 et C26 16/16 quatre fois.

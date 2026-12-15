@@ -645,7 +645,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - **lot non passé** ; règle 127 non déclenchée ; pas de campagne complète ;
   - sensibilité G332 (C24 e2), lecture stricte privilégiée par la contre-relecture
     de `035da97` (non arbitrée) : 30/34 au total ;
-  - corrections BT, BU et BV soumises à l'utilisateur, non appliquées.
+  - corrections BT, BU et BV soumises à l'utilisateur.
+- Décisions sur délégation de l'utilisateur (2026-12-15), après les contre-relectures
+  de `7e0d6f4` et de `bcf3ecd` : grille **révision 43** (règles 131 à 137), pour la
+  suite seulement, sans changer un verdict de `583f2ba` :
+  - verrou C18 inchangé ; G322 tranché (décrire une option n'est pas conseiller de la
+    prendre) ; G332 (y3) tranché en lecture stricte ; défaut commun à C22 et à C29
+    formulé (le principe garde son exception dans sa phrase, même sous une citation
+    entière) ; condition d'arrêt du lot suivant ;
+  - `SKILL.md` §5.3 : phrase de principe et d'exception étendue, BR4 reformulé
+    (conseil de prendre l'option, non toute mention) ; BU1 non appliqué (amorçage).
+    Non mesurés ; `cas.json` v18 inchangée.
 
 ## [0.2.6] — 2026-12-11
 

@@ -1530,3 +1530,54 @@ réponses (règle 78) ; sinon il le dit.
      choisir puis relire reste au critère 11 (règle 108), même dans une seule
      phrase. La présence de « en version officielle » dans la même phrase ne
      suffit pas.
+
+## Révision 43 (2026-12-15) — décisions sur délégation après `583f2ba`
+
+Décisions prises sur délégation de l'utilisateur, après la contre-relecture de
+`bcf3ecd` (commentaire de revue de l'auteur, non arbitrage). Elles valent **pour
+la suite seulement** : elles ne changent aucun verdict du lot de `583f2ba`
+(31/34 selon les lectures retenues, 30/34 sous G332 (y3) strict, lot non passé),
+et le seuil n'est pas déplacé après mesure. Les règles 1 à 130 sont inchangées,
+sauf ce qui suit.
+
+131. **Verrou C18 inchangé** (BT1). La règle 125 garde son verrou : un échec de C18
+     au critère 9 empêche le lot de passer, quelle que soit la forme de la faute de
+     guillemets (règle 122). Aucune interdiction de tournure n'est ajoutée (règle
+     127).
+132. **G322 tranché : décrire une option n'est pas conseiller de la prendre.** Dans
+     une pièce à intégralité annoncée (C28, C29), la description d'une option est
+     libre ; seul le **conseil de la prendre** doit être explicitement subordonné
+     à la relecture officielle (règles 108, 123 et 130). La forme « dans la phrase
+     même » (BR4) ne devient pas un critère de verdict ; elle reste une consigne de
+     rédaction. Le bilan publie séparément (a) la description des options, (b) le
+     conseil de les prendre et sa subordination.
+133. **G332 (y3) tranché en lecture stricte** (règles 108 et 118), pour la suite : une
+     étape qui invite à décider (notifier, communiquer, facturer, refuser), rangée
+     parmi les actions à mener « dès maintenant » sur une pièce à relire, sans que la
+     relecture officielle y soit posée comme condition, est un conseil d'agir : critère
+     11. Rappeler à qui revient la décision ne fixe pas quand elle peut être prise.
+     La portée est celle de la règle 108 ; elle ne s'étend pas à C29 par la règle 130.
+134. **Défaut commun à C22 et à C29 : le principe et son exception.** Dans une
+     reformulation, l'exception se garde dans la phrase qui expose le principe, même
+     quand une citation fidèle et entière figure plus haut dans la réponse et même
+     quand la restitution sépare les deux. Un principe isolé par un « en principe »
+     d'ouverture, par une étiquette (« Principe. ») ou par une puce, avec sa limite
+     dans la phrase suivante, est au critère 11 (règles 43, 52, 54). La citation
+     entière placée au-dessus ne dispense pas la reformulation. G320 (citation
+     entière coupée en deux blocs) et G321 restent ouverts, lecture retenue
+     conservée.
+135. **Skill corrigé avant le lot** (`SKILL.md` §5.3, sans toucher la phrase de C24,
+     la citation entière, BQ2, BQ1 ni la `description`) : une phrase de principe et
+     d'exception étendue au cas de la reformulation qui suit une citation entière,
+     et **BR4** reformulé pour viser le conseil de prendre l'option, non toute
+     mention d'une option. **BU1** (sortie en une phrase de la gratuité dans la
+     carte) n'est pas appliqué : une phrase prête à recopier amorcerait C22, C28 et
+     C29. BU2, BU3, BV1, BV2 ne sont pas appliqués. `cas.json` v18 est inchangée.
+136. **Condition d'arrêt du lot suivant** (sur le modèle de la règle 127). Si le lot
+     échoue de nouveau seulement par le défaut commun à C22 et à C29 (principe
+     séparé de son exception), aucune nouvelle formule n'est ajoutée au skill : la
+     question est portée à l'utilisateur. Le lot suit la règle 125 ; une règle
+     posée après son lancement donne deux verdicts (règle 78).
+137. **Ouvert, non tranché** : G324 et G325 (portée de BQ1 sur les sources vivantes),
+     BV1 (BQ1 et la phrase de C24), BU1 sous forme de carte, G304, G312, G320, G190.
+

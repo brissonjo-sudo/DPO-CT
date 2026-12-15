@@ -536,3 +536,20 @@ verdict. Sensibilité G332 (C24 e2, étape « Décider » dans les actions « d�
 maintenant »), lecture stricte privilégiée par la contre-relecture de
 `035da97` (non arbitrée) : 30/34 au total. Corrections BT, BU et BV soumises à
 l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-583f2ba-ciblee.md`).
+
+Contre-relectures de `7e0d6f4` et de `bcf3ecd` (2026-12-15, qui complètent le
+paragraphe précédent ; commentaires de revue, non arbitrages) : bilan consolidé
+concordant (31/34, 30/34 sous G332 (y3) strict, lot non passé) ; verrou C18
+inchangé, défaut commun à C22 et à C29 (principe séparé de son exception) à
+traiter d'abord, description d'une option distinguée du conseil de la prendre.
+
+Décisions sur délégation de l'utilisateur (2026-12-15, qui supersèdent le
+paragraphe précédent sur les suites ; ce ne sont pas des arbitrages de l'auteur) :
+grille révision 43 (règles 131 à 137) : verrou C18 inchangé, G322 tranché
+(décrire n'est pas conseiller), G332 (y3) tranché en lecture stricte pour la
+suite, défaut commun de C22 et de C29 formulé, condition d'arrêt du lot suivant ;
+`SKILL.md` §5.3 : phrase de principe et d'exception étendue à la reformulation
+qui suit une citation entière, BR4 reformulé. Aucun verdict de `583f2ba` n'est
+changé. Non mesurés. Le lot suivant (C01, C10, C12, C16-C29) n'est pas lancé :
+il attend la relecture de ce commit. Plugin en 0.2.3.
+

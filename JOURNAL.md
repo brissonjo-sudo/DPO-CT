@@ -1215,3 +1215,24 @@ Une entrée par cas, au format ci-dessous.
   ni de desserrage du verrou C18 avant le dernier bloc. Appliqués au bilan.
 - Statut : appliqué ; plugin en 0.2.3.
 - Complément `7e0d6f4` : règle 127 non remplie (deux échecs distincts), pas de nouvelle consigne de guillemets ni de campagne ; ordre de décision de C29 e2 conforme, l'échec vient du résumé qui sépare la gratuité de son exception ; identifiants G330 à G332 doublés entre deux notations, références qualifiées par correcteur et cas dans le bilan.
+
+### 2026-12-15 — contre-relecture de `bcf3ecd`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan consolidé concordant (31/34 ;
+  30/34 sous G332 (y3) strict) ; verrou C18 à garder ; traiter d'abord le défaut
+  commun de C22 et de C29 (exception dans la phrase du principe) ; noter
+  séparément la description d'une option et le conseil de la prendre (G322).
+- Statut : pris en compte par la décision ci-dessous ; plugin en 0.2.3.
+
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `583f2ba`
+- Type : décision
+- Branche : (transverse) — grille et `SKILL.md`
+- Contexte (anonymisé) : demande de reprendre le travail après un lot ciblé non
+  passé ; décisions déléguées, distinctes des contre-relectures de l'auteur.
+- Action : grille révision 43 (règles 131 à 137), pour la suite seulement, sans
+  changement d'un verdict de `583f2ba` ; `SKILL.md` §5.3 : principe et exception
+  sous une citation entière, BR4 reformulé.
+- Relecture : lot ciblé C01, C10, C12, C16-C29 non lancé avant la relecture de ce
+  commit ; campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
