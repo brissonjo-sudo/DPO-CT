@@ -1236,3 +1236,14 @@ Une entrée par cas, au format ci-dessous.
   commit ; campagne complète s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
 
+### 2026-12-15 — contre-relecture de `c893719`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. La révision 43 garde le verrou C18 et
+  s'applique au prochain lot sans renoter `583f2ba` ; deux précisions pour la
+  notation : C29 reste soumis au garde-fou de la règle 108 et au contrôle de la règle
+  130 (seul le test spécifique de C29 n'est pas transposé à C24) ; pour G321, un
+  renvoi pur à la citation complète se distingue d'un résumé qui réénonce le principe
+  sans l'exception ; G320 reste une question à part.
+- Statut : intégré aux règles 133 et 134 avant le lancement du lot suivant ; sans
+  changement de `SKILL.md` ni de la banque. Plugin en 0.2.3.
+

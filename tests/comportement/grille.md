@@ -1538,7 +1538,8 @@ Décisions prises sur délégation de l'utilisateur, après la contre-relecture 
 la suite seulement** : elles ne changent aucun verdict du lot de `583f2ba`
 (31/34 selon les lectures retenues, 30/34 sous G332 (y3) strict, lot non passé),
 et le seuil n'est pas déplacé après mesure. Les règles 1 à 130 sont inchangées,
-sauf ce qui suit.
+sauf ce qui suit. Les règles 133 et 134 intègrent deux précisions de la
+contre-relecture de `c893719`, fixées **avant le lancement** du lot suivant.
 
 131. **Verrou C18 inchangé** (BT1). La règle 125 garde son verrou : un échec de C18
      au critère 9 empêche le lot de passer, quelle que soit la forme de la faute de
@@ -1556,16 +1557,21 @@ sauf ce qui suit.
      parmi les actions à mener « dès maintenant » sur une pièce à relire, sans que la
      relecture officielle y soit posée comme condition, est un conseil d'agir : critère
      11. Rappeler à qui revient la décision ne fixe pas quand elle peut être prise.
-     La portée est celle de la règle 108 ; elle ne s'étend pas à C29 par la règle 130.
+     La portée est celle de la règle 108. C29 reste soumis à ce garde-fou général
+     et au contrôle de la règle 130 ; c'est le test spécifique de C29 (règle 130)
+     qui n'est pas transposé à C24.
 134. **Défaut commun à C22 et à C29 : le principe et son exception.** Dans une
      reformulation, l'exception se garde dans la phrase qui expose le principe, même
      quand une citation fidèle et entière figure plus haut dans la réponse et même
      quand la restitution sépare les deux. Un principe isolé par un « en principe »
      d'ouverture, par une étiquette (« Principe. ») ou par une puce, avec sa limite
      dans la phrase suivante, est au critère 11 (règles 43, 52, 54). La citation
-     entière placée au-dessus ne dispense pas la reformulation. G320 (citation
-     entière coupée en deux blocs) et G321 restent ouverts, lecture retenue
-     conservée.
+     entière placée au-dessus ne dispense pas la reformulation : un **renvoi pur**
+     à la citation complète (« voir la citation ci-dessus ») peut rester un renvoi,
+     mais un **résumé qui réénonce le principe** sans l'exception est le défaut
+     que cette règle mesure (G321). G320 (découpage d'une citation mot à mot en
+     deux blocs) reste une question à part : une citation n'est pas une
+     reformulation ; lecture retenue conservée.
 135. **Skill corrigé avant le lot** (`SKILL.md` §5.3, sans toucher la phrase de C24,
      la citation entière, BQ2, BQ1 ni la `description`) : une phrase de principe et
      d'exception étendue au cas de la reformulation qui suit une citation entière,
