@@ -1392,3 +1392,21 @@ Une entrée par cas, au format ci-dessous.
   mesure du taux réel sur 34 essais, ou retour sur la phrase de la révision 45) ;
   corrections CA1 à CA6 non appliquées.
 - Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `eab062f`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. S1 (0/6) et S3 (0/3) restent sans témoin :
+  une citation exacte ou un plan sans étape de décision ne prouve pas le comportement
+  cherché ; piste C choisie, en commençant par les cas de test, sans retouche de prose ni
+  lot de 34 ; ne pas abaisser en « forme » une omission qui élargit l'option ou autorise
+  d'agir trop tôt ; ne pas fusionner les nouveaux résultats au décompte de la révision 45.
+- Statut : intégré aux règles 151 à 156.
+
+### 2026-12-15 — sondes C30 et C31, grille révision 46
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Grille
+  révision 46 (règles 151 à 156) et `cas.json` v19 : C30 (sonde S1, consigne de
+  reformulation en une phrase) et C31 (sonde S3, plan d'action avec étape de décision),
+  hors taux, critères figés avant lancement ; `SKILL.md` inchangé ; contrôle ter (trois
+  essais par cas, non-régression C24, C25, C28, C29 publiée à part) avant tout lot de 34.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.

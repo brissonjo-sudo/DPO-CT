@@ -612,3 +612,13 @@ passé, règles d'arrêt 149 et 142 déclenchées**, pas de lot de 34 essais, pa
 réécriture du §5.3. La question de convergence (indicateurs de forme, mesure du taux
 réel, ou retour sur la phrase de la révision 45) est portée à l'utilisateur. Plugin en
 0.2.3 (`tests/comportement/resultats-a797d48-controle.md`).
+
+Contre-relecture de `eab062f` et décisions sur délégation de l'utilisateur (2026-12-15,
+qui supersèdent le paragraphe précédent sur les suites ; commentaire de revue, non
+arbitrage) : piste C retenue, par les cas de test seulement (grille révision 46, règles
+151 à 156). `cas.json` v19 : deux sondes à consigne explicite, hors taux, figées avant
+lancement (C30 pour S1 : reformulation fidèle de la gratuité et de ses limites en une
+phrase ; C31 pour S3 : plan d'action avec l'étape de décision de notifier). `SKILL.md`
+inchangé depuis `a797d48`. Contrôle ter (C30 et C31, trois essais chacun, plus C24, C25,
+C28 et C29 en non-régression publiée à part) avant tout lot de 34 essais. Non mesurés.
+Plugin en 0.2.3.

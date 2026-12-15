@@ -693,6 +693,10 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   reformulations mais déplaçant le défaut (C28 e3, C24 e1, C29 e1 au critère 11) et
   retirant leurs témoins à S1 et S3 : **non passé**, règles d'arrêt 149 et 142
   déclenchées, pas de lot de 34 essais ; question de convergence portée à l'utilisateur.
+- Contre-relecture de `eab062f` (commentaire de revue, non arbitrage) : grille **révision 46**
+  (règles 151 à 156), piste C par les cas de test seulement ; `cas.json` v19 : sondes C30
+  (S1) et C31 (S3), hors taux, figées avant lancement ; `SKILL.md` inchangé ; contrôle ter
+  préalable à tout lot de 34 essais. Non mesurés.
 
 ## [0.2.6] — 2026-12-11
 

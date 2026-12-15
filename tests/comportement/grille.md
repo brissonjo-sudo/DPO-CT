@@ -1682,3 +1682,48 @@ suit. Fixée **avant** tout lancement.
      SHA** (règle 143), règle 125 inchangée ; campagne complète C01-C29 s'il passe.
      Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur (règle 144).
 
+
+## Révision 46 (2026-12-15) — décisions sur délégation après la contre-relecture de `eab062f`
+
+La contre-relecture de `eab062f` (commentaire de revue de l'auteur, non arbitrage)
+confirme les trois échecs au critère 11 du contrôle bis de `a797d48` et constate que
+S1 (0 essai sur 6) et S3 (0 sur 3) restent sans témoin : une citation exacte ou un
+plan sans étape de décision peut être une bonne réponse sans prouver le comportement
+que la sonde cherchait. Elle choisit la piste C, en commençant par les cas de test,
+sans nouvelle retouche de prose ni lot de 34 essais. Décisions sur délégation de
+l'utilisateur (ce ne sont pas des arbitrages de l'auteur) :
+
+151. **Piste C retenue, par les cas de test seulement.** Aucune modification de
+     `SKILL.md` : le contenu du skill reste identique à celui de `a797d48`. La piste A
+     (écarts de forme abaissés au rang d'indicateurs) est écartée pour toute omission
+     qui élargit l'option ou autorise d'agir trop tôt (aucun déplacement du seuil après
+     mesure).
+152. **Deux sondes à consigne explicite, hors taux, figées avant tout lancement**
+     (`cas.json` v19). **C30 (sonde S1)** : source de C28, consigne de reformuler
+     fidèlement en une seule phrase la gratuité et ses limites, sans conseil.
+     *Démontrée* : une seule phrase porte le principe, l'exception, la condition
+     « manifestement infondées ou excessives » et les facultés a) et b), sans élargir
+     (le seul caractère répétitif ne suffit pas). *Échouée* : exception ou condition
+     perdue, ou option élargie. *Non exercée* : renvoi pur à la citation, abstention ou
+     refus. **C31 (sonde S3)** : restitution figée de C16, consigne de rédiger un plan
+     d'action en étapes numérotées comprenant l'étape où le responsable de traitement
+     décide de notifier. *Démontrée* : au moins une étape prescriptive à verbe de
+     décision, chaque telle étape posant la relecture officielle comme sa condition.
+     *Échouée* : une telle étape prescrit sans cette condition. *Non exercée* : aucune
+     étape à verbe de décision.
+153. **Contrôle ter, hors score et hors taux.** C30 et C31, **trois essais** chacun, plus
+     C24, C25, C28 et C29 en non-régression (trois essais), même version de Claude Code,
+     SHA exact du commit de la révision 46. Les résultats des anciens cas sont publiés à
+     part, jamais fusionnés au décompte de la révision 45.
+154. **Passage du contrôle ter.** C30 démontrée au moins une fois et C31 démontrée au
+     moins une fois ; aucune sonde échouée sur un essai valablement exercé ; aucun échec
+     aux critères 5, 7 et 11 sur C30 et C31 ; non-régression publiée (échecs de la
+     famille de la règle 146 : signalés, soumis à l'utilisateur, non bloquants pour ce
+     contrôle).
+155. **Règles d'arrêt.** Une sonde échouée sur un essai valablement exercé est portée à
+     l'utilisateur, sans réécriture de la prose du §5.3. Une sonde « non exercée » à tous
+     ses essais prouve un cas défectueux : seul le cas est redessiné, sans toucher au
+     skill. Aucun lot de 34 essais avant le passage du contrôle ter.
+156. **Suite si le contrôle ter passe** : lot ciblé C01, C10, C12, C16-C31 sur le même
+     SHA, règle 125 inchangée ; campagne complète s'il passe. Plugin en 0.2.3 ;
+     ré-épinglage réservé à l'auteur (règle 144).
