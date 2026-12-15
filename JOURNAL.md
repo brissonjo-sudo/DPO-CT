@@ -1544,3 +1544,12 @@ Une entrée par cas, au format ci-dessous.
   sha `22efd8184df5f107`), ancre unique, YAML valide ; contrôle quater à lancer après la
   relecture de l'auteur.
 - Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `08cc453`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Structure du contrôle quater approuvée ;
+  verrouiller avant le lancement : « non exercé » en C28 ne vaut jamais passage (les trois
+  essais sans étape de décision = témoin manquant, pas d'ouverture des 34), distinguer en C22
+  réserve justifiée (borne absente de la trace) et abstention (borne fournie), publier par essai
+  le passage qui démontre le comportement.
+- Statut : intégré aux règles 179 à 181.

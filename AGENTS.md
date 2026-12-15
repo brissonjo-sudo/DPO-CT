@@ -689,3 +689,9 @@ exception : le principe n'est pas énoncé et un point à vérifier réserve ; p
 avec sa condition dans sa propre phrase ; choix entre options alternatives en une seule étape
 de plan d'action, en remplacement de la phrase de la révision 44), sans nouvelle liste de
 tournures. Contrôle quater avant tout lot de 34 essais. Plugin en 0.2.3.
+
+Contre-relecture de `08cc453` et décisions sur délégation de l'utilisateur (2026-12-15, qui
+complètent le paragraphe précédent ; commentaire de revue, non arbitrage) : grille révision
+52 (règles 179 à 181), fixée avant le lancement du contrôle quater : un témoin par forme
+visée (C28, C22, C25, C16), « non exercé » ne vaut jamais passage, réserve justifiée distinguée
+de l'abstention injustifiée, preuve publiée par essai. Plugin en 0.2.3.

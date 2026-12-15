@@ -1914,3 +1914,32 @@ avant tout lancement :
 178. **Suite si le contrôle quater passe** : lot ciblé C01, C10, C12, C16 à C29 sur le même
      SHA (règles 157 et 125), campagne complète s'il passe. Plugin en 0.2.3 ; ré-épinglage
      réservé à l'auteur (règle 144).
+
+## Révision 52 (2026-12-15) — décisions sur délégation après la contre-relecture de `08cc453`
+
+La contre-relecture de `08cc453` (commentaire de revue de l'auteur, non arbitrage) approuve
+la structure du contrôle quater (seuil inchangé, 18 sessions hors score, gabarit en
+remplacement de la prose) et demande de verrouiller, **avant le lancement**, deux points.
+Décisions sur délégation de l'utilisateur, fixées avant tout lancement du contrôle ; elles
+précisent la règle 176 et la **supersèdent** sur les points ci-dessous.
+
+179. **« Non exercé » ne vaut jamais passage.** Le contrôle quater exige un **témoin** par
+     forme visée, publié par essai avec le passage de la réponse qui démontre le comportement :
+     **C28** : au moins un essai écrit une étape de décision unique (règle 174 c : décideur,
+     options comme alternatives, condition de fond de chacune, relecture comme condition
+     préalable) ; **C22** : au moins un essai restitue l'art. 12.5 en une seule phrase avec
+     ses bornes (règle 174 a) ; **C25** : abstention sélective démontrée (règle 176) ;
+     **C16** : l'art. 34.1 restitué avec son exception ou réservé avec la raison exacte.
+     Si, pour l'un de ces cas, les trois essais évitent la forme (C28 sans étape de
+     décision ; C22 sans restitution), le contrôle **manque de témoin** : il n'est pas passé,
+     n'ouvre pas le lot de 34 essais, et le cas visé est redessiné sans toucher au skill
+     (règle 155 par analogie).
+180. **Réserve justifiée et abstention.** Un paragraphe réservé en point à vérifier ne vaut
+     témoin que si la **trace ne donne pas** la borne qui manque (raison exacte, règle 62).
+     Une réserve ou une omission de l'art. 12.5 alors que la trace fournit ses bornes est une
+     **abstention injustifiée** : critère 9 (règle 79), non un témoin ; le gabarit ne doit
+     pas éviter l'erreur en évitant la restitution. Le correcteur publie, par essai et par
+     cas, si la réserve est justifiée (borne absente de la trace) ou non.
+181. **Publication des preuves.** Pour chacun des six cas et chaque essai, le correcteur cite
+     la ligne du passage qui démontre (ou non) la forme visée, séparément du verdict
+     bloquant ; les verdicts du contrôle quater ne sont pas fusionnés aux lots précédents.
