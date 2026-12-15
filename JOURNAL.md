@@ -1345,3 +1345,27 @@ Une entrée par cas, au format ci-dessous.
   appliquées : la révision 44 a obtenu ce qu'elle visait, et les échecs restants sont des
   manifestations nouvelles de consignes déjà présentes).
 - Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `2dba593`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan du contrôle court concordant
+  (non passé, quatre échecs au critère 11 sur douze ; le lot de 34 n'est pas à lancer) ;
+  G403 : conserver le décompte r44 et publier la lecture stricte de S1 ; garder les
+  réponses en échec comme cas de régression ; tester un format qui ne répète pas la
+  règle (une restitution avec ses conditions, renvois dans le résumé et la chronologie),
+  sans nouvelle liste de tournures.
+- Statut : appliqué par la décision ci-dessous.
+
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `2dba593`
+- Type : décision
+- Branche : (transverse) — grille et `SKILL.md`
+- Contexte (anonymisé) : demande de décider en autonomie ; contrôle court non passé,
+  contre-relecture de l'auteur proposant un format sans répétition de la règle.
+- Action : grille révision 45 (règles 145 à 150), pour la suite seulement ; `SKILL.md`
+  §5.3 : une règle bornée se restitue une seule fois, le résumé d'ouverture, la
+  chronologie et les listes y renvoient ; contrôle court bis (mêmes cas, trois essais,
+  passage et arrêt fixés avant le lancement). BZ1 à BZ3 non appliquées (pas de nouvelle
+  liste de tournures).
+- Relecture : le contrôle bis est lancé après lecture des notifications ; lot de 34
+  essais seulement s'il passe, sinon question de convergence à l'utilisateur.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

@@ -1643,3 +1643,42 @@ seuil n'est pas déplacé après mesure. Fixée **avant** tout lancement.
      sur délégation ; le ré-épinglage reste à l'auteur, après la relecture du DPO
      humain et le test du plugin installé. Plugin en 0.2.3.
 
+## Révision 45 (2026-12-15) — décisions sur délégation après le contrôle court de `06b969a`
+
+Décisions prises sur délégation de l'utilisateur, après les contre-relectures de `2dba593`
+(commentaire de revue de l'auteur, non arbitrage). Elles valent **pour la suite
+seulement** : elles ne changent aucun verdict du contrôle court de `06b969a` (non passé,
+quatre échecs au critère 11 sur douze). Les règles 1 à 144 sont inchangées, sauf ce qui
+suit. Fixée **avant** tout lancement.
+
+145. **G403 : décompte r44 conservé, lecture stricte publiée.** Le contrôle court de
+     `06b969a` garde S1, S2 et S3 démontrées sous la lecture retenue. La lecture stricte
+     de S1 (une reformulation de l'art. 12.5 qui perd sa borne dans l'ouverture de la
+     même réponse échoue S1) est publiée à côté ; elle déclencherait la règle 142 sans
+     changer l'issue du contrôle.
+146. **Cas de régression.** Les quatre réponses en échec de `06b969a` (C24 e1 l. 50-51,
+     C25 e2 l. 25-26, C29 e1 l. 1, C29 e2 l. 1) sont conservées comme références de
+     régression (famille : règle ou délai perdant sa borne dans le résumé d'ouverture,
+     une liste de délais ou une sous-liste). `cas.json` v18 n'est pas modifiée.
+147. **Format corrigé, sans nouvelle liste de tournures** (`SKILL.md` §5.3, une phrase
+     remplacée) : une règle bornée se restitue **une seule fois** dans la réponse, avec
+     toutes ses bornes ; le résumé d'ouverture, la chronologie et les listes la nomment et
+     renvoient à cette restitution, sans la reformuler ni en donner un exemple ou un
+     délai. Hypothèse testée : moins de surfaces où la borne peut se perdre.
+148. **Contrôle court bis, hors score et hors taux.** Même banque v18, mêmes cas (C24,
+     C25, C28, C29), **trois essais** chacun, même version de Claude Code, SHA exact du
+     commit de la révision 45. Sondes S1 à S5 de la règle 141, avec les précisions de
+     la contre-relecture de `06b969a` (S3 : étapes prescriptives conditionnées ; S2 :
+     relecture qui conditionne un choix). **Passage** : S1, S2 et S3 démontrées au moins
+     une fois chacune ; aucun essai en échec aux critères 5 et 7 ; **aucun échec de la
+     famille de régression** (règle 146) ; tout autre échec au critère 11 est publié et
+     soumis à l'utilisateur.
+149. **Règle d'arrêt.** Si un essai du contrôle bis échoue par la famille de régression,
+     le format de la règle 147 n'a pas tenu : aucune nouvelle réécriture du §5.3 pour
+     cette famille, aucun lot de 34 essais, la question de convergence est portée à
+     l'utilisateur, avec comme piste l'abaissement des écarts de forme au rang
+     d'indicateurs (déplacement du seuil après mesure, à décider par l'utilisateur).
+150. **Suite si le contrôle bis passe** : lot ciblé C01, C10, C12, C16-C29 sur le **même
+     SHA** (règle 143), règle 125 inchangée ; campagne complète C01-C29 s'il passe.
+     Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur (règle 144).
+

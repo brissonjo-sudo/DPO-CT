@@ -590,3 +590,14 @@ courte) : **contrôle non passé**, pas de lot de 34 essais ; règle 142 non dé
 sous les lectures retenues (G403 ouvert). Aucune correction supplémentaire n'est
 appliquée ; la question de convergence est portée à l'utilisateur. Plugin en 0.2.3
 (`tests/comportement/resultats-06b969a-controle.md`).
+
+Contre-relecture de `2dba593` et décisions sur délégation de l'utilisateur (2026-12-15,
+qui supersèdent le paragraphe précédent sur les suites ; commentaire de revue, non
+arbitrage) : grille révision 45 (règles 145 à 150) : décompte du contrôle court de
+`06b969a` conservé, lecture stricte de S1 publiée (G403) ; les quatre réponses en échec
+gardées comme références de régression ; `SKILL.md` §5.3 : une règle bornée se restitue
+une seule fois, le résumé d'ouverture, la chronologie et les listes y renvoient (une
+phrase remplacée, aucune nouvelle liste de tournures). Contrôle court bis (mêmes cas,
+trois essais, résultat attendu fixé d'avance) avant tout lot de 34 essais ; s'il échoue
+par la même famille, la question de convergence est portée à l'utilisateur. Non
+mesurés. Plugin en 0.2.3.

@@ -682,6 +682,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   (liste de délais, sous-liste, réponse courte) : **non passé**, pas de lot de 34 essais ;
   règle 142 non déclenchée sous les lectures retenues ; aucune correction supplémentaire,
   question de convergence portée à l'utilisateur.
+- Décisions sur délégation de l'utilisateur (2026-12-15), après la contre-relecture de
+  `2dba593` (commentaire de revue, non arbitrage) : grille **révision 45** (règles 145 à
+  150), pour la suite seulement, sans changer le verdict de `06b969a` ; `SKILL.md` §5.3 :
+  une règle bornée se restitue une seule fois, le résumé d'ouverture, la chronologie et
+  les listes y renvoient (une phrase remplacée) ; contrôle court bis préalable au lot de
+  34 essais. Non mesurés ; `cas.json` v18 inchangée.
 
 ## [0.2.6] — 2026-12-11
 
