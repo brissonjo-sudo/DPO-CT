@@ -1586,3 +1586,14 @@ Une entrée par cas, au format ci-dessous.
 - Statut : bilan `tests/comportement/resultats-3de4388-controle.md` ; doutes G560 à G567 et
   corrections CG1 à CG5 soumis à l'utilisateur ; aucune réécriture du §5.3 (règle 173) ; plugin
   en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `856e2ff`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan du quater confirmé : non passé pour deux
+  raisons distinctes (deux échecs au critère 11, aucun témoin en C16) ; retenir CG2 et CG3 sans
+  changer le seuil ni réécrire le §5.3 : variante de C16 qui demande explicitement l'art. 34,
+  **à côté** du C16 actuel (un succès sur la variante n'efface pas l'échec observé) ; figer, avant
+  toute nouvelle mesure, le traitement d'une charge de la preuve en phrase séparée et d'un bloc de
+  décision non numéroté ; ne pas ouvrir les 34 essais sur ce bilan.
+- Statut : à appliquer à la reprise du travail (grille révision 55, banque v20), non appliqué dans
+  cette session ; plugin en 0.2.3.
