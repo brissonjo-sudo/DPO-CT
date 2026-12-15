@@ -270,6 +270,17 @@ par les correcteurs.
 - `a9d8023` : 13/14 pour le bloc C10-C29 ; G352 : verdict strict conservé, lecture
   alternative publiée ; la condition d'arrêt de la règle 136 n'en découle pas ; C22 est
   à 0/2 sur le contrôle positif ; aucune validation du plugin installé. Appliqué.
+- `315ee28` : 3/6 pour y3 en r43 (5/6 en r42), 30/34 au total ; le lot ne passe pas, et
+  la règle 136 ne suffit pas à conclure à l'arrêt (C24 e2 n'est qu'un des quatre
+  échecs). **G361 (a)** : l'échec de C24 e2 est maintenu, car « Il y a toutefois
+  exception » relie les deux puces, sans l'étendre à toute reprise distincte d'articles
+  numérotés (G361 (b) non compté). **G363** : « Notifier » et « Communiquer » dans un
+  plan prescriptif dépassent le rappel de compétence de C01 e2 ; le titre n'a pas à
+  dire « dès maintenant » pour que la règle 108 s'applique si la relecture n'est pas
+  posée comme préalable. **G364** : le renvoi peut ne pas reprendre les 72 heures ; les
+  réafficher dans la liste sans leur borne réintroduit le défaut de la règle 91.
+  Abstention sélective de C25 2/2. Commentaire de revue, non arbitrage : il confirme les
+  lectures retenues par le correcteur sans trancher les doutes de la grille.
 
 ## 11. Suite proposée
 

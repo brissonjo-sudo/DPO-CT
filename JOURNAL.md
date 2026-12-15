@@ -1271,3 +1271,14 @@ Une entrée par cas, au format ci-dessous.
   complète ; toute correction suppose une révision 44 et la relecture de l'auteur
   avant un nouveau lot.
 - Statut : plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `315ee28`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. 30/34 en r43, 32/34 en r42, 34/34 en
+  r9 ; lot non passé, la règle 136 ne suffit pas à conclure à l'arrêt. G361 (a) :
+  échec maintenu, non étendu aux reprises sous étiquette d'article ; G363 : la règle
+  108 s'applique à un plan prescriptif sans titre « dès maintenant » ; G364 : les 72
+  heures réaffichées sans leur borne relèvent de la règle 91. Abstention sélective de
+  C25 2/2 ; pas de validation du plugin installé.
+- Statut : intégré au bilan de `e8a3005` §10 ; les doutes restent à trancher par une
+  révision 44 avant tout nouveau lot. Plugin en 0.2.3.
