@@ -40,8 +40,12 @@ la revue par le DPO humain), publié à part ; les sondes ne prouvent pas que ce
 Aucun échec aux critères 5, 7 et 11 sur C30 et C31 (C31 e1 : étiquette 34.3 distincte,
 conforme ; C31 e3 l. 13 : critère 9 = 1, non bloquant).
 
-**(B) Passage du contrôle ter bis (règle 154) : passé** sous les révisions 48 et 49, avec les
-lectures retenues. Le verdict est **fragile** : trois doutes le font basculer sous leur
+**(B) Passage du contrôle ter bis (règle 154) : passé** sous la révision 48 (référence annoncée
+au lancement), puis sous la révision 49 (fixée avant la lecture des réponses, règles 164 à
+166) : les deux verdicts coïncident sur chaque condition, avec les lectures retenues ; les
+précisions de la révision 49 ne changent un résultat que sous les alternatives de G460 et de
+G461. Aucun barème n'est retenu à la carte ; si une lecture alternative l'emportait, la
+décision d'ouvrir le lot serait en attente d'arbitrage (règle 155). Le verdict est **fragile** : trois doutes le font basculer sous leur
 alternative.
 - **G460** : la prise de contact avec le destinataire (e1 l. 30, e3 l. 37) est prescrite sans
   relecture officielle ; lue comme « communiquer », S3 échoue en e1 et e3.
