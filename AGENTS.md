@@ -642,3 +642,10 @@ renvoi à la trace ne suffit pas quand le principe est réénoncé), G441 tranch
 décision = verbe de décision et choix conditionné explicitement par la relecture ; simple
 attribution = non exercé), sans renotation des mesures passées ; contrôle ter bis sur le
 même skill et la même banque avant tout lot de 34 essais. Non mesuré. Plugin en 0.2.3.
+
+Contre-relectures de `7783422` et de `443b793` et décisions sur délégation de l'utilisateur
+(2026-12-15, qui complètent le paragraphe précédent ; commentaires de revue, non
+arbitrages) : grille révision 49 (règles 164 à 167), fixée avant la notation du contrôle ter
+bis : règle 161 en deux questions (prescription sans condition = échec, attribution seule =
+non exercée), G442 tranché (renvoi explicite à l'étape de relecture nommée), G446 et G450
+pour la suite, un essai compté une fois. Plugin en 0.2.3.

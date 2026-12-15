@@ -1456,3 +1456,19 @@ Une entrée par cas, au format ci-dessous.
   exemples fictifs), pas de renotation des mesures passées, contrôle ter bis sur le même
   skill et la même banque, publié séparément du premier.
 - Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relectures de `7783422` et de `443b793`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Clarifier la règle 161 avant notation
+  (deux questions successives ; prescription sans condition = échec ; renvoi explicite vers
+  l'étape de relecture, G442) ; figer G446 (périmètre de la règle 116) et G450 (fragment
+  réservé au point à vérifier) avant de noter le rejeu ; un essai compté une fois ;
+  critère 10 de C30 à 0/3 ; le rejeu mesure la répétabilité sous le barème précisé.
+- Statut : intégré aux règles 164 à 167.
+
+### 2026-12-15 — décisions, grille révision 49
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 164
+  à 167, fixées avant la lecture des réponses du contrôle ter bis de `7783422` ; un
+  résultat que ces précisions changent est publié sous les deux révisions (règle 78).
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.

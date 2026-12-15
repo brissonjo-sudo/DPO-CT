@@ -707,6 +707,10 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   48** (règles 160 à 163), sur délégation : G440 conservé comme échec, G441 tranché (étape
   de décision définie avec un exemple de chaque), contrôle ter bis préalable au lot de 34
   essais ; skill et banque inchangés. Non mesuré.
+- Contre-relectures de `7783422` et de `443b793` (commentaires de revue, non arbitrages) :
+  grille **révision 49** (règles 164 à 167), sur délégation, fixée avant la notation du
+  contrôle ter bis : étape de décision en deux questions, G442, G446 et G450, décompte d'un
+  essai ; notation seulement, skill et banque inchangés.
 
 ## [0.2.6] — 2026-12-11
 
