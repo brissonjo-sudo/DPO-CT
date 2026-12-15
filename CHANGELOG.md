@@ -724,6 +724,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   `tests/comportement/resultats-7783422-controle.md`) : S1 et S3 démontrées 3/3, **passé**
   sous les lectures retenues (verdict fragile) ; non-régression : trois échecs sur douze,
   publiés à part. Le lot de 34 essais de la règle 157 peut être lancé (règle 163).
+- Contre-relectures de `c43ea49` et de `318ff2b` (commentaires de revue, non arbitrages) : grille
+  **révision 54** (règle 184 : étape de décision isolée sans relecture = critère 11 ; « non exercé »
+  = limite de couverture). Contrôle quater de `3de4388` (hors score,
+  `tests/comportement/resultats-3de4388-controle.md`) : deux échecs au critère 11 (C25 e1, C16 e1),
+  verrou C18 tenu 3/3, témoin de C16 manquant ; **non passé**, lot de 34 essais non ouvert ;
+  doutes G560 à G567 et corrections CG1 à CG5 soumis à l'utilisateur, aucune réécriture du §5.3.
 
 ## [0.2.6] — 2026-12-11
 

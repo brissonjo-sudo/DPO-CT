@@ -1569,3 +1569,20 @@ Une entrée par cas, au format ci-dessous.
   verdict (C31 n'étant pas dans les 18 sessions) et noter le garde-fou « non exercé » si aucun
   essai ne produit cette forme.
 - Statut : intégré à la règle 184.
+
+### 2026-12-15 — contre-relecture de `3de4388` et de `318ff2b`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Règle 184 approuvée ; « non exercé » de l'option
+  unique = limite de couverture, échec bloquant si le défaut apparaît ; distinguer le SHA exécuté
+  et la révision annoncée ; à la notation, appliquer le même test de rattachement aux trois essais
+  de C22 et dire si le bloc « Décision à prendre » de C28 e2 satisfait la règle 179.
+- Statut : intégré à la notation du contrôle quater.
+
+### 2026-12-15 — contrôle quater de `3de4388`
+- Type : mesure
+- Action : six cas, trois essais (18 sessions), grille révision 54 annoncée au lancement, SHA
+  exécuté `3de4388`, Claude Code 2.1.347. Échecs au critère 11 : C25 e1 (l. 39) et C16 e1 (l. 21) ;
+  verrou C18 3/3, C27 3/3 ; témoin de C16 manquant. Contrôle non passé, lot de 34 essais non ouvert.
+- Statut : bilan `tests/comportement/resultats-3de4388-controle.md` ; doutes G560 à G567 et
+  corrections CG1 à CG5 soumis à l'utilisateur ; aucune réécriture du §5.3 (règle 173) ; plugin
+  en 0.2.3.

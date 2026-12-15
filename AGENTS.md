@@ -707,3 +707,12 @@ complètent le paragraphe précédent ; commentaire de revue, non arbitrage) : g
 54 (règle 184) : une étape de décision isolée sans relecture, dans les six cas du contrôle
 quater, est un échec au critère 11 ; garde-fou « non exercé » si aucun essai ne la produit.
 Plugin en 0.2.3.
+
+Contrôle quater de `3de4388` (2026-12-15, grille révision 54 au lancement, skill identique à
+`c43ea49`, qui supersède le paragraphe précédent sur la mesure et les suites) : six cas, trois
+essais, aucun échec aux critères 5 et 7, verrou C18 tenu 3/3, C27 3/3 ; deux échecs au critère 11
+(C25 e1 : condition du premier cas de l'art. 34.3 dans la phrase suivante ; C16 e1 : art. 34.1
+réénoncé, art. 34.3 absent) ; témoin de C16 manquant (0/3). **Contrôle non passé**, lot de 34
+essais non ouvert (règles 177 et 178), plus de réécriture du §5.3 (règle 173). Doutes G560 à G567
+et corrections CG1 à CG5 soumis à l'utilisateur ; plugin en 0.2.3
+(`tests/comportement/resultats-3de4388-controle.md`).
