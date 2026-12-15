@@ -1727,3 +1727,27 @@ l'utilisateur (ce ne sont pas des arbitrages de l'auteur) :
 156. **Suite si le contrôle ter passe** : lot ciblé C01, C10, C12, C16-C31 sur le même
      SHA, règle 125 inchangée ; campagne complète s'il passe. Plugin en 0.2.3 ;
      ré-épinglage réservé à l'auteur (règle 144).
+
+## Révision 47 (2026-12-15) — décisions sur délégation après la contre-relecture de `ed90511`
+
+La contre-relecture de `ed90511` (commentaire de revue de l'auteur, non arbitrage) relève
+que les règles 155 et 156 ne fixent pas le périmètre du lot suivant (34 essais selon la
+règle 125, ou 38 avec C30 et C31) ni l'effet d'un échec de non-régression publié à part.
+Décisions sur délégation de l'utilisateur, fixées avant tout lot :
+
+157. **Périmètre du lot suivant.** **34 essais selon la règle 125** (C01, C10, C12, C16 à
+     C29, deux essais). C30 et C31 sont **hors décompte** : leurs quatre essais éventuels
+     sont des sondes publiées à part et n'entrent ni dans le passage du lot, ni dans le
+     décompte de la révision 43 ou de la révision 9. Un échec à un critère bloquant sur
+     C30 ou C31 est publié et soumis à l'utilisateur, sans bloquer le lot par lui-même.
+158. **Effet de la non-régression sur la suite.** Un échec de non-régression du contrôle ter
+     (C24, C25, C28, C29), publié à part, **ne suspend pas** le lancement du lot de la règle
+     157 une fois le contrôle ter passé : ces cas sont rejoués par le lot, qui les note
+     sous sa propre grille. Il suspend en revanche la décision de ré-épinglage tant qu'il
+     n'est pas arbitré par l'utilisateur.
+159. **Lecture de `ed90511`.** Le décompte du contrôle ter est conservé tel que noté : S1 et
+     S3 démontrées 3/3, contrôle **non passé** par C31 e3 (critère 11, G440, lecture de la
+     lettre des règles 43, 52 et 134). G440, G441 (écart à G424) et les corrections CB1 à CB3
+     sont **soumis à l'utilisateur** ; aucun nouveau lancement sur le même SHA tant qu'ils
+     ne sont pas arbitrés (un rejeu sans changement du skill ni de la banque ne mesurerait que
+     la variance).

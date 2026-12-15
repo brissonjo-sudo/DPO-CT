@@ -1410,3 +1410,23 @@ Une entrée par cas, au format ci-dessous.
   hors taux, critères figés avant lancement ; `SKILL.md` inchangé ; contrôle ter (trois
   essais par cas, non-régression C24, C25, C28, C29 publiée à part) avant tout lot de 34.
 - Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `ed90511`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Les sondes explicites ne prouvent pas le
+  même comportement spontané en C28, C29 ou C25 ; fixer le périmètre du lot suivant (34
+  essais selon la règle 125 avec quatre sondes hors décompte, ou 38 avec une règle de
+  décompte) et dire si un échec de non-régression publié à part suspend le lancement.
+- Statut : intégré aux règles 157 et 158.
+
+### 2026-12-15 — mesure du contrôle ter de `ed90511`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C30, C31 puis C24, C25, C28, C29, trois essais isolés chacun, même
+  version de Claude Code, grille révision 46 fixée avant le lancement.
+- Action : S1 démontrée 3/3, S3 démontrée 3/3, aucune sonde échouée ; passage du contrôle :
+  non (C31 e3, critère 11, G440) ; non-régression : un échec sur douze (C24 e3, G445) ;
+  bilan `tests/comportement/resultats-ed90511-controle.md`.
+- Relecture : G440, G441 (écart à G424) et corrections CB1 à CB3 portés à l'utilisateur ;
+  grille révision 47 (règles 157 à 159), décisions sur délégation ; pas de lot de 34 essais.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.

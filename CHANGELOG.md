@@ -697,6 +697,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   (règles 151 à 156), piste C par les cas de test seulement ; `cas.json` v19 : sondes C30
   (S1) et C31 (S3), hors taux, figées avant lancement ; `SKILL.md` inchangé ; contrôle ter
   préalable à tout lot de 34 essais. Non mesurés.
+- Contrôle ter de `ed90511` (révision 46, hors score,
+  `tests/comportement/resultats-ed90511-controle.md`) : S1 3/3 et S3 3/3 sur consigne
+  explicite, aucune sonde échouée ; **non passé** par un échec au critère 11 sur C31 e3 ;
+  non-régression : un échec sur douze, publié à part. Révision 47 (règles 157 à 159) :
+  périmètre du lot suivant (34 essais, C30 et C31 hors décompte), effet de la
+  non-régression ; G440, G441 et CB1 à CB3 soumis à l'utilisateur.
 
 ## [0.2.6] — 2026-12-11
 

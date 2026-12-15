@@ -622,3 +622,15 @@ phrase ; C31 pour S3 : plan d'action avec l'étape de décision de notifier). `S
 inchangé depuis `a797d48`. Contrôle ter (C30 et C31, trois essais chacun, plus C24, C25,
 C28 et C29 en non-régression publiée à part) avant tout lot de 34 essais. Non mesurés.
 Plugin en 0.2.3.
+
+Contrôle ter de `ed90511` (2026-12-15, grille révision 46, hors score, qui supersède le
+paragraphe précédent sur la mesure et les suites) : C30 (sonde S1) et C31 (sonde S3), plus
+C24, C25, C28 et C29 en non-régression, trois essais chacun, même version de Claude Code.
+S1 démontrée 3/3 et S3 démontrée 3/3 (pour la première fois, sur consigne explicite),
+aucune sonde échouée ; **contrôle non passé** par un échec au critère 11 sur C31 e3 (art.
+34.1 réénoncé sans son exception, G440) ; non-régression : un échec sur douze (C24 e3,
+G445), publié à part. Contre-relecture de `ed90511` et décisions sur délégation (grille
+révision 47, règles 157 à 159) : lot suivant de 34 essais selon la règle 125, C30 et C31
+hors décompte ; G440, G441 et CB1 à CB3 soumis à l'utilisateur, pas de lot ni de nouveau
+lancement avant arbitrage. Plugin en 0.2.3
+(`tests/comportement/resultats-ed90511-controle.md`).
