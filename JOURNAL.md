@@ -1293,3 +1293,15 @@ Une entrée par cas, au format ci-dessous.
   traçabilité : `e8a3005` = SHA exécuté et référence de grille, `c893719` = dernier
   commit modifiant le contenu du skill.
 - Statut : intégré au bilan §10 et §11 ; aucun lot lancé. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `94f00ac`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Pas de nouveau blocage sur le diff
+  documentaire ; le bilan distingue les recommandations de revue des arbitrages. Pour
+  rendre le contrôle court décisif, fixer son résultat attendu avant de le lancer : la
+  réponse reformule effectivement l'art. 12.5 avec sa borne, et le conseil place sans
+  ambiguïté la relecture avant le choix ; un renvoi ou une abstention peut être prudent
+  mais ne valide pas le témoin positif. Si l'un des deux comportements n'est pas
+  observé, ne pas lancer les 34 essais sur cette seule base.
+- Statut : à intégrer à la définition du contrôle court (révision 44) ; aucun lot
+  lancé. Bilan inchangé à 30/34, lot non passé. Plugin en 0.2.3.
