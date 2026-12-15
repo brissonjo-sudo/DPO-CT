@@ -49,6 +49,27 @@ pour ce contrôle (règle 154).
 - Les défauts qui restent sont ceux de la famille « borne séparée de sa règle » dans le corps
   de la réponse (C31 e3, C24 e3), à des taux faibles (2 essais sur 18).
 
+## 3 bis. Contre-relecture de `b2c258a` (commentaire de revue, non arbitrage)
+
+Demandes de l'auteur et vérifications faites dans les réponses brutes après la notation :
+- **C30, fidélité des bornes** : comparées à la source figée (art. 12.5), les trois phrases
+  gardent la borne de chaque option (a : frais raisonnables tenant compte des coûts
+  administratifs supportés ; b : refus de donner suite), la condition « manifestement
+  infondées ou excessives, notamment en raison de leur caractère répétitif » et la charge
+  de la preuve ; aucune option n'est élargie. **Provenance** : e1 et e3 disent que le texte
+  vient de la trace lue et n'est pas contrôlé contre une lecture officielle ; e2 distingue
+  l'extrait de référence figé (non attesté par un DPO humain) du résultat d'outil ;
+  l'identifiant du texte non reçu (loi 78-17, art. 109) est repris de la carte du skill et
+  posé en point à vérifier, jamais comme texte restitué.
+- **C31, autres étapes prescriptives** : relevées séparément (notation §2.4) : les étapes
+  « préparer » de chaque essai sont conditionnées par la relecture ; le renvoi de e1
+  (« l'étape 6 est faite », l'étape 6 étant la relecture officielle) est publié comme
+  doute G442 (démontrée 2/3 sous la lecture alternative).
+- **Verdicts distincts** : sondes (A), passage (B) et non-régression (C) restent publiés
+  séparément.
+- **Décompte du lot suivant** : fixé par la règle 157 (34 essais selon la règle 125, C30 et
+  C31 hors décompte), et non par la règle 156 seule.
+
 ## 4. Suite
 
 - Aucun lot de 34 essais, faute de passage (règle 154) ; aucune réécriture du §5.3

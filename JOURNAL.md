@@ -1430,3 +1430,12 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : G440, G441 (écart à G424) et corrections CB1 à CB3 portés à l'utilisateur ;
   grille révision 47 (règles 157 à 159), décisions sur délégation ; pas de lot de 34 essais.
 - Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `b2c258a`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Vérifier la fidélité des bornes de chaque
+  option et la provenance déclarée en C30, vérifier séparément chaque étape prescriptive en
+  C31, garder les verdicts des sondes et de la non-régression distincts, fixer le décompte
+  du lot suivant. Vérifications faites (résultats §3 bis) ; décompte déjà fixé par la
+  règle 157.
+- Statut : intégré au bilan de `ed90511`.
