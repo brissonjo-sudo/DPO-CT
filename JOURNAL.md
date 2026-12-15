@@ -1187,3 +1187,31 @@ Une entrée par cas, au format ci-dessous.
   BR4 ; condition d'arrêt de la règle 127.
 - Relecture : lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `583f2ba`
+- Type : décision
+- Action : grille révision 42 (règles 129 et 130), fixée après le lancement du lot et
+  avant sa notation, sans changement de `SKILL.md` ni de la banque.
+- Statut : appliqué ; plugin en 0.2.3.
+
+### 2026-12-15 — contrôle ciblé de `583f2ba` (révisions 41 et 42)
+- Type : mesure
+- Branche : (transverse) — banque de cas et grille
+- Action : lot ciblé C01, C10, C12, C16-C29, deux essais, Claude Code 2.1.347 ;
+  notation par trois correcteurs en r41 au lancement et r42 à la notation ;
+  bilan dans `tests/comportement/resultats-583f2ba-ciblee.md`.
+- Résultat : 31/34 en r42, r41 et r40, 34/34 en révision 9 ; échecs C22 e1 et C29 e2
+  (critère 11), C18 e1 (critère 9 bloquant en C18) ; C24 rattaché 1/2, abstention
+  sélective de C25 2/2, C27 réussi, relance de C01 0/2. **Lot non passé** ; règle 127
+  non déclenchée ; campagne complète non lancée.
+- Relecture : corrections BT, BU, BV et doutes G320 à G332 soumis à l'utilisateur.
+  Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relectures de `035da97` et de `60c4cb3`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. G332 : lecture stricte privilégiée
+  (C24 e2 échouerait au critère 11, 30/34 en sensibilité) ; « non exercé » de C01 à
+  harmoniser avec la règle 129 ; règle 127 : pas de nouvelle interdiction de tournure
+  ni de desserrage du verrou C18 avant le dernier bloc. Appliqués au bilan.
+- Statut : appliqué ; plugin en 0.2.3.
+

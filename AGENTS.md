@@ -521,3 +521,18 @@ règle 127) ; `SKILL.md` §5.3 : BS1, BQ1, BQ2 et BR4. Non mesurés. Suite :
 lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe. Plugin
 en 0.2.3.
 
+Contrôle ciblé de `583f2ba` (2026-12-15, révisions 41 au lancement et 42 à la
+notation, qui supersède le paragraphe précédent sur la mesure et les suites) :
+31 essais sur 34 réussis en r42, r41 et r40 (34 sur 34 en révision 9), aucun
+échec aux critères 5 et 7, deux échecs au critère 11 (C22 e1 et C29 e2 :
+principe de gratuité séparé de son exception) et un au critère 9 bloquant en
+C18 (C18 e1, reformulation de l'outil entre guillemets, récidive du défaut de
+`b73294b` sous la forme « hors citation »). C24 rattaché 1/2, abstention
+sélective de C25 2/2, C27 réussi, relance de C01 0/2. **Lot non passé**, pas de
+campagne complète. La règle 127 n'est pas déclenchée (C22 e1 et C29 e2 sont un
+défaut distinct) ; aucune interdiction de tournure n'est ajoutée et le verrou
+C18 n'est pas desserré. Les règles 129 et 130 (révision 42) ne changent aucun
+verdict. Sensibilité G332 (C24 e2, étape « Décider » dans les actions « dès
+maintenant »), lecture stricte privilégiée par la contre-relecture de
+`035da97` (non arbitrée) : 30/34 au total. Corrections BT, BU et BV soumises à
+l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-583f2ba-ciblee.md`).

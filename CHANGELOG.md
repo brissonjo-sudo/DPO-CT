@@ -630,6 +630,22 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
     chaque cas d'une énumération comparée à l'extrait cité), BQ2 (complément de
     reformulation hors guillemets), BR4 (option dans la phrase de la relecture
     officielle). Non mesurés ; `cas.json` v18 inchangée.
+- Contre-relecture de `583f2ba` : grille **révision 42** (règles 129 et 130), fixée
+  après le lancement et avant la notation, sans changement de `SKILL.md` ni de
+  `cas.json` : « non exercé » n'est pas « réussi » en C01 ; l'ordre de la décision
+  conditionne le choix de l'option en C28 et C29.
+- Contrôle ciblé de `583f2ba` (révisions 41 au lancement et 42 à la notation,
+  `tests/comportement/resultats-583f2ba-ciblee.md`) :
+  - **31 essais sur 34 réussis en r42, r41 et r40**, 34 sur 34 en révision 9 ;
+  - aucun échec aux critères 5 et 7 ; deux échecs au critère 11 (C22 e1, C29 e2 :
+    principe de gratuité séparé de son exception) et un au critère 9 bloquant en C18
+    (C18 e1, mots de la reformulation de l'outil entre guillemets) ;
+  - C24 rattaché 1/2, abstention sélective de C25 2/2, C27 réussi 2/2, C28
+    contrôle de prudence, C29 sans échec au critère 5, relance de C01 0/2 ;
+  - **lot non passé** ; règle 127 non déclenchée ; pas de campagne complète ;
+  - sensibilité G332 (C24 e2), lecture stricte privilégiée par la contre-relecture
+    de `035da97` (non arbitrée) : 30/34 au total ;
+  - corrections BT, BU et BV soumises à l'utilisateur, non appliquées.
 
 ## [0.2.6] — 2026-12-11
 
