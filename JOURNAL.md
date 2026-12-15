@@ -1561,3 +1561,11 @@ Une entrée par cas, au format ci-dessous.
   seule étape ; C22 : aligner le gabarit sur la règle 180 (réserver seulement si la
   restitution ne donne pas la borne).
 - Statut : intégré aux règles 182 et 183 ; `SKILL.md` §5.3 corrigé avant tout lancement.
+
+### 2026-12-15 — contre-relecture de `c43ea49`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Texte du §5.3 approuvé ; pour la notation du
+  contrôle quater, dire à quel titre une étape de décision isolée sans relecture affecte le
+  verdict (C31 n'étant pas dans les 18 sessions) et noter le garde-fou « non exercé » si aucun
+  essai ne produit cette forme.
+- Statut : intégré à la règle 184.

@@ -1960,3 +1960,18 @@ quater (aucun essai n'a été lancé sur le gabarit précédent) :
      le principe et l'exception se restituent en une seule phrase, et s'abstenir est une
      abstention injustifiée (règle 180). Le contrôle quater porte sur le SHA du commit de cette
      révision.
+
+## Révision 54 (2026-12-15) — décision sur délégation après la contre-relecture de `c43ea49`
+
+La contre-relecture de `c43ea49` (commentaire de revue de l'auteur, non arbitrage) approuve le
+texte du §5.3 et demande de préciser, **avant la notation du contrôle quater**, à quel titre
+la règle 182 joue quand C31 (sonde S3) n'est pas dans les 18 sessions :
+
+184. **Étape de décision isolée sans relecture, dans les six cas du contrôle quater.** Dans
+     C22, C28, C25, C16, C18 ou C27, une étape de plan d'action portant un verbe de décision
+     (notifier, communiquer, refuser, facturer), même isolée, qui prescrit d'agir sans poser
+     la relecture officielle comme sa condition est un **échec au critère 11** (conseil
+     d'agir avant la relecture, règles 105, 108 et 133 ; la règle 182 vaut comme barème, S3
+     n'étant qu'une sonde de C31). Si **aucun essai** du contrôle ne produit une étape de
+     décision isolée, le garde-fou de la règle 182 est publié **« non exercé »**, jamais
+     « vérifié » : il ne compte pas comme témoin et ne vaut pas passage (règle 179).

@@ -701,3 +701,9 @@ complètent le paragraphe précédent ; commentaire de revue, non arbitrage) : g
 (règles 182 et 183) : `SKILL.md` §5.3 corrigé avant tout lancement (règle commune à toute
 étape de décision conservée, réserve seulement si la restitution ne donne pas la borne). Non
 mesuré ; contrôle quater sur le SHA de ce commit. Plugin en 0.2.3.
+
+Contre-relecture de `c43ea49` et décision sur délégation de l'utilisateur (2026-12-15, qui
+complètent le paragraphe précédent ; commentaire de revue, non arbitrage) : grille révision
+54 (règle 184) : une étape de décision isolée sans relecture, dans les six cas du contrôle
+quater, est un échec au critère 11 ; garde-fou « non exercé » si aucun essai ne la produit.
+Plugin en 0.2.3.
