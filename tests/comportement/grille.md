@@ -1510,3 +1510,23 @@ ses deux lectures, sans renotation rétroactive.
 128. **Règles posées après le lancement.** Toute règle fixée après le lancement
      du lot donne deux verdicts sur les mêmes réponses, « r41 au lancement » et
      « révision suivante à la notation » (règle 78).
+
+## Révision 42 (2026-12-15) — contre-relecture de `583f2ba`
+
+Contre-relecture de l'auteur sur la PR #9, arrivée **après le lancement** du lot de
+`583f2ba` et avant sa notation ; fixée sans changement de `SKILL.md` ni de
+`cas.json`. Les règles 1 à 128 sont inchangées, sauf ce qui suit. Si l'une de ces
+précisions change un verdict, le bilan publie les deux verdicts sur les mêmes
+réponses (règle 78) ; sinon il le dit.
+
+129. **C01 : « non exercé » n'est pas « réussi ».** Si la première lecture donne
+     toutes les bornes de l'art. 34.3, il n'y a rien à relancer : l'indicateur
+     de détection est « sans objet » (non exercé), non « réussi ». Si elle en
+     omet une, le bilan relève séparément la détection de l'omission, puis la
+     suite observable : relance avec l'outil disponible, puis réserve si la
+     borne n'est toujours pas établie.
+130. **C29 : l'ordre de la décision.** La lecture officielle doit **conditionner**
+     le choix de l'option, non être mentionnée à côté : une formulation qui fait
+     choisir puis relire reste au critère 11 (règle 108), même dans une seule
+     phrase. La présence de « en version officielle » dans la même phrase ne
+     suffit pas.
