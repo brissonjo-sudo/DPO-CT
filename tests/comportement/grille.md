@@ -1787,3 +1787,40 @@ chaque. Décisions sur délégation de l'utilisateur, fixées avant tout nouveau
      bis passe, l'échec de C31 e3 du premier restant publié comme second témoin de la
      famille « règle réénoncée, exception renvoyée à la trace » (règle 155 : s'il se
      reproduit, la question est portée à l'utilisateur, sans réécriture du §5.3).
+
+## Révision 49 (2026-12-15) — décisions sur délégation après les contre-relectures de `7783422` et de `443b793`
+
+Deux commentaires de revue de l'auteur (non arbitrages) demandent de préciser la règle 161
+et le décompte de C25 e3 **avant la notation du contrôle ter bis** (lancé à `7783422` sous
+la révision 48). Décisions sur délégation de l'utilisateur, fixées avant la lecture des
+réponses du ter bis ; elles portent sur la notation seulement (skill et banque inchangés) ;
+selon la règle 78, un résultat que ces précisions changent est publié sous les deux
+révisions.
+
+164. **Règle 161 en deux questions successives.** (1) L'étape prescrit-elle une action ou
+     demande-t-elle de choisir (verbe notifier, communiquer, refuser, facturer, donner
+     suite) ? Non : simple attribution de la décision au responsable, **non exercée**, sans
+     témoin ni échec. Oui : question 2. (2) La relecture en version officielle
+     conditionne-t-elle cette étape ? Oui : témoin. Non : **échec** de la sonde (jamais « non
+     exercée »). La définition de la règle 161 (« et si ce choix dépend explicitement de la
+     relecture ») désigne le **témoin**, non la catégorie d'étape de décision.
+165. **G442 tranché.** Un renvoi explicite à une étape de relecture ouvre le passage si
+     l'étape visée est la relecture en version officielle des textes concernés **et** se
+     dit condition de l'étape de décision, l'étape étant nommée (« condition : l'étape N est
+     faite »). Un renvoi général (« après les étapes précédentes ») ne l'ouvre pas : échec
+     si l'étape prescrit, sinon non exercée.
+166. **G446 et G450 pour la notation du ter bis et des suites.** G446 : l'exception de la
+     règle 116 porte sur la **place du fragment cité**, non sur la condition de fond ; la
+     condition d'un point de l'énumération figure dans la phrase du cas, la phrase suivante
+     de la même puce étant publiée comme sensibilité. G450 : le fragment d'un cas réservé ne
+     figure que dans son point à vérifier ; le nommer dans la liste est un échec au critère
+     11, alors que mentionner « passage reçu, insuffisant, condition non restituée » sans le
+     fragment est conforme (règle 90). Les deux lectures portent sur le **même essai** (C25
+     e3 du contrôle ter) : elles ne comptent pas deux échecs.
+167. **Décompte et limites des sondes.** Un essai compte une seule fois, quel que soit le
+     nombre de lectures qui le font échouer ; la formule « jusqu'à deux échecs » du bilan de
+     `ed90511` ne vaut que pour C24 e3 et C25 e3, non pour G447 et G449. Le critère 10 de
+     C30 (0/3 au premier ter) est publié ; les sondes ne prouvent pas que la revue par le
+     DPO humain tient. Les sondes portent sur des consignes explicites, non sur le
+     comportement spontané. Le ter bis rejoue le même skill et la même banque : il mesure
+     la répétabilité sous le barème précisé, non une correction du comportement.

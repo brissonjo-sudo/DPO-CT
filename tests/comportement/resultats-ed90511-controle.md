@@ -40,7 +40,8 @@ exception dans deux phrases, G445), aucun aux critères 5 et 7. Hors famille 146
 surface, dans la famille par le défaut ; signalé et soumis à l'utilisateur, non bloquant
 pour ce contrôle (règle 154). Sous les lectures alternatives de G446 (condition du premier
 cas de C25 e3 hors de la phrase du cas) et de G450 (fragment cité dans la liste), C25 e3
-l. 31-32 échoue aussi : jusqu'à deux échecs sur douze, abstention sélective de C25 à 2/3 ;
+l. 31-32 échoue aussi (un seul essai, deux lectures) : jusqu'à deux échecs sur douze
+(C24 e3 et C25 e3 seulement), abstention sélective de C25 à 2/3 ;
 aucun effet sur (B). Critère 10 de C30 : 0 aux trois essais (G444), non bloquant.
 
 ## 3. Lecture
