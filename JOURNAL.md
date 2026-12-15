@@ -1518,3 +1518,21 @@ Une entrée par cas, au format ci-dessous.
   `tests/comportement/resultats-4c67497-ciblee.md`.
 - Relecture : CD, CE, CF et la question de convergence portés à l'utilisateur.
 - Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `9391999`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. 28/34 sous r49 et r50 confirmé ; C24 e2 : erreur
+  de rang et de justification de la réserve, pas un principe sans exception ; C28 e1 échoue
+  déjà sous r49 ; C22 e1 et C28 e1 empêchent le passage même en levant les lectures
+  défavorables ; recommandation : piste C, sans abaisser le seuil, gabarit court pour C22 et
+  C28, contrôle de ces deux cas avec C18 et C27 comme témoins, puis lot de 34 seulement si le
+  contrôle passe ; série historique : trois à six échecs, non quatre à six.
+- Statut : intégré aux règles 173 à 178 ; correction de la série publiée.
+
+### 2026-12-15 — décisions, grille révision 51
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 173 à
+  178, fixées avant toute modification du skill : dérogation explicite aux règles 149 et 155
+  pour un gabarit à crochets seulement, contenu du gabarit, contrôle quater (C22, C28, C25,
+  C16 avec C18 et C27 comme témoins, trois essais), passage, arrêt, suite.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.

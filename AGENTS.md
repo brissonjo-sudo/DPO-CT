@@ -674,3 +674,11 @@ réussi, abstention sélective de C25 0/2 sous la règle 166. **Lot non passé**
 lectures alternatives (C22 e1 et C28 e1), pas de campagne complète ; CD1 à CD5, CE1 à CE6,
 CF1 à CF5 et la question de convergence (seuil, taux ou gabarit) soumis à l'utilisateur ;
 plugin en 0.2.3 (`tests/comportement/resultats-4c67497-ciblee.md`).
+
+Contre-relecture de `9391999` et décisions sur délégation de l'utilisateur (2026-12-15, qui
+supersèdent le paragraphe précédent sur les suites ; commentaire de revue, non arbitrage) :
+grille révision 51 (règles 173 à 178), fixée avant toute modification du skill : piste C
+sans abaisser le seuil ; dérogation explicite aux règles 149 et 155 pour un gabarit à
+crochets seulement ; contrôle quater (C22, C28, C25, C16, avec C18 et C27 comme témoins,
+trois essais) avant tout lot de 34 essais ; série historique des échecs au critère 11
+corrigée (trois à six sur 34, sans conclusion de taux). Plugin en 0.2.3.

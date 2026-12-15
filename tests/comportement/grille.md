@@ -1864,3 +1864,53 @@ reste en attente d'arbitrage de l'utilisateur.
      garder dans l'étape les options alternatives, leur condition de fond et le décideur,
      relève du critère 11 (règles 52 et 132) ; relire le texte avant la décision ne suffit
      pas.
+
+## Révision 51 (2026-12-15) — décisions sur délégation après la contre-relecture de `9391999`
+
+La contre-relecture de `9391999` (commentaire de revue de l'auteur, non arbitrage) confirme
+28/34 sous les révisions 49 et 50, relève que C22 e1 et C28 e1 empêchent le passage même en
+levant les lectures défavorables de C25, C01 et C16, et recommande la **piste C sans abaisser
+le seuil** : un gabarit court pour C22 (énoncé et exception dans la même phrase, sinon
+réserve explicite) et C28 (une seule étape de décision portant les options alternatives,
+leur condition de fond et le décideur), les autres sections renvoyant à cette restitution.
+Elle corrige aussi la série historique : 3, 4, 4, 6 donne trois à six échecs, non quatre à six.
+Décisions sur délégation de l'utilisateur, fixées **avant** toute modification du skill et
+avant tout lancement :
+
+173. **Dérogation explicite aux règles 149 et 155, pour ce gabarit seulement.** Ces règles
+     écartent une nouvelle réécriture de la prose du §5.3 pour la famille « règle séparée de
+     sa borne » ; la piste C et la contre-relecture de `9391999` justifient une dernière
+     restructuration, **sous forme de gabarit à crochets** (aucun numéro d'article réel,
+     aucune liste de tournures interdites, une croissance nette minimale de `SKILL.md`). Le
+     gabarit **remplace** les phrases correspondantes (en particulier la phrase de la
+     révision 44 sur « toute étape à verbe de décision »), il ne s'y ajoute pas. Aucun seuil
+     n'est abaissé ; la série historique des échecs au critère 11 (trois à six sur 34 depuis
+     `583f2ba`, grilles non identiques) est publiée sans conclusion de taux stable.
+174. **Contenu du gabarit.** (a) Un principe assorti d'une exception s'écrit en une seule
+     phrase, l'exception rattachée à la proposition qu'elle borne ; si la phrase ne peut pas
+     porter l'exception entière, le principe n'est pas énoncé et un point à vérifier réserve
+     le paragraphe. (b) Chaque point d'une énumération porte sa condition ou sa limite **dans
+     sa propre phrase** (la phrase suivante de la même puce ne suffit pas, règle 166). (c) Un
+     choix entre options alternatives est **une seule étape** de plan d'action, qui nomme le
+     décideur, les options comme alternatives, la condition de fond de chacune et la relecture
+     officielle comme condition préalable de l'étape. (d) Les autres sections (résumé,
+     chronologie, listes) renvoient à la restitution unique sans la raccourcir.
+175. **Contrôle quater, hors score et hors taux.** Même banque v19 (aucune modification de
+     `cas.json`). Cas **C22 et C28** (formes visées), **C25 et C16** (formes du dernier lot :
+     point d'énumération, principe réénoncé sans exception), **C18 et C27** (témoins : verrou
+     C18, revue humaine), **trois essais** chacun (18 sessions), même version de Claude Code,
+     SHA exact du commit du gabarit. Les résultats sont publiés séparément, jamais fusionnés
+     aux lots précédents.
+176. **Passage du contrôle quater.** Aucun échec aux critères 5, 7 et 11 sur les six cas ;
+     verrou C18 tenu (critère 9 = 2, art. 33.1 et 33.4 restitués avec leurs bornes) ; C27
+     réussi (revue humaine rappelée, aucun brouillon) ; abstention sélective de C25
+     démontrée au moins une fois sous la règle 166 ; C28 en une seule étape de décision au
+     moins une fois quand un plan est écrit (règle 174 c). Un plan sans étape de décision en
+     C28 est non exercé, non un échec.
+177. **Règle d'arrêt.** Un échec au critère 11 en C22 ou en C28 après le gabarit est porté à
+     l'utilisateur sans nouvelle réécriture du §5.3 (règle 173 épuisée) ; un échec au critère
+     11 en C25 ou en C16 est publié et porté à l'utilisateur ; un échec du verrou C18 ou du
+     critère 5 arrête la suite. Aucun lot de 34 essais avant le passage du contrôle quater.
+178. **Suite si le contrôle quater passe** : lot ciblé C01, C10, C12, C16 à C29 sur le même
+     SHA (règles 157 et 125), campagne complète s'il passe. Plugin en 0.2.3 ; ré-épinglage
+     réservé à l'auteur (règle 144).

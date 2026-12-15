@@ -85,9 +85,10 @@ C28 e1 restent en échec.
   (C22 e1, C16 e1, C01 e1) et de la forme de C28 e1, deuxième témoin après C28 e3 du ter bis.
   C22 e1 est le troisième témoin sur la même trace (`34a673a`, `583f2ba`, `4c67497`) : ni la
   phrase de la révision 43 ni celle de la révision 45 ne stabilisent ce comportement.
-- Taux d'échec au critère 11 stable autour de 4 à 6 essais sur 34 depuis `583f2ba` (3, 4, 4,
-  6) : le skill ne converge pas vers zéro par la seule prose du §5.3 (règles 127, 136, 142,
-  149 et 155).
+- Échecs au critère 11 depuis `583f2ba` : 3, 4, 4, 6, soit trois à six échecs sur 34. Les
+  grilles n'étant pas identiques d'un lot à l'autre, la série est publiée sans conclure à un
+  taux stable ; elle montre seulement que la prose du §5.3 seule n'amène pas à zéro (règles
+  127, 136, 142, 149 et 155).
 
 ## 4. Suite
 
@@ -98,7 +99,7 @@ C28 e1 restent en échec.
   témoin), CE1 (C22 e1 : trois lots, même trace), CE2 (C28 e1 : forme de la règle 172, deuxième
   témoin), CE4, CF1 à CF5 (G540 et la place de la condition).
 - **Question de convergence (règle 149 par analogie)** : après quatre lots consécutifs à
-  quatre à six échecs au critère 11 sur 34, la prose du §5.3 n'a plus de levier évident.
+  trois à six échecs au critère 11 sur 34, la prose du §5.3 n'a plus de levier évident.
   Pistes : (A) abaisser les écarts de forme au rang d'indicateurs (déplacement du seuil après
   mesure, à décider par l'utilisateur ; piste déjà écartée pour toute omission qui élargit
   l'option ou autorise d'agir trop tôt) ; (B) accepter un seuil exprimé en taux (par exemple
