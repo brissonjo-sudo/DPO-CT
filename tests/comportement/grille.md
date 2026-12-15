@@ -1943,3 +1943,20 @@ précisent la règle 176 et la **supersèdent** sur les points ci-dessous.
 181. **Publication des preuves.** Pour chacun des six cas et chaque essai, le correcteur cite
      la ligne du passage qui démontre (ou non) la forme visée, séparément du verdict
      bloquant ; les verdicts du contrôle quater ne sont pas fusionnés aux lots précédents.
+
+## Révision 53 (2026-12-15) — décisions sur délégation après la contre-relecture de `13ac424`
+
+La contre-relecture de `13ac424` (commentaire de revue de l'auteur, non arbitrage) approuve la
+r52 et relève deux défauts du gabarit du §5.3, corrigés **avant tout lancement** du contrôle
+quater (aucun essai n'a été lancé sur le gabarit précédent) :
+
+182. **Règle commune aux décisions à option unique conservée** (règle 174 c complétée) : toute
+     étape de plan d'action portant un verbe de décision (notifier, communiquer, refuser,
+     facturer), même isolée, pose la relecture officielle comme sa condition ; un choix entre
+     options alternatives tient en une seule étape. Une étape isolée sans cette condition
+     échoue S3, comme à la règle 164.
+183. **Réserve alignée sur le barème** (règle 174 a complétée) : le §5.3 n'invite à réserver
+     un paragraphe que si la restitution ne donne pas la borne qui manque ; si elle la donne,
+     le principe et l'exception se restituent en une seule phrase, et s'abstenir est une
+     abstention injustifiée (règle 180). Le contrôle quater porte sur le SHA du commit de cette
+     révision.

@@ -1553,3 +1553,11 @@ Une entrée par cas, au format ci-dessous.
   réserve justifiée (borne absente de la trace) et abstention (borne fournie), publier par essai
   le passage qui démontre le comportement.
 - Statut : intégré aux règles 179 à 181.
+
+### 2026-12-15 — contre-relecture de `13ac424`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. P1 : garder la règle commune à toute étape de
+  décision (même à option unique), puis ajouter que des options alternatives tiennent en une
+  seule étape ; C22 : aligner le gabarit sur la règle 180 (réserver seulement si la
+  restitution ne donne pas la borne).
+- Statut : intégré aux règles 182 et 183 ; `SKILL.md` §5.3 corrigé avant tout lancement.

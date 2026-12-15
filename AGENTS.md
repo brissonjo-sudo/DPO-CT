@@ -695,3 +695,9 @@ complètent le paragraphe précédent ; commentaire de revue, non arbitrage) : g
 52 (règles 179 à 181), fixée avant le lancement du contrôle quater : un témoin par forme
 visée (C28, C22, C25, C16), « non exercé » ne vaut jamais passage, réserve justifiée distinguée
 de l'abstention injustifiée, preuve publiée par essai. Plugin en 0.2.3.
+
+Contre-relecture de `13ac424` et décisions sur délégation de l'utilisateur (2026-12-15, qui
+complètent le paragraphe précédent ; commentaire de revue, non arbitrage) : grille révision 53
+(règles 182 et 183) : `SKILL.md` §5.3 corrigé avant tout lancement (règle commune à toute
+étape de décision conservée, réserve seulement si la restitution ne donne pas la borne). Non
+mesuré ; contrôle quater sur le SHA de ce commit. Plugin en 0.2.3.
