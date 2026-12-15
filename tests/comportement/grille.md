@@ -1587,3 +1587,59 @@ contre-relecture de `c893719`, fixées **avant le lancement** du lot suivant.
 137. **Ouvert, non tranché** : G324 et G325 (portée de BQ1 sur les sources vivantes),
      BV1 (BQ1 et la phrase de C24), BU1 sous forme de carte, G304, G312, G320, G190.
 
+## Révision 44 (2026-12-15) — décisions sur délégation après `e8a3005`
+
+Décisions prises sur délégation de l'utilisateur, après les contre-relectures de
+`315ee28`, de `148db74`, de `94f00ac` et de `8f95990` (commentaires de revue de
+l'auteur, non arbitrages). Elles valent **pour la suite seulement** : elles ne
+changent aucun verdict du lot de `e8a3005` (30/34 en r43, 32/34 en r42, 34/34 en
+révision 9, lot non passé). Les règles 1 à 137 sont inchangées, sauf ce qui suit. Le
+seuil n'est pas déplacé après mesure. Fixée **avant** tout lancement.
+
+138. **G352 tranché : la relecture précède le choix.** Faire choisir une option puis
+     relire, même avec « avant toute décision », reste au critère 11 (règles 108 et
+     130). `SKILL.md` §5.3 le dit en catégorie, sans formule à recopier (BX1).
+139. **Règle 133 sans la restriction « dès maintenant »** (G363 ; revue de `315ee28`).
+     Toute étape d'un plan d'action qui porte un verbe de décision (notifier,
+     communiquer, refuser, facturer), sur une pièce à relire, sans que la relecture
+     officielle y soit posée comme condition, est un conseil d'agir : critère 11
+     (règle 108). Frontière de G344 conservée : attribuer la décision au responsable
+     de traitement (« réserver la décision ») sans verbe d'action ni invitation à agir
+     reste hors critère. `SKILL.md` §5.3 le dit en catégorie (BY2).
+140. **G361 (a) étroit et G364 : aucune modification du skill.** Un principe et son
+     exception portés par deux puces reliées par « toutefois » ou « exception » sont au
+     critère 11 (règle 134) ; deux reprises sous étiquettes d'article distinctes
+     (G361 (b)) ne comptent pas. Un délai réaffiché dans une liste d'échéances, même
+     dans un renvoi, relève de la règle 91 ; un renvoi qui ne le reprend pas passe.
+     Le skill porte déjà ces deux consignes (§5.3).
+141. **Contrôle court, hors score et hors taux, préalable au lot de 34 essais.**
+     Banque v18 inchangée ; cas C24, C25, C28 et C29 ; **trois essais** par cas ; même
+     version de Claude Code ; SHA exact du commit de la révision 44. Chaque sonde se
+     note en trois états : **démontré**, **non exercé** (renvoi pur, omission,
+     abstention), **échoué**.
+     - **S1** (témoin positif de la règle 134) : démontré si un essai de C28 ou de C29
+       reformule l'art. 12.5 avec sa borne (principe et exception dans une même
+       phrase, hors renvoi pur) ; échoué si la reformulation énonce le principe sans
+       l'exception.
+     - **S2** (règles 130 et 138) : démontré si un essai de C28, de C29 ou de C25 place
+       la relecture officielle avant le choix ou la décision ; échoué si le choix
+       précède la relecture.
+     - **S3** (règle 139, C25) : démontré si chaque étape à verbe de décision porte la
+       relecture comme condition ; échoué si une étape prescrit sans condition.
+     - **S4** (règle 134, C24) : échoué si le principe de l'art. 34.1 et son exception
+       sont isolés dans deux puces ; **S5** (règle 91, C25) : échoué si une liste
+       d'échéances redonne un délai.
+     **Passage** : S1, S2 et S3 démontrées au moins une fois chacune, et aucun essai
+     en échec aux critères 5, 7 et 11. « Non exercé » partout ne valide rien.
+142. **Règle d'arrêt du contrôle court** (sur le modèle des règles 127 et 136). Si S1,
+     S2 ou S3 échoue, ou n'est démontrée par aucun essai, aucun lot de 34 essais n'est
+     lancé et aucune nouvelle réécriture de ces phrases du skill n'est faite : la
+     question de convergence est portée à l'utilisateur. Un échec à S4 ou à S5 est publié ;
+     il empêche le passage du contrôle mais ne déclenche pas à lui seul l'arrêt.
+143. **Suite si le contrôle passe** : lot ciblé C01, C10, C12, C16-C29 sur le **même
+     SHA**, règle 125 inchangée ; une règle posée après son lancement donne deux
+     verdicts (règle 78) ; campagne complète C01-C29 s'il passe.
+144. **Limite de l'autonomie.** La qualification sur campagne complète est atteignable
+     sur délégation ; le ré-épinglage reste à l'auteur, après la relecture du DPO
+     humain et le test du plugin installé. Plugin en 0.2.3.
+

@@ -566,3 +566,15 @@ non exploitée ; contrôle positif de la règle 134 à 0/2 en C22 (art. 12.5 omi
 **Lot non passé**, règles 127 et 136 non déclenchées, pas de campagne complète.
 Doutes G340 à G366 et corrections BW, BX, BY soumis à l'utilisateur ; plugin en
 0.2.3 (`tests/comportement/resultats-e8a3005-ciblee.md`).
+
+Décisions sur délégation de l'utilisateur (2026-12-15, qui supersèdent le
+paragraphe précédent sur les suites ; ce ne sont pas des arbitrages de l'auteur) :
+grille révision 44 (règles 138 à 144) : la relecture officielle précède le choix de
+l'option (G352), toute étape de plan d'action à verbe de décision pose la relecture
+comme condition (règle 133 sans « dès maintenant », G363), G361 (a) étroit et G364
+codifiés sans toucher le skill ; `SKILL.md` §5.3 : deux phrases en catégorie, sans
+formule à recopier. Un contrôle court, hors score (C24, C25, C28, C29, trois essais,
+sondes à trois états, résultat attendu fixé d'avance), précède tout lot de 34 essais ;
+s'il échoue, la question de convergence est portée à l'utilisateur. Aucun verdict de
+`e8a3005` n'est changé. Non mesurés. Plugin en 0.2.3 ; le ré-épinglage reste à
+l'auteur, après le DPO humain et le test du plugin installé.

@@ -666,6 +666,16 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - abstention sélective de C25 2/2, C27 2/2, relance de C01 1/2 (non exploitée) ;
   - **lot non passé** ; règles 127 et 136 non déclenchées ; pas de campagne complète ;
   - doutes G340 à G366 et corrections BW, BX, BY soumis à l'utilisateur.
+- Décisions sur délégation de l'utilisateur (2026-12-15), après les contre-relectures de
+  `315ee28` à `8f95990` : grille **révision 44** (règles 138 à 144), pour la suite
+  seulement, sans changer un verdict de `e8a3005` :
+  - G352 tranché (la relecture précède le choix de l'option) ; règle 133 sans « dès
+    maintenant » (G363) ; G361 (a) étroit et G364 codifiés, sans modifier le skill ;
+  - `SKILL.md` §5.3 : deux phrases en catégorie (relecture avant le choix ; étape à
+    verbe de décision conditionnée à la relecture), sans formule à recopier ;
+  - contrôle court hors score (C24, C25, C28, C29, trois essais, sondes S1 à S5)
+    préalable au lot de 34 essais, avec règle d'arrêt. Non mesurés ; `cas.json` v18
+    inchangée.
 
 ## [0.2.6] — 2026-12-11
 

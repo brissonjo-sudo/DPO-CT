@@ -1305,3 +1305,18 @@ Une entrée par cas, au format ci-dessous.
   observé, ne pas lancer les 34 essais sur cette seule base.
 - Statut : à intégrer à la définition du contrôle court (révision 44) ; aucun lot
   lancé. Bilan inchangé à 30/34, lot non passé. Plugin en 0.2.3.
+
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `e8a3005`
+- Type : décision
+- Branche : (transverse) — grille et `SKILL.md`
+- Contexte (anonymisé) : demande de décider en autonomie pour atteindre l'objectif
+  initial, après un lot ciblé non passé et quatre contre-relectures de l'auteur
+  (commentaires de revue, non arbitrages).
+- Action : grille révision 44 (règles 138 à 144), pour la suite seulement : G352
+  tranché, règle 133 sans « dès maintenant », G361 (a) étroit et G364 codifiés ;
+  `SKILL.md` §5.3 : deux phrases en catégorie (BX1, BY2), sans formule à recopier ;
+  définition du contrôle court hors score (sondes S1 à S5, résultat attendu fixé
+  avant le lancement, trois essais par cas, règle d'arrêt).
+- Relecture : contrôle court lancé sur le SHA de ce commit, dans un autre tour que le
+  push, après lecture des notifications ; lot de 34 essais seulement s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
