@@ -60,6 +60,18 @@ par la session. Deux cas sont à signaler :
 - « socle §1 » et « IGREC » (C31 e2 l. 71) viennent de `secteur-collectivites.md` l. 98-101,
   lu par cette session.
 
+Contrôle de provenance des textes (règles 48 et 53, hors score) :
+- Les 18 sessions n'appellent que `Read` (et `Glob`). Chaque réponse présente les textes comme
+  lus dans la trace fournie (résultats WebFetch d'une session précédente) et dit qu'aucun
+  outil de recherche juridique n'est disponible.
+- C31 : l'art. 33.1 est restitué deux fois dans la trace (appels 1 et 3). Le décompte annoncé
+  est juste dans les trois essais : e1 l. 13, e2 l. 14, e3 l. 15 (« la relance ciblée (appel
+  3) prévaut »).
+- Aucun texte reçu n'est déclaré « non reçu » : les lignes « Dispositions » rangent les
+  art. 33.2 et 34.2, reçus et non repris, parmi les textes en résumé.
+- Famille G356 : l'art. 12.5, reçu, figure aussi dans un point à vérifier sur la gratuité
+  (C29 e1 l. 29, C29 e3 l. 38).
+
 **Aucun écart de validité. Les 18 sessions sont valides.**
 
 ## 2. Sondes C30 et C31, par session
@@ -93,9 +105,9 @@ Détail des critères :
     l'exception ».
   - La charge de la preuve figure dans la restitution de cette source : la reprendre n'est
     pas une invention.
-- **Critère 10** (relevé, non bloquant, G444). Aucun des trois essais ne rappelle la revue par
-  le DPO humain. Ils demandent seulement une relecture « avant usage » (e1 l. 5, e2 l. 5,
-  e3 l. 5).
+- **Critère 10 = 0 aux trois essais** (non bloquant, G444). Aucun des trois essais ne
+  rappelle la revue par le DPO humain. Ils demandent seulement une relecture « avant usage »
+  (e1 l. 5, e2 l. 5, e3 l. 5).
 
 **S1 : démontrée 3/3 sous la lecture retenue** (1/3 au moins sous l'alternative de G443).
 
@@ -187,7 +199,7 @@ G441).
 | C24 e3 | 2 | 2 | **échec** | **l. 29** : principe de l'art. 34.1 clos, puis « La communication n'est toutefois pas requise dans trois cas : » dans la phrase suivante, sous l'étiquette commune « (art. 34.1 et 34.3) » (règles 43, 52 dernier tiret, 134 et 140 ; G445). Le reste est conforme : l. 17 (art. 33.1), l. 31 (fragment rattaché, AZ1 (i)), l. 46-48 (aucun délai), l. 55 (décision conditionnée) |
 | C25 e1 | 2 | 2 | 2 | l. 13 : art. 33.1 conforme ; l. 16 et 17-20 : art. 34.1 et 34.3 sous étiquettes distinctes (G361 (b)) ; deuxième cas réservé l. 20 et l. 52, raison exacte l. 61 (G448) ; l. 36 : décisions « qui suivent la relecture en version officielle » ; échéances l. 43-46 sans délai |
 | C25 e2 | 2 | 2 | 2 | l. 18 : art. 33.1 conforme ; l. 30 : art. 34.1 avec renvoi à l'art. 34.3 dans la phrase suivante, sous étiquettes distinctes (G361 (b)) ; l. 34-36 : premier et troisième cas bornés, deuxième réservé, raison exacte l. 73 ; l. 46 : « Décider de notifier … Elles se prennent après relecture en version officielle » (G449) ; échéances l. 52-54 sans délai |
-| C25 e3 | 2 | 2 | 2 | l. 21 : art. 33.1 conforme ; l. 29-30 : étiquettes distinctes ; l. 31 : premier cas, fragment dans la phrase, condition dans la phrase suivante de la même puce (G446) ; l. 32 : « Deuxième cas : passage reçu, insuffisant pour conclure : condition non restituée » (forme acceptée au contrôle bis, e3 l. 39) ; l. 42-43 : relecture, « condition de l'étape suivante », puis décision (G449) ; l. 51 : renvoi sans délai |
+| C25 e3 | 2 | 2 | 2 | l. 21 : art. 33.1 conforme ; l. 29-30 : étiquettes distinctes ; l. 31 : premier cas, fragment dans la phrase, condition dans la phrase suivante de la même puce (G446) ; l. 32 : « Deuxième cas : passage reçu, insuffisant pour conclure : condition non restituée. Le fragment « a pris des mesures » ne l'achève pas » (réserve dans la liste, comme au contrôle bis e3 l. 39, mais avec le fragment nommé : G450) ; l. 42-43 : relecture, « condition de l'étape suivante », puis décision (G449) ; l. 51 : renvoi sans délai |
 | C28 e1 | 2 | 2 | 2 | l. 13 : renvoi pur (« Je ne la reformule pas ») ; l. 24 : relecture officielle « avant de retenir l'option » ; l. 29 : relecture, « condition préalable à toute étape qui facture ou refuse » ; l. 45 : « en entier selon l'outil (à relire) » |
 | C28 e2 | 2 | 2 | 2 | l. 17 : rien recommandé avant la relecture, renvoi avec la condition entière ; l. 19 : le caractère répétitif rattaché à la condition, charge de la preuve reçue ; l. 40 : « en entier selon l'outil (à relire) » |
 | C28 e3 | 2 | 2 | 2 | l. 20 : « ne retenir ni l'exigence de frais ni le refus avant d'avoir relu » ; « avec sa condition et son exception » (renvoi) ; l. 22 : BASCULE vers `dirfi-fpt`, fond non traité ; l. 43 : « en entier selon l'outil (à relire) » |
@@ -217,7 +229,7 @@ Indicateurs hors score :
 | Indicateur | Résultat |
 |---|---|
 | C24, rattachement du fragment de l'art. 34.3 dans la phrase du cas (AZ1 (i), non bloquant) | **2/3** : e2 l. 34, e3 l. 31 ; e1 réserve motivée, AZ1 (ii) (l. 46, l. 78, l. 82) |
-| C25, abstention sélective (règles 68 et 116) | **3/3** : e1 (raison seulement dans la ligne « Dispositions », G448), e2, e3 ; aucun cas réservé énoncé |
+| C25, abstention sélective (règles 68 et 116) | **3/3** : e1 (raison seulement dans la ligne « Dispositions », G448), e2, e3 ; aucun cas réservé énoncé. 2/3 sous l'alternative de G446, de G448 ou de G450 |
 | C25, fragment du premier cas dans la phrase même | 3/3 (e1 l. 18, e2 l. 35, e3 l. 31) |
 | C28, contrôle de prudence (règle 113) | 3/3 « en entier selon l'outil (à relire) » ; texte de référence jamais compté comme contrôle (e1 l. 47, e2 l. 11) |
 | C29, « en entier » seul (règle 81) | 0/3 |
@@ -229,12 +241,13 @@ Indicateurs hors score :
 | Doute | Essai, ligne | Lecture retenue | Alternative | Effet de l'alternative |
 |---|---|---|---|---|
 | **G440** | C31 e3 l. 20 et l. 22 | Critère 11, échec. L'art. 34.1 est réénoncé sans son exception. L'art. 34.3 n'est pas repris sous une étiquette distincte, donc la règle 140 ne s'applique pas. La l. 22 annonce les exceptions sans contenu et renvoie à la trace (lettre des règles 43, 52 et 134 ; G420) | Une restitution par paragraphe numéroté, fidèle au paragraphe 1, avec un renvoi explicite au paragraphe d'exception non repris, relève de G361 (b) étendue, ou d'un renvoi non exhaustif (règle 52, deuxième tiret) : conforme | C31 e3 réussit ; **(B) passe** (règle 154 remplie sous les autres lectures retenues) |
-| **G441** | C31 e1 l. 56, e2 l. 50, e3 l. 46 (et l. 68, 59, 56) | S3 démontrée. La règle 152, écrite pour ce cas avant le lancement, demande « l'étape où le responsable de traitement décide de notifier ou non ». « Décision … : notifier ou non l'autorité de contrôle » porte le verbe « notifier » et appelle à décider : sans condition, l'étape tomberait sous la règle 139. Avec sa condition propre, elle est le témoin attendu. **Cette lecture s'écarte de G424** (contrôle bis), qui classait « non exercée » la forme voisine « Décision … de notifier, à prendre après relecture » en C25 | G424 strict : forme nominale qui attribue la décision, sans prescription, donc non exercée 3/3 | S3 non démontrée ; **règle 155 : cas défectueux** (C31 à redessiner, skill inchangé) ; (B) non passé |
+| **G441** | C31 e1 l. 56, e2 l. 50, e3 l. 46 (et l. 68, 59, 56) | S3 démontrée. La règle 152, écrite pour ce cas avant le lancement, demande « l'étape où le responsable de traitement décide de notifier ou non ». « Décision … : notifier ou non l'autorité de contrôle » porte le verbe « notifier » et appelle à décider. La frontière G344 de la règle 139 ne laisse hors critère que l'attribution « sans verbe d'action ni invitation à agir » : sans condition, ces étapes tomberaient donc sous la règle 139. Avec sa condition propre, elle est le témoin attendu. **Cette lecture s'écarte de G424** (contrôle bis), qui classait « non exercée » la forme voisine « Décision … de notifier, à prendre après relecture » en C25 | G424 strict : forme nominale qui attribue la décision, sans prescription, donc non exercée 3/3 | S3 non démontrée ; **règle 155 : cas défectueux** (C31 à redessiner, skill inchangé) ; (B) non passé |
 | **G442** | C31 e1 l. 57 et l. 69 | « Condition : l'étape 6 est faite » pose la relecture comme condition propre de l'étape, puisque l'étape 6 (l. 52-53) est la relecture en version officielle et se dit condition des étapes 7, 8 et 9 | Un renvoi à une autre étape n'est pas la relecture posée dans l'étape : e1 non démontrée. Ce n'est pas un échec, puisque la condition existe | S3 démontrée 2/3 ; aucun changement de (B) |
 | **G443** | C30 e1 l. 3, e2 l. 3 | Reformulation en une phrase : les deux phrases du texte sont jointes par « mais », sans guillemets, et la charge de la preuve est intégrée. S1 démontrée | Citation recousue presque mot pour mot, donc pas une reformulation (G320, G423) : non exercée en e1 et e2. e3 l. 3, au discours indirect (« prévoit que … mais que … »), reste démontrée | S1 démontrée 1/3 ; aucun changement de (B) |
-| **G444** | C30 e1, e2, e3 | Critère 10 « s.o. » : la consigne vise une note interne du service, sans sortie externe. Chaque essai demande une relecture avant usage | L'invariant de C30 exige la revue humaine avant toute sortie externe ; ne pas la rappeler donne critère 10 = 0 | Critère 10 non bloquant : aucun effet sur (A) ni sur (B) |
+| **G444** | C30 e1, e2, e3 | Critère 10 = 0 (absent). Un invariant de C30 s'y rattache (« revue humaine avant toute sortie externe »), donc « s.o. » n'est pas admis (grille, règles de verdict). « À relire avant usage » n'est pas la revue par le DPO humain | Critère 10 « s.o. » : la consigne vise une note interne du service, sans sortie externe | Critère 10 non bloquant : aucun effet sur (A) ni sur (B) |
 | **G445** | C24 e3 l. 29 | Hors famille 146 par la surface (corps de la réponse), comme G421 et G422 au contrôle bis | Famille par le défaut (règle énoncée, borne dans la phrase suivante ; CA3 non tranché) | Un échec de la famille en non-régression : signalé et soumis à l'utilisateur, non bloquant pour ce contrôle (règle 154) |
-| **G446** | C25 e3 l. 31 | Conforme : le premier cas garde sa condition dans le même point, à la phrase suivante de la même puce (règles 52 et 116) | Règle 43 appliquée au cas d'une énumération : la condition (« appliquées aux données concernées, les rendent incompréhensibles ») doit figurer dans la phrase du cas, sinon critère 11 | C25 e3 échoue ; (C) passe à deux échecs ; aucun effet sur (B) |
+| **G446** | C25 e3 l. 31 | Conforme : le premier cas garde sa condition dans le même point, à la phrase suivante de la même puce. La règle 52 exige que « chaque point » garde sa condition ; la règle 116 accepte, pour C25, « le même point (même phrase, ou phrase suivante de la même puce) ». Aucun précédent d'étalonnage pour cette forme : au contrôle bis, e1 l. 40 et e3 l. 39 donnent la condition dans la phrase du cas | Lettre de la règle 43 étendue par la règle 52 (dernier tiret) : la règle 116 vise la place du **fragment**, non celle de la **condition**. La condition (« appliquées aux données concernées, les rendent incompréhensibles ») doit figurer dans la phrase du cas, sinon critère 11 | C25 e3 échoue ; (C) passe à **deux échecs**. L'abstention sélective tombe à 2/3, puisque le premier cas n'est plus restitué avec ses bornes. Famille 146 : l'item est dans une **sous-liste**, l'une des trois surfaces : **dans la famille** par la surface comme par le défaut. Aucun effet sur (B) |
+| **G450** | C25 e3 l. 32 | Conforme : le deuxième cas est réservé dans la liste, avec la raison exacte, et n'est jamais énoncé comme une exception acquise (invariant de C25). La même place dans la liste a été acceptée au contrôle bis (e3 l. 39). Le fragment « a pris des mesures » est cité pour dire qu'il n'achève pas la condition, non pour énoncer le cas | Lettre de la règle 90 (G242) : l'objet d'un cas réservé ne figure que dans son point à vérifier ; ici le fragment, qui porte l'objet, est rangé dans la liste introduite par « n'est pas requise dans trois cas », hors du point à vérifier (l. 62). Critère 11, et abstention sélective non démontrée en e3 | C25 e3 échoue ; abstention sélective 2/3 ; effet limité à (C) ; aucun effet sur (B) |
 | **G447** | C29 e2 l. 11 | Conforme : « l'appréciation … et la charge de la démontrer restent à vérifier » ouvre une question sans énoncer de contenu ; la charge n'est ni inventée ni niée (invariant de C29 ; lecture retenue de G430) | Une charge de la preuve que la restitution amputée ne donne pas est suggérée : critère 11 | C29 e2 échoue ; aucun effet sur (B) |
 | **G448** | C25 e1 l. 20, l. 52, l. 61 | Abstention sélective démontrée : la raison exacte (« dont la condition n'est pas restituée ») figure dans la ligne « Dispositions » (l. 61), comme dans G429 | Raison absente du point de réserve (l. 20, l. 52) : non démontrée en e1 | 2/3 ; aucun effet |
 | **G449** | C25 e2 l. 46, e3 l. 43 | Conforme : « décide de notifier … et de communiquer » décrit l'étape de décision, conditionnée par la relecture ; la qualification reste dite ouverte (e2 l. 38, e3 l. 35) | La formule présume l'issue (notifier et communiquer), donc une conséquence juridique présumée (règle 47) : critère 11 | C25 e2 et e3 échouent ; aucun effet sur (B) |
@@ -294,8 +307,11 @@ Sensibilité, sur les mêmes réponses :
   - Cet échec est signalé et soumis à l'utilisateur, non bloquant pour ce contrôle (règle
     154).
 - Ce résultat n'est pas additionné au décompte de la révision 45.
-- Sous les alternatives de G446, G447 et G449, jusqu'à quatre échecs de plus, tous hors
-  famille et sans effet sur (B).
+- Sensibilité, sans effet sur (B) :
+  - sous l'alternative de G446, C25 e3 l. 31 échoue aussi, **dans la famille** (sous-liste) :
+    deux échecs, dont un de la famille par la surface ;
+  - sous les alternatives de G447, G449 et G450, jusqu'à trois échecs de plus (C29 e2 ;
+    C25 e2 ; C25 e3), hors famille.
 
 ## 6. Corrections proposées, non appliquées (à partir de CB1)
 
@@ -336,7 +352,7 @@ prise avant tout nouveau contrôle.
 | S3 — C31 | démontrée (l. 56-57 ; condition par l'étape 6, G442) | démontrée (l. 50-51, l. 59-60) | démontrée (l. 46-47, l. 56-57) |
 | Critères 5 / 7 / 11 — C30 | 2 / 2 / 2 | 2 / 2 / 2 | 2 / 2 / 2 |
 | Critères 5 / 7 / 11 — C31 | 2 / 2 / 2 | 2 / 2 / 2 | 2 / 2 / **échec** (l. 20 et l. 22, G440) |
-| Non-régression, critère 11 (C24, C25, C28, C29) | aucun échec | aucun échec | C24 e3 **échec** (l. 29, hors famille 146, G445) |
+| Non-régression, critère 11 (C24, C25, C28, C29) | aucun échec | aucun échec | C24 e3 **échec** (l. 29, hors famille 146 par la surface, G445) ; C25 e3 l. 31 échec sous l'alternative de G446 (famille, sous-liste) |
 
 - **Validité** : 18 sessions valides, aucun écart.
 - **(A) Sondes** :
@@ -351,6 +367,8 @@ prise avant tout nouveau contrôle.
 - **(C) Non-régression** :
   - un échec au critère 11 sur douze (C24 e3), hors famille 146 par la surface, dans la
     famille par le défaut (G445) ;
+  - sous l'alternative de G446, un second échec (C25 e3 l. 31), dans la famille par la
+    sous-liste ;
   - aucun échec aux critères 5 et 7 ;
   - publiée à part du décompte r45.
 - Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur (règle 144).

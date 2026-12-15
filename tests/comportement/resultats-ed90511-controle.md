@@ -38,7 +38,10 @@ G440). L'échec ne relève pas des sondes. Sous l'alternative de G440, le contr�
 la révision 45.** Un échec au critère 11 sur douze (C24 e3 l. 29 : principe de l'art. 34.1 et
 exception dans deux phrases, G445), aucun aux critères 5 et 7. Hors famille 146 par la
 surface, dans la famille par le défaut ; signalé et soumis à l'utilisateur, non bloquant
-pour ce contrôle (règle 154).
+pour ce contrôle (règle 154). Sous les lectures alternatives de G446 (condition du premier
+cas de C25 e3 hors de la phrase du cas) et de G450 (fragment cité dans la liste), C25 e3
+l. 31-32 échoue aussi : jusqu'à deux échecs sur douze, abstention sélective de C25 à 2/3 ;
+aucun effet sur (B). Critère 10 de C30 : 0 aux trois essais (G444), non bloquant.
 
 ## 3. Lecture
 
