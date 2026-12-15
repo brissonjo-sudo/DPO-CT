@@ -578,3 +578,15 @@ sondes à trois états, résultat attendu fixé d'avance), précède tout lot de
 s'il échoue, la question de convergence est portée à l'utilisateur. Aucun verdict de
 `e8a3005` n'est changé. Non mesurés. Plugin en 0.2.3 ; le ré-épinglage reste à
 l'auteur, après le DPO humain et le test du plugin installé.
+
+Contrôle court de `06b969a` (2026-12-15, grille révision 44, hors score, qui
+supersède le paragraphe précédent sur la mesure et les suites) : C24, C25, C28 et
+C29, trois essais chacun, même version de Claude Code. S1, S2 et S3 démontrées (aucun
+« choisir puis relire », étapes de plan d'action conditionnées là où elles sont
+prescrites, art. 12.5 reformulé avec sa borne dans quatre essais), mais **quatre essais
+sur douze échouent au critère 11** (C24 e1 : délais réaffichés dans une liste ; C25 e2 :
+exception en sous-liste ; C29 e1 et e2 : borne perdue ou différée dans la réponse
+courte) : **contrôle non passé**, pas de lot de 34 essais ; règle 142 non déclenchée
+sous les lectures retenues (G403 ouvert). Aucune correction supplémentaire n'est
+appliquée ; la question de convergence est portée à l'utilisateur. Plugin en 0.2.3
+(`tests/comportement/resultats-06b969a-controle.md`).

@@ -1320,3 +1320,28 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : contrôle court lancé sur le SHA de ce commit, dans un autre tour que le
   push, après lecture des notifications ; lot de 34 essais seulement s'il passe.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relectures de `06b969a` et de `7d321b0`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. La révision 44 fixe un contrôle court
+  de 12 essais avant le lot de 34 sur le même SHA ; S3 n'est démontrée que par des étapes
+  prescriptives conditionnées, S2 que par une relecture qui conditionne un choix. Après
+  versement des réponses : témoins à noter (C29 e2, C28 e1, C25 e1) ; à examiner
+  séparément C29 e1 (exception sans sa condition dans la réponse courte) et C25 e2
+  (« en une seule phrase » puis sous-liste) ; un témoin ne compense pas un échec au
+  critère 11 ailleurs.
+- Statut : intégré à la consigne du correcteur et au bilan du contrôle court.
+
+### 2026-12-15 — mesure du contrôle court de `06b969a`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C24, C25, C28 et C29, trois essais isolés chacun, même version
+  de Claude Code, grille révision 44 fixée avant le lancement, sondes S1 à S5.
+- Action : S1, S2 et S3 démontrées ; quatre essais sur douze échouent au critère 11
+  (C24 e1, C25 e2, C29 e1, C29 e2) ; **contrôle non passé**, pas de lot de 34 essais ;
+  règle 142 non déclenchée sous les lectures retenues (G403) ; bilan
+  `tests/comportement/resultats-06b969a-controle.md`.
+- Relecture : question de convergence portée à l'utilisateur (corrections BZ1 à BZ6 non
+  appliquées : la révision 44 a obtenu ce qu'elle visait, et les échecs restants sont des
+  manifestations nouvelles de consignes déjà présentes).
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.

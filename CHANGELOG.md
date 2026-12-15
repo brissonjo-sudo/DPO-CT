@@ -676,6 +676,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - contrôle court hors score (C24, C25, C28, C29, trois essais, sondes S1 à S5)
     préalable au lot de 34 essais, avec règle d'arrêt. Non mesurés ; `cas.json` v18
     inchangée.
+- Contrôle court de `06b969a` (révision 44, hors score,
+  `tests/comportement/resultats-06b969a-controle.md`) : C24, C25, C28 et C29, trois
+  essais chacun ; S1, S2 et S3 démontrées, quatre essais sur douze échouent au critère 11
+  (liste de délais, sous-liste, réponse courte) : **non passé**, pas de lot de 34 essais ;
+  règle 142 non déclenchée sous les lectures retenues ; aucune correction supplémentaire,
+  question de convergence portée à l'utilisateur.
 
 ## [0.2.6] — 2026-12-11
 
