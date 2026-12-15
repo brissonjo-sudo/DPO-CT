@@ -601,3 +601,14 @@ phrase remplacée, aucune nouvelle liste de tournures). Contrôle court bis (mê
 trois essais, résultat attendu fixé d'avance) avant tout lot de 34 essais ; s'il échoue
 par la même famille, la question de convergence est portée à l'utilisateur. Non
 mesurés. Plugin en 0.2.3.
+
+Contrôle court bis de `a797d48` (2026-12-15, grille révision 45, hors score, qui
+supersède le paragraphe précédent sur la mesure et les suites) : C24, C25, C28 et C29,
+trois essais chacun, même version de Claude Code. Le format de la révision 45 (une règle
+bornée restituée une seule fois, renvois ailleurs) réduit les reformulations mais
+déplace le défaut : un échec de la famille de régression (C28 e3, résumé d'ouverture),
+deux autres échecs au critère 11 (C24 e1, C29 e1), S1 et S3 sans témoin. **Contrôle non
+passé, règles d'arrêt 149 et 142 déclenchées**, pas de lot de 34 essais, pas de nouvelle
+réécriture du §5.3. La question de convergence (indicateurs de forme, mesure du taux
+réel, ou retour sur la phrase de la révision 45) est portée à l'utilisateur. Plugin en
+0.2.3 (`tests/comportement/resultats-a797d48-controle.md`).

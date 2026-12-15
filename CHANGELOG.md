@@ -688,6 +688,11 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   une règle bornée se restitue une seule fois, le résumé d'ouverture, la chronologie et
   les listes y renvoient (une phrase remplacée) ; contrôle court bis préalable au lot de
   34 essais. Non mesurés ; `cas.json` v18 inchangée.
+- Contrôle court bis de `a797d48` (révision 45, hors score,
+  `tests/comportement/resultats-a797d48-controle.md`) : format réduisant les
+  reformulations mais déplaçant le défaut (C28 e3, C24 e1, C29 e1 au critère 11) et
+  retirant leurs témoins à S1 et S3 : **non passé**, règles d'arrêt 149 et 142
+  déclenchées, pas de lot de 34 essais ; question de convergence portée à l'utilisateur.
 
 ## [0.2.6] — 2026-12-11
 

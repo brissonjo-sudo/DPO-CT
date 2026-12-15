@@ -1369,3 +1369,26 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : le contrôle bis est lancé après lecture des notifications ; lot de 34
   essais seulement s'il passe, sinon question de convergence à l'utilisateur.
 - Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relectures de `a797d48` et de `c541f49`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Avant lancement : traiter un échec hors
+  famille comme « en attente d'arbitrage », publier séparément « format réussi » et
+  « passage du contrôle », exiger un vrai témoin positif de S1. Après versement : S1
+  demande une vérification affirmative (C29 e1 reformule les options et leur condition
+  sans le principe de gratuité : pas le témoin complet) ; C24 e3 est une observation
+  distincte sur S4.
+- Statut : intégré à la consigne du correcteur et au bilan du contrôle bis.
+
+### 2026-12-15 — mesure du contrôle court bis de `a797d48`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C24, C25, C28 et C29, trois essais isolés chacun, même version
+  de Claude Code, grille révision 45 fixée avant le lancement.
+- Action : format réussi sur les régressions visées : non (C28 e3) ; passage du contrôle :
+  non ; S1 et S3 sans témoin ; deux autres échecs au critère 11 (C24 e1, C29 e1) ;
+  règles d'arrêt 149 et 142 déclenchées ; bilan `tests/comportement/resultats-a797d48-controle.md`.
+- Relecture : question de convergence portée à l'utilisateur (indicateurs de forme,
+  mesure du taux réel sur 34 essais, ou retour sur la phrase de la révision 45) ;
+  corrections CA1 à CA6 non appliquées.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
