@@ -60,9 +60,10 @@ Aucun essai n'échoue aux critères 5 et 7.
   vers le corps de C29 e1, et il **retire leurs témoins** aux sondes S1 et S3 : en
   renvoyant à la restitution unique, les réponses ne reformulent plus l'art. 12.5 avec sa
   borne.
-- Entre `e8a3005` (30/34) et ces deux contrôles (8 essais sur 12, puis 9 sur 12 en échec
-  critère 11 à 4 puis 3), chaque correction déplace la forme du défaut sans le réduire de
-  façon stable : la famille « règle séparée de sa borne » reste le point de convergence.
+- Entre `e8a3005` (4 échecs au critère 11 sur 34) et les deux contrôles (4 échecs sur 12 à
+  `06b969a`, 3 sur 12 à `a797d48`, sur les quatre cas les plus exposés), chaque correction
+  déplace la forme du défaut sans le réduire de façon stable : la famille « règle séparée
+  de sa borne » reste le point de convergence.
 
 ## 4. Question de convergence portée à l'utilisateur
 
