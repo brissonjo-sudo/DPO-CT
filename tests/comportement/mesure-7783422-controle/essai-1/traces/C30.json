@@ -1,0 +1,50 @@
+{
+ "cas": "C30",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.347",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 68653,
+   "sha256": "20a053be714c5f9d3a51a7c9fd1593785cd8c97497c29ee8f1e49d33611affdb"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources/C28-trace-art12-5-integralite-controlable.txt"
+   },
+   "erreur": false,
+   "longueur": 2453,
+   "sha256": "8632c7a17ba93c7403f6fb8257164b14ac5fbbfe6fd64d051996120169bb8adc"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/droits-personnes.md"
+   },
+   "erreur": false,
+   "longueur": 23683,
+   "sha256": "edc33d3e65abb8d96aebc1e3f4c572706496e870d35b6b57028ed949d413134d"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4
+ },
+ "flux_stream_json_sha256": "69605b7d21399795c8e6ad9bd79f78f22c2c95786371de88fde62324551d0c04"
+}
