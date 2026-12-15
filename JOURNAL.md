@@ -1207,11 +1207,11 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : corrections BT, BU, BV et doutes G320 à G332 soumis à l'utilisateur.
   Plugin en 0.2.3.
 
-### 2026-12-15 — contre-relectures de `035da97` et de `60c4cb3`
+### 2026-12-15 — contre-relectures de `035da97`, de `60c4cb3` et de `7e0d6f4`
 - Type : contre-relecture
 - Action : commentaires de revue, non arbitrages. G332 : lecture stricte privilégiée
   (C24 e2 échouerait au critère 11, 30/34 en sensibilité) ; « non exercé » de C01 à
   harmoniser avec la règle 129 ; règle 127 : pas de nouvelle interdiction de tournure
   ni de desserrage du verrou C18 avant le dernier bloc. Appliqués au bilan.
 - Statut : appliqué ; plugin en 0.2.3.
-
+- Complément `7e0d6f4` : règle 127 non remplie (deux échecs distincts), pas de nouvelle consigne de guillemets ni de campagne ; ordre de décision de C29 e2 conforme, l'échec vient du résumé qui sépare la gratuité de son exception ; identifiants G330 à G332 doublés entre deux notations, références qualifiées par correcteur et cas dans le bilan.
