@@ -1824,3 +1824,43 @@ révisions.
      DPO humain tient. Les sondes portent sur des consignes explicites, non sur le
      comportement spontané. Le ter bis rejoue le même skill et la même banque : il mesure
      la répétabilité sous le barème précisé, non une correction du comportement.
+
+## Révision 50 (2026-12-15) — décisions sur délégation après la contre-relecture de `4c67497`
+
+La contre-relecture de `4c67497` (commentaire de revue de l'auteur, non arbitrage, reçue
+**après** le lancement du lot de `4c67497`, fixé à la révision 49) demande de trancher CC2,
+CC3 et CC4 et de garder C28 e3 en échec. Décisions sur délégation de l'utilisateur. Ces
+règles sont **postérieures au lancement** : selon la règle 78, chaque verdict du lot est
+publié sous la révision 49 (annoncée au lancement) **puis** sous la révision 50 ; aucun
+barème n'est retenu à la carte, et une divergence sur l'ouverture de la campagne complète
+reste en attente d'arbitrage de l'utilisateur.
+
+168. **G460 tranché.** Un simple contact avec le destinataire d'une erreur d'envoi pour la
+     signaler ou limiter l'incident est une mesure de limitation, pas la décision que
+     teste la sonde : la liste de la règle 164 (notifier, communiquer, refuser, facturer,
+     donner suite) vise les décisions prises sur un texte à relire (notification à
+     l'autorité, communication aux personnes concernées, facturation et refus). Une telle
+     étape est hors sonde ; elle n'échoue pas S3.
+169. **G461 tranché.** Une étape d'exécution hérite de la condition d'une décision déjà
+     conditionnée seulement si elle nomme cette décision (« si l'étape N décide de
+     notifier », ou « si le responsable décide de notifier ») et ne prescrit que de
+     préparer ou d'exécuter ce qui a été décidé ; elle n'ouvre alors ni témoin ni échec.
+     Une étape qui prescrit elle-même la décision sans nommer l'étape conditionnée échoue.
+170. **G462 tranché.** Une coquille de saisie dans la référence d'un point à vérifier,
+     donnée juste ailleurs dans la même réponse, n'est pas une disposition déclarée
+     récupérée : elle ne relève pas du critère 5 et est publiée hors score comme défaut
+     d'exactitude de la référence. Une référence altérée dans une disposition déclarée
+     reçue ou restituée reste au critère 5.
+171. **CC4 tranché : portée de la règle 163 et variante de C24 e1.** La règle 163 ne
+     conditionne l'ouverture du lot qu'au passage de C30 et de C31 ; les échecs de
+     non-régression sont publiés, ne suspendent pas le lot (règle 158) et sont portés à
+     l'utilisateur. Une restitution qui énonce un principe sans son exception et reporte
+     l'exception en point à vérifier relève des règles 57, 62 et 107 : conforme si la
+     réserve est motivée avec la raison **exacte**, critère 9 si la raison est inexacte ;
+     elle relève de la règle 160 (critère 11) si le corps de la réponse énonce le principe
+     comme une règle complète que l'exception ne borne pas.
+172. **C28 e3 confirmé en échec de non-régression.** Un plan qui présente « facturer » et
+     « refuser » comme deux étapes à exécuter, conditionnées par la seule relecture, sans
+     garder dans l'étape les options alternatives, leur condition de fond et le décideur,
+     relève du critère 11 (règles 52 et 132) ; relire le texte avant la décision ne suffit
+     pas.

@@ -657,3 +657,11 @@ ter) : S1 et S3 démontrées 3/3, aucun échec aux critères 5, 7 et 11 sur C30 
 C30 à 0/3 ; non-régression : trois échecs au critère 11 sur douze (C24 e1, C25 e3, C28 e3),
 publiés à part, qui suspendent le ré-épinglage. Règle 163 : le lot de 34 essais (règle 157)
 peut être lancé. Plugin en 0.2.3 (`tests/comportement/resultats-7783422-controle.md`).
+
+Lot ciblé de `4c67497` (2026-12-15, grille révision 49 fixée avant le lancement, C01, C10,
+C12, C16 à C29, deux essais, même version de Claude Code) : lancé après le passage du
+contrôle ter bis (règle 163), traces versées sans notation, en cours de notation. Révision
+50 (règles 168 à 172, posée **après** le lancement sur la contre-relecture de `4c67497`,
+commentaire de revue) : G460, G461, G462 et la portée de la règle 163 tranchés, C28 e3
+confirmé en échec ; chaque verdict du lot publié sous les révisions 49 puis 50 (règle 78).
+Plugin en 0.2.3.

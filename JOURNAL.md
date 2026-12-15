@@ -1492,3 +1492,18 @@ Une entrée par cas, au format ci-dessous.
   `tests/comportement/resultats-7783422-controle.md`.
 - Relecture : CC2 à CC6 portés à l'utilisateur ; règle 163 : lot de 34 essais autorisé.
 - Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `4c67497`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage, reçu après le lancement du lot de `4c67497`.
+  Trancher CC2/CC3 (G460 à G462) et CC4 (portée de la règle 163, variante de C24 e1) ;
+  C28 e3 reste un échec de non-régression ; le passage ciblé ne qualifie ni la banque ni le
+  plugin.
+- Statut : intégré aux règles 168 à 172.
+
+### 2026-12-15 — décisions, grille révision 50
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 168
+  à 172, postérieures au lancement du lot de `4c67497` : chaque verdict est publié sous la
+  révision 49 puis sous la révision 50 (règle 78) ; aucun barème retenu à la carte.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
