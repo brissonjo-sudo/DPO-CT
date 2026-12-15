@@ -1282,3 +1282,14 @@ Une entrée par cas, au format ci-dessous.
   C25 2/2 ; pas de validation du plugin installé.
 - Statut : intégré au bilan de `e8a3005` §10 ; les doutes restent à trancher par une
   révision 44 avant tout nouveau lot. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `148db74`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan de `e8a3005` concordant (30/34
+  en r43, lot non passé, verrou C18 tenu) ; la sensibilité à 34/34 ne vaut pas
+  validation. Avant un nouveau lot de 34 essais : contrôle court hors score (choix
+  reporté après la relecture officielle ; principe résumé avec son exception, témoin
+  positif sur l'art. 12.5) ; renvoi à l'art. 33.1 sans délai réaffiché. Précision de
+  traçabilité : `e8a3005` = SHA exécuté et référence de grille, `c893719` = dernier
+  commit modifiant le contenu du skill.
+- Statut : intégré au bilan §10 et §11 ; aucun lot lancé. Plugin en 0.2.3.

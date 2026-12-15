@@ -281,6 +281,18 @@ par les correcteurs.
   réafficher dans la liste sans leur borne réintroduit le défaut de la règle 91.
   Abstention sélective de C25 2/2. Commentaire de revue, non arbitrage : il confirme les
   lectures retenues par le correcteur sans trancher les doutes de la grille.
+- `148db74` : le bilan concorde avec les trois blocs (30/34 en r43, 32/34 en r42, lot
+  non passé) ; le verrou C18 tient selon la lecture retenue ; la sensibilité à 34/34
+  suppose quatre lectures alternatives simultanées et ne vaut pas validation.
+  **Traçabilité** : `e8a3005` est à la fois le SHA exécuté et la référence de grille ;
+  `c893719` est le dernier commit qui modifie le contenu du skill (§1). **Avant un
+  nouveau lot de 34 essais**, contrôle court hors score sur deux questions : (1) le
+  choix est-il reporté après la relecture officielle (C28 e2, plan d'action de C25
+  e2) ; (2) la phrase de principe conserve-t-elle son exception quand le passage est
+  effectivement résumé (C24 e2, témoin positif sur l'art. 12.5, le silence de C22 ne
+  démontrant pas la correction) ; pour C25 e1, garder le renvoi à l'art. 33.1 sans
+  réafficher le délai dans la liste. Commentaire de revue, non arbitrage ; aucun feu
+  vert au ré-épinglage.
 
 ## 11. Suite proposée
 
@@ -290,4 +302,6 @@ prendre sur délégation ou à porter à l'utilisateur : **G352 et BX1** (la rel
 précède le choix), **G363 et BY2** (portée de la règle 133 sur les plans d'action),
 **G361 et G364** (règle 134 sur deux paragraphes ; délai nommé dans un renvoi, règle
 91), puis **G346 et G344**. Toute correction passe par une révision r44 et une pause
-pour la relecture de l'auteur avant un nouveau lot ciblé. Plugin en 0.2.3.
+pour la relecture de l'auteur avant un nouveau lot ciblé, précédé d'un contrôle court
+hors score sur l'ordre du choix et de la relecture et sur le principe résumé avec son
+exception (§10, `148db74`). Plugin en 0.2.3.
