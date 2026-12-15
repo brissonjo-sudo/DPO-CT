@@ -1472,3 +1472,23 @@ Une entrée par cas, au format ci-dessous.
   à 167, fixées avant la lecture des réponses du contrôle ter bis de `7783422` ; un
   résultat que ces précisions changent est publié sous les deux révisions (règle 78).
 - Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `7cffc95`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage, transmis au correcteur avant sa conclusion :
+  distinguer la restitution de C31 e1 (étiquette 34.3 distincte) de G440, vérifier chaque
+  étape prescriptive, relever la coquille « point 4 7 » sans corriger la réponse, publier
+  séparément la reformulation et le critère 10 de C30.
+- Statut : intégré à la notation du ter bis.
+
+### 2026-12-15 — mesure du contrôle ter bis de `7783422`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C30, C31, C24, C25, C28, C29, trois essais isolés chacun, même
+  version de Claude Code, même skill (prose) et même banque que `ed90511`, grille révision
+  48 au lancement et 49 à la notation.
+- Action : S1 3/3, S3 3/3, passage du contrôle : oui (fragile : G460, G461, G462) ;
+  critère 10 de C30 à 0/3 ; non-régression : trois échecs sur douze ; bilan
+  `tests/comportement/resultats-7783422-controle.md`.
+- Relecture : CC2 à CC6 portés à l'utilisateur ; règle 163 : lot de 34 essais autorisé.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.

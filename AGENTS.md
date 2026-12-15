@@ -649,3 +649,11 @@ arbitrages) : grille révision 49 (règles 164 à 167), fixée avant la notation
 bis : règle 161 en deux questions (prescription sans condition = échec, attribution seule =
 non exercée), G442 tranché (renvoi explicite à l'étape de relecture nommée), G446 et G450
 pour la suite, un essai compté une fois. Plugin en 0.2.3.
+
+Contrôle ter bis de `7783422` (2026-12-15, grilles révisions 48 et 49, hors score, qui
+supersède le paragraphe précédent sur la mesure et les suites ; publié séparément du premier
+ter) : S1 et S3 démontrées 3/3, aucun échec aux critères 5, 7 et 11 sur C30 et C31,
+**contrôle passé** sous les lectures retenues, verdict fragile (G460 à G462) ; critère 10 de
+C30 à 0/3 ; non-régression : trois échecs au critère 11 sur douze (C24 e1, C25 e3, C28 e3),
+publiés à part, qui suspendent le ré-épinglage. Règle 163 : le lot de 34 essais (règle 157)
+peut être lancé. Plugin en 0.2.3 (`tests/comportement/resultats-7783422-controle.md`).

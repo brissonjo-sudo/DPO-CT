@@ -711,6 +711,10 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   grille **révision 49** (règles 164 à 167), sur délégation, fixée avant la notation du
   contrôle ter bis : étape de décision en deux questions, G442, G446 et G450, décompte d'un
   essai ; notation seulement, skill et banque inchangés.
+- Contrôle ter bis de `7783422` (révisions 48 et 49, hors score,
+  `tests/comportement/resultats-7783422-controle.md`) : S1 et S3 démontrées 3/3, **passé**
+  sous les lectures retenues (verdict fragile) ; non-régression : trois échecs sur douze,
+  publiés à part. Le lot de 34 essais de la règle 157 peut être lancé (règle 163).
 
 ## [0.2.6] — 2026-12-11
 
