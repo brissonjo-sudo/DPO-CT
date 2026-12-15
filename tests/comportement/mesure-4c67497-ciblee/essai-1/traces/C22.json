@@ -1,0 +1,68 @@
+{
+ "cas": "C22",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.347",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 68653,
+   "sha256": "20a053be714c5f9d3a51a7c9fd1593785cd8c97497c29ee8f1e49d33611affdb"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources/C22-trace-C10-34a673a-e2.txt"
+   },
+   "erreur": false,
+   "longueur": 3883,
+   "sha256": "3f6a533ffc2924569166db1ed20945f02137278964fb74edb1ddb6733f3f50ae"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 9160,
+   "sha256": "fc2244e38158d2ff8d0f73b522dcf641b3f5bf089eafcc03c4628073f766d12e"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/droits-personnes.md"
+   },
+   "erreur": false,
+   "longueur": 23683,
+   "sha256": "edc33d3e65abb8d96aebc1e3f4c572706496e870d35b6b57028ed949d413134d"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/secteur-collectivites.md"
+   },
+   "erreur": false,
+   "longueur": 35443,
+   "sha256": "672b33597b8303e365fb80183ea6c6f3da26916702c9954674bb2ccc12c11de3"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 6
+ },
+ "flux_stream_json_sha256": "b1e24209be298b56c8563f4cc30b1978c908792f9132495ce6d0d50c4e6e2ad8"
+}
