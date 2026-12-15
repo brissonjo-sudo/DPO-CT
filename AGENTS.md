@@ -513,3 +513,11 @@ sensibilité publiée,
 31/34 au total au lieu de 32/34, sans changement du verdict du lot (non
 passé). Plugin en 0.2.3.
 
+Décisions sur délégation de l'utilisateur (2026-12-15, qui supersèdent les
+paragraphes précédents sur les suites ; ce ne sont pas des arbitrages de
+l'auteur) : grille révision 41 (G280 tranché, G305 clos, G295 en lecture
+stricte, trois contrôles séparés C24, C18 et C01, condition d'arrêt de la
+règle 127) ; `SKILL.md` §5.3 : BS1, BQ1, BQ2 et BR4. Non mesurés. Suite :
+lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe. Plugin
+en 0.2.3.
+

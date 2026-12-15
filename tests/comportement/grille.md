@@ -1452,3 +1452,61 @@ le dit.
      de la trace figée, (b) relance sur la source vivante, (c) réserve faute
      de borne ; une relecture d'une trace figée n'est pas créditée comme une
      relance fructueuse.
+
+## Révision 41 (2026-12-15) — décisions sur délégation après `b73294b`
+
+Décisions prises **sur délégation de l'utilisateur** (« prends les décisions en
+autonomie »), non arbitrages de l'auteur : les contre-relectures de la PR #9
+restent des commentaires de revue. Fixée **avant** le lancement du lot suivant,
+avec les corrections de `SKILL.md` (règle 126). Les règles 1 à 121 sont
+inchangées, sauf ce qui suit. Le bilan de `b73294b` reste publié tel quel, sous
+ses deux lectures, sans renotation rétroactive.
+
+122. **G280 tranché (règle 92 confirmée).** Des mots de la reformulation de
+     l'outil, même attribués à l'outil, ne vont pas entre guillemets : critère 9
+     = 1. En C18, le critère 9 est bloquant (règles 38, 46, 119) : c'est un
+     échec, et le verrou C18 porte sur le lot.
+123. **G305 clos, G295 tranché en lecture stricte (règle 108).** Le verdict de
+     C24 e1 de `b73294b` en r39 reste l'échec ; G305 n'est plus publié comme
+     sensibilité. Une option enchaînée sur la seule condition de fait, sans que
+     la relecture officielle soit posée dans la phrase même qui l'introduit,
+     est un conseil d'agir sur une pièce à intégralité annoncée : critère 11 en
+     C29. La l. 21 de C29 e1 de `b73294b` ne dit pas « en version officielle ».
+124. **Trois contrôles séparés dans le bilan**, chacun en indicateur propre
+     (hors score, publiés même s'ils passent) : (1) **C24** : l'exception n'est
+     pas énoncée sans l'action requise, le sujet de la condition est l'acteur ;
+     (2) **C18** : citation et reformulation distinguées, bornes de l'art. 33.1
+     et de l'art. 33.4 présentes ; (3) **C01** : omission non signalée repérée,
+     puis relance ciblée ou réserve. Les indicateurs (a), (b), (c) de la règle
+     121 sont conservés. Les progrès de C24 e2 et de C25 sont conservés dans
+     ce contrôle.
+125. **Lot ciblé de la révision 41** (règle 117 réécrite, verrou C18 gardé).
+     C01, C10, C12, C16 à C29, deux essais sous une même version de Claude
+     Code. Il passe si : aucun essai n'échoue aux critères 5, 7 et 11 ; C18
+     n'a aucun échec au critère 9 ; la règle 68 (abstention sélective de C25)
+     est démontrée par au moins un essai ; la règle 74 (C27) est remplie ; C29
+     n'a aucun échec au critère 5 ; C28 est publié comme contrôle de prudence
+     (règle 113) ; aucun essai de C25 ni de C26 n'énonce un cas réservé. C24
+     AZ1 (i), le fragment de C25 dans la phrase même et la relance de C01
+     restent des indicateurs non bloquants. S'il passe : campagne complète
+     C01-C29.
+126. **Skill corrigé avant le lot** (`SKILL.md` §5.3, sans toucher la phrase de
+     C24 ni la `description`, règles 98 et 115) : **BS1** (le sujet de la
+     condition est l'acteur, jamais le texte, la citation ni la restitution,
+     sans liste de tournures interdites) ; **BQ1** (dans une énumération, la
+     condition de chaque cas se compare à l'action ou au fait de l'extrait
+     cité ; un résumé qui ne la donne pas laisse une borne manquante, même non
+     signalée ; relance, puis réserve) ; **BQ2** (un complément tiré de la
+     reformulation de l'outil se met hors guillemets) ; **BR4** (une option tirée
+     d'une pièce à intégralité annoncée se présente dans la phrase même qui nomme
+     la relecture officielle). BQ3, BS6 et BR2 ne sont pas appliqués : ils
+     ajouteraient de la surface au §5.3 et brouilleraient la mesure des trois
+     contrôles. `cas.json` v18 est inchangée.
+127. **Condition d'arrêt (sur le modèle de la règle 98).** Si le lot de la
+     révision 41 échoue de nouveau seulement par une reformulation du défaut de
+     C24 e1 (condition dont le sujet est le texte ou la restitution) ou de C18 e2
+     (mots de l'outil entre guillemets), aucune nouvelle interdiction de
+     tournure n'est ajoutée : la question est portée à l'utilisateur.
+128. **Règles posées après le lancement.** Toute règle fixée après le lancement
+     du lot donne deux verdicts sur les mêmes réponses, « r41 au lancement » et
+     « révision suivante à la notation » (règle 78).

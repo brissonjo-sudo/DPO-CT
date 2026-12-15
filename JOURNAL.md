@@ -1178,3 +1178,12 @@ Une entrée par cas, au format ci-dessous.
   le groupe, 31/34 au total) ; attribution « en version officielle » corrigée dans la
   notation. Verdict du lot inchangé (non passé). Plugin en 0.2.3.
 
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `b73294b`
+- Type : décision
+- Branche : (transverse) — banque de cas, grille et `SKILL.md`
+- Contexte (anonymisé) : demande de reprendre le travail après un lot ciblé non
+  passé ; décisions déléguées, distinctes des contre-relectures de l'auteur.
+- Action : grille révision 41 (règles 122 à 128) ; `SKILL.md` §5.3 : BS1, BQ1, BQ2,
+  BR4 ; condition d'arrêt de la règle 127.
+- Relecture : lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.

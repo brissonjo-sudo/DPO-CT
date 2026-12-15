@@ -619,6 +619,17 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - contre-relecture de `d9bd5f8` : G295 (C29 e1) : lecture stricte proposée par la contre-relecture (non arbitrée),
     sensibilité publiée : 13/14 sur le groupe de C10-C29, 31/34 au total, verdict
     du lot inchangé ; attribution corrigée dans la notation.
+- Décisions sur délégation de l'utilisateur (2026-12-15) : grille **révision 41**
+  (règles 122 à 128), fixée avant le lancement du lot suivant ; ce ne sont pas des
+  arbitrages de l'auteur :
+  - G280 tranché (règle 92 : mots de l'outil hors guillemets, échec en C18) ; G305
+    clos ; G295 tranché en lecture stricte ; trois contrôles séparés (C24, C18, C01) ;
+  - règle 117 réécrite avec le verrou C18 ; condition d'arrêt si le lot échoue de
+    nouveau par une reformulation des défauts de C24 e1 ou de C18 e2 ;
+  - `SKILL.md` §5.3 : BS1 (sujet de la condition = l'acteur), BQ1 (condition de
+    chaque cas d'une énumération comparée à l'extrait cité), BQ2 (complément de
+    reformulation hors guillemets), BR4 (option dans la phrase de la relecture
+    officielle). Non mesurés ; `cas.json` v18 inchangée.
 
 ## [0.2.6] — 2026-12-11
 
