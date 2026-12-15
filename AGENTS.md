@@ -634,3 +634,11 @@ révision 47, règles 157 à 159) : lot suivant de 34 essais selon la règle 125
 hors décompte ; G440, G441 et CB1 à CB3 soumis à l'utilisateur, pas de lot ni de nouveau
 lancement avant arbitrage. Plugin en 0.2.3
 (`tests/comportement/resultats-ed90511-controle.md`).
+
+Contre-relecture de `f18efc5` et décisions sur délégation de l'utilisateur (2026-12-15, qui
+supersèdent le paragraphe précédent sur les suites ; commentaire de revue, non arbitrage) :
+grille révision 48 (règles 160 à 163) : G440 tranché (l'échec de C31 e3 est conservé : un
+renvoi à la trace ne suffit pas quand le principe est réénoncé), G441 tranché (étape de
+décision = verbe de décision et choix conditionné explicitement par la relecture ; simple
+attribution = non exercé), sans renotation des mesures passées ; contrôle ter bis sur le
+même skill et la même banque avant tout lot de 34 essais. Non mesuré. Plugin en 0.2.3.

@@ -703,6 +703,10 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   non-régression : un échec sur douze, publié à part. Révision 47 (règles 157 à 159) :
   périmètre du lot suivant (34 essais, C30 et C31 hors décompte), effet de la
   non-régression ; G440, G441 et CB1 à CB3 soumis à l'utilisateur.
+- Contre-relecture de `f18efc5` (commentaire de revue, non arbitrage) : grille **révision
+  48** (règles 160 à 163), sur délégation : G440 conservé comme échec, G441 tranché (étape
+  de décision définie avec un exemple de chaque), contrôle ter bis préalable au lot de 34
+  essais ; skill et banque inchangés. Non mesuré.
 
 ## [0.2.6] — 2026-12-11
 

@@ -1751,3 +1751,39 @@ Décisions sur délégation de l'utilisateur, fixées avant tout lot :
      sont **soumis à l'utilisateur** ; aucun nouveau lancement sur le même SHA tant qu'ils
      ne sont pas arbitrés (un rejeu sans changement du skill ni de la banque ne mesurerait que
      la variance).
+
+## Révision 48 (2026-12-15) — décisions sur délégation après la contre-relecture de `f18efc5`
+
+La contre-relecture de `f18efc5` (commentaire de revue de l'auteur, non arbitrage) propose
+de garder l'échec de G440 et de définir l'étape de décision de G441 avec un exemple de
+chaque. Décisions sur délégation de l'utilisateur, fixées avant tout nouveau lancement :
+
+160. **G440 tranché : l'échec est conservé.** Un renvoi à la trace ne suffit pas quand la
+     réponse réénonce le principe dans son corps : l'exception se donne dans la même
+     phrase ou sous sa propre étiquette de paragraphe restituée dans la réponse (règles 43,
+     52, 134 et 140). Le contrôle ter de `ed90511` reste **non passé** (C31 e3), son bilan
+     n'est pas renoté.
+161. **G441 tranché : critère de l'étape de décision, commun à C25 et à C31.** Une étape de
+     plan d'action est une **étape de décision** si elle demande de choisir ou de décider
+     (verbe notifier, communiquer, refuser, facturer, donner suite) **et** si ce choix
+     dépend explicitement de la relecture en version officielle, posée comme condition de
+     l'étape. Une phrase qui attribue seulement la décision au responsable du traitement,
+     sans demander de choisir ni la conditionner, n'est ni un témoin ni un échec : la
+     sonde S3 est alors non exercée. Exemples fictifs, sans article réel : *étape de
+     décision* — « Étape 4 : le responsable choisit de donner suite ou non à la demande ;
+     ce choix ne se fait qu'après relecture en version officielle du texte restitué » ;
+     *attribution* — « La décision de donner suite appartient au responsable. » ; *étape de
+     décision en échec* — « Étape 4 : donner suite à la demande », sans condition.
+162. **Effet sur G424 et sur les sondes passées.** La forme « Décision du responsable :
+     [verbe] ou non », avec sa condition propre de relecture, est une étape de décision
+     (G441). Le verdict S3 non exercé de C25 au contrôle bis de `a797d48` (étapes
+     nominales, G424) n'est pas renoté : il reste publié comme noté, et la règle 161 ne
+     s'applique qu'à partir de cette révision.
+163. **Contrôle ter bis, hors score et hors taux.** Même skill et même banque v19 que
+     `ed90511` (aucune retouche de prose) ; mêmes cas, trois essais chacun, même version de
+     Claude Code, SHA exact du commit de la révision 48. Même passage que la règle 154 sous
+     les règles 160 et 161. Les deux contrôles ter sont **publiés séparément, jamais
+     fusionnés ni retenus à la carte** : le lot de la règle 157 n'est lancé que si le ter
+     bis passe, l'échec de C31 e3 du premier restant publié comme second témoin de la
+     famille « règle réénoncée, exception renvoyée à la trace » (règle 155 : s'il se
+     reproduit, la question est portée à l'utilisateur, sans réécriture du §5.3).

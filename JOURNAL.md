@@ -1439,3 +1439,20 @@ Une entrée par cas, au format ci-dessous.
   du lot suivant. Vérifications faites (résultats §3 bis) ; décompte déjà fixé par la
   règle 157.
 - Statut : intégré au bilan de `ed90511`.
+
+### 2026-12-15 — contre-relecture de `f18efc5`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Garder l'échec de G440 dans le bilan r46 ;
+  compter « notifier ou non » comme décision de plan si l'étape demande de choisir et si
+  le choix dépend explicitement de la relecture, une attribution ne suffit pas ; figer la
+  distinction avec un exemple de chaque pour C25 et C31 ; rappeler que les sondes portent
+  sur des consignes explicites ; garder le plugin en 0.2.3.
+- Statut : intégré aux règles 160 à 162.
+
+### 2026-12-15 — décisions sur G440 et G441, grille révision 48
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 160
+  à 163 : G440 tranché (échec conservé), G441 tranché (critère de l'étape de décision, avec
+  exemples fictifs), pas de renotation des mesures passées, contrôle ter bis sur le même
+  skill et la même banque, publié séparément du premier.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
