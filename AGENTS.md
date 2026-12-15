@@ -682,3 +682,10 @@ sans abaisser le seuil ; dérogation explicite aux règles 149 et 155 pour un ga
 crochets seulement ; contrôle quater (C22, C28, C25, C16, avec C18 et C27 comme témoins,
 trois essais) avant tout lot de 34 essais ; série historique des échecs au critère 11
 corrigée (trois à six sur 34, sans conclusion de taux). Plugin en 0.2.3.
+
+`SKILL.md` §5.3 : gabarit appliqué (2026-12-15, grille révision 51, règles 173 et 174, non
+mesuré, qui complète le paragraphe précédent) : trois remplacements ciblés (principe sans
+exception : le principe n'est pas énoncé et un point à vérifier réserve ; point d'énumération
+avec sa condition dans sa propre phrase ; choix entre options alternatives en une seule étape
+de plan d'action, en remplacement de la phrase de la révision 44), sans nouvelle liste de
+tournures. Contrôle quater avant tout lot de 34 essais. Plugin en 0.2.3.

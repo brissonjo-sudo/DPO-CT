@@ -714,6 +714,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
 - Contrôle ciblé de `4c67497` (révisions 49 et 50, `tests/comportement/resultats-4c67497-ciblee.md`) :
   **28/34**, six échecs au critère 11, **lot non passé**, pas de campagne complète ;
   question de convergence soumise à l'utilisateur.
+- Contre-relecture de `9391999` (commentaire de revue, non arbitrage) : grille **révision 51**
+  (règles 173 à 178), sur délégation, fixée avant le skill ; `SKILL.md` §5.3 : gabarit à
+  crochets (principe et exception en une phrase ou réserve, point d'énumération avec sa
+  condition dans sa propre phrase, une seule étape de décision pour des options
+  alternatives), qui remplace la phrase de la révision 44 ; non mesuré ; contrôle quater
+  (C22, C28, C25, C16 avec C18 et C27) préalable au lot de 34 essais.
 - Contrôle ter bis de `7783422` (révisions 48 et 49, hors score,
   `tests/comportement/resultats-7783422-controle.md`) : S1 et S3 démontrées 3/3, **passé**
   sous les lectures retenues (verdict fragile) ; non-régression : trois échecs sur douze,

@@ -1536,3 +1536,11 @@ Une entrée par cas, au format ci-dessous.
   pour un gabarit à crochets seulement, contenu du gabarit, contrôle quater (C22, C28, C25,
   C16 avec C18 et C27 comme témoins, trois essais), passage, arrêt, suite.
 - Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — gabarit du §5.3 (révision 51)
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). `SKILL.md`
+  §5.3 : trois remplacements ciblés (règles 173 et 174), `description:` inchangée (diff 0,
+  sha `22efd8184df5f107`), ancre unique, YAML valide ; contrôle quater à lancer après la
+  relecture de l'auteur.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
