@@ -656,6 +656,16 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   - `SKILL.md` §5.3 : phrase de principe et d'exception étendue, BR4 reformulé
     (conseil de prendre l'option, non toute mention) ; BU1 non appliqué (amorçage).
     Non mesurés ; `cas.json` v18 inchangée.
+- Contrôle ciblé de `e8a3005` (révision 43, aucune règle postérieure au lancement,
+  `tests/comportement/resultats-e8a3005-ciblee.md`) :
+  - **30 essais sur 34 réussis en r43**, 32 sur 34 en r42, 34 sur 34 en révision 9 ;
+  - aucun échec aux critères 5 et 7 ; quatre échecs au critère 11 (C28 e2, règle 130 ;
+    C24 e2, règle 134 ; C25 e1, règle 91 ; C25 e2, règle 133) ;
+  - verrou C18 tenu 2/2 ; défaut commun de C22 et de C29 non reproduit, mais art. 12.5
+    omis en C10 et C22 (contrôle positif de la règle 134 à 0/2) ;
+  - abstention sélective de C25 2/2, C27 2/2, relance de C01 1/2 (non exploitée) ;
+  - **lot non passé** ; règles 127 et 136 non déclenchées ; pas de campagne complète ;
+  - doutes G340 à G366 et corrections BW, BX, BY soumis à l'utilisateur.
 
 ## [0.2.6] — 2026-12-11
 

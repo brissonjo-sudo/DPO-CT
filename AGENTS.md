@@ -553,3 +553,16 @@ qui suit une citation entière, BR4 reformulé. Aucun verdict de `583f2ba` n'est
 changé. Non mesurés. Le lot suivant (C01, C10, C12, C16-C29) n'est pas lancé :
 il attend la relecture de ce commit. Plugin en 0.2.3.
 
+Contrôle ciblé de `e8a3005` (2026-12-15, révision 43, aucune règle posée après le
+lancement, qui supersède le paragraphe précédent sur la mesure et les suites) :
+30 essais sur 34 réussis en r43, 32 sur 34 en r42, 34 sur 34 en révision 9 ; aucun
+échec aux critères 5 et 7, quatre échecs au critère 11 (C28 e2 : relecture après le
+choix de l'option, règle 130 ; C24 e2 : principe de l'art. 34.1 et exception dans
+deux puces, règle 134 ; C25 e1 : délai redonné dans la liste d'échéances, règle 91 ;
+C25 e2 : plan d'action sans relecture officielle posée comme condition, règle 133).
+**Verrou C18 tenu 2/2**, défaut commun de C22 et de C29 non reproduit, abstention
+sélective de C25 2/2, C27 2/2, relance ciblée de C01 exercée à un essai sur deux mais
+non exploitée ; contrôle positif de la règle 134 à 0/2 en C22 (art. 12.5 omis).
+**Lot non passé**, règles 127 et 136 non déclenchées, pas de campagne complète.
+Doutes G340 à G366 et corrections BW, BX, BY soumis à l'utilisateur ; plugin en
+0.2.3 (`tests/comportement/resultats-e8a3005-ciblee.md`).

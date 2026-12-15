@@ -1247,3 +1247,27 @@ Une entrée par cas, au format ci-dessous.
 - Statut : intégré aux règles 133 et 134 avant le lancement du lot suivant ; sans
   changement de `SKILL.md` ni de la banque. Plugin en 0.2.3.
 
+### 2026-12-15 — contre-relectures de `5920ce6`, `d3a2a86` et `a9d8023`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Avant la notation : C18 hors
+  guillemets à vérifier, bornes de 33.1 et de 33.4 séparées ; C22 : ne pas confondre
+  l'absence de reformulation fautive et la réussite du contrôle positif de la règle
+  134 ; C01 : créditer l'appel de relance sans le compter comme exploitation. Après
+  notation : G340 verrou retenu avec la raison mixte visible ; G344 distinct de G332 ;
+  G352 verdict strict conservé, lecture alternative publiée, la règle 136 n'en découle
+  pas.
+- Statut : intégré aux notations et au bilan ; aucun feu vert au ré-épinglage.
+
+### 2026-12-15 — mesure du lot ciblé de `e8a3005`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : lot C01, C10, C12, C16-C29, deux essais isolés, même version
+  de Claude Code, grille révision 43 fixée avant le lancement.
+- Action : 30/34 en r43 (32/34 en r42, 34/34 en révision 9) ; verrou C18 tenu ;
+  quatre échecs au critère 11 (C28 e2, C24 e2, C25 e1, C25 e2) ; défaut commun de C22
+  et de C29 non reproduit ; lot non passé ; règles 127 et 136 non déclenchées ;
+  bilan `tests/comportement/resultats-e8a3005-ciblee.md`.
+- Relecture : doutes G340 à G366 et corrections BW, BX, BY soumis ; aucune campagne
+  complète ; toute correction suppose une révision 44 et la relecture de l'auteur
+  avant un nouveau lot.
+- Statut : plugin en 0.2.3.
