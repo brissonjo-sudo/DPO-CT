@@ -750,6 +750,9 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   C26, trois essais ; la forme visée ne revient pas, mais C26 e3 échoue au critère 11 (obligation de
   l'art. 34.1 sans son déclencheur). **Non passé, arrêt de la règle 195** : mesure de la 0.2.7 close
   comme non qualifiée, plus de réécriture, lot de 34 essais fermé.
+- Clôture (2026-12-19, sur délégation, grille **révision 57**, règles 197 et 198) : G580, G190 / G544 et
+  G604 tranchés ensemble (aucun verdict publié ne change) ; précision du §5.3 conservée ; 0.2.7
+  **mesurée, non qualifiée** ; CG1, CG4 et CG5 inchangés.
 
 ## [0.2.6] — 2026-12-11
 

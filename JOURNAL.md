@@ -1655,3 +1655,12 @@ Une entrée par cas, au format ci-dessous.
   (C26 absent du quinquies) ; conserver le commit comme trace sans le promouvoir ; pas de rejeu du
   quinquies ni de lot élargi ; 0.2.7 non qualifiée, plugin en 0.2.3.
 - Statut : rectification appliquée dans `tests/comportement/resultats-9891dfd-sexies.md`.
+
+### 2026-12-19 — clôture de la mesure de la 0.2.7, grille révision 57
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur), qui suit les
+  recommandations de la session. Règle 197 : G580, G190 / G544 et G604 tranchés ensemble (conséquence
+  dans la phrase suivante admise, condition d'ouverture dans la phrase du point, « de façon à » =
+  « de manière à ») ; aucun verdict publié ne change. Règle 198 : précision de la règle 194
+  conservée ; 0.2.7 close comme mesurée, non qualifiée ; CG1, CG4 et CG5 sans changement.
+- Statut : plugin en 0.2.3 ; ré-épinglage et fusion réservés à l'auteur.

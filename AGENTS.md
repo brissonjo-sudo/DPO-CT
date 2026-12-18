@@ -742,3 +742,8 @@ trois essais, la forme visée par la précision du §5.3 ne revient pas, mais C2
 (obligation de l'art. 34.1 sans son déclencheur). **Non passé, arrêt de la règle 195** : mesure de la
 0.2.7 close comme non qualifiée, aucune nouvelle réécriture, lot de 34 essais fermé ; plugin en 0.2.3
 (`tests/comportement/resultats-9891dfd-sexies.md`).
+
+Clôture du 2026-12-19 (sur délégation de l'utilisateur, grille révision 57, qui complète le paragraphe
+précédent) : G580, G190 / G544 et G604 tranchés ensemble sans changer aucun verdict publié ; précision
+du §5.3 conservée ; la v0.2.7 est **mesurée, non qualifiée** ; CG1, CG4 et CG5 inchangés. Plugin en
+0.2.3 ; fusion et ré-épinglage réservés à l'auteur.

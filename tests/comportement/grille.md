@@ -2078,3 +2078,25 @@ règles 185 à 190 sans modifier les règles 1 à 184.
      précision touche toutes les énumérations. Le verdict de ce rejeu applique les règles 191 à
      193 ; la règle 178 n'est ouverte qu'à son passage. Plugin en 0.2.3 ; ré-épinglage réservé à
      l'auteur. Hors périmètre : CG1 (seuil inchangé), CG4, CG5, G563, G565, G567, G580, G582.
+
+## Révision 57 (2026-12-19) — décisions sur délégation après le contrôle sexies de `9891dfd`
+
+L'utilisateur a suivi les recommandations de la session : conserver la précision de la règle 194,
+trancher ensemble G580 et G190 / G544, clore la mesure de la 0.2.7. Décisions sur délégation de
+l'utilisateur, sans modifier les règles 1 à 196.
+
+197. **G580, G190 / G544 et G604 tranchés ensemble.** Une **conséquence** ou une option que la
+     restitution attache à un cas (communication publique d'un cas d'efforts disproportionnés,
+     options ouvertes par une exception) peut figurer dans la phrase suivante de la même puce,
+     introduite par « alors » ou « dans ce cas » : elle n'échoue pas le critère 11 (lecture
+     retenue de G190 / G544, règle 67). La **condition d'ouverture** d'un point reste dans la phrase
+     du point (règles 166, 174 b et 194). « De façon à » vaut « de manière à » et n'élargit pas la
+     condition (G604). Ces lectures ne changent **aucun verdict publié** : l'échec ferme de C25 e3
+     du quinquies (condition du premier cas dans la phrase suivante) et celui de C26 e3 du sexies
+     (obligation sans son déclencheur) subsistent.
+198. **Clôture de la mesure de la 0.2.7.** La précision de `SKILL.md` §5.3 (règle 194) est
+     **conservée** dans le skill. La 0.2.7 est close comme **mesurée, non qualifiée** (quinquies de
+     `08407b6` et sexies de `9891dfd` non passés, arrêt de la règle 195) : aucune nouvelle
+     réécriture, aucun rejeu (règle 196 sans objet), lot de 34 essais fermé, plugin en 0.2.3,
+     ré-épinglage réservé à l'auteur. CG1 (seuil de la règle 174 b), CG4 et CG5 : **sans
+     changement**, restent ouverts pour une version ultérieure.
