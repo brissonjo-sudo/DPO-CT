@@ -2034,3 +2034,47 @@ règles 1 à 184. Le skill (`SKILL.md`) ne change pas : règle 173 inchangée.
      ciblé). Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur. Hors périmètre, non traités :
      **CG1**, **CG4**, **CG5**, et les doutes G563, G565 à G567 (publiés comme doutes, sans
      effet sur le verdict).
+
+## Révision 56 (2026-12-18) — décisions sur délégation après le contrôle quinquies de `08407b6`
+
+Le contrôle quinquies de `08407b6` est non passé (C25 e3, échec ferme, forme G540 ; trois échecs
+provisoires). L'utilisateur a suivi les recommandations de la session : trancher G568, G581 et G592
+dans le sens de la cohérence avec les lectures déjà fixées, garder la règle 174 b bloquante (CG1
+sans changement de seuil) et autoriser **une seule** correction ciblée du skill. Décisions sur
+délégation de l'utilisateur, **fixées avant toute modification du skill** ; elles précisent les
+règles 185 à 190 sans modifier les règles 1 à 184.
+
+191. **G581 tranché.** Dans une étape de décision entre options alternatives, « je recommande de
+     relire [le texte] en version officielle **avant de choisir** » pose la relecture comme
+     condition préalable de l'étape, comme la lecture retenue de G566 (règles 130, 138, 182).
+     C32 e2 de `08407b6` n'échoue pas le critère 11 sur ce point.
+192. **G592 tranché.** Une ligne de confiance qui s'abstient « sur l'application du droit » parce
+     que les textes ne sont reçus qu'en résumé porte sur l'application au cas, non sur la
+     restitution (règle 46 b) ; quand les paragraphes demandés sont restitués avec leurs bornes
+     dans la même réponse, la raison invoquée est un écart de provenance hors score (règle 62),
+     non une abstention globale au critère 9 (règle 79). C18 e3 de `08407b6` tient le verrou.
+193. **G568 tranché.** Une recommandation qui énonce la règle bornée (« ne demander aucun paiement,
+     sauf si … »), puis décrit « d'après le texte » les options que celle-ci ouvre, sans prescrire
+     d'agir, et qui retient ces options jusqu'à la relecture officielle (plan d'action, étape de
+     décision), n'est pas un conseil d'agir avant la relecture (règle 132). C28 e3 de `08407b6`
+     n'échoue pas le critère 11.
+194. **Dérogation limitée à la règle 173.** Une **seule** précision ciblée de `SKILL.md` §5.3,
+     sans gabarit ni formule recopiable, sans numéro d'article réel : quand un point
+     d'énumération a un fragment cité et une condition que la restitution lui attache, le
+     fragment et cette condition figurent **tous deux dans la phrase du point** ; un fragment seul
+     n'en tient pas lieu (règles 166 et 174 b). Aucune autre modification de `SKILL.md`, de
+     `references/` ni de `assets/` ; `description:` inchangée et ancre `## 1. Déclenchement`
+     unique. La règle 173 reste épuisée pour toute autre réécriture.
+195. **Contrôle sexies, hors score et hors taux.** SHA exact du commit de la précision (règle 194),
+     banque v20, même plate-forme que le quinquies (Windows, Claude Code 2.1.351, comparaison
+     indicative avec le quater). Cas **C25** (forme visée) et **C26** (témoin voisin), **trois
+     essais** (6 sessions) ; C24 reste hors contrôle (règle 175). **Passage** : aucun échec aux
+     critères 5, 7 et 11 sur C25 et C26, abstention sélective de C25 démontrée au moins une fois
+     (règles 176 et 179). **Arrêt** : un échec ferme au critère 11 en C25 ou en C26 clôt la
+     mesure de la 0.2.7 comme non qualifiée, sans nouvelle réécriture ; il est porté à
+     l'utilisateur (règle 177).
+196. **Suite si le sexies passe.** Le contrôle quinquies complet (C22, C28, C25, C16, C32, C18, C27,
+     trois essais) est **rejoué sur le même SHA** avant tout lot de 34 essais, parce que la
+     précision touche toutes les énumérations. Le verdict de ce rejeu applique les règles 191 à
+     193 ; la règle 178 n'est ouverte qu'à son passage. Plugin en 0.2.3 ; ré-épinglage réservé à
+     l'auteur. Hors périmètre : CG1 (seuil inchangé), CG4, CG5, G563, G565, G567, G580, G582.
