@@ -735,6 +735,12 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   G560, G561, G562 et G564 tranchés selon les lectures retenues du bilan, contrôle quinquies, seuil
   inchangé) ; `cas.json` **v20** : cas **C32**, variante de C16 qui appelle l'art. 34, à côté de C16.
   `SKILL.md` inchangé. Non mesuré ; CG1, CG4 et CG5 non traités ; lot de 34 essais fermé.
+- Contrôle quinquies de `08407b6` (2026-12-18, hors score, grille révision 55,
+  `tests/comportement/resultats-08407b6-controle.md`, qui supersède la ligne « Non mesuré » ci-dessus) :
+  21 sessions valides, aucun échec aux critères 5 et 7, un échec ferme au critère 11 (C25 e3, forme
+  G540) et trois échecs provisoires (C28 e3, C32 e2, C18 e3 au critère 9) ; témoin de C16 démontré
+  par C32. **Non passé**, lot de 34 essais non ouvert ; CG1 et doutes G568, G580 à G582, G592
+  portés à l'utilisateur.
 
 ## [0.2.6] — 2026-12-11
 

@@ -722,3 +722,10 @@ qui complète le paragraphe précédent) : grille révision 55 (règles 185 à 1
 G564 tranchés selon les lectures retenues) et `cas.json` v20 (cas C32, variante de C16 appelant
 l'art. 34). `SKILL.md` inchangé ; contrôle quinquies à mesurer sur le SHA de ce commit, seuil
 inchangé, lot de 34 essais fermé. Plugin en 0.2.3.
+
+Contrôle quinquies de `08407b6` (2026-12-18, grille révision 55 au lancement, Windows et Claude Code
+2.1.351, comparaison indicative ; qui supersède le paragraphe précédent sur la mesure) : sept cas,
+trois essais, aucun échec aux critères 5 et 7, un échec ferme au critère 11 (C25 e3, forme G540) et
+trois provisoires (C28 e3, C32 e2, C18 e3 au critère 9) ; témoin de C16 démontré par C32. **Contrôle
+non passé**, lot de 34 essais non ouvert ; CG1 et doutes G568, G580 à G582, G592 soumis à
+l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-08407b6-controle.md`).

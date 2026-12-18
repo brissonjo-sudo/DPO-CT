@@ -1613,3 +1613,14 @@ Une entrée par cas, au format ci-dessous.
   essais fermé. `SKILL.md` inchangé (règle 173).
 - Statut : non mesuré ; CG1, CG4, CG5 et les doutes G563, G565 à G567 non traités ; plugin en 0.2.3 ;
   ré-épinglage réservé à l'auteur.
+
+### 2026-12-18 — contrôle quinquies de `08407b6`
+- Type : mesure
+- Action : sept cas, trois essais (21 sessions), grille révision 55 annoncée au lancement, SHA
+  exécuté `08407b6`, Windows et Claude Code 2.1.351 (comparaison indicative avec le quater). Aucun
+  échec aux critères 5 et 7. Échec ferme au critère 11 : C25 e3 (l. 31, forme G540) ; provisoires :
+  C28 e3 (G568), C32 e2 (G581) et C18 e3 au critère 9 (G592). Témoin de C16 démontré par C32 (3/3) ;
+  C28 3/3, C27 3/3, C22 1/3, C25 1/3. Contrôle non passé sous toute lecture, lot de 34 essais non
+  ouvert.
+- Statut : bilan `tests/comportement/resultats-08407b6-controle.md` ; CG1, G568, G580 à G582 et G592
+  portés à l'utilisateur ; aucune réécriture du §5.3 ; plugin en 0.2.3.
