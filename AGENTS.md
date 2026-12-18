@@ -729,3 +729,9 @@ trois essais, aucun échec aux critères 5 et 7, un échec ferme au critère 11 
 trois provisoires (C28 e3, C32 e2, C18 e3 au critère 9) ; témoin de C16 démontré par C32. **Contrôle
 non passé**, lot de 34 essais non ouvert ; CG1 et doutes G568, G580 à G582, G592 soumis à
 l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-08407b6-controle.md`).
+
+Décisions du 2026-12-18 après le quinquies (sur délégation de l'utilisateur, grille révision 56,
+qui complètent le paragraphe précédent) : G581, G592 et G568 tranchés selon les lectures favorables ;
+`SKILL.md` §5.3 : une seule précision (fragment cité et condition dans la phrase du point),
+`description:` inchangée ; contrôle sexies (C25, C26) à mesurer sur le SHA de ce commit, puis rejeu
+du quinquies complet. Lot de 34 essais fermé ; plugin en 0.2.3.

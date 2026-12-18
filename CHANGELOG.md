@@ -741,6 +741,10 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   G540) et trois échecs provisoires (C28 e3, C32 e2, C18 e3 au critère 9) ; témoin de C16 démontré
   par C32. **Non passé**, lot de 34 essais non ouvert ; CG1 et doutes G568, G580 à G582, G592
   portés à l'utilisateur.
+- Décisions du 2026-12-18 (sur délégation, grille **révision 56**, règles 191 à 196) : G581, G592 et
+  G568 tranchés selon les lectures favorables ; `SKILL.md` §5.3 : une précision unique sur le point
+  d'énumération (fragment cité et condition dans la phrase du point) ; contrôle sexies (C25, C26)
+  puis rejeu du quinquies. Non mesuré.
 
 ## [0.2.6] — 2026-12-11
 

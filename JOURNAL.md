@@ -1624,3 +1624,15 @@ Une entrée par cas, au format ci-dessous.
   ouvert.
 - Statut : bilan `tests/comportement/resultats-08407b6-controle.md` ; CG1, G568, G580 à G582 et G592
   portés à l'utilisateur ; aucune réécriture du §5.3 ; plugin en 0.2.3.
+
+### 2026-12-18 — décisions sur le quinquies, grille révision 56, précision du §5.3
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur), qui suit les
+  recommandations de la session. G581, G592 et G568 tranchés selon les lectures favorables
+  (règles 191 à 193) : sous ces règles, le quinquies de `08407b6` ne garde qu'un échec ferme (C25
+  e3). Règle 174 b maintenue bloquante (CG1 sans changement de seuil). Règle 194 : dérogation
+  limitée à la règle 173, **une seule** précision de `SKILL.md` §5.3 (fragment cité et condition
+  que la restitution lui attache, dans la phrase du point) ; `description:` inchangée, ancre
+  unique. Règles 195 et 196 : contrôle sexies (C25 et C26, trois essais), puis rejeu complet du
+  quinquies sur le même SHA avant tout lot de 34 essais.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.

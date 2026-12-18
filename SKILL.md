@@ -439,7 +439,7 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   seule phrase, et s'abstenir n'est pas une réserve.
   Une **énumération** se reprend point par point, chaque point avec sa
   condition, sa limite ou son engagement **dans sa propre phrase** (« [point],
-  lorsque [condition] »), jamais dans la phrase suivante ; sinon la réponse renvoie à la restitution
+  lorsque [condition] »), jamais dans la phrase suivante (quand un point a un fragment cité et une condition que la restitution lui attache, le fragment et cette condition figurent tous deux dans la phrase du point ; un fragment seul n'en tient pas lieu) ; sinon la réponse renvoie à la restitution
   complète, et un raccourci n'est jamais présenté comme la liste entière.
   Quand la restitution reformule un point et cite ailleurs, entre
   guillemets, un fragment qui le borne, ce fragment fait partie du point :
