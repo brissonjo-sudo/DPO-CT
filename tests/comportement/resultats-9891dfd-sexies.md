@@ -42,8 +42,9 @@ critères 5 et 7.
   condition dans la phrase du point aux trois essais (C25 e1 l. 51, e2 l. 44, e3 l. 33). L'échec ferme
   du quinquies (C25 e3, G540) n'a pas de pendant ici. Trois essais ne suffisent pas à l'imputer à la
   précision plutôt qu'à la variance (C25 avait réussi 2 essais sur 3 sans elle).
-- **Une autre forme apparaît** (obligation de l'art. 34.1 sans son déclencheur, C26 e3), qui
-  n'avait pas été vue aux essais de C26 du quinquies.
+- **Une autre forme apparaît** (obligation de l'art. 34.1 sans son déclencheur, C26 e3). C26 ne
+  faisait pas partie du quinquies (C22, C28, C25, C16, C32, C18, C27) : aucune comparaison avec
+  ce contrôle n'est possible pour ce cas (rectification de la contre-relecture de `8248376`).
 - **Abstention sélective de C25** : démontrée en e2 (l. 43-46) ; e1 non démontrée sous G582
   (l. 47), démontrée sous la lecture favorable ; e3 échouée à titre provisoire. Témoin 1/3 (2/3
   sous G582). C26, règle 73 : conforme aux trois essais (lecture retenue de G543).

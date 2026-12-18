@@ -1647,3 +1647,11 @@ Une entrée par cas, au format ci-dessous.
   de la règle 195** : mesure de la 0.2.7 close comme non qualifiée, aucune nouvelle réécriture.
 - Statut : bilan `tests/comportement/resultats-9891dfd-sexies.md` ; échec, G580 / G190, G604, G582,
   CG1 portés à l'utilisateur ; plugin en 0.2.3.
+
+### 2026-12-18 — contre-relecture de `8248376`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Arrêt de la règle 195 justifié (C26 e3 l. 36 :
+  obligation de l'art. 34.1 sans son seuil, autre échec ferme au critère 11) ; rectifier le bilan
+  (C26 absent du quinquies) ; conserver le commit comme trace sans le promouvoir ; pas de rejeu du
+  quinquies ni de lot élargi ; 0.2.7 non qualifiée, plugin en 0.2.3.
+- Statut : rectification appliquée dans `tests/comportement/resultats-9891dfd-sexies.md`.
