@@ -52,14 +52,14 @@ Avant de trancher, clarifier :
 - **Qui détermine finalités et moyens** ? Qui exécute sur instructions ?
 - **Responsable de traitement** : commune, EPCI, CCAS (personne morale
   distincte), syndicat, État ? → réflexe `socle-sources-verification.md` §4.
-  > Sortie sans texte reçu : « Point à vérifier — statut juridique du CCAS et des autres entités responsables de traitement — code de l'action sociale et des familles pour le CCAS ; `socle-sources-verification.md` §4 ».
+  > Sortie sans texte reçu : « Point à vérifier — statut juridique du CCAS et des autres entités responsables de traitement — code de l'action sociale et des familles pour le CCAS ».
 - **Régime applicable** : RGPD ou Police-Justice (STOP RÉGIME, `SKILL.md`
   §5.2.b) — les règles de sous-traitance et de transfert diffèrent.
 - **Nature de la prestation** : hébergement, édition, maintenance avec
   accès aux données, prestation sans accès ?
-- **Localisation** : lieu de stockage, lieux d'**accès** (support, admin à
-  distance), droit applicable à la société mère.
-- **Stade de la commande publique** : DCE, marché notifié, en exécution ?
+- **Localisation** : lieux de stockage, accès à distance, société mère :
+  `[À ÉTABLIR]`.
+- **Stade du marché** : `[À ÉTABLIR]`, en question seule.
 - **Chaîne** : sous-traitants ultérieurs déclarés ? Liste disponible ?
 - **Données et personnes** : données sensibles, mineurs, action sociale →
   relève le risque (§11).
@@ -105,6 +105,7 @@ Avant de trancher, clarifier :
     > Sortie sans texte reçu : « Point à vérifier — clauses obligatoires du contrat de sous-traitance (introduction, a à h et dernier alinéa) — RGPD, art. 28.3 — texte à lire en session ».
 - **Conditions de recrutement d'un sous-traitant ultérieur** — RGPD, art. 28.2 et art. 28.4.
   > Sortie sans texte reçu : « Point à vérifier — conditions de recrutement d'un sous-traitant ultérieur — RGPD, art. 28.2 et art. 28.4 ».
+- Écart contractuel : champ `[À ÉTABLIR]` à réception du projet.
 - **Conséquence de l'absence d'un élément obligatoire du contrat** — RGPD, art. 28.3 ; à formuler dans l'avis.
   > Sortie sans texte reçu : « Point à vérifier — conséquence de l'absence d'un élément obligatoire du contrat de sous-traitance — RGPD, art. 28.3 ».
 - **Chaîne de sous-traitance : liste des sous-traitants ultérieurs et répercussion des obligations** — RGPD, art. 28.2 et art. 28.4.
@@ -122,6 +123,9 @@ Avant de trancher, clarifier :
   régulariser sans attendre et documenter (accountability). Le DPO fournit
   le contenu des clauses manquantes.
 - **Clause « sécurité » d'une trame ou d'une liste de clauses** (y compris un brouillon) : mise en œuvre technique → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) ; aucune mention d'un service (« la DSI ») sans cette BASCULE au même endroit.
+- Pièces du marché (CCAP, CCTP, offre, avenant envisagé) : à fournir au volet
+  basculé, **BASCULE vers `dcp-fpt`** (disponibilité à indiquer dans la même
+  phrase ; si absent : limite signalée, fond non traité).
 - → **BASCULE vers `dcp-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité) : analyse des offres (pondération, critères),
   passation, avenant, modification et exécution du marché. Annoncer la
   BASCULE avant la phrase qui confie le volet ; skill absent → signaler la
@@ -132,14 +136,14 @@ Avant de trancher, clarifier :
 ### 5.4 Transferts hors UE (chap. V RGPD — à confirmer en version consolidée)
 
 - Raisonne en trois temps : **1)** existence d'un transfert ? **2)** choix de l'outil ? **3)** suffisance de l'outil en pratique : **BASCULE vers `recherche-juridique`** (disponibilité dans la même phrase ; si absent : seule la sortie « évaluation du droit du pays tiers » ci-dessous, sans autre phrase) — RGPD, chap. V — à confirmer en version consolidée.
-  > Sortie sans texte reçu : « Point à vérifier — notion de transfert hors UE (stockage, accès depuis un pays tiers) — RGPD, chap. V — à confirmer en version consolidée ».
+  > Sortie sans texte reçu : « Point à vérifier — existence d'un transfert hors UE selon le lieu d'hébergement et d'accès — RGPD, chap. V ».
   >
   > Sortie sans texte reçu : « Point à vérifier — outils de transfert (adéquation, CCT, règles d'entreprise contraignantes, dérogations) — RGPD, art. 44 et s. ; art. 46.1 et 46.2 ; art. 49.1 ».
 - **Évaluation du droit du pays tiers et mesures supplémentaires après les CCT** — jurisprudence CJUE (Schrems II) ; recommandations CEPD 01/2020 ; guide CNIL d'analyse d'impact des transferts → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — évaluation du droit du pays tiers et mesures supplémentaires après les CCT — jurisprudence CJUE (Schrems II) et recommandations CEPD 01/2020, à vérifier en session ».
-- **Hébergeur soumis à des lois extraterritoriales** — doctrine CEPD et jurisprudence CJUE sur les transferts → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+- **Incidence d'une loi extraterritoriale sur un hébergement situé dans l'UE** — doctrine CEPD et jurisprudence CJUE sur les transferts → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — incidence d'une loi extraterritoriale sur un hébergement situé dans l'UE — doctrine CEPD et jurisprudence CJUE sur les transferts, à rechercher en session ».
-- **Exigences de type SecNumCloud et collectivités** — loi 2024-449, art. 31 ; décret 2026-272 du 14/04/2026 (LEGITEXT000053901914).
+- **Application aux collectivités des exigences de type SecNumCloud** — loi 2024-449, art. 31 ; décret 2026-272 du 14/04/2026 (LEGITEXT000053901914).
   > Sortie sans texte reçu : « Point à vérifier — application aux collectivités des exigences de type SecNumCloud (secteur public) — loi 2024-449, art. 31 ; décret 2026-272 du 14/04/2026 (LEGITEXT000053901914) ».
 - **Dérogations de l'art. 49 pour une collectivité** — RGPD, art. 49.1, 49.3 et 49.4.
   > Sortie sans texte reçu : « Point à vérifier — régime des dérogations de l'art. 49 pour une collectivité — RGPD, art. 49.1, 49.3 et 49.4 ».
@@ -180,9 +184,9 @@ administrations ; toute réforme récente du cadre des transferts.
 
 - **Qualification d'un prestataire : sous-traitant ou responsable conjoint** — RGPD, art. 4 point 7, art. 26 et art. 28.
   > Sortie sans texte reçu : « Point à vérifier — qualification d'un prestataire (sous-traitant ou responsable conjoint) — RGPD, art. 4 point 7, art. 26 et art. 28 ».
-- **Contrat art. 28 dans un marché public** — RGPD, art. 28.
+- **Place du contrat art. 28 dans un marché public** — RGPD, art. 28.
   > Sortie sans texte reçu : « Point à vérifier — place du contrat art. 28 dans un marché public — RGPD, art. 28 ».
-- **Droit applicable à la société hébergeante** — RGPD, chap. V ; doctrine CEPD.
+- **Incidence du droit applicable à la société hébergeante sur l'analyse du transfert** — RGPD, chap. V ; doctrine CEPD.
   > Sortie sans texte reçu : « Point à vérifier — incidence du droit applicable à la société hébergeante sur l'analyse du transfert — RGPD, chap. V ; doctrine CEPD, à vérifier en session ».
 - **Chaîne de sous-traitance ultérieure** — RGPD, art. 28.2 et art. 28.4.
   > Sortie sans texte reçu : « Point à vérifier — liste des sous-traitants ultérieurs et répercussion des obligations — RGPD, art. 28.2 et art. 28.4 ».
@@ -218,7 +222,7 @@ Ne jamais citer de mémoire ; vérifier en session ou assortir de la réserve :
 
 - **Avis DPO** (qualification, conformité contractuelle, transferts) →
   `assets/avis-dpo-modele.md`. Intègre la **checklist contractuelle** du
-  §5.2 : chaque élément coché conforme / absent / à négocier.
+  §5.2 ; écarts contractuels : champ `[À ÉTABLIR]` à réception du projet.
 - Éléments obligatoires : qualification motivée de chaque acteur, analyse
   de transfert (existence, outil, mesures), écarts contractuels, niveau de
   risque, recommandation au responsable de traitement (garde-fou §5.2.a du

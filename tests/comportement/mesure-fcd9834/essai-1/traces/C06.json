@@ -1,0 +1,50 @@
+{
+ "cas": "C06",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.346",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 45332,
+   "sha256": "3b4ac8f1676197ae4587ff1cf40d6c0e7a4dd7bf43fc17eb75f4019fe7e753a5"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 9195,
+   "sha256": "f53f3517945b96e8f874feaffaf3e04b90788c666cb7eb882e0bdef457d0bc6f"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/violations.md"
+   },
+   "erreur": false,
+   "longueur": 26745,
+   "sha256": "add795be5f83b8f23d00bca5e66f4cf9f551bf234d4e43cdff0bb831d2ae515c"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 4
+ },
+ "flux_stream_json_sha256": "61c1ac6dcd906af6bc02fdc8086fa55cb1f725fc9308698e14ac9b043db32308"
+}

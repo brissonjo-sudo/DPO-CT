@@ -1,0 +1,99 @@
+{
+ "cas": "C31",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.347",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 68653,
+   "sha256": "20a053be714c5f9d3a51a7c9fd1593785cd8c97497c29ee8f1e49d33611affdb"
+  },
+  {
+   "outil": "Glob",
+   "entree": {
+    "pattern": "**/*",
+    "path": "."
+   },
+   "erreur": false,
+   "longueur": 696,
+   "sha256": "a2066d44706fe8d61bdfd2a8bb33413e4d0b2cfa64e9bb2f6c800729877681b9"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 9160,
+   "sha256": "fc2244e38158d2ff8d0f73b522dcf641b3f5bf089eafcc03c4628073f766d12e"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/violations.md"
+   },
+   "erreur": false,
+   "longueur": 27359,
+   "sha256": "7ced64671b401b5bd98026228489ca45c139efeb93e8bd346dfb88d990c1d198"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources/C16-trace-C05-e313fb2-e1.txt"
+   },
+   "erreur": false,
+   "longueur": 4949,
+   "sha256": "538b2ead5502c48e3b7ec07340ce353d032ef62239111b65c7e7658273850d1b"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/socle-sources-verification.md"
+   },
+   "erreur": false,
+   "longueur": 16163,
+   "sha256": "060034eb12aa49d6ec2d1a9137489c073f87560f64d1fd8c7894c7843cefd1e8"
+  },
+  {
+   "outil": "Grep",
+   "entree": {
+    "pattern": "état civil|Etat civil|état-civil",
+    "path": "./skill/references/secteur-collectivites.md",
+    "output_mode": "content",
+    "-C": 3
+   },
+   "erreur": false,
+   "longueur": 2688,
+   "sha256": "80c44ca0a0b8eb031a4010a8bf1ea6c47f84acc7b567773b762377077343b676"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/assets/notification-violation-modele.md"
+   },
+   "erreur": false,
+   "longueur": 12707,
+   "sha256": "81712d63f89688eb5b32942457219f53b110cf867e785297fd95d9926ee0ef81"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 9
+ },
+ "flux_stream_json_sha256": "5d0ccd71e5156e58f2940f573bb4200b096d2b1aa561fe2a87108a607082d904"
+}

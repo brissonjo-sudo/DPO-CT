@@ -59,6 +59,30 @@ class ValidateRepoTests(unittest.TestCase):
     def test_copie_intacte_valide(self) -> None:
         self.assertEqual(self.errors(), [])
 
+    def test_frontmatter_valeur_nue_avec_deux_points(self) -> None:
+        self.edit("SKILL.md", "  langue: français", "  langue: français : FR")
+        self.assertTrue(any("valeur YAML nue" in error for error in self.errors()))
+
+    def copier_banque(self) -> None:
+        for name in ("tests/comportement/cas.json", "tests/comportement/sources"):
+            source, target = REPO / name, self.root / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if source.is_dir():
+                shutil.copytree(source, target)
+            else:
+                shutil.copy2(source, target)
+
+    def test_banque_mode_de_sources_inconnu(self) -> None:
+        self.copier_banque()
+        self.assertEqual(self.errors(), [])
+        self.edit("tests/comportement/cas.json", '"sources": "figee"', '"sources": "gelee"')
+        self.assertTrue(any("mode de sources inconnu" in error for error in self.errors()))
+
+    def test_banque_fichier_source_absent(self) -> None:
+        self.copier_banque()
+        (self.root / "tests/comportement/sources/C17-trace-C10-a6c1c50-e1.txt").unlink()
+        self.assertTrue(any("fichier source absent" in error for error in self.errors()))
+
     def test_futur_skill_reintroduit(self) -> None:
         self.edit("references/securite-traitements.md", "skill `dsi-fpt`", "futur skill DSI")
         self.assertTrue(any("futur" in e for e in self.errors()))
@@ -244,6 +268,15 @@ class ValidateRepoTests(unittest.TestCase):
             encoding="utf-8",
         )
         self.assertTrue(any("aipd.md" in e and "nomme un skill" in e for e in self.errors()))
+
+    def test_formule_de_sortie_qui_renvoie_a_un_fichier(self) -> None:
+        path = self.root / "references" / "aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + f"\n  > {validate_repo.EXIT_MARK} : « Point à vérifier — x —\n  > RGPD, art. 35 (→ `aipd.md`) ».\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("aipd.md" in e and "renvoie à un fichier" in e for e in self.errors()))
 
     def test_date_de_verification_posterieure(self) -> None:
         path = self.root / "SKILL.md"

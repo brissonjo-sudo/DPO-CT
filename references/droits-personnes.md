@@ -68,7 +68,7 @@ le 2026-12-10 : à relire en session avant usage.
 - **Régime** : RGPD ou Police-Justice (fichier PM, vidéoverbalisation) ?
   Modalités d'exercice des droits en titre III : §5.9. Vidéoprotection :
   §5.10. Revérifier en session (STOP RÉGIME).
-  > Sortie sans texte reçu : « Point à vérifier — titre III : exercice direct de l'accès et voie indirecte — loi 78-17, art. 105 à 109 ; STOP RÉGIME (`SKILL.md` §5.2.b) ».
+  > Sortie sans texte reçu : « Point à vérifier — titre III : exercice direct de l'accès et voie indirecte — loi 78-17, art. 105 à 109 ». STOP RÉGIME en tête (`SKILL.md` §5.2.b).
 - **Responsable de traitement** : commune, CCAS, EPCI, État (état civil,
   élections) ? La réponse en dépend.
 - **Réception** : date, canal et service qui ont reçu la demande ?
@@ -78,7 +78,7 @@ le 2026-12-10 : à relire en session avant usage.
 - **Traitement visé** : base légale, statut d'archive publique.
   > Sortie sans texte reçu : « Point à vérifier — incidence de la base légale et du statut d'archive publique sur l'opposition, la portabilité et l'effacement — RGPD, art. 17, 20 et 21 ; code du patrimoine, à identifier en session ».
 - Demande **manifestement infondée ou excessive** (répétitive) ?
-  > Sortie sans texte reçu : « Point à vérifier — titre III : exercice direct de l'accès, voie indirecte, demande infondée ou abusive — loi 78-17, art. 105 à 109 ; STOP RÉGIME (`SKILL.md` §5.2.b) ».
+  > Sortie sans texte reçu : « Point à vérifier — titre III : exercice direct de l'accès, voie indirecte, demande infondée ou abusive — loi 78-17, art. 105 à 109 ». STOP RÉGIME en tête (`SKILL.md` §5.2.b).
 
 ---
 
@@ -178,13 +178,17 @@ LEGIARTI000037817698, art. 104 à 111 dans l'ordre) : à relire en session
 avant citation. Afficher le STOP RÉGIME dès qu'un fichier PM est visé.
 
 ### 5.10 Personnes filmées par un système de vidéoprotection
+Alerte : existence des images et durée de conservation `[À ÉTABLIR]`, à
+vérifier auprès du responsable de traitement ; l'alerte ne présume aucune
+conséquence (ni destruction, ni échéance).
+
 **Information du public par un système de vidéoprotection** — CSI,
 art. **R. 253-6** (LEGIARTI000048476439).
 > Sortie sans texte reçu : « Point à vérifier — information du public par un système de vidéoprotection — code de la sécurité intérieure, art. R. 253-6 (LEGIARTI000048476439) ».
 Qualifier d'abord le régime
 **finalité par finalité** (`analyse-situation.md` §2), puis :
-- **titre II** (RGPD) : droits des personnes filmées et restriction de
-  l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52
+- **titre II** (RGPD) : droits des personnes filmées, dont le droit d'obtenir
+  une copie, et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52
   (LEGIARTI000037823118) ;
   > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre II et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52 (LEGIARTI000037823118) ».
 - **titre III** (Police-Justice) : droits des personnes filmées et motifs de
@@ -201,6 +205,8 @@ Qualifier d'abord le régime
 - **images déjà détruites** au terme de la durée de conservation : voir
   l'accès au §5.2.
   > Sortie sans texte reçu : « Point à vérifier — accès à des images déjà détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ».
+- **protection des tiers filmés** — RGPD, art. 15.4 ; CSI.
+  > Sortie sans texte reçu : « Point à vérifier — modalités de protection des tiers filmés — RGPD, art. 15.4 ; CSI ».
 - **éléments pour retrouver les images** (date, heure, lieu, description) :
   champs `[À ÉTABLIR]` remplis avec ce que la demande contient déjà ; aucune
   phrase sur ce que la personne donne, doit ou peut fournir.
@@ -215,7 +221,7 @@ Autorisation et doctrine d'emploi du système → **BASCULE vers `dpm-fpt`**
 
 | Étape | Acteur | Échéance | Point de contrôle |
 |---|---|---|---|
-| Réception + horodatage | Service de réception → DPO | Immédiat | Circuit interne formalisé |
+| Réception | — | — | date, canal, service : faits `[À ÉTABLIR]` |
 | Vérification d'identité / mandat | DPO | Effet sur le délai (art. 12.6) | Voir §5.6 |
 | Instruction | DPO + service métier | Délai d'instruction (art. 12.3) | Limites du droit en contexte public |
 | Prolongation éventuelle | Responsable de traitement | Conditions de la prolongation (art. 12.3) | Motivation (art. 12.3) |
@@ -268,7 +274,7 @@ Vérifier la source officielle avant de conclure sur :
 - **Régime applicable à un fichier Police-Justice** — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698).
   > Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) ».
 - **Statut du CCAS** — code de l'action sociale et des familles.
-  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ; `references/secteur-collectivites.md` ».
+  > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ».
 
 ---
 
@@ -299,7 +305,7 @@ Vérifier la source officielle avant de conclure sur :
   motivée, occultation des tiers, voies de recours en cas de refus (RGPD,
   art. 12.4), signataire de la réponse (garde-fou §5.2.a du `SKILL.md`).
   Sortie externe : revue humaine obligatoire avant envoi (`SKILL.md` §8).
-  > Sortie sans texte reçu : « Point à vérifier — contenu obligatoire de la réponse à une demande d'exercice de droits — RGPD, art. 12.4 ; garde-fou §5.2.a du `SKILL.md` ».
+  > Sortie sans texte reçu : « Point à vérifier — contenu obligatoire de la réponse à une demande d'exercice de droits — RGPD, art. 12.4 ».
 - **Mention d'information** (deux niveaux) →
   `assets/mention-information-modele.md`. Revue humaine avant publication.
 

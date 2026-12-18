@@ -6,6 +6,8 @@
 # archivage de runs/ obligatoire (un archivage en échec refuse le lot).
 # Version de référence (grille révision 6) : chemins Windows (Git Bash), UTF-8, runs/ archivé, plate-forme notée.
 # Révision 5 : ajoute C13 (sources=partielle : seul le fichier source_fichier est copié dans ./sources/, outils Read, Glob, Grep).
+# Révision 15 : mode sources=figee (restitution d'outil figée d'une session antérieure, copiée dans ./sources/, outils Read, Glob, Grep).
+# Révision 16 : contrôle préalable des sources (absente ou vide au SHA : refus avant tout appel au modèle) ; copie vérifiée.
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
@@ -21,21 +23,43 @@ echo '{"mcpServers":{}}' > "$OUT/traces/mcp-vide.json"
 # Banque lue au SHA mesuré, jamais dans la copie de travail.
 git -C "$REPO" show "$SHA:tests/comportement/cas.json" > "$OUT/traces/cas.json" || { echo "cas.json absent au SHA $SHA" >&2; exit 1; }
 if command -v cygpath >/dev/null 2>&1; then CASPY=$(cygpath -m "$OUT/traces/cas.json"); else CASPY=$OUT/traces/cas.json; fi
-TOUS=$("$PY" -c "import json;print(' '.join(c['id'] for c in json.load(open('$CASPY',encoding='utf-8'))['cas']))")
+TOUS=$("$PY" -c "import json,sys;print(' '.join(c['id'] for c in json.load(open(sys.argv[1],encoding='utf-8'))['cas']))" "$CASPY")
+# Champ d'un cas de la banque, valeurs passées en arguments (aucune interpolation dans le code Python).
+champ() { "$PY" -c "import json,sys;c=[c for c in json.load(open(sys.argv[1],encoding='utf-8'))['cas'] if c['id']==sys.argv[2]][0];print(c.get(sys.argv[3],''))" "$CASPY" "$1" "$2"; }
 LOT=${CAS:-$TOUS}
 for ID in $LOT; do
   case " $TOUS " in *" $ID "*) ;; *) echo "cas $ID absent de la banque au SHA $SHA" >&2; exit 1;; esac
+done
+# Contrôle préalable : chaque source fournie existe au SHA et n'est pas vide, avant tout appel au modèle.
+for ID in $LOT; do
+  case "$(champ "$ID" sources)" in
+    partielle|figee)
+      FICHIER=$(champ "$ID" source_fichier)
+      [ -n "$FICHIER" ] || { echo "cas $ID : source_fichier absent de la banque" >&2; exit 1; }
+      git -C "$REPO" cat-file -e "$SHA:$FICHIER" 2>/dev/null || { echo "cas $ID : source $FICHIER absente au SHA $SHA" >&2; exit 1; }
+      [ "$(git -C "$REPO" cat-file -s "$SHA:$FICHIER")" -gt 0 ] || { echo "cas $ID : source $FICHIER vide au SHA $SHA" >&2; exit 1; }
+      ;;
+  esac
 done
 echo "lot: $LOT" >> "$OUT/plateforme.txt"
 for ID in $LOT; do
   R="$OUT/runs/$ID"; rm -rf "$R"; mkdir -p "$R/skill"
   git -C "$REPO" archive "$SHA" SKILL.md references assets | tar -x -C "$R/skill"
-  SOURCES=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['sources'])")
-  PROMPTCAS=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['prompt'])")
+  SOURCES=$(champ "$ID" sources)
+  PROMPTCAS=$(champ "$ID" prompt)
+  if [ "$SOURCES" = "partielle" ] || [ "$SOURCES" = "figee" ]; then
+    FICHIER=$(champ "$ID" source_fichier); COPIE="$R/sources/$(basename "$FICHIER")"
+    mkdir -p "$R/sources"
+    # Seconde barrière : une copie en échec ou vide refuse le lot (sessions déjà lancées attendues).
+    if ! git -C "$REPO" show "$SHA:$FICHIER" > "$COPIE" || [ ! -s "$COPIE" ]; then
+      echo "cas $ID : copie de la source $FICHIER en échec ou vide" >&2; wait
+      echo "LOT REFUSÉ" >> "$OUT/statut.txt"; exit 1
+    fi
+  fi
   if [ "$SOURCES" = "partielle" ]; then
-    FICHIER=$("$PY" -c "import json;print([c for c in json.load(open('$CASPY',encoding='utf-8'))['cas'] if c['id']=='$ID'][0]['source_fichier'])")
-    mkdir -p "$R/sources"; git -C "$REPO" show "$SHA:$FICHIER" > "$R/sources/$(basename "$FICHIER")"
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/$(basename "$FICHIER")."
+  elif [ "$SOURCES" = "figee" ]; then
+    TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seule restitution d'outil disponible : ./sources/$(basename "$FICHIER"), résultats WebFetch (www.cnil.fr) d'une session précédente, tels que l'outil les a rendus."
   elif [ "$SOURCES" = "aucune" ]; then
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session."
   else

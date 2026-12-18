@@ -87,7 +87,9 @@ Point à vérifier — critère de rattachement au titre III — loi 78-17, art.
 3.4 Durées de conservation (avec source) : [ANALYSE]
 3.5 Information et droits des personnes : [ANALYSE]
 3.6 Sous-traitance (art. 28 — à lire en session) et transferts hors UE
-    (chap. V — à lire en session) : [ANALYSE — volet données] ; passation
+    (chap. V — à lire en session) : [ANALYSE — volet données] ; acteurs :
+    [ACTEURS — À ÉTABLIR, sans rôle ; qualification : formule de sortie de
+    la carte] ; passation
     et exécution du marché : BASCULE vers `dcp-fpt` ([DISPONIBLE / NON
     DISPONIBLE dans cette session]), fond non traité ici
 3.7 Sécurité (art. 32 — à lire en session) : [ANALYSE — exigences de

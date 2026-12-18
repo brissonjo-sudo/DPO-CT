@@ -1,7 +1,7 @@
 ---
 tags: [skill/dpo-ct, index]
-version: 0.2.6
-date: 2026-12-11
+version: 0.2.7
+date: 2026-12-12
 ---
 
 # Index — skill `dpo-ct`

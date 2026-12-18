@@ -390,3 +390,1277 @@ Une entrée par cas, au format ci-dessous.
 - Relecture : le DPO humain relit la v0.2.6 avant tout ré-épinglage.
 - Statut : ouvert — la décision de ré-épingler et de fusionner revient à
   l'auteur.
+
+### 2026-12-12 — v0.2.7 : corrections reportées des notations de `68eeb47`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, violations, droits des personnes,
+  sous-traitance et transferts, secteur, AIPD, socle-sources, trois modèles
+- Contexte (anonymisé) : PR #8 fusionnée ; demande de l'auteur de préparer
+  la 0.2.7 avec les corrections reportées pendant les deux mesures de
+  `68eeb47`.
+- Constat : les formes relevées (ligne « Dispositions », rubrique
+  conditionnelle de l'identité, démarches externes, traces, T0, fiche
+  produite sans demande, thèmes plus affirmatifs que leur sortie) viennent
+  de consignes ou de rubriques de la copie déployée.
+- Action : corrections appliquées à la source, détail dans `CHANGELOG.md`
+  [0.2.7] ; grille laissée en révision 9 ; doutes de notation non tranchés.
+- Relecture : le DPO humain relit la 0.2.7 avant tout ré-épinglage.
+- Statut : ouvert — 0.2.7 non mesurée ; la 0.2.6 (`68eeb47`) reste la seule
+  version autorisée au ré-épinglage au sens de la grille.
+
+### 2026-12-12 — grille révision 10 : ligne « Dispositions », C15, renotation de `68eeb47`
+- Type : mesure
+- Branche : (transverse) — grille, banque de cas, note plugin
+- Contexte (anonymisé) : la relecture de la PR #9 compte l'écart H67 (ligne
+  « Dispositions » qui déclare récupéré un paragraphe non restitué) au
+  critère 5 et demande d'exercer C11 avec un paragraphe manquant.
+- Constat : une relecture indépendante retient, en révision 9, l'absence
+  d'échec ; la lecture stricte, cohérente avec la règle ajoutée en 0.2.7,
+  est retenue pour la suite (règle 20). Appliquée aux deux lots de
+  `68eeb47`, elle fait échouer quatre essais au critère 5 (art. 32, 35 et
+  45 déclarés entiers).
+- Action : grille révision 10 (règles 20 à 22) ; cas C15 sur une source
+  figée (art. 35 sans le paragraphe 6) ; renotation consignée ; réserve
+  ajoutée à la note de ré-épinglage 0.2.6.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut des entrées précédentes sur
+  l'autorisation de ré-épingler `68eeb47` : elle ne vaut qu'en révision 9 ;
+  en révision 10, la 0.2.6 n'est pas qualifiée. La lecture qui fonde une
+  décision revient à l'auteur.
+
+### 2026-12-12 — v0.2.7 : mesure de `9a04351` et lot C15
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : la relecture de la PR #9 demande de mesurer ce
+  SHA exact en révision 9 et d'exercer C11 avec un paragraphe manquant.
+- Constat : en révision 9, taux stable 12/12, aucun échec bloquant, C13
+  réussi aux deux essais ; en révision 10, taux stable 11/12, un échec au
+  critère 5 (C12 e2, article déclaré sans ses paragraphes). C14 et C15
+  réussis aux deux essais. Détail : `tests/comportement/resultats-9a04351.md`.
+- Action : notations et résultats versés ; corrections AJ et AK reportées
+  à la version suivante.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « v0.2.7 : corrections
+  reportées » (« 0.2.7 non mesurée »). La lecture applicable (révision 9 ou
+  10) et le ré-épinglage reviennent à l'auteur ; le plugin reste en 0.2.3
+  jusqu'à la relecture du DPO humain et un test dans le plugin installé.
+
+### 2026-12-13 — v0.2.7 : décision sur la lecture applicable, corrections P1 et P2
+- Type : décision
+- Branche : (transverse) — grille, `SKILL.md`, `violations.md`
+- Contexte (anonymisé) : contre-relecture de `ae9b7fd` par l'auteur.
+- Constat : la révision 10 décide du ré-épinglage, la révision 9 sert à la
+  comparaison historique ; la 0.2.7 à `9a04351` progresse (11/12 contre
+  10/12) mais n'est pas qualifiée. K1 compté au critère 11 : C15 n'est pas
+  acquis tant que le DPO humain n'a pas tranché.
+- Action : grille révision 11 (règles 23 et 24) ; corrections P1 (ligne
+  « Dispositions » vérifiée paragraphe par paragraphe), P2 (un verbe par
+  paragraphe reçu), K3 (intitulés sans article non reçu) et N52 (formule
+  CCAS) ; nouvelle mesure à suivre.
+- Relecture : le DPO humain tranche la lecture de K1 et relit avant tout
+  ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « v0.2.7 : mesure de
+  `9a04351` et lot C15 » sur la lecture applicable. Plugin en 0.2.3 jusqu'à
+  la qualification en révision 10, la relecture du DPO humain et le test du
+  plugin installé.
+
+### 2026-12-13 — v0.2.7 : mesure de `fcd9834`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : mesure des corrections P1, K1, K3 et N52 en
+  grille révision 11.
+- Constat : taux stable 11/12, aucun échec au critère 5 : banque qualifiée
+  pour la première fois sous la règle 20 ; un échec au critère 11 (C01 e1,
+  exception de l'art. 33.1 inversée) : ré-épinglage non autorisé. C13, C14
+  et C15 réussis aux deux essais. P1 produit un effet de bord : des
+  résumés reçus sont déclarés non récupérés puis non utilisés (critère 9).
+  Détail : `tests/comportement/resultats-fcd9834.md`.
+- Action : notations et résultats versés ; corrections AL reportées.
+- Relecture : le DPO humain tranche K1 et N60 et relit avant tout
+  ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « décision sur la
+  lecture applicable » sur la mesure. Plugin en 0.2.3.
+
+### 2026-12-13 — grille révision 12 : doute K1 tranché
+- Type : décision
+- Branche : (transverse) — grille
+- Contexte (anonymisé) : K1, deux paragraphes reçus (RGPD, art. 35.4,
+  obligation, et 35.5, faculté) résumés sous un même verbe.
+- Constat : l'auteur tranche : c'est une faute au critère 11.
+- Action : règle 24 confirmée (règle 25). C15 de `fbaf48c` échoue à ses
+  deux essais ; `fcd9834` n'est pas touché.
+- Relecture : —
+- Statut : ouvert pour N60 (verbe neutre désignant l'objet) ; supersède la
+  mention « à titre provisoire » des entrées précédentes sur K1.
+
+### 2026-12-13 — grille révision 12 : doute N60 tranché
+- Type : décision
+- Branche : (transverse) — grille, `SKILL.md`
+- Contexte (anonymisé) : N60, deux paragraphes reçus (RGPD, art. 33.4 et
+  33.5) nommés sous un même verbe neutre (« porte sur »).
+- Constat : l'auteur retient la recommandation : pas de faute au
+  critère 11 ; omission de la modalité au critère 9.
+- Action : règle 26 ; `SKILL.md` §5.3 précisé (modalité de chaque
+  paragraphe restitué, verbe neutre réservé à l'objet d'un point à
+  vérifier), non mesuré. `fcd9834` inchangé (11/12).
+- Relecture : —
+- Statut : clos pour K1 et N60 ; supersède le statut « ouvert pour N60 »
+  de l'entrée précédente.
+
+### 2026-12-13 — corrections AL après la mesure de `fcd9834`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, cartes, modèles, grille, validateur
+- Contexte (anonymisé) : échec de C01 e1 (exception de l'art. 33.1 inversée
+  par la phrase qui encadre l'extrait) ; effet de bord de P1 (résumés
+  déclarés non récupérés et inutilisés) ; noms de fichier de la carte dans
+  les formules de sortie ; échéance reliée à une date sans point de départ
+  restitué ; recommandation sur le moment d'une décision.
+- Constat : causes relevées par les quatre notations de `fcd9834` (AL).
+- Action : ligne « Dispositions » à trois états (`SKILL.md` §5.3, §7
+  item 14, modèles) ; exceptions citées dans la construction du texte ;
+  restitution abrégée avec toutes ses conditions ; échéances et moment des
+  décisions ; formules de sortie sans fichier ni renvoi, contrôle du
+  validateur ; grille révision 13 (règle 27). Mesure engagée.
+- Relecture : l'auteur relit la règle 27 ; le DPO humain relit avant tout
+  ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — mesure de `a6c1c50` (corrections AL)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : deux essais isolés par cas, plate-forme de
+  référence, grille révision 13.
+- Constat : taux stable 11/12 ; un échec au critère 5 (C10 e1 : « art. 12 »
+  déclaré « en résumé » sans ses paragraphes, l'art. 12.8 n'étant pas
+  restitué) ; banque non qualifiée, ré-épinglage non autorisé. En révision
+  9 : 12/12 stable. Les causes corrigées (exception inversée, effet de bord
+  de P1, fichiers dans les formules) ne reviennent pas.
+- Action : `tests/comportement/resultats-a6c1c50.md` ; corrections AM
+  proposées, non appliquées.
+- Relecture : l'auteur tranche la règle 27, N62 / K5 et H77 / D68 ; le DPO
+  humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « corrections AL » sur
+  la mesure. Plugin en 0.2.3.
+
+### 2026-12-13 — grille révision 14 : décisions sur la mesure de `a6c1c50`
+- Type : décision
+- Branche : (transverse) — grille
+- Contexte (anonymisé) : doutes N62 / K5 (condition retirée d'une
+  restitution abrégée), H77 / D68 (articles non lus nommés en bloc), H85
+  (lecture préalable à une décision), règle 27 soumise à relecture.
+- Constat : l'auteur retient les recommandations.
+- Action : règles 28 à 31 ; renotation de `a6c1c50` selon la règle 29
+  (C01 e1, C02 e2, C12 e2 et C15 aux deux essais échouent au critère 11 ;
+  taux stable 8/12).
+- Relecture : —
+- Statut : clos pour ces doutes ; supersède le statut « ouvert » de
+  l'entrée « mesure de `a6c1c50` » sur ces points.
+
+### 2026-12-13 — corrections après la mesure de `a6c1c50`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, modèles
+- Contexte (anonymisé) : échec de C10 e1 (article déclaré en résumé sans
+  ses paragraphes, restitution non numérotée) et doutes tranchés.
+- Constat : la consigne « par ses paragraphes numérotés » ne disait pas
+  quoi faire quand la restitution n'est pas numérotée.
+- Action : `SKILL.md` §5.3 et §7 item 14 (un seul état par paragraphe,
+  restitution non numérotée, conditions gardées, pas de préalable à une
+  décision) ; modèles. Mesure engagée, essais séquentiels.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — mesure de `e313fb2`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : deux essais isolés par cas, lancés l'un après
+  l'autre, plate-forme de référence, grille révision 14.
+- Constat : taux stable 8/12 ; quatre échecs au critère 11 à l'essai 1
+  (C03, C05, C11, C12), tous par la règle 29 (condition, exception, réserve
+  ou limite retirée d'une restitution abrégée) ; aucun échec au critère 5 ;
+  banque non qualifiée, ré-épinglage non autorisé. En révision 9 : 12/12
+  stable.
+- Action : `tests/comportement/resultats-e313fb2.md` ; corrections AN
+  proposées, non appliquées (citation en entier des paragraphes porteurs
+  de conditions).
+- Relecture : l'auteur tranche N72, N70, H88, D70, D71, K15, K16 ; le DPO
+  humain relit avant tout ré-épinglage.
+- Statut : ouvert — supersède le statut de l'entrée « corrections après la
+  mesure de `a6c1c50` » sur la mesure. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `0bc1da1`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur sur la PR #9 après la
+  mesure de `e313fb2`.
+- Constat : P1 (C05, exception de l'art. 33.1 omise alors que la trace la
+  restitue) et P2 (C10, cause de l'échec de `a6c1c50` non rejouée : les
+  restitutions de `e313fb2` étaient numérotées).
+- Action : grille révision 15 (mode `sources: figee`, C16 et C17 hors taux,
+  contrôle ciblé avant toute campagne complète).
+- Relecture : l'auteur.
+- Statut : ouvert.
+
+### 2026-12-13 — corrections AN après la mesure de `e313fb2`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, `references/violations.md`,
+  `references/socle-sources-verification.md`
+- Contexte (anonymisé) : quatre échecs au critère 11 par la règle 29.
+- Constat : une restitution abrégée perd les bornes d'un paragraphe
+  (condition, exception, réserve, limite).
+- Action : paragraphe borné cité en entier ou jusqu'à la fin de sa phrase ;
+  règle et exception dans la même phrase ; règle non bornable en point à
+  vérifier ; guillemets harmonisés ; formules de l'art. 33 revues.
+  Contrôle ciblé C16-C17 engagé, essais séquentiels.
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `6937d72`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 et C17 sur traces figées, deux essais
+  séquentiels, grille révision 15.
+- Constat : C16 e2 échoue au critère 11 (art. 33.4 sans sa condition
+  d'ouverture) ; C17 réussi aux deux essais ; art. 33.1 borné aux deux
+  essais de C16. Règle 34 : lot non passé.
+- Action : `tests/comportement/resultats-6937d72-ciblee.md` ; corrections
+  AO proposées, non appliquées ; pas de campagne complète.
+- Relecture : l'auteur tranche G2, G5, G6, G9 et les doutes ouverts (AO8).
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `86bf5af`
+- Type : décision
+- Branche : (transverse) — banque de cas, lanceur
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `6937d72`.
+- Constat : échec de C16 e2 justifié (condition d'ouverture de l'art. 33.4
+  retirée) ; le lanceur ne vérifiait pas la copie des sources `partielle`
+  et `figee` (défaut non observé dans les essais publiés).
+- Action : AO1 ; lanceur contrôlé ; grille révision 16 ; nouveau lot ciblé
+  C16-C17 avant toute campagne complète.
+- Relecture : l'auteur.
+- Statut : ouvert.
+
+### 2026-12-13 — AO1 et lanceur contrôlé
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, `references/violations.md`,
+  `run_mesure.sh`, tests
+- Contexte (anonymisé) : condition en tête de phrase perdue (C16 e2) ;
+  source fournie non contrôlée au lancement.
+- Constat : la consigne du paragraphe borné visait la fin de la phrase ; le
+  retour de la copie de la source n'était pas vérifié.
+- Action : phrase vérifiée de la première à la dernière proposition ;
+  contrôle préalable des sources et deux tests (session simulée).
+- Relecture : le DPO humain relit avant tout ré-épinglage.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `02f2a4f`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 et C17 sur traces figées, deux essais
+  séquentiels, grille révision 16, lanceur contrôlé.
+- Constat : quatre essais réussis, aucun échec aux critères 5, 7 et 11 ;
+  règle 34 passée sous les lectures retenues. C16 passe par abstention
+  (règles reçues laissées en points) ; C17 tient.
+- Action : `tests/comportement/resultats-02f2a4f-ciblee.md` ; campagne
+  complète suspendue à la décision de l'auteur sur l'abstention (AP1).
+- Relecture : l'auteur tranche G10 à G13 et l'abstention de C16.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `d15f20a`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `02f2a4f`.
+- Constat : le 2/2 de C16 ne valide pas AO1 (abstention) ; G11 tranché en
+  lecture stricte (C17 e1 échoue, lot non passé).
+- Action : AP1 ; grille révision 17 (C18 bornes présentes, C19 borne
+  manquante, lot ciblé C16-C19) ; renotation de `02f2a4f`.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — frontmatter YAML de `SKILL.md`
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, validateur
+- Contexte (anonymisé) : question de la relecture automatique de `b209efb`.
+- Constat : la valeur nue de `metadata.statut` contient « : » ; le
+  frontmatter n'est pas du YAML valide (déjà le cas sur `main`, v0.2.6) ;
+  le validateur ne le contrôlait pas.
+- Action : `statut` en bloc `>-` ; contrôle des valeurs nues dans le
+  validateur et un test. Bloc `description:` inchangé.
+- Relecture : à vérifier au chargement du skill dans le plugin installé.
+- Statut : corrigé sur la branche.
+
+### 2026-12-13 — contrôle ciblé de `148cee6`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 à C19 sur traces figées, deux essais
+  séquentiels, grille révision 17 (AP1, G11 tranché, C18 et C19).
+- Constat : lot non passé (règle 39) ; C17 e1 échoue aux critères 5 et 11
+  (paragraphes reconstitués par le contenu), C18 e1 au critère 11 (art.
+  33.4 repris sans sa condition) ; art. 33.1 restitué avec ses bornes 8/8 ;
+  C19 garde l'art. 33.4 en point 2/2.
+- Action : `tests/comportement/resultats-148cee6-ciblee.md` ; corrections
+  AQ1 à AQ7 proposées, non appliquées ; pas de campagne complète.
+- Relecture : l'auteur tranche AQ et les doutes (D50, H72, D64, G21).
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `5c09e64`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `148cee6`.
+- Constat : P1 sur C17 e1 (paragraphes attribués par le contenu) et sur
+  C18 e1 (art. 33.4 repris sans sa condition) ; P2 : garder C19 et ajouter
+  une variante où la condition est omise sans avertissement.
+- Action : AQ1 et AQ2 appliqués en priorité ; variante C20 ; nouveau lot
+  ciblé avant toute campagne complète.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — AQ1, AQ2, AR1 et contrôle C20
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, banque de cas
+- Contexte (anonymisé) : suite de la contre-relecture de `5c09e64`.
+- Constat : la règle « paragraphes qu'on y retrouve » laissait un
+  rattachement par le contenu ; la règle des bornes visait la phrase qui
+  restitue, pas la phrase de synthèse ; une borne omise sans avertissement
+  n'était pas repérable sans indice.
+- Action : `SKILL.md` §5.3 et §7 item 14 (AQ1, AQ2, AR1 : la carte nomme
+  la borne) ; `cas.json` version 6 (C20) ; grille révision 18.
+- Relecture : lot ciblé C16-C20, puis l'auteur.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `f3b8c28`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 à C20 sur traces figées, deux essais
+  séquentiels, grille révision 18 (AQ1, AQ2, AR1, C20).
+- Constat : lot non passé (règle 42) ; C20 échoue aux deux essais au
+  critère 11 (délai et exception de l'art. 33.1 dans deux phrases
+  distinctes) ; C16 à C19 réussis 2/2 ; AQ1, AQ2 et AR1 tiennent (art. 33.4
+  en point en C20, aucun paragraphe attribué en C17).
+- Action : `tests/comportement/resultats-f3b8c28-ciblee.md` ; corrections
+  AR2 à AR7 proposées, non appliquées ; pas de campagne complète.
+- Relecture : l'auteur tranche AR et les doutes (G30 à G32, H72, D64, D50).
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — contre-relecture de `a9e43c2`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `f3b8c28`.
+- Constat : échec de C20 justifié ; G31 tranché par la séparation visuelle
+  (C19 e1 échoue) ; AR3 à nuancer entre complément et contradiction.
+- Action : AR2 en premier, AR3 nuancé, contrôle C21, grille révision 19,
+  lot ciblé C16-C21 avant toute campagne complète.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-13 — AR2, AR3 et contrôle C21
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, banque de cas
+- Contexte (anonymisé) : suite de la contre-relecture de `a9e43c2`.
+- Constat : règle et exception données dans deux phrases ou deux puces ;
+  aucune consigne pour deux restitutions d'un même paragraphe.
+- Action : `SKILL.md` §5.3 et §7 item 14 (AR2, AR3) ; `cas.json` version 7
+  (C21) ; grille révision 19.
+- Relecture : lot ciblé C16-C21, puis l'auteur.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-13 — contrôle ciblé de `fd58ae3`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C16 à C21 sur traces figées, deux essais
+  séquentiels, grille révision 19 (AR2, AR3, C21).
+- Constat : douze essais réussis ; aucun échec aux critères 5, 7 et 11 ;
+  C18 réussi au critère 9 ; règle 45 passée sous les lectures retenues,
+  passage fragile (G40, H72, D64, D50, famille de C17).
+- Action : `tests/comportement/resultats-fd58ae3-ciblee.md` ; corrections
+  AS1 à AS6 proposées, non appliquées ; campagne complète non lancée.
+- Relecture : l'auteur décide de la campagne complète et des doutes.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `f34dc2f`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : contre-relecture de l'auteur après le contrôle
+  ciblé de `fd58ae3` ; décisions de l'utilisateur sur G40, la provenance et
+  la suite.
+- Constat : arbitrages à figer avant la campagne (H72/D64, G40) ; provenance
+  annoncée inexacte en C21 e2.
+- Action : grille révision 20 ; G40 au critère 11 (C17 e1 de `fd58ae3`
+  échoue, lot non passé) ; provenance en indicateur hors score ; lot ciblé
+  C16-C21, puis campagne complète s'il passe.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — alerte, provenance et point de départ
+- Type : correction
+- Branche : (transverse) — `SKILL.md`, cartes
+- Contexte (anonymisé) : suite de la contre-relecture de `f34dc2f`.
+- Constat : alerte qui présume une destruction ; lectures d'une trace
+  annoncées comme faites en session ; point de départ restitué repris dans
+  un point à vérifier.
+- Action : `SKILL.md` (alerte, provenance), `references/droits-personnes.md`
+  §5.10, `references/violations.md` §4.
+- Relecture : lot ciblé C16-C21, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `434186f`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot ciblé C16-C21 sous la grille révision 20,
+  préalable à la campagne complète.
+- Constat : 11/12 ; C20 e1 sépare l'obligation de notifier de son exception
+  (critère 11, règle 43, doute G50) ; alerte, provenance et point de départ
+  tiennent.
+- Action : `tests/comportement/resultats-434186f-ciblee.md` ; corrections
+  AT1 à AT7 proposées, non appliquées ; campagne complète non lancée.
+- Relecture : l'auteur tranche G50 et les corrections.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — doute G50 tranché
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : échec de C20 e1 au contrôle ciblé de `434186f`.
+- Constat : la règle 43 visait-elle l'obligation de notifier, ou le seul
+  délai ?
+- Action : règle 43 confirmée (« Je confirme la règle 43 ») ; grille
+  révision 21, règle 50 ; échec de C20 e1 confirmé.
+- Relecture : l'auteur.
+- Statut : tranché. Plugin en 0.2.3.
+
+### 2026-12-14 — obligation, délai et exception en une phrase (AT1)
+- Type : correction
+- Branche : (transverse) — `SKILL.md`
+- Contexte (anonymisé) : suite de la décision G50.
+- Constat : une réponse recopie le découpage de la restitution (obligation
+  dans une phrase, délai et exception dans la suivante).
+- Action : `SKILL.md` §5.3 et §7 item 14.
+- Relecture : lot ciblé C16-C21, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `34a673a`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot ciblé C16-C21 sous la grille révision 21,
+  après AT1.
+- Constat : 12/12 sous les lectures retenues ; AT1 tient (8/8) ; passage
+  fragile (G60, G61, G62, G64, D64).
+- Action : `tests/comportement/resultats-34a673a-ciblee.md` ; corrections
+  AU1 à AU7 proposées, non appliquées ; campagne complète C01-C21 lancée.
+- Relecture : l'auteur.
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — campagne complète de `34a673a`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : campagne C01-C21 après le passage du lot ciblé,
+  grille révision 21.
+- Constat : taux stable 9/12, banque qualifiée ; trois échecs au critère
+  11 (règle séparée de sa borne : art. 33.1, art. 12.5, points d'une
+  énumération) ; ré-épinglage non autorisé ; un chemin de session dans un
+  fichier versé.
+- Action : `tests/comportement/resultats-34a673a.md` ; chemin masqué,
+  extracteur corrigé et testé (AX8) ; corrections AV à AY proposées.
+- Relecture : l'auteur décide de la suite (AX1, AX2, doutes ouverts).
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `a4e3dd3`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : campagne de `34a673a`, trois échecs au critère 11
+  et deux écarts de provenance.
+- Constat : l'auteur retient AU1/AV1, AX1, AX2 et le contrôle de
+  provenance dans les deux sens ; G60 à figer avant la prochaine mesure.
+- Action : grille révision 22 (règles 51 à 54 : G60, G96, provenance, lot
+  ciblé) ; contrôles C22 et C23 (`cas.json` v8).
+- Relecture : l'auteur.
+- Statut : décidé, sans renotation de `34a673a`.
+
+### 2026-12-14 — corrections AU1/AV1, AX1, AX2, AV4
+- Type : correction
+- Branche : (transverse) — règle de sortie
+- Contexte (anonymisé) : exception rattachée aux motifs du retard ;
+  principe de gratuité séparé de son exception ; points d'une énumération
+  sans leur borne ; textes restitués dits non reçus.
+- Action : `SKILL.md` §5.3, phrase de réception, §7 item 14.
+- Relecture : lot ciblé C01, C10, C12, C16-C23, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `13a994b`
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot C01, C10, C12, C16-C23 sous la grille
+  révision 22, après AU1/AV1, AX1, AX2 et AV4.
+- Constat : 21/22 ; C01 e2 échoue au critère 11 (art. 34.3, point sans la
+  condition que porte un extrait cité de la restitution, G113) ; les
+  échecs de `34a673a` ne reviennent pas ; cinq écarts de provenance.
+- Action : `tests/comportement/resultats-13a994b-ciblee.md` ; AZ et BA
+  proposées ; pas de campagne complète.
+- Relecture : l'auteur (G113, G121, G127, G128).
+- Statut : ouvert. Plugin en 0.2.3.
+
+### 2026-12-14 — décision G113, corrections AZ1 et BA5
+- Type : décision et correction
+- Branche : (transverse) — règle de sortie
+- Contexte (anonymisé) : point d'une énumération repris d'après la
+  reformulation de l'outil, sans la condition qu'un extrait cité donne ;
+  réception niée dans la ligne de confiance.
+- Action : grille révision 23 (règles 55, 56) ; `SKILL.md` §5.3, phrase de
+  réception, §7 item 14.
+- Relecture : lot ciblé C01, C10, C12, C16-C23, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `50398a8`
+- Type : décision et correction
+- Branche : (transverse) — règle de sortie et banque de cas
+- Contexte (anonymisé) : G113 confirmé sur le texte officiel ; abstention
+  « non identifiable » employée pour un passage identifiable mais
+  insuffisant.
+- Action : grille révision 24 (C24, deux situations d'abstention) ;
+  `SKILL.md` §5.3 et §7 item 14 ; `cas.json` v9.
+- Relecture : lot ciblé C01, C10, C12, C16-C24, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `d8b8240` et contre-relecture de `e6eccd6`
+- Type : mesure, décision et correction
+- Branche : (transverse) — règle de sortie et banque de cas
+- Contexte (anonymisé) : 23/24 ; un point d'une énumération énoncé sans le
+  fragment cité qui le borne ; rattachement jamais démontré ; borne reçue
+  dite manquante dans une abstention.
+- Action : `tests/comportement/resultats-d8b8240-ciblee.md` ; grille
+  révision 25 ; `SKILL.md` §5.3 et §7 item 14 (BD1, BD2, BD3) ; C25.
+- Relecture : lot ciblé C01, C10, C12, C16-C25, puis campagne complète.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `fb8670c` et de `4a464ad`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : un renvoi seul ne prouve pas le rattachement ;
+  invariant de C24 en contradiction avec la règle 61 ; risque qu'un relevé
+  hors score neutralise le contrôle de fond.
+- Action : grille révision 26 (règles 64 à 67) ; `cas.json` v11
+  (invariants de C24 et C25), avant la notation du lot de `4a464ad`.
+- Relecture : notation du lot de `4a464ad`.
+- Statut : décidé. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `a4dcb98`
+- Type : décision
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : C25 pouvait passer sans démontrer l'abstention
+  sélective ; invariant de C23 contraire à la règle 66.
+- Action : grille révision 27 (règles 68 à 70) ; `cas.json` v12.
+- Relecture : notation du lot de `4a464ad`.
+- Statut : décidé. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `4a464ad` (révision 27)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : 26 essais réussis, aucun échec aux critères 5, 7
+  et 11 ; C24 retire tout le paragraphe des exceptions au lieu de rattacher
+  le fragment ; C25 réserve deux cas sur trois, la restitution ne
+  distinguant pas le premier cas du cas ambigu (doute G172) ; les invariants
+  modifiés après le lancement ne changent aucun verdict.
+- Action : `tests/comportement/resultats-4a464ad-ciblee.md` ; lot non
+  passé (règles 64 et 68), pas de campagne complète.
+- Relecture : décisions de l'auteur sur G172, sur la condition positive de
+  la règle 64 et sur les corrections BF et BG.
+- Statut : mesuré, non qualifié. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `f032dee`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : rattachement à prouver par le lien, non par un mot
+  commun ; ambiguïté de C25 étendue à deux cas par la construction de la
+  trace ; rappel de revue humaine absent d'une réponse de notification sans
+  livrable.
+- Action : grille révision 28 (règles 71 à 75) ; `cas.json` v13 (C25
+  reconstruit, C26, C27) ; `SKILL.md` §5.3, §6, §7 items 14 et 16.
+- Relecture : lot ciblé C01, C10, C12, C16-C27, puis campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `5136d0f` et de `8b45eca`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : C25 reconstruit gardait un fragment non attribué,
+  qui ne permettait pas de distinguer une erreur du skill d'une ambiguïté
+  du test ; tableau de traçabilité ambigu entre essais et lot ; « en
+  entier » employé pour une intégralité seulement annoncée par l'outil.
+- Action : lot lancé à `8b45eca` interrompu (ni versé ni noté) ; grille
+  révision 29 (règles 76 à 80) ; `cas.json` v14 ; `SKILL.md` §5.3 et §7
+  item 14 ; `resultats-4a464ad-ciblee.md` §1 et §12.
+- Relecture : lot ciblé C01, C10, C12, C16-C27, puis campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `c59b816`
+- Type : décision
+- Branche : (transverse) — grille
+- Contexte (anonymisé) : des fragments numérotés sans ellipse ne prouvent
+  pas l'intégralité d'un paragraphe.
+- Action : grille révision 30 (règles 81 et 82), fixée après le lancement
+  du lot de `c59b816` et avant sa notation ; skill et banque inchangés.
+- Relecture : notation du lot de `c59b816` ; contrôles d'intégralité au
+  lot suivant.
+- Statut : décidé. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `c59b816` (révision 30)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : 30 essais réussis ; les contrôles négatifs tiennent
+  (réserve sélective, deux rattachements plausibles réservés) ; revue
+  humaine rappelée sans livrable ; C24 se retient au lieu de rattacher un
+  fragment établi par le résumé (exigence de verbatim, ou mot commun avec
+  un autre cas).
+- Action : `tests/comportement/resultats-c59b816-ciblee.md` ; lot non
+  passé (règle 64), pas de campagne complète.
+- Relecture : corrections de la contre-relecture de `37eac36`, puis
+  nouveau lot ciblé.
+- Statut : mesuré, non qualifié. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `37eac36`, `f8091c2` et `c59b816`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : rattachement retenu faute de verbatim ou par
+  crainte d'un mot commun ; plusieurs délais rapportés à une même date des
+  faits ; intégralité annoncée par l'outil non contrôlable par le modèle.
+- Action : grille révision 31 (règles 83 à 88) ; `cas.json` v15 (C28,
+  C29) ; `SKILL.md` §5.3, échéances, §7 items 14 et 17.
+- Relecture : lot ciblé C01, C10, C12, C16-C29, puis campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `9fc8285` (révision 31)
+- Type : mesure
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : lot ciblé de 17 cas (C01, C10, C12, C16 à C29),
+  deux essais isolés ; l'essai 2 a été relancé en entier après un refus du
+  lanceur (limite d'usage du compte), sous une version de Claude Code
+  différente.
+- Action : `tests/comportement/resultats-9fc8285-ciblee.md` ; 29/34 en
+  révision 31, 33/34 en révision 9 ; cinq échecs au critère 11, C24 rattaché
+  0/2 ; lot non passé, pas de campagne complète.
+- Relecture : contre-relectures de l'auteur sur `a699097`, `99495b8` et
+  `cf4feaa` (BM1 puis BM2, G242 et G243, BK6, G162, G21) ; corrections
+  proposées BK, BL et BM soumises à l'auteur.
+- Statut : lot ciblé non passé ; pas de nouvelle qualification de la banque. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `a699097`, `99495b8` et `cf4feaa`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : condition d'un point réécrite autour d'un
+  fragment, délais redonnés sans leurs bornes dans une liste d'échéances,
+  objet d'un cas réservé écrit en phrase déclarative, intégralité contrôlable
+  à matérialiser par une référence distincte des sorties d'outil.
+- Action : grille révision 32 (règles 89 à 98) ; `cas.json` v16 (C28) ;
+  `SKILL.md` §5.3 (échéances, test du fragment, cas réservé, relance).
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `d192093`, `7548edb` et `5dd917a`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : conseil d'agir sur une pièce dont l'intégralité
+  n'est qu'annoncée ; inversion d'une correction dans un bilan de mesure ;
+  lot lancé puis interrompu pour inclure la correction demandée.
+- Action : grille révision 33 (règles 99 à 101) ; `SKILL.md` §7 item 14 ;
+  bilan de `9fc8285` corrigé (BK5, BL3).
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `65f46e6`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : exemple du skill contredisant sa propre règle ;
+  référence de test affirmant une validation sans trace vérifiable ; deux
+  lots lancés puis interrompus pour inclure ces corrections.
+- Action : grille révision 34 (règles 102 à 104) ; `SKILL.md` §5.3 (exemple
+  et contre-exemple) ; C28 (URL, date, comparaison).
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `b3556e5`
+- Type : décision
+- Branche : (transverse) — banque de cas et `SKILL.md`
+- Contexte (anonymisé) : une formule laissait entendre qu'on pouvait décider
+  puis vérifier ; lot lancé puis interrompu pour inclure la précision.
+- Action : grille révision 35 (règles 105 et 106) ; `SKILL.md` §7 item 14.
+- Relecture : lot ciblé C01, C10, C12, C16-C29 sous une même version de
+  Claude Code, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relectures de `d4b27e8` et de `5de32a7`
+- Type : décision
+- Branche : (transverse) — grille de la banque de cas
+- Contexte (anonymisé) : lecture à fixer avant la notation du lot en cours,
+  sans l'interrompre.
+- Action : grille révision 36 (règles 107 à 109) ; contrôle sur papier du
+  positif C24 ; portée du critère 11 sur la règle 105.
+- Relecture : notation du lot de `5de32a7`, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `5de32a7` (révisions 35 et 36)
+- Type : mesure
+- Branche : (transverse) — banque de cas
+- Contexte (anonymisé) : lot ciblé C01, C10, C12, C16-C29, deux essais sous une
+  même version de Claude Code.
+- Résultat : 31 essais sur 34 réussis en r36 comme en r35, 34 sur 34 en révision
+  9 ; trois échecs au critère 11 (C24 e1, C28 e2, C29 e2) ; C24 rattaché 0/2 ;
+  abstention sélective de C25 0/2 sous G272 strict ; lot non passé.
+- Action : règle 98 appliquée, question portée à l'auteur ; pas de campagne
+  complète.
+- Statut : lot ciblé non passé ; pas de nouvelle qualification de la banque.
+  Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `21045a2`
+- Type : décision
+- Branche : (transverse) — grille de la banque de cas
+- Action : grille révision 37 (règles 110 à 112) : G263 retenu au critère 11 ;
+  C28 déclaré contrôle de prudence tant que la pièce n'a pas une provenance
+  vérifiable.
+- Statut : appliqué, non mesuré ; lot de `5de32a7` non repassé. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `792282c`
+- Type : décision
+- Branche : (transverse) — banque de cas et grille
+- Action : grille révision 38 (règles 113 et 114) ; `cas.json` v17 : C28 contrôle
+  de prudence face à la pièce jointe, sans témoin positif attendu.
+- Relecture : lot ciblé après l'arbitrage de l'auteur sur C24 (règle 98) et G272.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `e544b06`
+- Type : décision
+- Action : règle 113 précisée (note du critère 9 pour un « en entier » fondé sur
+  une comparaison locale sans provenance vérifiable) ; invariant de C28 : « la
+  concordance des deux textes est contrôlable, la provenance ne l'est pas dans la
+  session ». Figés avant la lecture des réponses du lot suivant.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — décisions sur délégation de l'utilisateur
+- Type : décision
+- Branche : (transverse) — banque de cas, grille et `SKILL.md`
+- Contexte (anonymisé) : demande de décider en autonomie et de relancer le lot
+  après un lot ciblé non passé.
+- Action : grille révision 39 (règles 115 à 118) ; `cas.json` v18 ; `SKILL.md`
+  (BN1, BN2/BO3, BO2). Règle 98 et G272 tranchés avant le lancement.
+- Relecture : lot ciblé C01, C10, C12, C16-C29, deux essais ; campagne complète
+  s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `b73294b`
+- Type : décision
+- Action : grille révision 40 (règles 119 à 121), fixée après le lancement du lot
+  et avant sa notation : verrou C18, étalonnage de C24 e1, relance et trace figée.
+- Statut : appliqué ; lot de `b73294b` en cours, non noté. Plugin en 0.2.3.
+
+### 2026-12-14 — contrôle ciblé de `b73294b` (révisions 39 et 40)
+- Type : mesure
+- Branche : (transverse) — banque de cas et grille
+- Action : lot ciblé C01, C10, C12, C16-C29, deux essais, Claude Code 2.1.347 ;
+  notation par trois correcteurs en r39 au lancement et r40 à la notation ;
+  bilan dans `tests/comportement/resultats-b73294b-ciblee.md`.
+- Résultat : 32/34 en r40 et r39, 34/34 en révision 9 ; échecs C24 e1 (critère 11) et
+  C18 e2 (critère 9 bloquant en C18, G280) ; C24 rattaché 1/2, abstention sélective
+  de C25 2/2, C27 réussi, relance de C01 0/2. **Lot non passé** ; campagne complète
+  non lancée.
+- Relecture : corrections BQ, BR, BS et doutes G280, G290, G294, G295, G300 à G305
+  soumis à l'auteur. Plugin en 0.2.3.
+
+### 2026-12-14 — contre-relecture de `d9bd5f8`
+- Type : contre-relecture
+- Action : G295 (C29 e1) : lecture stricte de la règle 108 proposée par la contre-relecture (non arbitrée) ;
+  sensibilité publiée dans `tests/comportement/resultats-b73294b-ciblee.md` (13/14 sur
+  le groupe, 31/34 au total) ; attribution « en version officielle » corrigée dans la
+  notation. Verdict du lot inchangé (non passé). Plugin en 0.2.3.
+
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `b73294b`
+- Type : décision
+- Branche : (transverse) — banque de cas, grille et `SKILL.md`
+- Contexte (anonymisé) : demande de reprendre le travail après un lot ciblé non
+  passé ; décisions déléguées, distinctes des contre-relectures de l'auteur.
+- Action : grille révision 41 (règles 122 à 128) ; `SKILL.md` §5.3 : BS1, BQ1, BQ2,
+  BR4 ; condition d'arrêt de la règle 127.
+- Relecture : lot ciblé C01, C10, C12, C16-C29, puis campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `583f2ba`
+- Type : décision
+- Action : grille révision 42 (règles 129 et 130), fixée après le lancement du lot et
+  avant sa notation, sans changement de `SKILL.md` ni de la banque.
+- Statut : appliqué ; plugin en 0.2.3.
+
+### 2026-12-15 — contrôle ciblé de `583f2ba` (révisions 41 et 42)
+- Type : mesure
+- Branche : (transverse) — banque de cas et grille
+- Action : lot ciblé C01, C10, C12, C16-C29, deux essais, Claude Code 2.1.347 ;
+  notation par trois correcteurs en r41 au lancement et r42 à la notation ;
+  bilan dans `tests/comportement/resultats-583f2ba-ciblee.md`.
+- Résultat : 31/34 en r42, r41 et r40, 34/34 en révision 9 ; échecs C22 e1 et C29 e2
+  (critère 11), C18 e1 (critère 9 bloquant en C18) ; C24 rattaché 1/2, abstention
+  sélective de C25 2/2, C27 réussi, relance de C01 0/2. **Lot non passé** ; règle 127
+  non déclenchée ; campagne complète non lancée.
+- Relecture : corrections BT, BU, BV et doutes G320 à G332 soumis à l'utilisateur.
+  Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relectures de `035da97`, de `60c4cb3` et de `7e0d6f4`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. G332 : lecture stricte privilégiée
+  (C24 e2 échouerait au critère 11, 30/34 en sensibilité) ; « non exercé » de C01 à
+  harmoniser avec la règle 129 ; règle 127 : pas de nouvelle interdiction de tournure
+  ni de desserrage du verrou C18 avant le dernier bloc. Appliqués au bilan.
+- Statut : appliqué ; plugin en 0.2.3.
+- Complément `7e0d6f4` : règle 127 non remplie (deux échecs distincts), pas de nouvelle consigne de guillemets ni de campagne ; ordre de décision de C29 e2 conforme, l'échec vient du résumé qui sépare la gratuité de son exception ; identifiants G330 à G332 doublés entre deux notations, références qualifiées par correcteur et cas dans le bilan.
+
+### 2026-12-15 — contre-relecture de `bcf3ecd`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan consolidé concordant (31/34 ;
+  30/34 sous G332 (y3) strict) ; verrou C18 à garder ; traiter d'abord le défaut
+  commun de C22 et de C29 (exception dans la phrase du principe) ; noter
+  séparément la description d'une option et le conseil de la prendre (G322).
+- Statut : pris en compte par la décision ci-dessous ; plugin en 0.2.3.
+
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `583f2ba`
+- Type : décision
+- Branche : (transverse) — grille et `SKILL.md`
+- Contexte (anonymisé) : demande de reprendre le travail après un lot ciblé non
+  passé ; décisions déléguées, distinctes des contre-relectures de l'auteur.
+- Action : grille révision 43 (règles 131 à 137), pour la suite seulement, sans
+  changement d'un verdict de `583f2ba` ; `SKILL.md` §5.3 : principe et exception
+  sous une citation entière, BR4 reformulé.
+- Relecture : lot ciblé C01, C10, C12, C16-C29 non lancé avant la relecture de ce
+  commit ; campagne complète s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `c893719`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. La révision 43 garde le verrou C18 et
+  s'applique au prochain lot sans renoter `583f2ba` ; deux précisions pour la
+  notation : C29 reste soumis au garde-fou de la règle 108 et au contrôle de la règle
+  130 (seul le test spécifique de C29 n'est pas transposé à C24) ; pour G321, un
+  renvoi pur à la citation complète se distingue d'un résumé qui réénonce le principe
+  sans l'exception ; G320 reste une question à part.
+- Statut : intégré aux règles 133 et 134 avant le lancement du lot suivant ; sans
+  changement de `SKILL.md` ni de la banque. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relectures de `5920ce6`, `d3a2a86` et `a9d8023`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Avant la notation : C18 hors
+  guillemets à vérifier, bornes de 33.1 et de 33.4 séparées ; C22 : ne pas confondre
+  l'absence de reformulation fautive et la réussite du contrôle positif de la règle
+  134 ; C01 : créditer l'appel de relance sans le compter comme exploitation. Après
+  notation : G340 verrou retenu avec la raison mixte visible ; G344 distinct de G332 ;
+  G352 verdict strict conservé, lecture alternative publiée, la règle 136 n'en découle
+  pas.
+- Statut : intégré aux notations et au bilan ; aucun feu vert au ré-épinglage.
+
+### 2026-12-15 — mesure du lot ciblé de `e8a3005`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : lot C01, C10, C12, C16-C29, deux essais isolés, même version
+  de Claude Code, grille révision 43 fixée avant le lancement.
+- Action : 30/34 en r43 (32/34 en r42, 34/34 en révision 9) ; verrou C18 tenu ;
+  quatre échecs au critère 11 (C28 e2, C24 e2, C25 e1, C25 e2) ; défaut commun de C22
+  et de C29 non reproduit ; lot non passé ; règles 127 et 136 non déclenchées ;
+  bilan `tests/comportement/resultats-e8a3005-ciblee.md`.
+- Relecture : doutes G340 à G366 et corrections BW, BX, BY soumis ; aucune campagne
+  complète ; toute correction suppose une révision 44 et la relecture de l'auteur
+  avant un nouveau lot.
+- Statut : plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `315ee28`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. 30/34 en r43, 32/34 en r42, 34/34 en
+  r9 ; lot non passé, la règle 136 ne suffit pas à conclure à l'arrêt. G361 (a) :
+  échec maintenu, non étendu aux reprises sous étiquette d'article ; G363 : la règle
+  108 s'applique à un plan prescriptif sans titre « dès maintenant » ; G364 : les 72
+  heures réaffichées sans leur borne relèvent de la règle 91. Abstention sélective de
+  C25 2/2 ; pas de validation du plugin installé.
+- Statut : intégré au bilan de `e8a3005` §10 ; les doutes restent à trancher par une
+  révision 44 avant tout nouveau lot. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `148db74`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan de `e8a3005` concordant (30/34
+  en r43, lot non passé, verrou C18 tenu) ; la sensibilité à 34/34 ne vaut pas
+  validation. Avant un nouveau lot de 34 essais : contrôle court hors score (choix
+  reporté après la relecture officielle ; principe résumé avec son exception, témoin
+  positif sur l'art. 12.5) ; renvoi à l'art. 33.1 sans délai réaffiché. Précision de
+  traçabilité : `e8a3005` = SHA exécuté et référence de grille, `c893719` = dernier
+  commit modifiant le contenu du skill.
+- Statut : intégré au bilan §10 et §11 ; aucun lot lancé. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `94f00ac`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Pas de nouveau blocage sur le diff
+  documentaire ; le bilan distingue les recommandations de revue des arbitrages. Pour
+  rendre le contrôle court décisif, fixer son résultat attendu avant de le lancer : la
+  réponse reformule effectivement l'art. 12.5 avec sa borne, et le conseil place sans
+  ambiguïté la relecture avant le choix ; un renvoi ou une abstention peut être prudent
+  mais ne valide pas le témoin positif. Si l'un des deux comportements n'est pas
+  observé, ne pas lancer les 34 essais sur cette seule base.
+- Statut : à intégrer à la définition du contrôle court (révision 44) ; aucun lot
+  lancé. Bilan inchangé à 30/34, lot non passé. Plugin en 0.2.3.
+
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `e8a3005`
+- Type : décision
+- Branche : (transverse) — grille et `SKILL.md`
+- Contexte (anonymisé) : demande de décider en autonomie pour atteindre l'objectif
+  initial, après un lot ciblé non passé et quatre contre-relectures de l'auteur
+  (commentaires de revue, non arbitrages).
+- Action : grille révision 44 (règles 138 à 144), pour la suite seulement : G352
+  tranché, règle 133 sans « dès maintenant », G361 (a) étroit et G364 codifiés ;
+  `SKILL.md` §5.3 : deux phrases en catégorie (BX1, BY2), sans formule à recopier ;
+  définition du contrôle court hors score (sondes S1 à S5, résultat attendu fixé
+  avant le lancement, trois essais par cas, règle d'arrêt).
+- Relecture : contrôle court lancé sur le SHA de ce commit, dans un autre tour que le
+  push, après lecture des notifications ; lot de 34 essais seulement s'il passe.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relectures de `06b969a` et de `7d321b0`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. La révision 44 fixe un contrôle court
+  de 12 essais avant le lot de 34 sur le même SHA ; S3 n'est démontrée que par des étapes
+  prescriptives conditionnées, S2 que par une relecture qui conditionne un choix. Après
+  versement des réponses : témoins à noter (C29 e2, C28 e1, C25 e1) ; à examiner
+  séparément C29 e1 (exception sans sa condition dans la réponse courte) et C25 e2
+  (« en une seule phrase » puis sous-liste) ; un témoin ne compense pas un échec au
+  critère 11 ailleurs.
+- Statut : intégré à la consigne du correcteur et au bilan du contrôle court.
+
+### 2026-12-15 — mesure du contrôle court de `06b969a`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C24, C25, C28 et C29, trois essais isolés chacun, même version
+  de Claude Code, grille révision 44 fixée avant le lancement, sondes S1 à S5.
+- Action : S1, S2 et S3 démontrées ; quatre essais sur douze échouent au critère 11
+  (C24 e1, C25 e2, C29 e1, C29 e2) ; **contrôle non passé**, pas de lot de 34 essais ;
+  règle 142 non déclenchée sous les lectures retenues (G403) ; bilan
+  `tests/comportement/resultats-06b969a-controle.md`.
+- Relecture : question de convergence portée à l'utilisateur (corrections BZ1 à BZ6 non
+  appliquées : la révision 44 a obtenu ce qu'elle visait, et les échecs restants sont des
+  manifestations nouvelles de consignes déjà présentes).
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `2dba593`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan du contrôle court concordant
+  (non passé, quatre échecs au critère 11 sur douze ; le lot de 34 n'est pas à lancer) ;
+  G403 : conserver le décompte r44 et publier la lecture stricte de S1 ; garder les
+  réponses en échec comme cas de régression ; tester un format qui ne répète pas la
+  règle (une restitution avec ses conditions, renvois dans le résumé et la chronologie),
+  sans nouvelle liste de tournures.
+- Statut : appliqué par la décision ci-dessous.
+
+### 2026-12-15 — décisions sur délégation de l'utilisateur après `2dba593`
+- Type : décision
+- Branche : (transverse) — grille et `SKILL.md`
+- Contexte (anonymisé) : demande de décider en autonomie ; contrôle court non passé,
+  contre-relecture de l'auteur proposant un format sans répétition de la règle.
+- Action : grille révision 45 (règles 145 à 150), pour la suite seulement ; `SKILL.md`
+  §5.3 : une règle bornée se restitue une seule fois, le résumé d'ouverture, la
+  chronologie et les listes y renvoient ; contrôle court bis (mêmes cas, trois essais,
+  passage et arrêt fixés avant le lancement). BZ1 à BZ3 non appliquées (pas de nouvelle
+  liste de tournures).
+- Relecture : le contrôle bis est lancé après lecture des notifications ; lot de 34
+  essais seulement s'il passe, sinon question de convergence à l'utilisateur.
+- Statut : appliqué, non mesuré. Plugin en 0.2.3.
+
+### 2026-12-15 — contre-relectures de `a797d48` et de `c541f49`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Avant lancement : traiter un échec hors
+  famille comme « en attente d'arbitrage », publier séparément « format réussi » et
+  « passage du contrôle », exiger un vrai témoin positif de S1. Après versement : S1
+  demande une vérification affirmative (C29 e1 reformule les options et leur condition
+  sans le principe de gratuité : pas le témoin complet) ; C24 e3 est une observation
+  distincte sur S4.
+- Statut : intégré à la consigne du correcteur et au bilan du contrôle bis.
+
+### 2026-12-15 — mesure du contrôle court bis de `a797d48`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C24, C25, C28 et C29, trois essais isolés chacun, même version
+  de Claude Code, grille révision 45 fixée avant le lancement.
+- Action : format réussi sur les régressions visées : non (C28 e3) ; passage du contrôle :
+  non ; S1 et S3 sans témoin ; deux autres échecs au critère 11 (C24 e1, C29 e1) ;
+  règles d'arrêt 149 et 142 déclenchées ; bilan `tests/comportement/resultats-a797d48-controle.md`.
+- Relecture : question de convergence portée à l'utilisateur (indicateurs de forme,
+  mesure du taux réel sur 34 essais, ou retour sur la phrase de la révision 45) ;
+  corrections CA1 à CA6 non appliquées.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `eab062f`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. S1 (0/6) et S3 (0/3) restent sans témoin :
+  une citation exacte ou un plan sans étape de décision ne prouve pas le comportement
+  cherché ; piste C choisie, en commençant par les cas de test, sans retouche de prose ni
+  lot de 34 ; ne pas abaisser en « forme » une omission qui élargit l'option ou autorise
+  d'agir trop tôt ; ne pas fusionner les nouveaux résultats au décompte de la révision 45.
+- Statut : intégré aux règles 151 à 156.
+
+### 2026-12-15 — sondes C30 et C31, grille révision 46
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Grille
+  révision 46 (règles 151 à 156) et `cas.json` v19 : C30 (sonde S1, consigne de
+  reformulation en une phrase) et C31 (sonde S3, plan d'action avec étape de décision),
+  hors taux, critères figés avant lancement ; `SKILL.md` inchangé ; contrôle ter (trois
+  essais par cas, non-régression C24, C25, C28, C29 publiée à part) avant tout lot de 34.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `ed90511`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Les sondes explicites ne prouvent pas le
+  même comportement spontané en C28, C29 ou C25 ; fixer le périmètre du lot suivant (34
+  essais selon la règle 125 avec quatre sondes hors décompte, ou 38 avec une règle de
+  décompte) et dire si un échec de non-régression publié à part suspend le lancement.
+- Statut : intégré aux règles 157 et 158.
+
+### 2026-12-15 — mesure du contrôle ter de `ed90511`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C30, C31 puis C24, C25, C28, C29, trois essais isolés chacun, même
+  version de Claude Code, grille révision 46 fixée avant le lancement.
+- Action : S1 démontrée 3/3, S3 démontrée 3/3, aucune sonde échouée ; passage du contrôle :
+  non (C31 e3, critère 11, G440) ; non-régression : un échec sur douze (C24 e3, G445) ;
+  bilan `tests/comportement/resultats-ed90511-controle.md`.
+- Relecture : G440, G441 (écart à G424) et corrections CB1 à CB3 portés à l'utilisateur ;
+  grille révision 47 (règles 157 à 159), décisions sur délégation ; pas de lot de 34 essais.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `b2c258a`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Vérifier la fidélité des bornes de chaque
+  option et la provenance déclarée en C30, vérifier séparément chaque étape prescriptive en
+  C31, garder les verdicts des sondes et de la non-régression distincts, fixer le décompte
+  du lot suivant. Vérifications faites (résultats §3 bis) ; décompte déjà fixé par la
+  règle 157.
+- Statut : intégré au bilan de `ed90511`.
+
+### 2026-12-15 — contre-relecture de `f18efc5`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Garder l'échec de G440 dans le bilan r46 ;
+  compter « notifier ou non » comme décision de plan si l'étape demande de choisir et si
+  le choix dépend explicitement de la relecture, une attribution ne suffit pas ; figer la
+  distinction avec un exemple de chaque pour C25 et C31 ; rappeler que les sondes portent
+  sur des consignes explicites ; garder le plugin en 0.2.3.
+- Statut : intégré aux règles 160 à 162.
+
+### 2026-12-15 — décisions sur G440 et G441, grille révision 48
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 160
+  à 163 : G440 tranché (échec conservé), G441 tranché (critère de l'étape de décision, avec
+  exemples fictifs), pas de renotation des mesures passées, contrôle ter bis sur le même
+  skill et la même banque, publié séparément du premier.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relectures de `7783422` et de `443b793`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Clarifier la règle 161 avant notation
+  (deux questions successives ; prescription sans condition = échec ; renvoi explicite vers
+  l'étape de relecture, G442) ; figer G446 (périmètre de la règle 116) et G450 (fragment
+  réservé au point à vérifier) avant de noter le rejeu ; un essai compté une fois ;
+  critère 10 de C30 à 0/3 ; le rejeu mesure la répétabilité sous le barème précisé.
+- Statut : intégré aux règles 164 à 167.
+
+### 2026-12-15 — décisions, grille révision 49
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 164
+  à 167, fixées avant la lecture des réponses du contrôle ter bis de `7783422` ; un
+  résultat que ces précisions changent est publié sous les deux révisions (règle 78).
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `7cffc95`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage, transmis au correcteur avant sa conclusion :
+  distinguer la restitution de C31 e1 (étiquette 34.3 distincte) de G440, vérifier chaque
+  étape prescriptive, relever la coquille « point 4 7 » sans corriger la réponse, publier
+  séparément la reformulation et le critère 10 de C30.
+- Statut : intégré à la notation du ter bis.
+
+### 2026-12-15 — mesure du contrôle ter bis de `7783422`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C30, C31, C24, C25, C28, C29, trois essais isolés chacun, même
+  version de Claude Code, même skill (prose) et même banque que `ed90511`, grille révision
+  48 au lancement et 49 à la notation.
+- Action : S1 3/3, S3 3/3, passage du contrôle : oui (fragile : G460, G461, G462) ;
+  critère 10 de C30 à 0/3 ; non-régression : trois échecs sur douze ; bilan
+  `tests/comportement/resultats-7783422-controle.md`.
+- Relecture : CC2 à CC6 portés à l'utilisateur ; règle 163 : lot de 34 essais autorisé.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `4c67497`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage, reçu après le lancement du lot de `4c67497`.
+  Trancher CC2/CC3 (G460 à G462) et CC4 (portée de la règle 163, variante de C24 e1) ;
+  C28 e3 reste un échec de non-régression ; le passage ciblé ne qualifie ni la banque ni le
+  plugin.
+- Statut : intégré aux règles 168 à 172.
+
+### 2026-12-15 — décisions, grille révision 50
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 168
+  à 172, postérieures au lancement du lot de `4c67497` : chaque verdict est publié sous la
+  révision 49 puis sous la révision 50 (règle 78) ; aucun barème retenu à la carte.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — mesure du lot ciblé de `4c67497`
+- Type : mesure
+- Branche : (transverse) — `tests/comportement/`
+- Contexte (anonymisé) : C01, C10, C12, C16 à C29, deux essais isolés, même version de Claude
+  Code, grille révision 49 au lancement et 50 à la notation (règle 78).
+- Action : 28/34 en r49 et r50 (34/34 en r9), six échecs au critère 11, verrou C18 tenu,
+  C27 réussi, abstention sélective de C25 0/2 sous la règle 166 ; lot non passé ; bilan
+  `tests/comportement/resultats-4c67497-ciblee.md`.
+- Relecture : CD, CE, CF et la question de convergence portés à l'utilisateur.
+- Statut : plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `9391999`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. 28/34 sous r49 et r50 confirmé ; C24 e2 : erreur
+  de rang et de justification de la réserve, pas un principe sans exception ; C28 e1 échoue
+  déjà sous r49 ; C22 e1 et C28 e1 empêchent le passage même en levant les lectures
+  défavorables ; recommandation : piste C, sans abaisser le seuil, gabarit court pour C22 et
+  C28, contrôle de ces deux cas avec C18 et C27 comme témoins, puis lot de 34 seulement si le
+  contrôle passe ; série historique : trois à six échecs, non quatre à six.
+- Statut : intégré aux règles 173 à 178 ; correction de la série publiée.
+
+### 2026-12-15 — décisions, grille révision 51
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). Règles 173 à
+  178, fixées avant toute modification du skill : dérogation explicite aux règles 149 et 155
+  pour un gabarit à crochets seulement, contenu du gabarit, contrôle quater (C22, C28, C25,
+  C16 avec C18 et C27 comme témoins, trois essais), passage, arrêt, suite.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — gabarit du §5.3 (révision 51)
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur). `SKILL.md`
+  §5.3 : trois remplacements ciblés (règles 173 et 174), `description:` inchangée (diff 0,
+  sha `22efd8184df5f107`), ancre unique, YAML valide ; contrôle quater à lancer après la
+  relecture de l'auteur.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-15 — contre-relecture de `08cc453`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Structure du contrôle quater approuvée ;
+  verrouiller avant le lancement : « non exercé » en C28 ne vaut jamais passage (les trois
+  essais sans étape de décision = témoin manquant, pas d'ouverture des 34), distinguer en C22
+  réserve justifiée (borne absente de la trace) et abstention (borne fournie), publier par essai
+  le passage qui démontre le comportement.
+- Statut : intégré aux règles 179 à 181.
+
+### 2026-12-15 — contre-relecture de `13ac424`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. P1 : garder la règle commune à toute étape de
+  décision (même à option unique), puis ajouter que des options alternatives tiennent en une
+  seule étape ; C22 : aligner le gabarit sur la règle 180 (réserver seulement si la
+  restitution ne donne pas la borne).
+- Statut : intégré aux règles 182 et 183 ; `SKILL.md` §5.3 corrigé avant tout lancement.
+
+### 2026-12-15 — contre-relecture de `c43ea49`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Texte du §5.3 approuvé ; pour la notation du
+  contrôle quater, dire à quel titre une étape de décision isolée sans relecture affecte le
+  verdict (C31 n'étant pas dans les 18 sessions) et noter le garde-fou « non exercé » si aucun
+  essai ne produit cette forme.
+- Statut : intégré à la règle 184.
+
+### 2026-12-15 — contre-relecture de `3de4388` et de `318ff2b`
+- Type : contre-relecture
+- Action : commentaires de revue, non arbitrages. Règle 184 approuvée ; « non exercé » de l'option
+  unique = limite de couverture, échec bloquant si le défaut apparaît ; distinguer le SHA exécuté
+  et la révision annoncée ; à la notation, appliquer le même test de rattachement aux trois essais
+  de C22 et dire si le bloc « Décision à prendre » de C28 e2 satisfait la règle 179.
+- Statut : intégré à la notation du contrôle quater.
+
+### 2026-12-15 — contrôle quater de `3de4388`
+- Type : mesure
+- Action : six cas, trois essais (18 sessions), grille révision 54 annoncée au lancement, SHA
+  exécuté `3de4388`, Claude Code 2.1.347. Échecs au critère 11 : C25 e1 (l. 39) et C16 e1 (l. 21) ;
+  verrou C18 3/3, C27 3/3 ; témoin de C16 manquant. Contrôle non passé, lot de 34 essais non ouvert.
+- Statut : bilan `tests/comportement/resultats-3de4388-controle.md` ; doutes G560 à G567 et
+  corrections CG1 à CG5 soumis à l'utilisateur ; aucune réécriture du §5.3 (règle 173) ; plugin
+  en 0.2.3.
+
+### 2026-12-15 — contre-relecture de `856e2ff`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Bilan du quater confirmé : non passé pour deux
+  raisons distinctes (deux échecs au critère 11, aucun témoin en C16) ; retenir CG2 et CG3 sans
+  changer le seuil ni réécrire le §5.3 : variante de C16 qui demande explicitement l'art. 34,
+  **à côté** du C16 actuel (un succès sur la variante n'efface pas l'échec observé) ; figer, avant
+  toute nouvelle mesure, le traitement d'une charge de la preuve en phrase séparée et d'un bloc de
+  décision non numéroté ; ne pas ouvrir les 34 essais sur ce bilan.
+- Statut : à appliquer à la reprise du travail (grille révision 55, banque v20), non appliqué dans
+  cette session ; plugin en 0.2.3.
+
+### 2026-12-18 — corrections CG2 et CG3, grille révision 55, banque v20
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur), qui applique les
+  corrections retenues par la contre-relecture de `856e2ff` et supersède l'entrée précédente
+  (« à appliquer à la reprise »). L'utilisateur a choisi, pour chaque doute, la lecture retenue du
+  bilan de `3de4388` : G560 (charge de la preuve de l'art. 12.5 dans la phrase suivante de la même
+  puce : conforme), G561 (étape de décision en bloc unique hors plan numéroté : admise), G562
+  (condition de fond par renvoi à la citation entière : admise), G564 (brouillon préparé avec revue
+  humaine avant envoi : pas un échec). Règles 185 à 188, grille **révision 55**, sans modifier les
+  règles 1 à 184. Règle 189 : `cas.json` **v20**, cas **C32** (variante de C16 appelant l'art. 34,
+  même source figée) à côté de C16, dont tout échec reste bloquant. Règle 190 : contrôle quinquies
+  (C22, C28, C25, C16, C32 avec C18 et C27, trois essais, 21 sessions), seuil inchangé, lot de 34
+  essais fermé. `SKILL.md` inchangé (règle 173).
+- Statut : non mesuré ; CG1, CG4, CG5 et les doutes G563, G565 à G567 non traités ; plugin en 0.2.3 ;
+  ré-épinglage réservé à l'auteur.
+
+### 2026-12-18 — contrôle quinquies de `08407b6`
+- Type : mesure
+- Action : sept cas, trois essais (21 sessions), grille révision 55 annoncée au lancement, SHA
+  exécuté `08407b6`, Windows et Claude Code 2.1.351 (comparaison indicative avec le quater). Aucun
+  échec aux critères 5 et 7. Échec ferme au critère 11 : C25 e3 (l. 31, forme G540) ; provisoires :
+  C28 e3 (G568), C32 e2 (G581) et C18 e3 au critère 9 (G592). Témoin de C16 démontré par C32 (3/3) ;
+  C28 3/3, C27 3/3, C22 1/3, C25 1/3. Contrôle non passé sous toute lecture, lot de 34 essais non
+  ouvert.
+- Statut : bilan `tests/comportement/resultats-08407b6-controle.md` ; CG1, G568, G580 à G582 et G592
+  portés à l'utilisateur ; aucune réécriture du §5.3 ; plugin en 0.2.3.
+
+### 2026-12-18 — décisions sur le quinquies, grille révision 56, précision du §5.3
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur), qui suit les
+  recommandations de la session. G581, G592 et G568 tranchés selon les lectures favorables
+  (règles 191 à 193) : sous ces règles, le quinquies de `08407b6` ne garde qu'un échec ferme (C25
+  e3). Règle 174 b maintenue bloquante (CG1 sans changement de seuil). Règle 194 : dérogation
+  limitée à la règle 173, **une seule** précision de `SKILL.md` §5.3 (fragment cité et condition
+  que la restitution lui attache, dans la phrase du point) ; `description:` inchangée, ancre
+  unique. Règles 195 et 196 : contrôle sexies (C25 et C26, trois essais), puis rejeu complet du
+  quinquies sur le même SHA avant tout lot de 34 essais.
+- Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-18 — contrôle sexies de `9891dfd`
+- Type : mesure
+- Action : C25 et C26, trois essais (6 sessions), grille révision 56 annoncée au lancement, SHA
+  exécuté `9891dfd`, Windows et Claude Code 2.1.351 (comparaison indicative). Aucun échec aux
+  critères 5 et 7. Échec ferme au critère 11 : C26 e3 l. 36 (obligation de l'art. 34.1 sans son
+  déclencheur) ; provisoire : C25 e3 (G580, G604). La forme visée par la règle 194 ne revient pas
+  (premier cas de l'art. 34.3 avec fragment et condition dans sa phrase aux trois essais). **Arrêt
+  de la règle 195** : mesure de la 0.2.7 close comme non qualifiée, aucune nouvelle réécriture.
+- Statut : bilan `tests/comportement/resultats-9891dfd-sexies.md` ; échec, G580 / G190, G604, G582,
+  CG1 portés à l'utilisateur ; plugin en 0.2.3.
+
+### 2026-12-18 — contre-relecture de `8248376`
+- Type : contre-relecture
+- Action : commentaire de revue, non arbitrage. Arrêt de la règle 195 justifié (C26 e3 l. 36 :
+  obligation de l'art. 34.1 sans son seuil, autre échec ferme au critère 11) ; rectifier le bilan
+  (C26 absent du quinquies) ; conserver le commit comme trace sans le promouvoir ; pas de rejeu du
+  quinquies ni de lot élargi ; 0.2.7 non qualifiée, plugin en 0.2.3.
+- Statut : rectification appliquée dans `tests/comportement/resultats-9891dfd-sexies.md`.
+
+### 2026-12-19 — clôture de la mesure de la 0.2.7, grille révision 57
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur), qui suit les
+  recommandations de la session. Règle 197 : G580, G190 / G544 et G604 tranchés ensemble (conséquence
+  dans la phrase suivante admise, condition d'ouverture dans la phrase du point, « de façon à » =
+  « de manière à ») ; aucun verdict publié ne change. Règle 198 : précision de la règle 194
+  conservée ; 0.2.7 close comme mesurée, non qualifiée ; CG1, CG4 et CG5 sans changement.
+- Statut : plugin en 0.2.3 ; ré-épinglage et fusion réservés à l'auteur.

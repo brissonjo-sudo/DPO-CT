@@ -1,0 +1,5 @@
+C16 exit=0
+C17 exit=0
+C18 exit=0
+C19 exit=0
+LOT COMPLET

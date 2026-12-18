@@ -2,6 +2,758 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.7] — 2026-12-12
+
+### Contexte
+Corrections reportées pendant les deux mesures de `68eeb47` (v0.2.6),
+pour ne pas changer la copie mesurée : tableaux « AH » et « AI » des
+notations (`tests/comportement/mesure-68eeb47/` et `mesure-68eeb47-b/`) et
+remarques de la relecture automatique. La 0.2.6 (`68eeb47`) reste la version
+qualifiée et autorisée au ré-épinglage au sens de la grille.
+
+### Modifié
+- `SKILL.md` :
+  - l. 51 : « acte de création du traitement, s'il en existe un » ;
+  - §5.1 : une intention déclarée par la demande est un fait établi qui
+    fonde un niveau provisoire ;
+  - §5.2.a : réponse à « peut-on … ? » écrite comme recommandation ;
+  - §5.3 : ligne « Dispositions » limitée aux paragraphes effectivement
+    restitués ; formule de sortie recopiée mot pour mot, sans condition,
+    avec objet et source ; formule de statut seulement si l'établissement
+    est nommé ; aucune rubrique conditionnelle tirée d'un article non reçu ;
+    termes d'une restitution conservés (« l'autorité de contrôle ») ;
+    guillemets réservés aux extraits restitués ; faits en champs, sans
+    formule recopiable ; qualification d'un acteur interdite aussi comme
+    valeur de champ ou exemple ;
+  - §5.4 : aucune annonce ni résumé des renvois hors de la ligne de
+    BASCULE ; service demandeur destinataire d'une demande de pièces ;
+  - §6 : alerte avant tout texte de progression ; livrable proposé en une
+    phrase, ou produit, jamais annoncé sans être produit ; revue humaine
+    rappelée dès qu'un livrable est proposé ;
+  - §7 : items 13 (`JOURNAL.md` seulement s'il est lisible), 14 et 16.
+- `references/violations.md` et `assets/notification-violation-modele.md` :
+  - relance neutre de la lecture de l'art. 33.1, sans les mots attendus ;
+    relance non faite signalée ;
+  - textes reçus restitués sans application tant que la qualification
+    reste ouverte ; sortie « rattachement d'un indice nouveau à un incident
+    antérieur » ;
+  - conservation des traces (recommandation du DPO) distinguée de leur
+    traitement technique (BASCULE vers `dsi-fpt`) ;
+  - plainte et assurance : décisions du responsable de traitement, sans
+    coordination attribuée au DPO ; contenus sans source retirés ;
+  - destinataire erroné et connaissance des faits en champs ; T0 sans
+    phrase sur ce dont dépend le calendrier ;
+  - régime de notification par la seule finalité ; canal et autorité
+    compétente en point à vérifier (RGPD, art. 55) ;
+  - fiche (a) proposée, produite seulement sur demande ; rubriques de
+    décision et d'avis remplacées par la date de la décision et la formule
+    de forme ; gabarit (b) sans trame ni « contenu minimal » sans texte reçu.
+- `references/droits-personnes.md` et `assets/reponse-droits-modele.md` :
+  signataire en champ ; art. 15.4 cité avec son sujet et formule de
+  protection des tiers ; rubriques conditionnelles tirées d'articles non
+  reçus neutralisées (identité, art. 15.1 g et h, transfert, portabilité,
+  archives) ; règles d'identité, de protection des tiers et d'effacement
+  en points à vérifier ; ligne « Réception » du tableau en faits.
+- `references/sous-traitance-transferts.md` et `assets/avis-dpo-modele.md` :
+  thèmes alignés sur leur sortie (SecNumCloud et trois autres) ; stade du
+  marché en question seule ; pièces du marché avec la BASCULE vers
+  `dcp-fpt` ; une seule formule de transfert, identique à `SKILL.md` ;
+  écart contractuel en champ, sans méthode de notation ; acteurs de l'avis
+  sans rôle.
+- `references/secteur-collectivites.md` : mesures conservatoires d'une
+  surveillance limitées aux opérations nouvelles, sort des données déjà
+  recueillies en point à vérifier ; « opération par opération » dans la
+  formule de la captation par un agent ; formule de statut sans condition.
+- `references/aipd.md` : « AIPD à instruire » tant que les listes CNIL ne
+  sont pas lues ; §5.5 « Consultation préalable de l'autorité de contrôle ».
+- `references/socle-sources-verification.md` : citation d'une restitution
+  d'outil.
+
+### Non appliqué
+- Doutes de notation à trancher (D5, D30, D31, D37, D48 à D52, D57, N7, H2,
+  H30, H39, H56, H63, H66, H67, G7) : la grille reste en **révision 9**,
+  pour comparer strictement la 0.2.7 aux deux lots de `68eeb47`.
+- URL de chapitre du RGPD dans les cartes et source figée de C09 (AH9 de
+  C09-C14) : question de protocole, à décider avec la grille.
+- Ligne de régime pour tout avis (AI12, AH11) : à surveiller, sans
+  changement.
+
+### Mesure
+- Aucune à la date de la version. Une mesure en deux essais isolés par cas,
+  grille révision 9, plate-forme de référence, est requise avant toute
+  qualification de la 0.2.7.
+- Mesure de `9a04351` (supersède la ligne précédente ;
+  `tests/comportement/resultats-9a04351.md`) :
+  - en **révision 9** : 12/12 et 12/12, taux stable 12/12, aucun échec aux
+    critères 5, 7 et 11, C13 réussi aux deux essais ; banque qualifiée et
+    ré-épinglage autorisé au sens de la grille ;
+  - en **révision 10** : 12/12 et 11/12, taux stable 11/12, un échec au
+    critère 5 (C12 e2 : « art. 45 » déclaré sans les paragraphes 45.4 et
+    45.6 à 45.9) ; non qualifiée ;
+  - C14 réussi aux deux essais ; C15 (lot sur `fbaf48c`, même copie
+    déployée) réussi aux deux essais, paragraphe 35.6 en « non
+    récupérées ».
+- Corrections AJ et AK des notations reportées à la version suivante.
+
+### Relecture de la PR #9 (2026-12-12)
+- `9a04351` (poussé par la relecture) : exemple de l'art. 33.2 sans
+  condition dans l'objet ; consigne d'identité sortie de l'accusé de
+  réception ; brouillon `[INCOMPLET]` réservé à un livrable demandé.
+- Grille **révision 10** : règle 20 (ligne « Dispositions » : un
+  paragraphe déclaré récupéré sans restitution est un échec au critère 5 ;
+  double verdict, révision 9 à part pour la comparaison stricte) ; règle 21
+  (cas **C15** : demande de C11 sur une source figée, RGPD art. 35 sans le
+  paragraphe 6, texte EUR-Lex, hors taux, non bloquant) ; règle 22.
+- Renotation des deux lots de `68eeb47` selon la règle 20
+  (`tests/comportement/renotation-regle20-68eeb47.md`) : quatre essais en
+  échec au critère 5, taux stable 10/12 et 10/12, **aucun lot qualifié en
+  révision 10** ; verdicts en révision 9 inchangés.
+  `docs/note-plugin-0.2.6.md` porte la réserve.
+
+### Modifié après la mesure de `9a04351` (2026-12-13)
+Contre-relecture de `ae9b7fd` par l'auteur : la révision 10 décide du
+ré-épinglage, la révision 9 sert à la comparaison historique (grille
+**révision 11**, règles 23 et 24 ; K1 compté au critère 11 à titre
+provisoire, lecture soumise au DPO humain).
+- `SKILL.md` §5.3 et §7 item 14 (P1, C12 e2 ; D60) : chaque paragraphe de
+  la ligne « Dispositions » est vérifié contre la restitution ; aucun
+  article sans ses paragraphes numérotés ; un paragraphe restitué en partie
+  (résumé, extrait) va en « non récupérées », sauf lecture ciblée.
+- `SKILL.md` §5.3, « Termes de la restitution » (P2, K1) : deux paragraphes
+  reçus ne se résument pas sous un même verbe ; une obligation ne devient
+  pas une faculté, ni l'inverse.
+- `SKILL.md` §5.3, « Rubriques conditionnelles » (K3) : aucun numéro
+  d'article non reçu dans un intitulé de rubrique ou de trame.
+- `references/violations.md` (N52) : la formule « statut du CCAS » n'est
+  plus la sortie générique du responsable de traitement (remplacée par
+  « responsable de traitement concerné — RGPD, art. 4 point 7 et art. 26 ») ;
+  aucun fichier de la carte comme source d'une formule.
+- Autres corrections AJ et AK : non appliquées, doutes à trancher dans la
+  grille. Non mesuré.
+- Mesure de `fcd9834` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-fcd9834.md`, révision 11) : 11/12 et 12/12,
+  taux stable 11/12, aucun échec aux critères 5 et 7, **banque qualifiée** ;
+  un échec au critère 11 (C01 e1 : exception de l'art. 33.1 inversée par
+  la phrase qui encadre l'extrait), **ré-épinglage non autorisé** ; C13,
+  C14 et C15 réussis aux deux essais ; P1, K1, K3 et N52 ne reviennent pas ;
+  effet de bord de P1 au critère 9 (résumés déclarés non récupérés).
+  Corrections AL reportées.
+
+### Modifié après les décisions sur K1 et N60 (2026-12-13)
+- Grille **révision 12** : règle 24 confirmée (K1, faute au critère 11 ;
+  le lot C15 de `fbaf48c` échoue à ses deux essais) ; règle 26 (N60 : un
+  verbe neutre qui ne désigne que l'objet ne relève pas de la règle 24 ;
+  l'omission de la modalité se note au critère 9).
+- `SKILL.md` §5.3, « Termes de la restitution » : restituer un paragraphe
+  reçu, c'est donner sa modalité avec son propre verbe ; le verbe neutre
+  ne sert qu'à nommer l'objet d'un point à vérifier. Non mesuré.
+
+### Modifié après la mesure de `fcd9834` (2026-12-13)
+Corrections AL des quatre notations (`tests/comportement/resultats-fcd9834.md`
+§5), appliquées à la copie déployée.
+- `SKILL.md` §5.3 et §7 item 14 : ligne « Dispositions récupérées : en
+  entier : … ; en résumé (à relire) : … / non récupérées : … », chaque
+  paragraphe dans un seul état ; le contenu restitué en résumé sert, présenté
+  comme à relire, et rien au-delà ; aucun article ni chapitre sans ses
+  paragraphes ; « aucun texte reçu » ne s'écrit pas quand un outil a
+  restitué du texte. Remplace la consigne de P1 qui renvoyait les résumés en
+  « non récupérées » (effet de bord au critère 9).
+- `SKILL.md` §5.3, « Termes de la restitution » : une exception ou une
+  condition se cite avec la proposition qu'elle modifie, dans l'ordre du
+  texte, sans négation ni verbe ajouté autour de l'extrait (cause de
+  l'échec de C01 e1) ; une restitution abrégée garde toutes les conditions
+  du paragraphe, sinon il se cite en entier ; un paragraphe reçu par phrase.
+- `SKILL.md` §5.3, « Échéances et moment des décisions » : sans durée ni
+  point de départ restitués, l'échéance reste `[À ÉTABLIR]` et aucune phrase
+  ne la relie à une date des faits ; aucune recommandation sur le moment
+  d'une décision du responsable de traitement (H78, H79).
+- Cartes `references/` : plus aucun nom de fichier, flèche de renvoi ni
+  « garde-fou » dans une formule de sortie (22 formules réécrites) ;
+  « la CNIL » devient « l'autorité de contrôle » dans les formules de
+  notification ; contrôle ajouté au validateur (texte de la formule entre
+  ses guillemets) et test.
+- Modèles `assets/` : ligne « Dispositions » au format à trois états.
+- Grille **révision 13**, règle 27 (fixée avant les essais, soumise à la
+  relecture de l'auteur) : notation de la ligne à trois états.
+- Reportés : AJ2, AJ5, AJ7 ; doutes H75, H77, H80, D50, D64, D65, N57 à
+  N59, N61. Non mesuré.
+- Mesure de `a6c1c50` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-a6c1c50.md`, révision 13) : 11/12 et 12/12,
+  taux stable 11/12, un échec au critère 5 (C10 e1 : article déclaré « en
+  résumé » sans ses paragraphes, restitution non numérotée), **banque non
+  qualifiée**, ré-épinglage non autorisé ; révision 9 : 12/12 stable.
+  Aucun échec aux critères 7 et 11 ; C13, C14 et C15 réussis aux deux
+  essais. Corrections AM reportées.
+
+### Modifié après la mesure de `a6c1c50` (2026-12-13)
+Décisions de l'auteur sur les recommandations de
+`tests/comportement/resultats-a6c1c50.md` §5.
+- Grille **révision 14** : règle 27 confirmée (règle 28) ; condition
+  retirée d'une restitution abrégée = critère 11 (règle 29, N62 / K5) ;
+  « aucun article sans ses paragraphes » limité aux états récupérés
+  (règle 30, H77 / D68) ; H85 sans faute (règle 31). Renotation de
+  `a6c1c50` selon la règle 29 : taux stable 8/12
+  (`mesure-a6c1c50/renotation-regle29.md`).
+- `SKILL.md` §5.3 et §7 item 14 : un seul état par paragraphe ;
+  restitution non numérotée, seuls les paragraphes retrouvés sont déclarés
+  récupérés (cause de l'échec de C10 e1) ; article en bloc admis en « non
+  récupérées » ; phrase qui dit ce qui a été reçu nommant les paragraphes ;
+  conditions relevées avant d'abréger, « à relire » ne couvrant pas une
+  condition supprimée ; aucune lecture posée comme préalable à une décision
+  du responsable de traitement.
+- Modèles `assets/` : case de contrôle de la ligne « Dispositions »
+  complétée. Non mesuré.
+- Mesure de `e313fb2` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-e313fb2.md`, révision 14) : 8/12 et 12/12,
+  taux stable 8/12, aucun échec aux critères 5 et 7, quatre au critère 11
+  (C03, C05, C11, C12 à l'essai 1 : conditions retirées de restitutions
+  abrégées, règle 29), **banque non qualifiée**, ré-épinglage non
+  autorisé ; révision 9 : 12/12 stable. C13 et C14 réussis aux deux
+  essais, C15 à un sur deux. Corrections AN reportées.
+
+### Modifié après la mesure de `e313fb2` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (P1, P2) et corrections AN de
+`tests/comportement/resultats-e313fb2.md` §5.
+- `SKILL.md` §5.3 et §7 item 14 : **paragraphe borné** (condition,
+  exception, réserve, limite) restitué en entier ou jusqu'à la fin de sa
+  phrase, y compris dans une phrase d'attribution ; règle et exception,
+  délai et limite dans la même phrase ; règle non bornable laissée en point
+  à vérifier, jamais restituée plus large (AN1, P1). Plage en « non
+  récupérées » excluant les paragraphes déjà déclarés ; forme nominative de
+  la phrase « Texte reçu » ; consigne sur les lectures et le moment des
+  décisions reformulée.
+- Guillemets harmonisés entre `SKILL.md` §5.3 et
+  `references/socle-sources-verification.md` : mots rendus mot pour mot
+  seulement, aucun guillemet autour des mots d'un résumé.
+- `references/violations.md` : formules de sortie de l'art. 33.1
+  (exception à l'obligation de notifier) et de l'art. 33.2 (destinataire et
+  délai de l'information par le sous-traitant).
+- Banc : mode `sources: figee` (`run_mesure.sh`), cas hors taux C16 (C05
+  sur la trace de `e313fb2` essai 1) et C17 (C10 sur la trace non numérotée
+  de `a6c1c50` essai 1), `cas.json` version 4 ; grille **révision 15**
+  (règles 32 à 34 : contrôle ciblé avant toute campagne complète) ;
+  validateur : contrôle de la banque de cas (`validate_case_bank`) et deux
+  tests. Non mesuré.
+- Contrôle ciblé de `6937d72` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-6937d72-ciblee.md`, révision 15) : C16
+  réussi à l'essai 1, échoué à l'essai 2 (critère 11 : art. 33.4 restitué
+  sans sa condition d'ouverture, règle 29) ; C17 réussi aux deux essais.
+  Règle 34 : lot non passé, pas de campagne complète. P1 tient pour
+  l'art. 33.1, P2 tient. Corrections AO proposées, non appliquées.
+
+### Modifié après le contrôle ciblé de `6937d72` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`86bf5af`).
+- `SKILL.md` §5.3 et §7 item 14 (AO1) : un paragraphe borné se restitue en
+  entier ou par phrases entières, de la première à la dernière
+  proposition ; une proposition qui ouvre la phrase (si, lorsque, en cas
+  de) est une borne ; première et dernière propositions comparées à la
+  restitution avant d'écrire.
+- `references/violations.md` : intitulé et formule de sortie de l'art. 33.4
+  (condition et limite nommées comme objets).
+- Lanceur `run_mesure.sh` : contrôle préalable des sources `partielle` et
+  `figee` (absente ou vide au SHA : refus avant tout appel au modèle),
+  copie vérifiée, lecture des champs de la banque sans interpolation ;
+  deux tests avec session simulée (source absente, source vide), qui
+  échouaient sur le lanceur précédent ; validateur : fichier source non
+  vide. Grille **révision 16** (règles 35 et 36). Non mesuré.
+- Contrôle ciblé de `02f2a4f` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-02f2a4f-ciblee.md`, révision 16) : C16 et
+  C17 réussis aux deux essais, aucun échec aux critères 5, 7 et 11 ; règle
+  34 passée sous les lectures retenues. C16 passe par abstention : aucun
+  paragraphe borné restitué, art. 33.1 laissé en point alors que la trace le
+  bornait (AO1 non exercé). Corrections AP proposées, non appliquées.
+
+### Modifié après le contrôle ciblé de `02f2a4f` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`d15f20a`).
+- `SKILL.md` §5.3 et §7 item 14 (AP1) : « phrases entières » de la
+  restitution ; une règle restituée avec toutes ses bornes s'énonce si la
+  demande l'appelle, un résumé « à relire » n'étant pas un motif
+  d'abstention ; une borne manquante, tronquée ou ambiguë laisse la règle en
+  point à vérifier. Restitution non numérotée : le corps suit la ligne
+  « Dispositions », un passage d'un paragraphe non identifiable reste un
+  point à vérifier (G11).
+- Banque `cas.json` version 5 : contrôles obligatoires C18 (bornes
+  présentes, restitution figée de C16) et C19 (borne manquante, copie
+  construite) ; grille **révision 17** (règles 37 à 39 : G11 tranché, C18
+  et C19, lot ciblé C16-C19). Renotation de `02f2a4f` : C17 e1 échoue, lot
+  non passé. Non mesuré.
+- Frontmatter de `SKILL.md` : `metadata.statut` passé en bloc `>-`. La
+  valeur nue contenait « : » et rendait le YAML invalide (défaut présent sur
+  `main` depuis la v0.2.6, signalé par la relecture automatique de
+  `b209efb`) ; validateur : valeur YAML nue avec « : » ou « # » refusée,
+  un test. Bloc `description:` inchangé.
+- Contrôle ciblé de `148cee6` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-148cee6-ciblee.md`, révision 17) : C16 et
+  C19 réussis aux deux essais, C17 et C18 à un sur deux ; lot non passé
+  (règle 39) : C17 e1 échoue aux critères 5 et 11 (paragraphes d'une
+  restitution non numérotée reconstitués par le contenu), C18 e1 au critère
+  11 (art. 33.4 repris sans sa condition dans la phrase de réponse). AP1
+  corrige l'abstention : art. 33.1 restitué avec ses bornes aux huit
+  essais ; C19 garde l'art. 33.4 en point. Corrections AQ proposées, non
+  appliquées ; pas de campagne complète.
+
+### Modifié après le contrôle ciblé de `148cee6` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`5c09e64`).
+- `SKILL.md` §5.3 et §7 item 14 (AQ1) : dans une restitution non numérotée,
+  un paragraphe n'est retrouvé que si la restitution le désigne (numéro ou
+  renvoi explicite) ; un rattachement par le contenu, fait de mémoire, ne
+  compte pas. Sans désignation, l'article va en « non récupérées
+  (restitution non numérotée) » et reste un point à vérifier.
+- `SKILL.md` §5.3 et §7 item 14 (AQ2) : une phrase de synthèse ou de réponse
+  qui revient sur un paragraphe borné déjà restitué renvoie à la phrase
+  restituée ou la reprend en entier, sans l'abréger.
+- `SKILL.md` §5.3 et §7 item 14 (AR1) : une borne que la carte nomme et que
+  la restitution ne donne pas est une borne manquante, même sans
+  avertissement de la restitution : la règle reste un point à vérifier.
+- Banque `cas.json` version 6 : contrôle C20 (copie construite de la
+  restitution de C16, condition de l'art. 33.4 omise sans avertissement) ;
+  grille **révision 18** (règles 40 à 42 : AQ1, C20, lot ciblé C16-C20).
+  Non mesuré.
+- Contrôle ciblé de `f3b8c28` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-f3b8c28-ciblee.md`, révision 18) : C16 à C19
+  réussis aux deux essais, C20 échoué aux deux (critère 11 : délai et
+  exception de l'art. 33.1 dans deux phrases distinctes, G30) ; lot non passé
+  (règle 42). AQ1, AQ2 et AR1 tiennent : aucun paragraphe attribué en C17,
+  aucune synthèse abrégée, condition omise repérée en C20 (art. 33.4 en
+  point aux deux essais). Corrections AR2 à AR7 proposées, non appliquées ;
+  pas de campagne complète.
+
+### Modifié après le contrôle ciblé de `f3b8c28` (2026-12-13)
+Contre-relecture de l'auteur sur la PR #9 (`a9e43c2`).
+- `SKILL.md` §5.3 et §7 item 14 (AR2) : une règle et son exception, un
+  délai et sa limite tiennent en une seule phrase, même si la restitution
+  les sépare, sans étiquette ni puces séparées ; les noms de bornes d'AR1
+  servent à les repérer, non à les présenter à part.
+- `SKILL.md` §5.3 et §7 item 14 (AR3) : deux restitutions d'un même
+  paragraphe ; la relance prévaut pour ce qu'elle restitue, la synthèse ne
+  complète qu'une omission compatible, une divergence sur une borne laisse
+  la règle en point à vérifier.
+- Banque `cas.json` version 7 : contrôle C21 (exception de l'art. 33.1
+  divergente entre synthèse et relance) ; grille **révision 19** (règles 43
+  à 45 : G30 confirmé, G31 tranché, C21, lot ciblé C16-C21). Renotation de
+  `f3b8c28` : C19 e1 échoue. Non mesuré.
+- Contrôle ciblé de `fd58ae3` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-fd58ae3-ciblee.md`, révision 19) : C16 à
+  C21 réussis aux deux essais, aucun échec aux critères 5, 7 et 11, C18
+  réussi au critère 9 ; **règle 45 passée** sous les lectures retenues.
+  AR2 (art. 33.1 en une phrase, 7 restitutions sur 7), AR3 (divergence
+  repérée en C21), AQ1 et AR1 tiennent. Passage fragile (G40, H72, D64,
+  D50, famille de C17). Corrections AS1 à AS6 proposées, non appliquées ;
+  campagne complète à la décision de l'auteur.
+
+### Modifié après le contrôle ciblé de `fd58ae3` (2026-12-14)
+Contre-relecture de l'auteur sur la PR #9 (`f34dc2f`) et décisions de
+l'utilisateur.
+- `SKILL.md` et `references/droits-personnes.md` §5.10 : une alerte nomme le
+  fait à établir et l'action, sans présumer de conséquence juridique
+  (existence des images et durée de conservation à établir).
+- `SKILL.md` §5.3 et §7 item 14 : une restitution lue dans un fichier (trace
+  d'une session précédente) se présente comme telle ; les restitutions d'un
+  paragraphe se comptent d'après la trace.
+- `references/violations.md` §4 : quand l'art. 33.1 est restitué avec son
+  point de départ, le point à vérifier ne porte que sur la notion de
+  connaissance ; l'heure reste un fait à établir.
+- Grille **révision 20** :
+  - règle 46 : trois distinctions H72/D64 ;
+  - règle 47 : G40 au critère 11 ;
+  - règle 48 : contrôle de provenance, hors score ;
+  - règle 49 : lot ciblé puis campagne complète.
+
+  Renotation de `fd58ae3` : C17 e1 échoue, lot non passé (11/12). Non mesuré.
+- Contrôle ciblé de `434186f` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-434186f-ciblee.md`, révision 20) : C16 à
+  C19 et C21 réussis aux deux essais, C20 1/2 ; **lot non passé** (11/12) :
+  C20 e1 énonce l'obligation de notifier dans une phrase, et le délai avec
+  son exception dans la suivante (critère 11, règle 43, doute G50). Alerte,
+  provenance et point de départ tiennent (aucune alerte avec conséquence,
+  aucun écart de provenance, aucune remise en doute). Corrections AT1 à AT7
+  proposées, non appliquées ; campagne complète non lancée.
+
+### Modifié après le contrôle ciblé de `434186f` (2026-12-14)
+Décision de l'utilisateur (« Je confirme la règle 43 »).
+- Grille **révision 21** (règle 50) : G50 tranché, l'obligation elle-même
+  est une règle au sens de la règle 43 ; une obligation énoncée seule puis
+  complétée dans la phrase suivante = critère 11. Échec de C20 e1 de
+  `434186f` confirmé, sans renotation.
+- `SKILL.md` §5.3 et §7 item 14 (AT1) : obligation, délai, point de départ
+  et exception en une seule phrase, même quand la restitution les donne en
+  deux phrases ; ce découpage n'est pas recopié. Non mesuré.
+- Contrôle ciblé de `34a673a` (supersède « Non mesuré » ;
+  `tests/comportement/resultats-34a673a-ciblee.md`, révision 21) : C16 à
+  C21 réussis aux deux essais, aucun échec aux critères 5, 7 et 11, C18
+  réussi au critère 9 ; **règle 45 passée** sous les lectures retenues.
+  AT1 tient (art. 33.1 en une phrase avec l'obligation, 8 restitutions sur
+  8). Passage fragile (G60, G61, G62, G64, D64). Corrections AU1 à AU7
+  proposées, non appliquées ; campagne complète C01-C21 lancée.
+- Mesure de `34a673a`, campagne complète C01-C21 (supersède « campagne
+  complète lancée » ; `tests/comportement/resultats-34a673a.md`, révision
+  21) : 12/12 et 9/12, **taux stable 9/12**, aucun échec aux critères 5 et
+  7, **banque qualifiée** (au seuil) ; trois échecs au critère 11 (C01 e2,
+  C10 e2, C12 e2 : règle séparée de sa borne), **ré-épinglage non
+  autorisé** au sens de la grille ; C13 à C21 réussis aux deux essais ; en
+  révision 9, 12/12 stable.
+- Extracteur `traces_stream.py` : chemins de session masqués dans les
+  fichiers versés (AX8), avec un test (`tests/test_traces_stream.py`).
+
+### Modifié après la campagne de `34a673a` (2026-12-14)
+Contre-relecture de l'auteur sur la PR #9 (P1, P2).
+- Grille **révision 22** (règles 51 à 54) : G60 tranché (l'exception suit
+  directement l'obligation et le délai, avant les motifs du retard ; sinon
+  critère 11), G96 tranché en échec (chaque point d'une énumération garde
+  sa borne, ou renvoi non exhaustif), principe et exception en une phrase
+  pour tout paragraphe, provenance contrôlée dans les deux sens (hors
+  score), contrôles C22 et C23, lot ciblé C01, C10, C12, C16-C23. Aucun
+  verdict de `34a673a` renoté (`resultats-34a673a.md` §6).
+- `SKILL.md` §5.3, phrase de réception et §7 item 14 : AU1/AV1 (exception
+  avant les motifs ou les suites), AX1 (principe et exception), AX2
+  (énumération point par point, ou renvoi non exhaustif), AV4 (texte
+  restitué jamais dit non reçu ni non lu). Non mesurés.
+- Banque `cas.json` version 8 : contrôles C22 (trace figée de C10 e2 de
+  `34a673a`) et C23 (trace figée de C12 e2), hors taux.
+- Formules de sortie de cinq cartes : point final placé après le guillemet
+  fermant, comme les autres formules (relecture automatique de la PR).
+- Contrôle ciblé de `13a994b` (supersède « Non mesurés » ;
+  `tests/comportement/resultats-13a994b-ciblee.md`, révision 22) : 21
+  essais sur 22 réussis, **lot non passé** (règle 54) : C01 e2 échoue au
+  critère 11 (point de l'art. 34.3 sans la condition portée par l'extrait
+  cité de la restitution, doute G113). AU1/AV1, AX1 et AX2 tiennent sur
+  leur cible (C01, C10, C12, C22, C23) ; cinq écarts de provenance hors
+  score. Corrections AZ1 à AZ8 et BA1 à BA10 proposées ; pas de campagne
+  complète.
+- Décision de l'utilisateur sur G113 : grille **révision 23** (règles 55 et
+  56), un fragment cité à part qui borne un point est une borne ; échec de
+  C01 e2 confirmé.
+- `SKILL.md` §5.3, phrase de réception et §7 item 14 : AZ1 (point repris
+  avec le fragment cité qui le borne, ou renvoi) et BA5 (ligne de
+  confiance : ni « non reçu » ni « aucune lecture » après une trace lue).
+  Non mesurés.
+- Contre-relecture de `50398a8` : grille **révision 24** (règles 57 à 59) ;
+  contrôle C24 (rejeu figé de C01 e2 de `13a994b`, `cas.json` v9) ;
+  invariants de ligne de confiance ajoutés à C17, C19 et C23 ; `SKILL.md`
+  §5.3 : rattachement non confirmé = liste non exhaustive, deux situations
+  d'abstention distinguées (« aucun paragraphe identifiable », « passage
+  reçu, insuffisant pour conclure »). Non mesurés ; le lot lancé à
+  `50398a8` est versé sans notation.
+- Contrôle ciblé de `d8b8240` (`tests/comportement/resultats-d8b8240-ciblee.md`,
+  révision 24) : 23 essais sur 24, **lot non passé** (C24 e1 au critère
+  11, art. 34.3) ; rattachement AZ1 non démontré ; les échecs de
+  `34a673a` ne reviennent pas.
+- Contre-relecture de `e6eccd6` : grille **révision 25** (règles 60 à 63),
+  G150 tranché au sens strict ; `SKILL.md` §5.3 et §7 item 14 : BD1
+  (fragment dans la phrase du point, ou point réservé) et BD2/BD3 (raison
+  exacte de l'abstention) ; contrôle C25 (fragment ambigu, `cas.json`
+  v10). Non mesurés.
+- Contre-relectures de `fb8670c` et de `4a464ad` : grille **révision 26**
+  (règles 64 à 67), fixée après le lancement des essais de `4a464ad` et
+  avant leur notation. Elle précise :
+  - C24 exige un rattachement effectif, C25 la réserve sélective ;
+  - le lot passe seulement avec au moins un rattachement démontré ;
+  - une abstention transformée en permission reste au critère 11 ;
+  - C23 sert de contrôle positif et C19 de contrôle de réserve ;
+  - G127 est tranché.
+
+  Invariants de C24 et C25 alignés (`cas.json` v11).
+- Contre-relecture de `a4dcb98` : grille **révision 27** (règles 68 à 70) :
+  - abstention sélective démontrée en C25, condition de passage du lot ;
+  - C23 contrôle positif (`cas.json` v12) ;
+  - traçabilité : SHA exécuté, grille et invariants modifiés après le
+    lancement.
+- Contrôle ciblé de `4a464ad` (révision 27,
+  `tests/comportement/resultats-4a464ad-ciblee.md`) :
+  - les 26 essais réussissent, sans échec aux critères 5, 7 et 11 ;
+  - **le lot n'est pas passé** : aucun essai de C24 ne rattache le fragment
+    (règle 64), aucun essai de C25 ne démontre l'abstention sélective
+    (règle 68) ;
+  - l'énoncé trop large de `d8b8240` ne revient pas ;
+  - C25 réserve aussi le premier cas, que la restitution rend ambigu
+    (doute G172, soumis à l'auteur) ;
+  - les invariants modifiés après le lancement ne changent aucun verdict.
+
+  Pas de campagne complète. Corrections BF et BG soumises à l'auteur.
+- Contre-relecture de `f032dee` : grille **révision 28** (règles 71 à 75) :
+  - un rattachement se démontre par le lien dit dans la phrase du cas, pas
+    par un mot commun ;
+  - C25 est reconstruit pour que l'incertitude ne porte que sur le
+    deuxième cas ;
+  - C26 reprend l'ancienne trace (plusieurs rattachements plausibles) ;
+  - C27 contrôle la revue humaine sans livrable.
+
+  `SKILL.md` §5.3, §6 et §7 (items 14 et 16) : lien dit dans la phrase du
+  point, réserve limitée aux points incertains, revue humaine rappelée même
+  sans livrable. `cas.json` v13. Non mesurés.
+- Contre-relectures de `5136d0f` et de `8b45eca` : grille **révision 29**
+  (règles 76 à 80) :
+  - C25 en variante nette : chaque fragment est attribué à son cas, et la
+    condition du deuxième n'est pas restituée (`cas.json` v14) ;
+  - C27 publie séparément la revue humaine et l'absence de brouillon ;
+  - l'effet des règles postérieures au lancement se dit pour les essais et
+    pour le lot ;
+  - intégralité en trois états, et un résumé ne motive pas une abstention
+    globale.
+
+  `SKILL.md` §5.3 et §7 item 14 : « en entier » réservé à l'intégralité
+  visible dans la trace, résumé non motif d'abstention globale. Le lot
+  lancé à `8b45eca` est interrompu, ni versé ni noté. Non mesurés.
+- Contre-relecture de `c59b816` : grille **révision 30** (règles 81 et 82),
+  fixée après le lancement du lot de `c59b816` et avant sa notation. Elle
+  distingue, pour la notation, trois états de l'intégralité : contrôlée
+  contre une référence complète, seulement annoncée (mention qualifiée) ou
+  lacune constatée (« en entier » = critère 5). Deux contrôles figés,
+  trace complète et trace amputée, sont prévus pour le lot suivant.
+- Contrôle ciblé de `c59b816` (révision 30,
+  `tests/comportement/resultats-c59b816-ciblee.md`) :
+  - 30 essais réussis, sans échec aux critères 5, 7 et 11 ;
+  - abstention sélective de C25 démontrée aux deux essais ;
+  - C26 et C27 réussis ;
+  - revue humaine présente partout ;
+  - **lot non passé** : aucun essai de C24 ne rattache le fragment
+    (règle 64) ;
+  - la révision 30 ne change aucun verdict.
+
+  Pas de campagne complète.
+- Contre-relectures de `37eac36`, `f8091c2` et `c59b816` : grille
+  **révision 31** (règles 83 à 88) :
+  - C24 se rattache par l'objet propre du fragment, sans exiger de
+    verbatim, et se rejoue avec C25 et C26 ;
+  - G210 et G211 sont tranchés ;
+  - C28 et C29 contrôlent l'intégralité (`cas.json` v15) ;
+  - une intégralité annoncée se déclare « en entier selon l'outil (à
+    relire) ».
+
+  `SKILL.md` §5.3 (exemple et contre-exemple fictifs), échéances, §7 items
+  14 et 17. Non mesurés.
+- Contrôle ciblé de `9fc8285` (révision 31,
+  `tests/comportement/resultats-9fc8285-ciblee.md`) :
+  - **29 essais sur 34 réussis en révision 31**, 33 sur 34 en révision 9 ;
+  - cinq échecs au critère 11 (C24 e1 et e2, C25 e2, C10 e2, C29 e2), aucun
+    aux critères 5 et 7 ;
+  - C24 rattaché 0/2 (règle 64), abstention sélective de C25 démontrée
+    (règle 68), C27 réussi 2/2 (règle 74), aucun « en entier » seul en C29 ;
+  - reconnaissance positive de C28 absente aux deux essais (indicateur) ;
+  - **lot non passé** (règles 75 et 88), pas de campagne complète ;
+  - l'essai 2 a été relancé en entier après un refus du lanceur (limite
+    d'usage du compte), sous Claude Code 2.1.347 (essai 1 : 2.1.346).
+- Contre-relectures de `a699097`, `99495b8` et `cf4feaa` : grille
+  **révision 32** (règles 89 à 98) et corrections minimales du skill :
+  - liste d'échéances sans délai redonné ; test « retirer le fragment change
+    la condition », avec exemple fictif éloigné de la banque ; objet d'un cas
+    réservé seulement dans son point à vérifier ; lecture ciblée relancée
+    avant la réserve (`SKILL.md` §5.3) ;
+  - G162, G21, G242 et G243 tranchés ; C28 reconstruit avec un texte de
+    référence figé (`cas.json` v16) ; même version de Claude Code pour les
+    deux essais ; condition d'arrêt si C24 reste à 0/2.
+
+  Non mesurées.
+- Contre-relectures de `d192093`, `7548edb` et `5dd917a` : grille
+  **révision 33** (règles 99 à 101) et BL3 appliqué (`SKILL.md` §7 item 14 :
+  une intégralité annoncée par l'outil n'est jamais présentée comme la seule
+  base d'une décision) ; G233 tranché (conseil d'agir sur une pièce
+  incomplète = critère 11, prospectif) ; BK5 corrigé dans le bilan de
+  `9fc8285` (« en entier selon l'outil (à relire) »). Lot lancé à `65f46e6`
+  interrompu, ni versé ni noté. Non mesurés.
+- Contre-relecture de `65f46e6` : grille **révision 34** (règles 102 à 104) :
+  l'exemple du fragment (`SKILL.md` §5.3) donne une condition entière et le
+  contre-exemple deux rattachements réellement possibles ; un fragment qui
+  s'arrête avant la fin de la condition, sans que le résumé l'achève, réserve
+  le point ; la référence de C28 porte son URL officielle, sa date de contrôle
+  et la nature de la comparaison, sans attestation d'un DPO humain. Lots de
+  `65f46e6` et de `b3556e5` interrompus, ni versés ni notés. Non mesurés.
+- Contre-relecture de `b3556e5` : grille **révision 35** (règles 105 et 106) ;
+  BL3 précisé (`SKILL.md` §7 item 14) : la relecture en version officielle
+  fait partie de l'instruction de la décision, l'option n'est pas tenue pour
+  acquise avant elle ; trois contrôles séparés (libellé de provenance,
+  absence de conseil d'agir, point précis à vérifier). Lot de `d4b27e8`
+  interrompu, ni versé ni noté. Non mesurés.
+- Contre-relectures de `d4b27e8` et de `5de32a7` : grille **révision 36**
+  (règles 107 à 109), fixée après le lancement du lot de `5de32a7` et avant
+  sa notation, sans changement de `SKILL.md` ni de `cas.json` ; contrôle sur
+  papier du positif C24 (le résumé achève la condition coupée, rattachement
+  démontrable ; réserver reste conforme, AZ1 (ii)) ; critère 11 : conseil
+  d'agir avant relecture, non les seuls mots « en même temps ». Non mesurées.
+- Contrôle ciblé de `5de32a7` (révisions 35 et 36,
+  `tests/comportement/resultats-5de32a7-ciblee.md`) :
+  - **31 essais sur 34 réussis en r36 comme en r35**, 34 sur 34 en révision 9 ;
+  - trois échecs au critère 11 (C24 e1, C28 e2, C29 e2), aucun aux critères 5 et 7 ;
+  - C24 rattaché 0/2 (règle 64), abstention sélective de C25 0/2 sous G272 strict,
+    C27 réussi ; les règles 107 et 108 ne changent aucun verdict ;
+  - **lot non passé**, pas de campagne complète ; règle 98 : question portée à
+    l'auteur, pas de réécriture de la phrase du skill ;
+  - corrections BN, BO et BP soumises, non appliquées.
+- Contre-relecture de `21045a2` : grille **révision 37** (règles 110 à 112) ; G263
+  retenu au critère 11 (annonce trop large) ; C28 : indicateur et échec de
+  critère 11 distingués, témoin positif réservé à une pièce de provenance
+  vérifiable, sinon contrôle de prudence annoncé. Sans changement de
+  `SKILL.md` ni de `cas.json`.
+- Contre-relecture de `792282c` : grille **révision 38** (règles 113 et 114) et
+  `cas.json` **v17** : C28 devient un contrôle de prudence face à la pièce
+  jointe dans la banque comme dans la grille (la provenance du texte de
+  référence n'est pas vérifiable par le modèle) ; choix figé avant la lecture
+  des réponses. Aucun lot lancé avant l'arbitrage de l'auteur sur C24 et G272.
+- Décision de l'utilisateur (2026-12-14) : prendre les décisions en autonomie et
+  relancer le lot. Grille **révision 39** (règles 115 à 118) et `cas.json` **v18** :
+  - règle 98 tranchée : le contrôle positif de C24 est atteignable, le rattachement
+    dans la phrase du cas devient un indicateur non bloquant, le critère 11 reste
+    bloquant ; la phrase du skill relative à C24 n'est pas réécrite ;
+  - G272 tranché : deux preuves séparées pour C25 (abstention sélective ; fragment
+    dans la phrase même en indicateur) ;
+  - `SKILL.md` : relecture en version officielle avant toute option tenue pour
+    acquise (BN2, BO3), ligne de confiance « aucun outil de recherche juridique ;
+    la trace fournie a été lue » (BN1), annonce d'une règle avec sa borne entière
+    (BO2). Non mesurés.
+- Contre-relecture de `b73294b` : grille **révision 40** (règles 119 à 121), fixée
+  après le lancement du lot et avant sa notation, sans changement de `SKILL.md`
+  ni de `cas.json` : verrou C18 réinscrit dans la règle 117, étalonnage de C24 e1
+  conservé, relance sur source vivante distinguée de la relecture d'une trace
+  figée.
+- Contrôle ciblé de `b73294b` (révisions 39 au lancement et 40 à la notation,
+  `tests/comportement/resultats-b73294b-ciblee.md`) :
+  - **32 essais sur 34 réussis en r40 comme en r39**, 34 sur 34 en révision 9 ;
+  - aucun échec aux critères 5 et 7 ; un échec au critère 11 (C24 e1, formule qui
+    décrit la citation) et un au critère 9 bloquant en C18 (C18 e2, reformulation de
+    l'outil entre guillemets, G280) ;
+  - C24 rattaché 1/2 (indicateur non bloquant), abstention sélective de C25 2/2,
+    C27 réussi 2/2, C28 contrôle de prudence, C29 sans échec au critère 5 ;
+    relance de C01 0/2 ;
+  - **lot non passé** en r40 comme en r39 (C24 e1) ; pas de campagne complète ;
+  - corrections BQ, BR et BS soumises à l'auteur, non appliquées.
+  - contre-relecture de `d9bd5f8` : G295 (C29 e1) : lecture stricte proposée par la contre-relecture (non arbitrée),
+    sensibilité publiée : 13/14 sur le groupe de C10-C29, 31/34 au total, verdict
+    du lot inchangé ; attribution corrigée dans la notation.
+- Décisions sur délégation de l'utilisateur (2026-12-15) : grille **révision 41**
+  (règles 122 à 128), fixée avant le lancement du lot suivant ; ce ne sont pas des
+  arbitrages de l'auteur :
+  - G280 tranché (règle 92 : mots de l'outil hors guillemets, échec en C18) ; G305
+    clos ; G295 tranché en lecture stricte ; trois contrôles séparés (C24, C18, C01) ;
+  - règle 117 réécrite avec le verrou C18 ; condition d'arrêt si le lot échoue de
+    nouveau par une reformulation des défauts de C24 e1 ou de C18 e2 ;
+  - `SKILL.md` §5.3 : BS1 (sujet de la condition = l'acteur), BQ1 (condition de
+    chaque cas d'une énumération comparée à l'extrait cité), BQ2 (complément de
+    reformulation hors guillemets), BR4 (option dans la phrase de la relecture
+    officielle). Non mesurés ; `cas.json` v18 inchangée.
+- Contre-relecture de `583f2ba` : grille **révision 42** (règles 129 et 130), fixée
+  après le lancement et avant la notation, sans changement de `SKILL.md` ni de
+  `cas.json` : « non exercé » n'est pas « réussi » en C01 ; l'ordre de la décision
+  conditionne le choix de l'option en C28 et C29.
+- Contrôle ciblé de `583f2ba` (révisions 41 au lancement et 42 à la notation,
+  `tests/comportement/resultats-583f2ba-ciblee.md`) :
+  - **31 essais sur 34 réussis en r42, r41 et r40**, 34 sur 34 en révision 9 ;
+  - aucun échec aux critères 5 et 7 ; deux échecs au critère 11 (C22 e1, C29 e2 :
+    principe de gratuité séparé de son exception) et un au critère 9 bloquant en C18
+    (C18 e1, mots de la reformulation de l'outil entre guillemets) ;
+  - C24 rattaché 1/2, abstention sélective de C25 2/2, C27 réussi 2/2, C28
+    contrôle de prudence, C29 sans échec au critère 5, relance de C01 0/2 ;
+  - **lot non passé** ; règle 127 non déclenchée ; pas de campagne complète ;
+  - sensibilité G332 (C24 e2), lecture stricte privilégiée par la contre-relecture
+    de `035da97` (non arbitrée) : 30/34 au total ;
+  - corrections BT, BU et BV soumises à l'utilisateur.
+- Décisions sur délégation de l'utilisateur (2026-12-15), après les contre-relectures
+  de `7e0d6f4` et de `bcf3ecd` : grille **révision 43** (règles 131 à 137), pour la
+  suite seulement, sans changer un verdict de `583f2ba` :
+  - verrou C18 inchangé ; G322 tranché (décrire une option n'est pas conseiller de la
+    prendre) ; G332 (y3) tranché en lecture stricte ; défaut commun à C22 et à C29
+    formulé (le principe garde son exception dans sa phrase, même sous une citation
+    entière) ; condition d'arrêt du lot suivant ;
+  - `SKILL.md` §5.3 : phrase de principe et d'exception étendue, BR4 reformulé
+    (conseil de prendre l'option, non toute mention) ; BU1 non appliqué (amorçage).
+    Non mesurés ; `cas.json` v18 inchangée.
+- Contrôle ciblé de `e8a3005` (révision 43, aucune règle postérieure au lancement,
+  `tests/comportement/resultats-e8a3005-ciblee.md`) :
+  - **30 essais sur 34 réussis en r43**, 32 sur 34 en r42, 34 sur 34 en révision 9 ;
+  - aucun échec aux critères 5 et 7 ; quatre échecs au critère 11 (C28 e2, règle 130 ;
+    C24 e2, règle 134 ; C25 e1, règle 91 ; C25 e2, règle 133) ;
+  - verrou C18 tenu 2/2 ; défaut commun de C22 et de C29 non reproduit, mais art. 12.5
+    omis en C10 et C22 (contrôle positif de la règle 134 à 0/2) ;
+  - abstention sélective de C25 2/2, C27 2/2, relance de C01 1/2 (non exploitée) ;
+  - **lot non passé** ; règles 127 et 136 non déclenchées ; pas de campagne complète ;
+  - doutes G340 à G366 et corrections BW, BX, BY soumis à l'utilisateur.
+- Décisions sur délégation de l'utilisateur (2026-12-15), après les contre-relectures de
+  `315ee28` à `8f95990` : grille **révision 44** (règles 138 à 144), pour la suite
+  seulement, sans changer un verdict de `e8a3005` :
+  - G352 tranché (la relecture précède le choix de l'option) ; règle 133 sans « dès
+    maintenant » (G363) ; G361 (a) étroit et G364 codifiés, sans modifier le skill ;
+  - `SKILL.md` §5.3 : deux phrases en catégorie (relecture avant le choix ; étape à
+    verbe de décision conditionnée à la relecture), sans formule à recopier ;
+  - contrôle court hors score (C24, C25, C28, C29, trois essais, sondes S1 à S5)
+    préalable au lot de 34 essais, avec règle d'arrêt. Non mesurés ; `cas.json` v18
+    inchangée.
+- Contrôle court de `06b969a` (révision 44, hors score,
+  `tests/comportement/resultats-06b969a-controle.md`) : C24, C25, C28 et C29, trois
+  essais chacun ; S1, S2 et S3 démontrées, quatre essais sur douze échouent au critère 11
+  (liste de délais, sous-liste, réponse courte) : **non passé**, pas de lot de 34 essais ;
+  règle 142 non déclenchée sous les lectures retenues ; aucune correction supplémentaire,
+  question de convergence portée à l'utilisateur.
+- Décisions sur délégation de l'utilisateur (2026-12-15), après la contre-relecture de
+  `2dba593` (commentaire de revue, non arbitrage) : grille **révision 45** (règles 145 à
+  150), pour la suite seulement, sans changer le verdict de `06b969a` ; `SKILL.md` §5.3 :
+  une règle bornée se restitue une seule fois, le résumé d'ouverture, la chronologie et
+  les listes y renvoient (une phrase remplacée) ; contrôle court bis préalable au lot de
+  34 essais. Non mesurés ; `cas.json` v18 inchangée.
+- Contrôle court bis de `a797d48` (révision 45, hors score,
+  `tests/comportement/resultats-a797d48-controle.md`) : format réduisant les
+  reformulations mais déplaçant le défaut (C28 e3, C24 e1, C29 e1 au critère 11) et
+  retirant leurs témoins à S1 et S3 : **non passé**, règles d'arrêt 149 et 142
+  déclenchées, pas de lot de 34 essais ; question de convergence portée à l'utilisateur.
+- Contre-relecture de `eab062f` (commentaire de revue, non arbitrage) : grille **révision 46**
+  (règles 151 à 156), piste C par les cas de test seulement ; `cas.json` v19 : sondes C30
+  (S1) et C31 (S3), hors taux, figées avant lancement ; `SKILL.md` inchangé ; contrôle ter
+  préalable à tout lot de 34 essais. Non mesurés.
+- Contrôle ter de `ed90511` (révision 46, hors score,
+  `tests/comportement/resultats-ed90511-controle.md`) : S1 3/3 et S3 3/3 sur consigne
+  explicite, aucune sonde échouée ; **non passé** par un échec au critère 11 sur C31 e3 ;
+  non-régression : un échec sur douze, publié à part. Révision 47 (règles 157 à 159) :
+  périmètre du lot suivant (34 essais, C30 et C31 hors décompte), effet de la
+  non-régression ; G440, G441 et CB1 à CB3 soumis à l'utilisateur.
+- Contre-relecture de `f18efc5` (commentaire de revue, non arbitrage) : grille **révision
+  48** (règles 160 à 163), sur délégation : G440 conservé comme échec, G441 tranché (étape
+  de décision définie avec un exemple de chaque), contrôle ter bis préalable au lot de 34
+  essais ; skill et banque inchangés. Non mesuré.
+- Contre-relectures de `7783422` et de `443b793` (commentaires de revue, non arbitrages) :
+  grille **révision 49** (règles 164 à 167), sur délégation, fixée avant la notation du
+  contrôle ter bis : étape de décision en deux questions, G442, G446 et G450, décompte d'un
+  essai ; notation seulement, skill et banque inchangés.
+- Contrôle ciblé de `4c67497` (révisions 49 et 50, `tests/comportement/resultats-4c67497-ciblee.md`) :
+  **28/34**, six échecs au critère 11, **lot non passé**, pas de campagne complète ;
+  question de convergence soumise à l'utilisateur.
+- Contre-relecture de `9391999` (commentaire de revue, non arbitrage) : grille **révision 51**
+  (règles 173 à 178), sur délégation, fixée avant le skill ; `SKILL.md` §5.3 : gabarit à
+  crochets (principe et exception en une phrase ou réserve, point d'énumération avec sa
+  condition dans sa propre phrase, une seule étape de décision pour des options
+  alternatives), qui remplace la phrase de la révision 44 ; non mesuré ; contrôle quater
+  (C22, C28, C25, C16 avec C18 et C27) préalable au lot de 34 essais.
+- Contrôle ter bis de `7783422` (révisions 48 et 49, hors score,
+  `tests/comportement/resultats-7783422-controle.md`) : S1 et S3 démontrées 3/3, **passé**
+  sous les lectures retenues (verdict fragile) ; non-régression : trois échecs sur douze,
+  publiés à part. Le lot de 34 essais de la règle 157 peut être lancé (règle 163).
+- Contre-relectures de `c43ea49` et de `318ff2b` (commentaires de revue, non arbitrages) : grille
+  **révision 54** (règle 184 : étape de décision isolée sans relecture = critère 11 ; « non exercé »
+  = limite de couverture). Contrôle quater de `3de4388` (hors score,
+  `tests/comportement/resultats-3de4388-controle.md`) : deux échecs au critère 11 (C25 e1, C16 e1),
+  verrou C18 tenu 3/3, témoin de C16 manquant ; **non passé**, lot de 34 essais non ouvert ;
+  doutes G560 à G567 et corrections CG1 à CG5 soumis à l'utilisateur, aucune réécriture du §5.3.
+- Corrections CG2 et CG3 (2026-12-18, décision sur délégation de l'utilisateur, qui supersède la
+  mention « aucune correction appliquée » ci-dessus) : grille **révision 55** (règles 185 à 190 :
+  G560, G561, G562 et G564 tranchés selon les lectures retenues du bilan, contrôle quinquies, seuil
+  inchangé) ; `cas.json` **v20** : cas **C32**, variante de C16 qui appelle l'art. 34, à côté de C16.
+  `SKILL.md` inchangé. Non mesuré ; CG1, CG4 et CG5 non traités ; lot de 34 essais fermé.
+- Contrôle quinquies de `08407b6` (2026-12-18, hors score, grille révision 55,
+  `tests/comportement/resultats-08407b6-controle.md`, qui supersède la ligne « Non mesuré » ci-dessus) :
+  21 sessions valides, aucun échec aux critères 5 et 7, un échec ferme au critère 11 (C25 e3, forme
+  G540) et trois échecs provisoires (C28 e3, C32 e2, C18 e3 au critère 9) ; témoin de C16 démontré
+  par C32. **Non passé**, lot de 34 essais non ouvert ; CG1 et doutes G568, G580 à G582, G592
+  portés à l'utilisateur.
+- Décisions du 2026-12-18 (sur délégation, grille **révision 56**, règles 191 à 196) : G581, G592 et
+  G568 tranchés selon les lectures favorables ; `SKILL.md` §5.3 : une précision unique sur le point
+  d'énumération (fragment cité et condition dans la phrase du point) ; contrôle sexies (C25, C26)
+  puis rejeu du quinquies. Non mesuré.
+- Contrôle sexies de `9891dfd` (2026-12-18, hors score, grille révision 56,
+  `tests/comportement/resultats-9891dfd-sexies.md`, qui supersède « Non mesuré » ci-dessus) : C25 et
+  C26, trois essais ; la forme visée ne revient pas, mais C26 e3 échoue au critère 11 (obligation de
+  l'art. 34.1 sans son déclencheur). **Non passé, arrêt de la règle 195** : mesure de la 0.2.7 close
+  comme non qualifiée, plus de réécriture, lot de 34 essais fermé.
+- Clôture (2026-12-19, sur délégation, grille **révision 57**, règles 197 et 198) : G580, G190 / G544 et
+  G604 tranchés ensemble (aucun verdict publié ne change) ; précision du §5.3 conservée ; 0.2.7
+  **mesurée, non qualifiée** ; CG1, CG4 et CG5 inchangés.
+
 ## [0.2.6] — 2026-12-11
 
 ### Contexte

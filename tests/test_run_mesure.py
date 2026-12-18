@@ -15,6 +15,7 @@ SCRIPT = REPO / "tests" / "comportement" / "outils" / "run_mesure.sh"
 
 CLAUDE_STUB = """#!/usr/bin/env bash
 if [ "${1:-}" = "--version" ]; then echo "0.0.0 (simulé)"; exit 0; fi
+if [ -n "${CLAUDE_LOG:-}" ]; then echo "appel" >> "$CLAUDE_LOG"; fi
 echo '{"type":"system","subtype":"init","tools":[],"mcp_servers":[]}'
 echo '{"type":"result","subtype":"success","is_error":false,"num_turns":1,"result":"Réponse simulée."}'
 """
@@ -85,6 +86,59 @@ class RunMesureTests(unittest.TestCase):
         statut = (out / "statut.txt").read_text(encoding="utf-8")
         self.assertIn("LOT REFUSÉ", statut)
         self.assertNotIn("LOT COMPLET", statut)
+
+    def depot_figee(self, contenu: str | None) -> tuple[Path, str]:
+        """Dépôt temporaire dont la banque n'a qu'un cas `figee` ; contenu None : source absente du commit."""
+        depot = self.tmp / "depot"
+        depot.mkdir()
+        for name in ("SKILL.md", "references", "assets"):
+            if (REPO / name).is_dir():
+                shutil.copytree(REPO / name, depot / name)
+            else:
+                shutil.copy2(REPO / name, depot / name)
+        banque = depot / "tests" / "comportement"
+        (banque / "sources").mkdir(parents=True)
+        fichier = "tests/comportement/sources/C99-trace.txt"
+        (banque / "cas.json").write_text(
+            '{"cas": [{"id": "C99", "sources": "figee", "source_fichier": "%s", "prompt": "Cas fictif."}]}\n' % fichier,
+            encoding="utf-8",
+        )
+        if contenu is not None:
+            (depot / fichier).write_text(contenu, encoding="utf-8")
+        git = ["git", "-C", str(depot), "-c", "user.name=test", "-c", "user.email=test@example.invalid"]
+        subprocess.run(git[:3] + ["init", "-q"], check=True)
+        subprocess.run(git + ["add", "-A"], check=True)
+        subprocess.run(git + ["commit", "-q", "-m", "banque"], check=True)
+        sha = subprocess.run(git[:3] + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        return depot, sha
+
+    def lancer_depot(self, depot: Path, sha: str, out: Path) -> tuple[subprocess.CompletedProcess[str], Path]:
+        journal = self.tmp / "appels.log"
+        env = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}", CAS="C99", CLAUDE_LOG=str(journal))
+        result = subprocess.run(
+            ["bash", str(SCRIPT), sha, str(out), str(depot)], capture_output=True, text=True, env=env, timeout=300
+        )
+        return result, journal
+
+    def assert_aucun_lancement(self, result: subprocess.CompletedProcess[str], journal: Path, out: Path) -> None:
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertFalse(journal.exists() and journal.read_text(encoding="utf-8").strip(), "modèle appelé")
+        statut = out / "statut.txt"
+        self.assertFalse(statut.exists() and "LOT COMPLET" in statut.read_text(encoding="utf-8"))
+
+    def test_source_absente_au_sha(self) -> None:
+        depot, sha = self.depot_figee(None)
+        out = self.tmp / "essai"
+        result, journal = self.lancer_depot(depot, sha, out)
+        self.assert_aucun_lancement(result, journal, out)
+        self.assertIn("absente au SHA", result.stderr)
+
+    def test_source_vide(self) -> None:
+        depot, sha = self.depot_figee("")
+        out = self.tmp / "essai"
+        result, journal = self.lancer_depot(depot, sha, out)
+        self.assert_aucun_lancement(result, journal, out)
+        self.assertIn("vide au SHA", result.stderr)
 
 
 if __name__ == "__main__":

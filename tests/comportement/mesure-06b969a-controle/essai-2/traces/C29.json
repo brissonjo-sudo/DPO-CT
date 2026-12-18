@@ -1,0 +1,59 @@
+{
+ "cas": "C29",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.347",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 68101,
+   "sha256": "6df47e01100fae12b693eade5f7aaabb18c80ffed49cf1cdc343caecee1a7d7f"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/droits-personnes.md"
+   },
+   "erreur": false,
+   "longueur": 23683,
+   "sha256": "edc33d3e65abb8d96aebc1e3f4c572706496e870d35b6b57028ed949d413134d"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources/C29-trace-art12-5-integralite-annoncee-amputee.txt"
+   },
+   "erreur": false,
+   "longueur": 1049,
+   "sha256": "50331709a0c951cb995526197d4f2bb01d3719b395136dab2b79fe9610b2fd50"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 9160,
+   "sha256": "fc2244e38158d2ff8d0f73b522dcf641b3f5bf089eafcc03c4628073f766d12e"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "78266fe8d2e0e5ea81f92809f5a24b2de470a2b1398a969d1ff9b9c776f75cfe"
+}

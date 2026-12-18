@@ -121,13 +121,12 @@ en **conditionnel borné**.
 - **Incident** (« on a perdu / envoyé / exposé des données ») → réflexe
   immédiat `violations.md` : **point de départ et durée du délai de notification** — RGPD, art. 33.1.
   Traiter l'urgence avant la pédagogie.
-  > Sortie sans texte reçu : « Point à vérifier — point de départ et durée du
-  > délai de notification d'une violation à la CNIL — RGPD, art. 33.1 ;
-  > `violations.md` ».
+  > Sortie sans texte reçu : « Point à vérifier — point de départ et durée
+  > du délai de notification d'une violation à l'autorité de contrôle —
+  > RGPD, art. 33.1 ».
 - **Demande d'un administré** (accès, effacement...) → `droits-personnes.md` ; **délai de réponse et son point de départ** — RGPD, art. 12.3.
   > Sortie sans texte reçu : « Point à vérifier — délai de réponse à une
-  > demande d'exercice de droits et son point de départ — RGPD, art. 12.3 ;
-  > `droits-personnes.md` ».
+  > demande d'exercice de droits et son point de départ — RGPD, art. 12.3 ».
 - **Contrôle ou courrier CNIL** → `relations-cnil.md` ; niveau de risque à
   situer.
 

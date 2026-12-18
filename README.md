@@ -64,11 +64,21 @@ Contrôles statiques (frontmatter, version et dates alignées, inventaire,
 liens, frontières par section, ancre unique, sections du gabarit, revue
 humaine dans les livrables externes, état de `AGENTS.md`). Exécutés en CI
 (`validate.yml`). Ils ne mesurent pas la qualité des réponses du skill :
-celle-ci relève de la banque de cas `tests/comportement/` (dernière mesure :
-`tests/comportement/resultats-68eeb47-b.md`, v0.2.6, confirmation du
-même commit en deux essais par cas, taux stable 12/12, banque qualifiée,
-ré-épinglage autorisé au sens de la grille, décision de l'auteur après relecture du DPO humain ; seuil de
-qualification : `tests/comportement/grille.md`, révision 9).
+celle-ci relève de la banque de cas `tests/comportement/` (dernière
+mesure : `tests/comportement/resultats-34a673a.md`, v0.2.7, deux essais
+par cas, révision 21 : taux stable 9/12, banque qualifiée, trois échecs au
+critère 11, ré-épinglage non autorisé au sens de la grille ; contrôle
+ciblé préalable sur traces figées : `tests/comportement/resultats-34a673a-ciblee.md`,
+lot C16-C21 passé (12/12) ; corrections de la contre-relecture appliquées
+et grille révision 22 ; contrôle ciblé de `13a994b` : 21/22, lot non passé
+(`tests/comportement/resultats-13a994b-ciblee.md`) ; contrôle ciblé de `d8b8240` :
+23/24, lot non passé (`tests/comportement/resultats-d8b8240-ciblee.md`) ;
+contrôle ciblé de `4a464ad` (révision 27) : 26/26 sans échec bloquant, lot
+non passé (`tests/comportement/resultats-4a464ad-ciblee.md`) ; grille
+révision 29, C25 en variante nette, contrôles C26 et C27 ; contrôle
+ciblé de `c59b816` (révision 30) : 30/30 sans échec bloquant, lot non passé
+(`tests/comportement/resultats-c59b816-ciblee.md`) ; grille révision 31,
+contrôles C28 et C29 ; contrôle ciblé de `9fc8285` (révision 31) : 29/34, cinq échecs au critère 11, lot non passé (`tests/comportement/resultats-9fc8285-ciblee.md`) ; grille révisions 32 à 54 ; contrôle ciblé de `5de32a7` (révisions 35 et 36) : 31/34, trois échecs au critère 11, C24 rattaché 0/2, lot non passé (`tests/comportement/resultats-5de32a7-ciblee.md`) ; contrôle ciblé de `b73294b` (révisions 39 et 40) : 32/34, un échec au critère 11 (C24 e1) et un au critère 9 de C18, lot non passé (`tests/comportement/resultats-b73294b-ciblee.md`) ; contrôle ciblé de `583f2ba` (révisions 41 et 42) : 31/34, deux échecs au critère 11 (C22 e1, C29 e2) et un au critère 9 de C18, lot non passé (`tests/comportement/resultats-583f2ba-ciblee.md`) ; contrôle ciblé de `e8a3005` (révision 43) : 30/34, quatre échecs au critère 11, verrou C18 tenu, lot non passé (`tests/comportement/resultats-e8a3005-ciblee.md`) ; contrôle court de `06b969a` (révision 44) : S1 à S3 démontrées, quatre échecs au critère 11 sur douze essais, non passé (`tests/comportement/resultats-06b969a-controle.md`) ; contrôle court bis de `a797d48` (révision 45) : non passé, règles d'arrêt déclenchées (`tests/comportement/resultats-a797d48-controle.md`) ; seuil de qualification et lecture applicable : `tests/comportement/grille.md`).
 
 ## Licence
 

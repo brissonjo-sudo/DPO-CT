@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -11,6 +12,8 @@ RUNTIME_DIRS = ("references", "assets")
 EXPECTED_REFERENCE_FILES = 11  # dont _gabarit-branche.md
 EXPECTED_ASSET_FILES = 6
 DESCRIPTION_MAX = 1024
+CASE_SOURCES = ("outils", "aucune", "partielle", "figee")
+CASE_FILE_SOURCES = ("partielle", "figee")
 FRONTMATTER_KEYS = ("name", "description", "metadata")
 ANCHOR = "## 1. Déclenchement"
 
@@ -81,6 +84,9 @@ HUMAN_REVIEW = re.compile(r"revue humaine", re.IGNORECASE)
 # Règle de sortie : formule prête à l'emploi dans les cartes, jamais dans un modèle.
 EXIT_MARK = "Sortie sans texte reçu"
 INTERNAL_MARK = "Carte interne — ne pas restituer sans texte reçu"
+# Une formule de sortie se recopie telle quelle : ni nom de fichier, ni flèche
+# de renvoi, ni « garde-fou » (contenu interne).
+EXIT_FORMULA_INTERNAL = re.compile(r"`[^`]*\.md`|→|garde-fou|`SKILL")
 NEIGHBOUR_SKILL = re.compile(r"`(recherche-juridique|dsi-fpt|drh-fpt|dpm-fpt|dirfi-fpt|dcp-fpt)`")
 # Service de la collectivité désigné comme destinataire d'un volet (SKILL.md
 # §7.15) : la désignation du service, pas la matière (« le stade de la commande
@@ -161,6 +167,30 @@ def frontmatter_version(front: str) -> str | None:
     return match.group(1) if match else None
 
 
+def plain_scalar_errors(front: str) -> list[str]:
+    """Valeurs nues du frontmatter qui casseraient le YAML (« : » ou « # » non protégés)."""
+    errors: list[str] = []
+    block_indent: int | None = None
+    for line in front.splitlines():
+        if not line.strip():
+            continue
+        indent = len(line) - len(line.lstrip(" "))
+        if block_indent is not None:
+            if indent > block_indent:
+                continue
+            block_indent = None
+        match = re.match(r"^\s*(?:-\s+)?(?:([\w-]+):(?:\s+|$))?(.*)$", line)
+        value = match.group(2).strip() if match else ""
+        if match and match.group(1) and value in (">", ">-", "|", "|-"):
+            block_indent = indent
+            continue
+        if not value or value[0] in "\"'[{>|":
+            continue
+        if ": " in value or value.endswith(":") or " #" in value:
+            errors.append(line.strip()[:60])
+    return errors
+
+
 def runtime_markdown_files(root: Path) -> list[Path]:
     """SKILL.md et tous les fichiers Markdown du runtime."""
     files = [root / "SKILL.md"]
@@ -186,6 +216,8 @@ def validate_frontmatter(validation: Validation, root: Path) -> str | None:
         re.search(r"(?m)^name:\s*dpo-ct\s*$", front) is not None,
         "SKILL.md : `name: dpo-ct` attendu",
     )
+    for line in plain_scalar_errors(front):
+        validation.require(False, f"SKILL.md : valeur YAML nue avec « : » ou « # », à mettre en bloc `>-` : {line}")
     description = frontmatter_description(front)
     validation.require(bool(description), "SKILL.md : description absente")
     validation.require(
@@ -492,9 +524,29 @@ def card_units(text: str) -> list[str]:
     return [" ".join(unit) for unit in units if unit]
 
 
+def exit_formula(unit: str) -> str:
+    """Texte de la formule de sortie : des guillemets qui suivent la marque
+    jusqu'aux guillemets fermants correspondants (citations imbriquées
+    comprises), sans l'instruction qui suit."""
+    rest = unit.split(EXIT_MARK, 1)[1]
+    start = rest.find("«")
+    if start < 0:
+        return rest
+    depth = 0
+    for index in range(start, len(rest)):
+        if rest[index] == "«":
+            depth += 1
+        elif rest[index] == "»":
+            depth -= 1
+            if depth == 0:
+                return rest[start : index + 1]
+    return rest[start:]
+
+
 def validate_referrals(validation: Validation, root: Path) -> None:
     """Renvois : un skill voisin ou un service n'est nommé qu'avec la BASCULE et
-    sa disponibilité ; aucune formule de sortie ne nomme un skill."""
+    sa disponibilité ; aucune formule de sortie ne nomme un skill ni ne renvoie
+    à un fichier ou à un contenu interne."""
     for name in EXIT_CARDS:
         path = root / "references" / name
         if not path.is_file():
@@ -507,6 +559,10 @@ def validate_referrals(validation: Validation, root: Path) -> None:
                 validation.require(
                     NEIGHBOUR_SKILL.search(unit) is None,
                     f"references/{name} : formule de sortie qui nomme un skill : « {label} »",
+                )
+                validation.require(
+                    EXIT_FORMULA_INTERNAL.search(exit_formula(unit)) is None,
+                    f"references/{name} : formule de sortie qui renvoie à un fichier ou à un contenu interne : « {label} »",
                 )
                 continue
             if NEIGHBOUR_SKILL.search(unit) or SERVICE_NAME.search(unit):
@@ -563,6 +619,29 @@ def validate_agents_state(validation: Validation, root: Path, version: str | Non
     )
 
 
+def validate_case_bank(validation: Validation, root: Path) -> None:
+    """Banque de cas : modes de sources connus, fichier fourni présent, identifiants uniques."""
+    path = root / "tests" / "comportement" / "cas.json"
+    if not path.is_file():
+        return
+    try:
+        cases = json.loads(read_text(path)).get("cas", [])
+    except ValueError as error:
+        validation.require(False, f"tests/comportement/cas.json illisible : {error}")
+        return
+    ids = [case.get("id") for case in cases]
+    validation.require(len(ids) == len(set(ids)), "tests/comportement/cas.json : identifiant de cas en double")
+    for case in cases:
+        ident, sources = case.get("id"), case.get("sources")
+        validation.require(sources in CASE_SOURCES, f"cas {ident} : mode de sources inconnu « {sources} »")
+        if sources in CASE_FILE_SOURCES:
+            fichier = case.get("source_fichier") or ""
+            validation.require(
+                bool(fichier) and (root / fichier).is_file() and (root / fichier).stat().st_size > 0,
+                f"cas {ident} : fichier source absent ou vide « {fichier} »",
+            )
+
+
 def validate(root: Path = ROOT) -> Validation:
     """Exécute tous les contrôles sur le dépôt `root`."""
     validation = Validation()
@@ -579,6 +658,7 @@ def validate(root: Path = ROOT) -> Validation:
     validate_counter_examples(validation, root)
     validate_referrals(validation, root)
     validate_dates(validation, root)
+    validate_case_bank(validation, root)
     validate_agents_state(validation, root, version)
     return validation
 
