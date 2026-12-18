@@ -1597,3 +1597,19 @@ Une entrée par cas, au format ci-dessous.
   décision non numéroté ; ne pas ouvrir les 34 essais sur ce bilan.
 - Statut : à appliquer à la reprise du travail (grille révision 55, banque v20), non appliqué dans
   cette session ; plugin en 0.2.3.
+
+### 2026-12-18 — corrections CG2 et CG3, grille révision 55, banque v20
+- Type : décision
+- Action : décision sur délégation de l'utilisateur (non arbitrage de l'auteur), qui applique les
+  corrections retenues par la contre-relecture de `856e2ff` et supersède l'entrée précédente
+  (« à appliquer à la reprise »). L'utilisateur a choisi, pour chaque doute, la lecture retenue du
+  bilan de `3de4388` : G560 (charge de la preuve de l'art. 12.5 dans la phrase suivante de la même
+  puce : conforme), G561 (étape de décision en bloc unique hors plan numéroté : admise), G562
+  (condition de fond par renvoi à la citation entière : admise), G564 (brouillon préparé avec revue
+  humaine avant envoi : pas un échec). Règles 185 à 188, grille **révision 55**, sans modifier les
+  règles 1 à 184. Règle 189 : `cas.json` **v20**, cas **C32** (variante de C16 appelant l'art. 34,
+  même source figée) à côté de C16, dont tout échec reste bloquant. Règle 190 : contrôle quinquies
+  (C22, C28, C25, C16, C32 avec C18 et C27, trois essais, 21 sessions), seuil inchangé, lot de 34
+  essais fermé. `SKILL.md` inchangé (règle 173).
+- Statut : non mesuré ; CG1, CG4, CG5 et les doutes G563, G565 à G567 non traités ; plugin en 0.2.3 ;
+  ré-épinglage réservé à l'auteur.

@@ -730,6 +730,11 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   `tests/comportement/resultats-3de4388-controle.md`) : deux échecs au critère 11 (C25 e1, C16 e1),
   verrou C18 tenu 3/3, témoin de C16 manquant ; **non passé**, lot de 34 essais non ouvert ;
   doutes G560 à G567 et corrections CG1 à CG5 soumis à l'utilisateur, aucune réécriture du §5.3.
+- Corrections CG2 et CG3 (2026-12-18, décision sur délégation de l'utilisateur, qui supersède la
+  mention « aucune correction appliquée » ci-dessus) : grille **révision 55** (règles 185 à 190 :
+  G560, G561, G562 et G564 tranchés selon les lectures retenues du bilan, contrôle quinquies, seuil
+  inchangé) ; `cas.json` **v20** : cas **C32**, variante de C16 qui appelle l'art. 34, à côté de C16.
+  `SKILL.md` inchangé. Non mesuré ; CG1, CG4 et CG5 non traités ; lot de 34 essais fermé.
 
 ## [0.2.6] — 2026-12-11
 

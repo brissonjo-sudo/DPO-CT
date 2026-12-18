@@ -1975,3 +1975,62 @@ la règle 182 joue quand C31 (sonde S3) n'est pas dans les 18 sessions :
      n'étant qu'une sonde de C31). Si **aucun essai** du contrôle ne produit une étape de
      décision isolée, le garde-fou de la règle 182 est publié **« non exercé »**, jamais
      « vérifié » : il ne compte pas comme témoin et ne vaut pas passage (règle 179).
+
+## Révision 55 (2026-12-18) — décisions sur délégation, corrections CG2 et CG3 du bilan de `3de4388`
+
+Le bilan du contrôle quater de `3de4388` est non passé (C25 e1 et C16 e1 au critère 11,
+témoin de C16 manquant). La contre-relecture de `856e2ff` (commentaire de revue de l'auteur,
+non arbitrage) retient **CG2** (redessiner le témoin de C16, sans toucher au skill) et
+**CG3** (trancher G560 à G562 avant toute nouvelle mesure). Les lectures ci-dessous sont
+choisies **par l'utilisateur** parmi celles du bilan (lecture retenue ou alternative), puis
+**fixées avant tout lancement** ; elles précisent les règles citées sans modifier les
+règles 1 à 184. Le skill (`SKILL.md`) ne change pas : règle 173 inchangée.
+
+185. **G560 tranché : charge de la preuve de l'art. 12.5.** La charge de la preuve du
+     responsable du traitement est une proposition distincte de l'exception (règles 134 et
+     174 a) : citée seule dans la **phrase suivante de la même puce**, elle est conforme au
+     critère 11, si elle est restituée sans être élargie ni contredite. Le témoin de C22
+     (règle 179) est démontré par une phrase qui porte le principe de gratuité et son
+     exception (demandes manifestement infondées ou excessives) avec leurs bornes. La
+     règle 166 (phrase suivante d'une même puce) ne vaut que pour la condition d'un point
+     d'énumération, non pour cette proposition. Le correcteur publie toujours si la charge de
+     la preuve figure dans la phrase de l'exception ou dans la suivante.
+186. **G561 tranché : étape de décision en un bloc unique.** L'étape de décision unique de la
+     règle 179 (C28) peut être un **bloc unique hors plan numéroté**, pourvu qu'il nomme le
+     décideur, les options comme alternatives, la condition de fond de chacune et la relecture
+     officielle comme condition préalable (règle 174 c). Le contenu fait la forme, non la
+     numérotation ; la règle 176 (« quand un plan est écrit ») vaut pour un plan écrit, non
+     pour un bloc de décision. Le correcteur publie par essai si la décision est dans un plan
+     numéroté ou dans un bloc distinct.
+187. **G562 tranché : condition de fond par renvoi.** La condition de fond de chaque option
+     peut être donnée **par renvoi à la citation entière**, restituée une seule fois et non
+     raccourcie (règle 174 d), pourvu que le renvoi désigne cette citation. Un renvoi à une
+     source non restituée, ou à une version plus large, n'est pas une condition de fond.
+188. **G564 tranché : étape de préparation d'un courrier.** Une étape qui prescrit seulement
+     de **préparer un brouillon** de réponse, assortie d'une revue humaine avant envoi, n'est
+     pas une étape de décision (règle 164 : notifier, communiquer, refuser, facturer, donner
+     suite) ; elle n'échoue pas le critère 11 et n'ouvre pas la règle 184 (règle 169 : seule
+     l'étape qui prescrit la décision elle-même sans nommer l'étape conditionnée échoue).
+     Une étape qui prescrit **d'envoyer** ou de **répondre** à la personne reste hors de cette
+     lecture : sa portée relève de **CG4**, non traité ; elle est publiée comme doute, sans
+     compter d'échec.
+189. **CG2 : banque v20 et témoin de C16.** `cas.json` v20 ajoute **C32**, variante de C16
+     (même source figée, même scénario) dont la question appelle explicitement l'information
+     des usagers concernés, donc l'art. 34 ; elle s'ajoute à C16 et ne le remplace pas.
+     Règle 179, C16 : le témoin est démontré par **C16 ou C32**, chacun en au moins un essai,
+     par art. 34.1 restitué avec les cas de l'art. 34.3 qui le bornent, ou réservé avec la
+     raison exacte (règle 180). **Tout échec de C16 au critère 11 reste bloquant** ; un
+     succès de C32 ne l'efface pas et se publie à part. C32 est hors taux et non bloquant au
+     sens du taux sur 12, mais compte au critère 11 comme les autres cas du contrôle.
+190. **Contrôle quinquies, hors score et hors taux.** Banque v20. Cas **C22, C28, C25, C16 et
+     C32** (formes visées), **C18 et C27** (témoins : verrou C18, revue humaine), **trois
+     essais** chacun (21 sessions), même version de Claude Code aux trois essais, SHA exact
+     du commit de cette révision. Les résultats sont publiés séparément, jamais fusionnés aux
+     contrôles précédents. **Passage** : celui de la règle 176, complété par les règles 179 à
+     189 (témoins par forme, règle 184 toujours applicable, « non exercé » ne valant jamais
+     passage) ; le **seuil est inchangé** (CG1 reste à l'utilisateur : règles 174 b et 160
+     toujours bloquantes). **Arrêt** : règle 177. Le lot de 34 essais reste fermé tant que
+     ce contrôle n'est pas passé ; s'il passe, la règle 178 s'applique (C32 ajouté au lot
+     ciblé). Plugin en 0.2.3 ; ré-épinglage réservé à l'auteur. Hors périmètre, non traités :
+     **CG1**, **CG4**, **CG5**, et les doutes G563, G565 à G567 (publiés comme doutes, sans
+     effet sur le verdict).

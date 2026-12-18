@@ -716,3 +716,9 @@ réénoncé, art. 34.3 absent) ; témoin de C16 manquant (0/3). **Contrôle non 
 essais non ouvert (règles 177 et 178), plus de réécriture du §5.3 (règle 173). Doutes G560 à G567
 et corrections CG1 à CG5 soumis à l'utilisateur ; plugin en 0.2.3
 (`tests/comportement/resultats-3de4388-controle.md`).
+
+Corrections CG2 et CG3 du bilan de `3de4388` (2026-12-18, décision sur délégation de l'utilisateur,
+qui complète le paragraphe précédent) : grille révision 55 (règles 185 à 190 : G560, G561, G562 et
+G564 tranchés selon les lectures retenues) et `cas.json` v20 (cas C32, variante de C16 appelant
+l'art. 34). `SKILL.md` inchangé ; contrôle quinquies à mesurer sur le SHA de ce commit, seuil
+inchangé, lot de 34 essais fermé. Plugin en 0.2.3.
