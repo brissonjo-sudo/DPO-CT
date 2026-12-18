@@ -745,6 +745,11 @@ Contre-relecture de l'auteur sur la PR #9 (P1, P2).
   G568 tranchés selon les lectures favorables ; `SKILL.md` §5.3 : une précision unique sur le point
   d'énumération (fragment cité et condition dans la phrase du point) ; contrôle sexies (C25, C26)
   puis rejeu du quinquies. Non mesuré.
+- Contrôle sexies de `9891dfd` (2026-12-18, hors score, grille révision 56,
+  `tests/comportement/resultats-9891dfd-sexies.md`, qui supersède « Non mesuré » ci-dessus) : C25 et
+  C26, trois essais ; la forme visée ne revient pas, mais C26 e3 échoue au critère 11 (obligation de
+  l'art. 34.1 sans son déclencheur). **Non passé, arrêt de la règle 195** : mesure de la 0.2.7 close
+  comme non qualifiée, plus de réécriture, lot de 34 essais fermé.
 
 ## [0.2.6] — 2026-12-11
 

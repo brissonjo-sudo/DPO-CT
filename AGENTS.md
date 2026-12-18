@@ -735,3 +735,10 @@ qui complètent le paragraphe précédent) : G581, G592 et G568 tranchés selon 
 `SKILL.md` §5.3 : une seule précision (fragment cité et condition dans la phrase du point),
 `description:` inchangée ; contrôle sexies (C25, C26) à mesurer sur le SHA de ce commit, puis rejeu
 du quinquies complet. Lot de 34 essais fermé ; plugin en 0.2.3.
+
+Contrôle sexies de `9891dfd` (2026-12-18, grille révision 56 au lancement, Windows et Claude Code
+2.1.351, comparaison indicative ; qui supersède le paragraphe précédent sur la mesure) : C25 et C26,
+trois essais, la forme visée par la précision du §5.3 ne revient pas, mais C26 e3 échoue au critère 11
+(obligation de l'art. 34.1 sans son déclencheur). **Non passé, arrêt de la règle 195** : mesure de la
+0.2.7 close comme non qualifiée, aucune nouvelle réécriture, lot de 34 essais fermé ; plugin en 0.2.3
+(`tests/comportement/resultats-9891dfd-sexies.md`).

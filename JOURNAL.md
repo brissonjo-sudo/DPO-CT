@@ -1636,3 +1636,14 @@ Une entrée par cas, au format ci-dessous.
   unique. Règles 195 et 196 : contrôle sexies (C25 et C26, trois essais), puis rejeu complet du
   quinquies sur le même SHA avant tout lot de 34 essais.
 - Statut : non mesuré ; plugin en 0.2.3 ; ré-épinglage réservé à l'auteur.
+
+### 2026-12-18 — contrôle sexies de `9891dfd`
+- Type : mesure
+- Action : C25 et C26, trois essais (6 sessions), grille révision 56 annoncée au lancement, SHA
+  exécuté `9891dfd`, Windows et Claude Code 2.1.351 (comparaison indicative). Aucun échec aux
+  critères 5 et 7. Échec ferme au critère 11 : C26 e3 l. 36 (obligation de l'art. 34.1 sans son
+  déclencheur) ; provisoire : C25 e3 (G580, G604). La forme visée par la règle 194 ne revient pas
+  (premier cas de l'art. 34.3 avec fragment et condition dans sa phrase aux trois essais). **Arrêt
+  de la règle 195** : mesure de la 0.2.7 close comme non qualifiée, aucune nouvelle réécriture.
+- Statut : bilan `tests/comportement/resultats-9891dfd-sexies.md` ; échec, G580 / G190, G604, G582,
+  CG1 portés à l'utilisateur ; plugin en 0.2.3.
