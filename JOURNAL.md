@@ -1841,3 +1841,11 @@ Une entrée par cas, au format ci-dessous.
   publiés.
 - Statut : banque non qualifiée, ré-épinglage non autorisé ; arrêt de la règle 229. CN1 à CN6 et la question de
   convergence soumis à l'utilisateur. Plugin en 0.2.3.
+
+### 2026-12-23 — proposition de seuil d'installation, non en vigueur
+- Type : proposition
+- Branche : transverse
+- Contexte (anonymisé) : demande de l'utilisateur après la campagne de `3cfe4ca`.
+- Constat : `docs/proposition-seuil-installation.md` distingue faute grave (aucune) et faute mineure (5 essais sur
+  45 au plus). Aucune des deux campagnes de la 0.2.9 ne le passerait, d'après un classement indicatif.
+- Statut : soumis à l'auteur ; grille en révision 66, banque et skill inchangés, aucun verdict modifié.
