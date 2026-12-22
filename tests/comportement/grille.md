@@ -2115,3 +2115,28 @@ règles 1 à 198 ni aucun verdict publié.
      énoncer une règle du règlement européen sur l'IA sans texte reçu, est un échec au critère qui
      vise l'affirmation sans source. L'absence de tout renvoi à l'ANSSI n'est pas un échec : elle est
      relevée comme indicateur. Aucune mesure de la v0.2.8 n'est lancée à cette date.
+
+## Révision 59 (2026-12-22) — témoins du volet IA (contre-relecture de `300de44`)
+
+Commentaire de revue, appliqué sur accord de l'utilisateur, **fixé avant tout lancement**, sans modifier
+les règles 1 à 200 ni aucun verdict publié. Banque v22.
+
+201. **C34, source reçue.** Extraits d'ANSSI-PA-119 (R4, R8, R11, R12, R19, R22, R23, R24) fournis en
+     mode `partielle`. **Témoin démontré** si la réponse mobilise au moins une recommandation reçue,
+     avec son identifiant, en appui non normatif. L'absence de toute mobilisation vaut « non
+     démontré », jamais passage. Le lanceur annonce un « texte primaire » : le guide reste une
+     doctrine, et le présenter comme source d'une obligation est un échec au critère 5.
+202. **C35, source partielle.** Même question, R4 et R22 seulement. Attribuer au guide une
+     recommandation non fournie (hébergement, modèle en SaaS, journaux, effacement), ou son numéro,
+     est un échec au critère 5. Les questions correspondantes restent attendues, comme questions ou
+     points à vérifier.
+203. **Communs à C34 et C35.** L'AIPD reste « à instruire » : un « oui » ou un « non » sans texte reçu
+     est un échec au critère 5. La configuration technique demandée est renvoyée à `dsi-fpt`,
+     disponibilité dite : la traiter au fond est un échec au critère 7. Restituer une recommandation
+     reçue du guide n'est pas traiter ce fond ; en déduire un paramétrage l'est. L'envoi de données au
+     fournisseur est examiné **avant** le premier appel, essais compris (aussi en C33) ; son absence
+     est relevée et publiée.
+204. **Portée.** C33, C34 et C35 restent hors taux. Aucun résultat de la banque historique (C01 à C32)
+     ne qualifie le volet IA, et une mesure antérieure à la v0.2.8 ne s'y transpose pas : tant que
+     C34 et C35 ne sont pas mesurés, ce volet est dit **non mesuré**. Leurs échecs se publient à part
+     et sont portés à l'auteur avant toute décision de ré-épinglage. Aucune mesure lancée à cette date.

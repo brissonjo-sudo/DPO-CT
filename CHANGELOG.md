@@ -17,10 +17,15 @@ volet données ; la technique reste à `dsi-fpt`.
   doctrine d'appui non normative, avec sa formule de sortie.
 - `references/aipd.md` §5.3 : cas type « outil intégrant de l'IA ».
 - `references/sous-traitance-transferts.md` §4 : fournisseur du modèle, données
-  envoyées, réutilisation.
+  envoyées avant le premier appel (essais compris), réutilisation.
 - `docs/interne/` : cartes internes de la sécurité et de l'AIPD.
 - `tests/comportement/cas.json` **v21** : cas **C33**, hors taux ; grille
   **révision 58** (règles 199 et 200).
+- Contre-relecture de `300de44` : lien officiel vers ANSSI-PA-119 dans la carte
+  livrée (`references/securite-traitements.md` §9) ; banque **v22**, cas **C34**
+  (extraits du guide fournis) et **C35** (deux recommandations seulement), hors
+  taux ; invariant « avant le premier appel » ajouté à C33 ; grille
+  **révision 59** (règles 201 à 204).
 
 ### Inchangé
 `SKILL.md` hors version et statut : §5.3, `description:` et ancre

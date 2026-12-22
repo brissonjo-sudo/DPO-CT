@@ -60,8 +60,10 @@ Avant de trancher, clarifier :
 - **Localisation** : lieux de stockage, accès à distance, société mère :
   `[À ÉTABLIR]`.
 - **Outil intégrant de l'IA** : qui fournit le modèle, est-ce un autre acteur
-  que l'éditeur et l'hébergeur ? Quelles données lui sont envoyées, où
-  sont-elles traitées ? Les réutilise-t-il pour améliorer son service ou
+  que l'éditeur et l'hébergeur ? **Avant le premier appel, essais compris** :
+  quelles données partiraient chez lui (question, extraits de dossiers,
+  pièces jointes), qui les a validées, qu'est-ce qui empêche l'envoi des
+  autres ? Où sont-elles traitées ? Les réutilise-t-il pour améliorer son service ou
   entraîner un modèle (§5.1, réutilisation par un sous-traitant) ?
   Conservation, effacement : `[À ÉTABLIR]`.
 - **Stade du marché** : `[À ÉTABLIR]`, en question seule.

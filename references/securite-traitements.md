@@ -182,8 +182,11 @@ invoquée comme précédent (→ `relations-cnil.md`).
   version à vérifier.
 - **RGS** et textes d'application aux téléservices — champ et vigueur à vérifier.
 - **Référentiels ANSSI** mobilisés — version à dater, valeur non normative.
-  ANSSI-PA-119 (IA générative reliée à un corpus) : version 1.0 du
-  2026-10-13, lue le 2026-12-22 sur le site de l'ANSSI — à relire avant usage.
+  [ANSSI-PA-119](https://messervices.cyber.gouv.fr/documents-guides/Guide_Securisation_des_systemes_d_IA_generative_augmentee_par_recuperation.pdf)
+  (IA générative reliée à un corpus) : version 1.0 du 2026-10-13, lue le
+  2026-12-22 — à relire avant usage. Le lien sert à retrouver le guide, il ne
+  prouve pas sa lecture ; lien rompu : chercher l'identifiant sur le site de
+  l'ANSSI.
 - Toute **sanction CNIL** citée en illustration — à rechercher en session.
 
 ## 10. Livrables

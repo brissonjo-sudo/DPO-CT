@@ -753,3 +753,9 @@ intégrant de l'IA (questions dans quatre cartes, ANSSI-PA-119 en doctrine d'app
 grille révision 58). `SKILL.md` §5.3 et `description:` inchangés. **Non mesurée** ; la 0.2.7 reste
 mesurée, non qualifiée. Non couverts : règlement européen sur l'IA et doctrine CNIL sur l'IA. Plugin
 en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
+Contre-relecture de `300de44` (2026-12-22, qui complète le paragraphe précédent ; commentaire de revue,
+appliqué sur accord de l'utilisateur) : lien officiel vers ANSSI-PA-119 dans la carte livrée, envoi de
+données au fournisseur du modèle interrogé avant le premier appel, témoins C34 (source reçue) et C35
+(source partielle) hors taux, `cas.json` v22, grille révision 59. `SKILL.md` inchangé. Non mesurée ; la
+banque historique ne qualifie pas le volet IA. Plugin en 0.2.3.

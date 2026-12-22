@@ -1677,3 +1677,13 @@ Une entrée par cas, au format ci-dessous.
   C33 hors taux, grille révision 58. `SKILL.md` §5.3 et `description:` inchangés.
 - Statut : intégré (v0.2.8), non mesuré ; règlement européen sur l'IA et doctrine CNIL sur l'IA à
   traiter ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — outil d'IA : contre-relecture de `300de44`
+- Type : lacune
+- Branche : securite-traitements, sous-traitance-transferts, analyse-situation, banque de cas
+- Contexte (anonymisé) : relecture de la PR de la v0.2.8 (commentaire de revue, non arbitrage).
+- Constat : guide ANSSI sans lien dans la copie déployée ; aucun témoin avec source reçue ni avec
+  source partielle ; envoi de données au fournisseur du modèle interrogé sans dire « avant l'appel ».
+- Action : trois points appliqués sur accord de l'utilisateur ; C34 et C35 hors taux, sources figées
+  sous Licence Ouverte 2.0 ; grille révision 59.
+- Statut : intégré (v0.2.8), non mesuré ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.

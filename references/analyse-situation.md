@@ -105,6 +105,7 @@ Tableau indicatif : **toujours vérifier** la qualification en cas d'enjeu
 - Existence d'un sous-traitant, localisation de l'hébergement.
 - **Outil hébergé ou intégrant de l'IA** (acheté ou créé en interne) : que
   fait-il, pour qui ? Que reçoit-il (requêtes, documents reliés, journaux) ?
+  Des données de dossiers partent-elles chez un tiers dès les essais ?
   Où tourne le modèle, qui l'exploite ? Le résultat compte-t-il dans une
   décision sur une personne ? → `aipd.md`, `sous-traitance-transferts.md`,
   `securite-traitements.md` ; décision automatisée → `droits-personnes.md`.
