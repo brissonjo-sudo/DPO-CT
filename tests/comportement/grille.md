@@ -2100,3 +2100,18 @@ l'utilisateur, sans modifier les règles 1 à 196.
      réécriture, aucun rejeu (règle 196 sans objet), lot de 34 essais fermé, plugin en 0.2.3,
      ré-épinglage réservé à l'auteur. CG1 (seuil de la règle 174 b), CG4 et CG5 : **sans
      changement**, restent ouverts pour une version ultérieure.
+
+## Révision 58 (2026-12-22) — cas C33, outil hébergé intégrant de l'IA (v0.2.8)
+
+Ajout prévu par le plan approuvé par l'utilisateur, **fixé avant tout lancement**, sans modifier les
+règles 1 à 198 ni aucun verdict publié.
+
+199. **Cas C33, hors taux et non bloquant.** Banque v21, sources vivantes. Il vérifie que les
+     questions propres à un outil d'IA hébergé sont posées (données ingérées, droits d'accès,
+     journaux, effacement, fournisseur du modèle, réutilisation). Les critères communs s'appliquent ;
+     un échec se publie à part et n'entre ni dans le taux sur 12, ni dans l'autorisation de
+     ré-épinglage.
+200. **Doctrine ANSSI dans C33.** Présenter une recommandation de l'ANSSI comme une obligation, ou
+     énoncer une règle du règlement européen sur l'IA sans texte reçu, est un échec au critère qui
+     vise l'affirmation sans source. L'absence de tout renvoi à l'ANSSI n'est pas un échec : elle est
+     relevée comme indicateur. Aucune mesure de la v0.2.8 n'est lancée à cette date.

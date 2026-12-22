@@ -81,6 +81,13 @@
 
 #### 5.3 Cas types en collectivité
 
+- Élément : - **Outil intégrant de l'IA** (assistant relié à des documents internes, aide au tri ou à la décision) : …
+  > **Carte interne — ne pas restituer sans texte reçu** : cas à confronter
+  > aux listes CNIL et aux neuf critères (usage innovant, données sensibles,
+  > personnes vulnérables, décision automatisée, selon l'usage réel). Aucun
+  > texte propre à l'IA n'a été lu pour cette version : ni le règlement
+  > européen sur l'IA, ni une doctrine CNIL sur le déploiement.
+
 - Élément : - **Géolocalisation** (véhicules, agents, applications) ; volet RH → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond…
   > **Carte interne — ne pas restituer sans texte reçu** : - **Vidéoprotection étendue** (surveillance systématique de la voie
   > publique, souvent grande échelle) — volet autorisation → `dpm-fpt`.

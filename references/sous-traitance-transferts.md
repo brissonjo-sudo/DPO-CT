@@ -59,6 +59,11 @@ Avant de trancher, clarifier :
   accès aux données, prestation sans accès ?
 - **Localisation** : lieux de stockage, accès à distance, société mère :
   `[À ÉTABLIR]`.
+- **Outil intégrant de l'IA** : qui fournit le modèle, est-ce un autre acteur
+  que l'éditeur et l'hébergeur ? Quelles données lui sont envoyées, où
+  sont-elles traitées ? Les réutilise-t-il pour améliorer son service ou
+  entraîner un modèle (§5.1, réutilisation par un sous-traitant) ?
+  Conservation, effacement : `[À ÉTABLIR]`.
 - **Stade du marché** : `[À ÉTABLIR]`, en question seule.
 - **Chaîne** : sous-traitants ultérieurs déclarés ? Liste disponible ?
 - **Données et personnes** : données sensibles, mineurs, action sociale →

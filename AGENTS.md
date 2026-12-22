@@ -747,3 +747,9 @@ Clôture du 2026-12-19 (sur délégation de l'utilisateur, grille révision 57, 
 précédent) : G580, G190 / G544 et G604 tranchés ensemble sans changer aucun verdict publié ; précision
 du §5.3 conservée ; la v0.2.7 est **mesurée, non qualifiée** ; CG1, CG4 et CG5 inchangés. Plugin en
 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
+v0.2.8 (2026-12-22, qui supersède pour la version courante) : volet données des outils hébergés ou
+intégrant de l'IA (questions dans quatre cartes, ANSSI-PA-119 en doctrine d'appui, cas C33 hors taux,
+grille révision 58). `SKILL.md` §5.3 et `description:` inchangés. **Non mesurée** ; la 0.2.7 reste
+mesurée, non qualifiée. Non couverts : règlement européen sur l'IA et doctrine CNIL sur l'IA. Plugin
+en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.

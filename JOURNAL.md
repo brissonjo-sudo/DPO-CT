@@ -1664,3 +1664,16 @@ Une entrée par cas, au format ci-dessous.
   « de manière à ») ; aucun verdict publié ne change. Règle 198 : précision de la règle 194
   conservée ; 0.2.7 close comme mesurée, non qualifiée ; CG1, CG4 et CG5 sans changement.
 - Statut : plugin en 0.2.3 ; ré-épinglage et fusion réservés à l'auteur.
+
+### 2026-12-22 — outil hébergé ou intégrant de l'IA : volet données absent (v0.2.8)
+- Type : lacune
+- Branche : analyse-situation, securite-traitements, aipd, sous-traitance-transferts
+- Contexte (anonymisé) : question sur la prise en compte des préconisations de l'ANSSI pour des
+  outils hébergés ou intégrant de l'IA dans une collectivité.
+- Constat : aucune question propre à ces outils ; l'ANSSI citée sans guide sur l'IA. ANSSI-PA-102
+  écarte la protection des données personnelles de son champ ; ANSSI-PA-119 traite des données
+  ingérées, des droits d'accès, des journaux et de la conservation.
+- Action : questions et point de sortie dans quatre cartes, plan approuvé par l'utilisateur ; cas
+  C33 hors taux, grille révision 58. `SKILL.md` §5.3 et `description:` inchangés.
+- Statut : intégré (v0.2.8), non mesuré ; règlement européen sur l'IA et doctrine CNIL sur l'IA à
+  traiter ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
