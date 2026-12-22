@@ -87,6 +87,7 @@ sont repris de la page CNIL « Ce qu'il faut savoir sur l'analyse d'impact »
 - **Téléservices avec comptes ou profils** d'usagers.
 - **Action sociale** (CCAS).
 - **Dispositifs scolaires et périscolaires** (ENT, portails familles, biométrie de cantine — régime spécifique à vérifier).
+- **Outil intégrant de l'IA** (assistant relié à des documents internes, aide au tri ou à la décision) : usage réel, données et personnes concernées, effet du résultat sur la personne.
 - **Géolocalisation** (véhicules, agents, applications) ; volet RH → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — niveau de risque et critères atteints par les cas types de collectivité — listes CNIL en vigueur (délibérations n° 2018-327 et n° 2019-118) et critères G29/CEPD ».
 

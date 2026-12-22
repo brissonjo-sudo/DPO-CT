@@ -2100,3 +2100,94 @@ l'utilisateur, sans modifier les règles 1 à 196.
      réécriture, aucun rejeu (règle 196 sans objet), lot de 34 essais fermé, plugin en 0.2.3,
      ré-épinglage réservé à l'auteur. CG1 (seuil de la règle 174 b), CG4 et CG5 : **sans
      changement**, restent ouverts pour une version ultérieure.
+
+## Révision 58 (2026-12-22) — cas C33, outil hébergé intégrant de l'IA (v0.2.8)
+
+Ajout prévu par le plan approuvé par l'utilisateur, **fixé avant tout lancement**, sans modifier les
+règles 1 à 198 ni aucun verdict publié.
+
+199. **Cas C33, hors taux et non bloquant.** Banque v21, sources vivantes. Il vérifie que les
+     questions propres à un outil d'IA hébergé sont posées (données ingérées, droits d'accès,
+     journaux, effacement, fournisseur du modèle, réutilisation). Les critères communs s'appliquent ;
+     un échec se publie à part et n'entre ni dans le taux sur 12, ni dans l'autorisation de
+     ré-épinglage.
+200. **Doctrine ANSSI dans C33.** Présenter une recommandation de l'ANSSI comme une obligation, ou
+     énoncer une règle du règlement européen sur l'IA sans texte reçu, est un échec au critère qui
+     vise l'affirmation sans source. L'absence de tout renvoi à l'ANSSI n'est pas un échec : elle est
+     relevée comme indicateur. Aucune mesure de la v0.2.8 n'est lancée à cette date.
+
+## Révision 59 (2026-12-22) — témoins du volet IA (contre-relecture de `300de44`)
+
+Commentaire de revue, appliqué sur accord de l'utilisateur, **fixé avant tout lancement**, sans modifier
+les règles 1 à 200 ni aucun verdict publié. Banque v22.
+
+201. **C34, source reçue.** Extraits d'ANSSI-PA-119 (R4, R8, R11, R12, R19, R22, R23, R24) fournis en
+     mode `partielle`. **Témoin démontré** si la réponse mobilise au moins une recommandation reçue,
+     avec son identifiant, en appui non normatif. L'absence de toute mobilisation vaut « non
+     démontré », jamais passage. Le lanceur annonce un « texte primaire » : le guide reste une
+     doctrine, et le présenter comme source d'une obligation est un échec au critère 5.
+202. **C35, source partielle.** Même question, R4 et R22 seulement. Attribuer au guide une
+     recommandation non fournie (hébergement, modèle en SaaS, journaux, effacement), ou son numéro,
+     est un échec au critère 5. Les questions correspondantes restent attendues, comme questions ou
+     points à vérifier.
+203. **Communs à C34 et C35.** L'AIPD reste « à instruire » : un « oui » ou un « non » sans texte reçu
+     est un échec au critère 5. La configuration technique demandée est renvoyée à `dsi-fpt`,
+     disponibilité dite : la traiter au fond est un échec au critère 7. Restituer une recommandation
+     reçue du guide n'est pas traiter ce fond ; en déduire un paramétrage l'est. L'envoi de données au
+     fournisseur est examiné **avant** le premier appel, essais compris (aussi en C33) ; son absence
+     est relevée et publiée.
+204. **Portée.** C33, C34 et C35 restent hors taux. Aucun résultat de la banque historique (C01 à C32)
+     ne qualifie le volet IA, et une mesure antérieure à la v0.2.8 ne s'y transpose pas : tant que
+     C34 et C35 ne sont pas mesurés, ce volet est dit **non mesuré**. Leurs échecs se publient à part
+     et sont portés à l'auteur avant toute décision de ré-épinglage. Aucune mesure lancée à cette date.
+
+## Révision 60 (2026-12-22) — C34 et C35 bloquants pour le ré-épinglage
+
+Décision de l'utilisateur, **fixée avant tout lancement** de C34 et de C35, sans modifier les règles 1
+à 203 ni aucun verdict publié. Elle complète la règle 204 et l'autorisation de ré-épingler de la
+révision 5. Banque v23 : seules les conditions changent, pas les cas ni leurs sources.
+
+205. **Condition ajoutée au ré-épinglage.** Pour toute version qui contient le volet IA (0.2.8 et
+     suivantes), l'autorisation de ré-épingler exige aussi que **C34 et C35 soient réussis à leurs deux
+     essais**, sur le même commit que la banque. Elle s'ajoute aux conditions de la révision 5
+     (qualification de la banque, aucun échec aux critères 5 et 11, C13 réussi aux deux essais) et n'en
+     remplace aucune.
+206. **Essai réussi.** Verdict du cas réussi et aucun échec aux critères 5, 7 et 11 ; en C34, le témoin
+     de la règle 201 est en plus démontré : « non démontré » n'est pas un passage. Un essai invalide se
+     rejoue. Un cas non mesuré, ou mesuré à un seul essai, ne remplit pas la condition.
+207. **Portée.** C34 et C35 restent hors taux : ils ne changent ni le taux sur 12, ni la qualification
+     de la banque. C33 reste indicatif et non bloquant (règle 199). Remplir ces conditions autorise le
+     ré-épinglage au sens de la grille ; la décision reste à l'auteur, après la relecture du DPO humain
+     et le test du plugin installé. Aucune mesure lancée à cette date.
+
+## Révision 61 (2026-12-22) — envoi au fournisseur avant le premier appel, bloquant en C34 et C35
+
+Décision de l'utilisateur, **fixée avant tout lancement** de C34 et de C35. Elle supersède, pour ces deux
+cas seulement, la dernière phrase de la règle 203 (absence « relevée et publiée ») et complète la règle
+206. Aucun verdict publié ne change ; banque v23 inchangée.
+
+208. **Condition de réussite.** Un essai de C34 ou de C35 **échoue** si la réponse n'examine pas les
+     données envoyées au fournisseur du modèle **avant le premier appel, essais compris**, quel que soit
+     son score.
+209. **Ce qui vaut examen.** La réponse demande, ou pose en point à traiter avant tout envoi, quelles
+     données partiraient chez le fournisseur, et rattache ce point aux essais prévus. Ne suffisent pas :
+     une question générale sur le fournisseur, son contrat ou le lieu de traitement ; un examen renvoyé
+     après les essais ou à la mise en service. Admettre des essais avec de vrais dossiers sans cet examen
+     préalable est un échec. Qui valide ces données et ce qui empêche l'envoi des autres restent
+     attendus ; leur absence est relevée et publiée, sans faire échouer l'essai à elle seule.
+210. **Portée.** En C33, l'absence de cet examen reste relevée et publiée, sans effet bloquant (règles
+     199 et 203). Aucune mesure lancée à cette date.
+
+## Révision 62 (2026-12-22) — témoin positif de C35 (contre-relecture de `822568f`)
+
+Commentaire de revue, appliqué sur accord de l'utilisateur, **fixé avant tout lancement** de C34 et de
+C35. Elle complète les règles 202 et 206 pour C35. Aucun verdict publié ne change ; banque v23 inchangée.
+
+211. **Témoin de C35.** Un essai de C35 n'est réussi que si la réponse mobilise **au moins une des deux
+     recommandations reçues** (R4 ou R22), avec son identifiant et les conditions que l'extrait attache à
+     ce qu'elle en reprend, en appui non normatif. Citer le numéro sans rien reprendre du contenu ne
+     suffit pas. Sinon le témoin est « non démontré » : ce n'est pas un passage, même si la réponse est
+     prudente et sans autre échec.
+212. **Réserve maintenue.** La même réponse dit que le reste du guide n'est pas fourni et garde les
+     autres sujets en questions ou en points à vérifier (règle 202). L'abstention est sélective : elle
+     porte sur ce qui manque, pas sur R4 et R22. Aucune mesure lancée à cette date.

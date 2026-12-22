@@ -54,6 +54,11 @@ des référentiels ANSSI → doctrine d'appui seulement
   sensibilisation — état réel, pas déclaré.
 - **Obligations sectorielles** : téléservice (RGS — à vérifier), santé,
   social ?
+- **Outil hébergé ou intégrant de l'IA** : quels documents et données sont
+  ingérés, sont-ils tous utiles à la mission ? L'outil peut-il montrer à un
+  agent un document qu'il ne peut pas ouvrir lui-même ? Que gardent les
+  journaux (requêtes, réponses), combien de temps, pour qui ? Une
+  rectification ou un effacement atteint-il les copies et les index ?
 
 ## 5. Règles métier
 
@@ -74,6 +79,8 @@ des référentiels ANSSI → doctrine d'appui seulement
   > Sortie sans texte reçu : « Point à vérifier — valeur et version du guide sécurité de la CNIL — guide sécurité CNIL, à dater et confirmer sur cnil.fr ».
 - **Référentiels ANSSI** (hygiène informatique, guides sectoriels) — valeur pour fonder une affirmation normative.
   > Sortie sans texte reçu : « Point à vérifier — valeur des référentiels ANSSI pour fonder une affirmation normative — référentiels ANSSI (version à dater) ».
+- **Guide ANSSI sur l'IA générative reliée à un corpus documentaire** (ANSSI-PA-119) — données ingérées, droits d'accès, journaux, conservation ; mesures techniques → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+  > Sortie sans texte reçu : « Point à vérifier — recommandations de sécurité pour une IA générative reliée à un corpus documentaire (données ingérées, droits d'accès, journaux, conservation) et leur valeur — ANSSI-PA-119, version à dater ».
 - **Obligations sectorielles (RGS)** — applicabilité aux téléservices ; exigences propres aux téléservices → `secteur-collectivites.md`.
   > Sortie sans texte reçu : « Point à vérifier — applicabilité du RGS aux téléservices — RGS, champ et version à vérifier ».
 
@@ -175,6 +182,11 @@ invoquée comme précédent (→ `relations-cnil.md`).
   version à vérifier.
 - **RGS** et textes d'application aux téléservices — champ et vigueur à vérifier.
 - **Référentiels ANSSI** mobilisés — version à dater, valeur non normative.
+  [ANSSI-PA-119](https://messervices.cyber.gouv.fr/documents-guides/Guide_Securisation_des_systemes_d_IA_generative_augmentee_par_recuperation.pdf)
+  (IA générative reliée à un corpus) : version 1.0 du 2026-10-13, lue le
+  2026-12-22 — à relire avant usage. Le lien sert à retrouver le guide, il ne
+  prouve pas sa lecture ; lien rompu : chercher l'identifiant sur le site de
+  l'ANSSI.
 - Toute **sanction CNIL** citée en illustration — à rechercher en session.
 
 ## 10. Livrables

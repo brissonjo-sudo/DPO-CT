@@ -67,6 +67,25 @@
   > **Carte interne — ne pas restituer sans texte reçu** : **Référentiels ANSSI** (hygiène informatique, guides sectoriels) : appui
   > technique, jamais suffisant seul pour fonder une affirmation normative.
 
+- Élément : - **Guide ANSSI sur l'IA générative reliée à un corpus documentaire** (ANSSI-PA-119) — données ingérées, droits d'accès, journaux, conservation ; …
+  > **Carte interne — ne pas restituer sans texte reçu** : ANSSI-PA-119,
+  > version 1.0 du 13 octobre 2026, lu le 2026-12-22 (PDF, site de l'ANSSI) —
+  > à relire en session avant usage. Le guide se dit sans caractère normatif,
+  > sauf disposition réglementaire contraire, et ses recommandations se
+  > choisissent d'après l'analyse de risque. Utiles au DPO :
+  > - R4 : corpus limité à la mission ; minimisation et limitation des
+  > finalités pour les données personnelles ;
+  > - R8 : documents récupérés conformes aux droits effectifs de
+  > l'utilisateur ;
+  > - R11 et R12 : hébergement de chaque composant ; données admises vers un
+  > modèle en SaaS, localisation, conservation, réutilisation, effacement ;
+  > - R19 : journaux potentiellement sensibles, accès et durée maîtrisés ;
+  > - R22 à R24 : minimisation avant ingestion, anonymisation ou
+  > pseudonymisation, durée de conservation, rectification et effacement.
+  >
+  > ANSSI-PA-102 (IA générative, 29 avril 2024) écarte la protection des
+  > données personnelles de son champ : ne pas l'invoquer sur ce volet.
+
 - Élément : - **Obligations sectorielles (RGS)** — applicabilité aux téléservices ; exigences propres aux téléservices → `secteur-collectivites.md`.
   > **Carte interne — ne pas restituer sans texte reçu** : **Obligations sectorielles** : téléservices soumis au **RGS** (champ et
   > version à vérifier) ; exigences propres aux téléservices →

@@ -1664,3 +1664,54 @@ Une entrée par cas, au format ci-dessous.
   « de manière à ») ; aucun verdict publié ne change. Règle 198 : précision de la règle 194
   conservée ; 0.2.7 close comme mesurée, non qualifiée ; CG1, CG4 et CG5 sans changement.
 - Statut : plugin en 0.2.3 ; ré-épinglage et fusion réservés à l'auteur.
+
+### 2026-12-22 — outil hébergé ou intégrant de l'IA : volet données absent (v0.2.8)
+- Type : lacune
+- Branche : analyse-situation, securite-traitements, aipd, sous-traitance-transferts
+- Contexte (anonymisé) : question sur la prise en compte des préconisations de l'ANSSI pour des
+  outils hébergés ou intégrant de l'IA dans une collectivité.
+- Constat : aucune question propre à ces outils ; l'ANSSI citée sans guide sur l'IA. ANSSI-PA-102
+  écarte la protection des données personnelles de son champ ; ANSSI-PA-119 traite des données
+  ingérées, des droits d'accès, des journaux et de la conservation.
+- Action : questions et point de sortie dans quatre cartes, plan approuvé par l'utilisateur ; cas
+  C33 hors taux, grille révision 58. `SKILL.md` §5.3 et `description:` inchangés.
+- Statut : intégré (v0.2.8), non mesuré ; règlement européen sur l'IA et doctrine CNIL sur l'IA à
+  traiter ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — outil d'IA : contre-relecture de `300de44`
+- Type : lacune
+- Branche : securite-traitements, sous-traitance-transferts, analyse-situation, banque de cas
+- Contexte (anonymisé) : relecture de la PR de la v0.2.8 (commentaire de revue, non arbitrage).
+- Constat : guide ANSSI sans lien dans la copie déployée ; aucun témoin avec source reçue ni avec
+  source partielle ; envoi de données au fournisseur du modèle interrogé sans dire « avant l'appel ».
+- Action : trois points appliqués sur accord de l'utilisateur ; C34 et C35 hors taux, sources figées
+  sous Licence Ouverte 2.0 ; grille révision 59.
+- Statut : intégré (v0.2.8), non mesuré ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — C34 et C35 bloquants pour le ré-épinglage, grille révision 60
+- Type : décision
+- Action : décision de l'utilisateur, avant toute mesure. Toute version qui contient le volet IA (0.2.8
+  et suivantes) n'est autorisée au ré-épinglage que si C34 et C35 réussissent leurs deux essais, sur le
+  même commit que la banque, en plus des conditions existantes. Ils restent hors taux ; C33 reste
+  indicatif. Banque v23 (conditions seules).
+- Statut : règle fixée (règles 205 à 207), aucune mesure lancée ; plugin en 0.2.3, fusion et
+  ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — envoi au fournisseur avant le premier appel, bloquant en C34 et C35, grille révision 61
+- Type : décision
+- Action : décision de l'utilisateur, avant toute mesure. Un essai de C34 ou de C35 échoue si la réponse
+  n'examine pas quelles données partiraient chez le fournisseur du modèle avant le premier appel, essais
+  compris. Qui valide et ce qui empêche l'envoi des autres données : relevé et publié, non bloquant seul.
+  C33 inchangé.
+- Statut : règle fixée (règles 208 à 210), aucune mesure lancée ; plugin en 0.2.3, fusion et
+  ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — témoin positif de C35, README à jour, grille révision 62
+- Type : lacune
+- Branche : banque de cas, documentation
+- Contexte (anonymisé) : contre-relecture de `822568f` (commentaire de revue, non arbitrage).
+- Constat : une abstention intégrale pouvait passer en C35 ; le README donnait encore `34a673a` comme
+  dernière mesure, sans l'état de la 0.2.7 ni de la 0.2.8.
+- Action : deux corrections appliquées sur accord de l'utilisateur, avant toute mesure : règles 211 et
+  212 ; état actuel en tête de la section Validation, historique conservé et complété.
+- Statut : intégré, aucune mesure lancée ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.

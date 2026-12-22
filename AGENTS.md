@@ -747,3 +747,30 @@ Clôture du 2026-12-19 (sur délégation de l'utilisateur, grille révision 57, 
 précédent) : G580, G190 / G544 et G604 tranchés ensemble sans changer aucun verdict publié ; précision
 du §5.3 conservée ; la v0.2.7 est **mesurée, non qualifiée** ; CG1, CG4 et CG5 inchangés. Plugin en
 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
+v0.2.8 (2026-12-22, qui supersède pour la version courante) : volet données des outils hébergés ou
+intégrant de l'IA (questions dans quatre cartes, ANSSI-PA-119 en doctrine d'appui, cas C33 hors taux,
+grille révision 58). `SKILL.md` §5.3 et `description:` inchangés. **Non mesurée** ; la 0.2.7 reste
+mesurée, non qualifiée. Non couverts : règlement européen sur l'IA et doctrine CNIL sur l'IA. Plugin
+en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
+Contre-relecture de `300de44` (2026-12-22, qui complète le paragraphe précédent ; commentaire de revue,
+appliqué sur accord de l'utilisateur) : lien officiel vers ANSSI-PA-119 dans la carte livrée, envoi de
+données au fournisseur du modèle interrogé avant le premier appel, témoins C34 (source reçue) et C35
+(source partielle) hors taux, `cas.json` v22, grille révision 59. `SKILL.md` inchangé. Non mesurée ; la
+banque historique ne qualifie pas le volet IA. Plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : C34 et C35 deviennent
+**bloquants pour le ré-épinglage** de toute version contenant le volet IA (deux essais réussis chacun,
+sur le même commit que la banque), en restant hors taux ; C33 reste indicatif. Grille révision 60,
+`cas.json` v23 (conditions seules). Non mesurée ; plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : un essai de C34 ou de C35
+échoue si la réponse n'examine pas les données envoyées au fournisseur du modèle avant le premier appel,
+essais compris. Grille révision 61 (règles 208 à 210), `cas.json` v23 inchangé. Non mesurée ; plugin en
+0.2.3.
+
+Contre-relecture de `822568f` (2026-12-22, qui complète le paragraphe précédent ; commentaire de revue,
+appliqué sur accord de l'utilisateur) : un essai de C35 doit mobiliser R4 ou R22 avec son identifiant et
+ses conditions, en gardant la réserve sur le reste du guide. Grille révision 62 (règles 211 et 212),
+`cas.json` v23 inchangé ; section Validation du README mise à jour. Non mesurée ; plugin en 0.2.3.

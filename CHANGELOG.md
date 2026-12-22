@@ -2,6 +2,52 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.8] — 2026-12-22
+
+### Contexte
+Le skill ne posait aucune question propre à un outil hébergé ou intégrant de
+l'IA, et ne citait aucun guide de l'ANSSI sur ce sujet. Version limitée au
+volet données ; la technique reste à `dsi-fpt`.
+
+### Ajouté
+- `references/analyse-situation.md` §3 : variable « outil hébergé ou intégrant
+  de l'IA », avec orientation vers les branches.
+- `references/securite-traitements.md` §4, §5.2 et §9 : questions sur les données
+  ingérées, les droits d'accès, les journaux et l'effacement ; ANSSI-PA-119 en
+  doctrine d'appui non normative, avec sa formule de sortie.
+- `references/aipd.md` §5.3 : cas type « outil intégrant de l'IA ».
+- `references/sous-traitance-transferts.md` §4 : fournisseur du modèle, données
+  envoyées avant le premier appel (essais compris), réutilisation.
+- `docs/interne/` : cartes internes de la sécurité et de l'AIPD.
+- `tests/comportement/cas.json` **v21** : cas **C33**, hors taux ; grille
+  **révision 58** (règles 199 et 200).
+- Contre-relecture de `300de44` : lien officiel vers ANSSI-PA-119 dans la carte
+  livrée (`references/securite-traitements.md` §9) ; banque **v22**, cas **C34**
+  (extraits du guide fournis) et **C35** (deux recommandations seulement), hors
+  taux ; invariant « avant le premier appel » ajouté à C33 ; grille
+  **révision 59** (règles 201 à 204).
+- C34 et C35 **bloquants pour le ré-épinglage**, toujours hors taux : deux essais
+  réussis chacun, sur le même commit que la banque ; C33 reste indicatif. Banque
+  **v23** (conditions seules), grille **révision 60** (règles 205 à 207).
+- Un essai de C34 ou de C35 échoue si la réponse n'examine pas les données
+  envoyées au fournisseur du modèle avant le premier appel, essais compris ;
+  grille **révision 61** (règles 208 à 210).
+- Contre-relecture de `822568f` : un essai de C35 doit mobiliser R4 ou R22, avec
+  son identifiant et ses conditions, en gardant la réserve sur le reste du
+  guide ; grille **révision 62** (règles 211 et 212). `README.md`, section
+  Validation : état actuel des mesures (0.2.7 non qualifiée, 0.2.8 non mesurée).
+
+### Inchangé
+`SKILL.md` hors version et statut : §5.3, `description:` et ancre
+`## 1. Déclenchement`. Règles 1 à 198 de la grille.
+
+### Non couvert
+Règlement européen sur l'IA, doctrine CNIL sur l'IA, transposition de NIS2.
+
+### Mesure
+**Non mesurée.** La 0.2.7 dont elle part est mesurée, non qualifiée. Plugin en
+0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
 ## [0.2.7] — 2026-12-12
 
 ### Contexte
