@@ -1715,3 +1715,14 @@ Une entrée par cas, au format ci-dessous.
 - Action : deux corrections appliquées sur accord de l'utilisateur, avant toute mesure : règles 211 et
   212 ; état actuel en tête de la section Validation, historique conservé et complété.
 - Statut : intégré, aucune mesure lancée ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — mesure du volet IA de la 0.2.8 (`973ba09`)
+- Type : erreur
+- Branche : securite-traitements, sous-traitance-transferts, aipd
+- Contexte (anonymisé) : cas fictifs C33 à C35, deux essais, grille révision 62 fixée avant le lancement.
+- Constat : C33 2/2, C34 0/2, C35 1/2. Le guide de l'ANSSI est bien restitué, puis durci ou complété dans
+  les phrases ajoutées autour (résumé en « exigences », moment attribué au guide, renvoi annoncé sans
+  disponibilité). L'examen des données avant le premier appel est présent dans les quatre essais.
+- Action proposée : CH1 à CH5, dans les cartes (`tests/comportement/resultats-973ba09-ia.md`) ; doutes
+  G610 à G615 à trancher.
+- Statut : à traiter ; ré-épinglage non autorisé, plugin en 0.2.3.
