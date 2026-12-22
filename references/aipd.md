@@ -107,6 +107,9 @@ l'obligation.
   > Sortie sans texte reçu : « Point à vérifier — moment de réalisation de l'AIPD et AIPD de régularisation — RGPD, art. 35.1 ».
 - **Rôle du DPO dans l'AIPD** — RGPD, art. 35.2 et art. 39 ; garde-fou `SKILL.md` §5.2.a.
   > Sortie sans texte reçu : « Point à vérifier — rôle du DPO dans l'AIPD (conseil, rédaction, validation) et formalisation de son avis — RGPD, art. 35.2 et art. 39 ; doctrine CNIL ».
+
+  **Texte reçu** : l'art. 35.2 se restitue avec toutes ses conditions, réponse
+  courte comprise ; un résumé qui les retire n'est pas « ce que dit le texte ».
 - Mesures de sécurité évaluées ici, définies ailleurs →
   `securite-traitements.md`.
 - **Révision de l'AIPD** — RGPD, art. 35 — à confirmer en version consolidée.

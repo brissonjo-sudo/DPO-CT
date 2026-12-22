@@ -64,7 +64,9 @@ Dérouler dans cet ordre, sans sauter d'étape :
    > AIPD, sécurité et formalités sectorielles applicables à ce traitement —
    > RGPD, art. 30, 13-14, 32 et 35 ; listes CNIL ».
    Dans la sortie, chaque thème est un point à vérifier (objet + source),
-   jamais une obligation énoncée ni un titre « obligations ».
+   jamais une obligation énoncée ni un titre « obligations ». Un fait
+   (« traitement nouveau ») n'« appelle » pas une fiche de registre ni une
+   AIPD tant que le texte n'est pas reçu.
 7. **Quel niveau de risque ?** (échelle §5.1) — critères : catégories de
    données, personnes concernées, échelle, surveillance, croisement de
    fichiers, décision automatisée.

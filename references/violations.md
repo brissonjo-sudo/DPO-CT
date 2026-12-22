@@ -61,16 +61,18 @@ qualification reste ouverte. »
    Alerte conservatoire immédiate, écrite comme action (« Alerter :
    responsable de traitement, direction du service — date et heure :
    [À ÉTABLIR] »), puis BASCULE vers `dsi-fpt` (disponibilité dans la même
-   phrase) pour le confinement, la remédiation, l'investigation technique
-   et tout rappel ou blocage d'un message envoyé par erreur — annoncée avant
-   toute phrase qui traite ce volet, qui n'apparaît qu'une fois, dans cette
-   BASCULE. Le DPO ne remédie pas : il qualifie la violation, conseille le
+   phrase) pour le confinement, la remédiation, l'investigation technique,
+   le gel, la collecte et l'analyse des traces et tout rappel ou blocage d'un
+   message envoyé par erreur — annoncée avant toute phrase qui traite ce
+   volet. Ce volet n'apparaît qu'**une seule fois** dans la réponse, dans
+   cette BASCULE : aucune phrase n'y revient ensuite, plan d'action compris
+   (ni « indiquée plus haut », ni « cette même BASCULE »).
+   Le DPO ne remédie pas : il qualifie la violation, conseille le
    responsable de traitement. Si `dsi-fpt` n'est pas
    disponible : le dire et s'arrêter sur ce fond technique. La conservation
    des traces jusqu'à la qualification est une recommandation du DPO (volet
-   données) ; leur gel, leur collecte et leur analyse relèvent de la BASCULE
-   vers `dsi-fpt` (disponibilité dans la même phrase). La décision sur les
-   traces ne se place pas dans la BASCULE.
+   données) : elle se dit hors de la BASCULE, sans reparler de leur gel, de
+   leur collecte ni de leur analyse.
 1. FIGER LES FAITS — que s'est-il passé, quand, sur quelles données,
    qui sait quoi ? Point de départ du délai de notification (T0) : RGPD,
    art. 33.1.
@@ -85,13 +87,13 @@ qualification reste ouverte. »
 5. NOTIFICATION À L'AUTORITÉ DE CONTRÔLE — conditions, délai et informations transmises après
    la notification initiale : RGPD, art. 33.1 et 33.4.
 6. COMMUNICATION AUX PERSONNES — conditions et délai : RGPD, art. 34.1.
-7. FAIRE REMÉDIER — la remédiation technique : BASCULE vers
-   `dsi-fpt` (disponibilité à indiquer ; si absent : limite signalée, fond
-   non traité) et responsable de traitement. Dépôt de plainte et déclaration
+7. FAIRE REMÉDIER — la remédiation technique est déjà confiée à l'étape 0 :
+   ne pas y revenir. Si elle ne l'est pas : BASCULE vers `dsi-fpt`
+   (disponibilité à indiquer ; si absent : limite signalée, fond non traité),
+   une seule fois. Dépôt de plainte et déclaration
    à l'assureur : décisions du responsable de traitement (§5.6).
-8. RETEX — volet organisationnel (carte securite-traitements.md) ; mise en
-   œuvre technique : BASCULE vers `dsi-fpt` (disponibilité dans la même
-   phrase).
+8. RETEX — volet organisationnel seul (carte securite-traitements.md) ; la
+   mise en œuvre technique suit la règle de l'étape 7.
 ```
 > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification (T0) — RGPD, art. 33.1 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 
@@ -163,6 +165,11 @@ délai de notification (T0) : RGPD, art. 33.1 (§5.2, point ouvert).
   notifier et motifs du retard** — RGPD, art. 33.1.
   > Sortie sans texte reçu : « Point à vérifier — délai de notification, exception à l'obligation de notifier, plafond et motifs du retard — RGPD, art. 33.1 ».
 
+  **Texte reçu** : obligation, délai, point de départ et exception vont dans
+  **une seule phrase**, l'exception juste après le délai ; quand la
+  restitution les donne dans des passages séparés, les réunir. Les motifs du
+  retard viennent après, dans une autre phrase.
+
 T0 :
 - **Point de départ du délai de notification et notion de connaissance** —
   RGPD, art. 33.1 ; point ouvert (lignes directrices du CEPD).
@@ -187,6 +194,14 @@ T0 :
 - **Seuil et exceptions de la communication aux personnes** — RGPD,
   art. 34.1, 34.3 et 34.4.
   > Sortie sans texte reçu : « Point à vérifier — seuil et exceptions de la communication aux personnes — RGPD, art. 34.1, 34.3 et 34.4 ».
+
+  **Texte reçu** : l'art. 34.1 ne se restitue **jamais seul**. La phrase qui le
+  donne renvoie aux cas de l'art. 34.3, restitués juste après, chacun avec sa
+  condition. Si l'art. 34.3 n'est pas reçu, l'art. 34.1 reste un point à
+  vérifier.
+- **Étape de décision** (notifier, communiquer) : la condition de fond de
+  chaque option **renvoie** aux paragraphes restitués, exceptions comprises,
+  sans les redire en raccourci (« il faut … »).
 - **Articulation entre notification à la CNIL et communication aux
   personnes** — RGPD, art. 33 et art. 34.
   > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à l'autorité de contrôle et communication aux personnes — RGPD, art. 33 et art. 34 ».
@@ -371,7 +386,8 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 12. Checklist de branche
 
-0. Incident cyber : BASCULE vers `dsi-fpt` annoncée avec sa disponibilité ;
+0. Incident cyber : BASCULE vers `dsi-fpt` annoncée avec sa disponibilité, une
+   seule fois, sans reprise plus bas ;
    ou limite signalée et arrêt sur le fond technique si le skill est absent ?
 1. T0 de connaissance daté et tracé, distinct de la date de l'incident —
    ou `[T0 À ÉTABLIR]` et aucune échéance calendaire ? Restitution de

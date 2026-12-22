@@ -1821,3 +1821,11 @@ Une entrée par cas, au format ci-dessous.
   réussis aux deux essais sous les lectures retenues. Doutes G652 à G719 publiés.
 - Statut : banque non qualifiée, ré-épinglage non autorisé ; CM1 à CM3 et la question de convergence soumis à
   l'utilisateur. Plugin en 0.2.3.
+
+### 2026-12-22 — corrections CM1 à CM4 et nouvelle campagne décidée (grille révision 66)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : accord de l'utilisateur après la campagne de `2e09f5a`.
+- Constat : exigence de zéro échec gardée ; rappels ajoutés dans six cartes, `SKILL.md` §5.3 et `description:`
+  inchangés ; lecture commune du renvoi repris (règle 228).
+- Statut : à mesurer (C01 à C35, deux essais) sur le SHA de ce commit.

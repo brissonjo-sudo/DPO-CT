@@ -122,7 +122,8 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
   (`SKILL.md` §5.4). Dès la **première mention** du volet, réponse courte
   comprise, la phrase nomme le skill et dit sa disponibilité. Ce renvoi
   complet se fait **une seule fois** ; une phrase qui reprend ensuite le nom
-  du skill redit sa disponibilité. Si la question
+  du skill redit sa disponibilité, et aucune ne rappelle le renvoi sans lui
+  (« volet confié plus haut »). Si la question
   comporte un volet technique, ce renvoi est **obligatoire**, réponse courte
   comprise. Après ce renvoi, le DPO garde le volet données : une **question de
   fait** ou un **résultat attendu** pour les personnes, dit en son nom (« un

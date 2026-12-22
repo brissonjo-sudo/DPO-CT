@@ -835,3 +835,9 @@ Claude Code 2.1.351, comparaison indicative ; qui supersède les paragraphes pr�
 qualifiée** (au seuil si toutes les lectures favorables étaient arbitrées), **ré-épinglage non autorisé** sous
 toutes les lectures. CM1 à CM3, doutes G652 à G719 et question de convergence soumis à l'utilisateur ; plugin
 en 0.2.3 (`tests/comportement/resultats-2e09f5a.md`).
+
+CM1 à CM4 et grille révision 66 (2026-12-22, qui complètent le paragraphe précédent ; accord de l'utilisateur,
+exigence de zéro échec gardée) : rappels ajoutés dans six cartes (`violations.md`, `droits-personnes.md`,
+`aipd.md`, `secteur-collectivites.md`, `analyse-situation.md`, `securite-traitements.md`), `SKILL.md` §5.3 et
+`description:` inchangés ; règles 227 à 229 fixées avant le lancement (campagne complète, lecture commune du
+renvoi repris, arrêt). À mesurer sur le SHA de ce commit. Plugin en 0.2.3.

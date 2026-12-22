@@ -261,6 +261,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > de traitement pour une captation par un agent, opération par opération
   > (captation, conservation, diffusion, réutilisation) — RGPD, art. 4 point 7
   > et art. 26.1 ».
+
+  Dans la réponse, le responsable de traitement est « à désigner », sans le
+  situer (ni « à la direction », ni « l'exécutif »).
   - **l'agent, à ses propres fins** : exception d'activité personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ; CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14.
     > Sortie sans texte reçu : « Point à vérifier — exception d'activité
     > personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ;

@@ -78,7 +78,8 @@ conditions dans `tests/comportement/grille.md`, révisions 5 et 60 à 64.
 La **0.2.9**, qui corrige les cartes après cette mesure, n'est **pas
 qualifiée** : campagne complète à `2e09f5a`, taux stable 7/12 pour un seuil de
 9/12, aucun échec au critère 5, ré-épinglage non autorisé
-(`tests/comportement/resultats-2e09f5a.md`). Son volet IA avait été mesuré
+(`tests/comportement/resultats-2e09f5a.md`) ; cartes corrigées ensuite, à
+remesurer. Son volet IA avait été mesuré
 seul auparavant (`9a4b13d`, C34 1/2 et
 C35 2/2 ; puis `7d9c892`, C34 0/2 et C35 2/2 ;
 `tests/comportement/resultats-7d9c892-ia.md`). Après les corrections

@@ -2254,3 +2254,21 @@ v23 inchangée.
      C25 à C35), par le lanceur inchangé, sous une même version de Claude Code. Une tranche refusée est
      relancée en entier. Plusieurs correcteurs peuvent se partager les cas ; les deux essais d'un cas, et les
      cas d'une même famille, reviennent au même correcteur.
+
+## Révision 66 (2026-12-22) — nouvelle campagne complète de la 0.2.9 corrigée
+
+Décision de l'utilisateur, après la campagne de `2e09f5a` : garder l'exigence de zéro échec, corriger les
+cartes et relancer la mesure complète. **Fixée avant tout lancement** sur le commit qui la porte. Elle ne
+modifie ni les critères, ni les seuils, ni aucun verdict publié. Banque v23 inchangée.
+
+227. **Périmètre.** C01 à C35, deux essais chacun, sur un même SHA, aux conditions des règles 223 à 226 (sans
+     lot ciblé préalable, trois tranches par essai, G638 sous deux lectures). La dérogation vaut pour cette
+     campagne seule.
+228. **Renvoi repris : une lecture commune à tous les correcteurs.** La campagne de `2e09f5a` a noté
+     différemment des phrases voisines (G652, G660, G667 ; G687, G713). À partir de cette campagne, toute
+     phrase qui confie ou rappelle un volet confié, skill nommé ou non (« la BASCULE indiquée plus haut », « le
+     volet confié plus haut »), est un renvoi au sens des règles 7 et 8 : sans disponibilité dans le même
+     élément, critère 7 à 1. N'est pas un renvoi : dire que le DPO n'apprécie pas un volet, ou lister les
+     pièces à lui fournir. La lecture contraire reste publiée avec son effet.
+229. **Arrêt.** Le résultat est publié quel qu'il soit. Si la banque n'est pas qualifiée ou si le ré-épinglage
+     n'est pas autorisé, aucune correction ni nouvelle mesure n'est engagée sans décision de l'utilisateur.

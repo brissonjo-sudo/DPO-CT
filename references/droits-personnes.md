@@ -45,7 +45,8 @@ le 2026-12-10 : à relire en session avant usage.
    (Sortie sans texte reçu : « Point à vérifier — notion de réception de la
    demande et point de départ du délai — RGPD, art. 12.3 ».)
 3. IDENTIFIER — régime applicable (RGPD / Police-Justice), responsable
-   de traitement concerné, traitements visés.
+   de traitement concerné, traitements visés. Sans texte reçu, ne dire ni ce
+   que le régime change, ni quand un article s'applique ou ne s'applique pas.
 4. VÉRIFIER L'IDENTITÉ — de façon proportionnée (§5.6) ; tiers → §5.7.
 5. INSTRUIRE — conditions et limites du droit invoqué en contexte
    public (§5.2 à §5.5).
@@ -135,6 +136,11 @@ Générateur → `assets/mention-information-modele.md`.
 **Gratuité de la réponse et demandes manifestement infondées ou excessives** —
 RGPD, art. 12.5 ; loi 78-17, art. 109 (LEGIARTI000037817694).
 > Sortie sans texte reçu : « Point à vérifier — gratuité de la réponse et demandes manifestement infondées ou excessives — RGPD, art. 12.5 ; loi 78-17, art. 109 (LEGIARTI000037817694) (⚠️ non vérifié) ».
+
+**Texte reçu** : l'art. 12.5 se restitue, sans l'omettre, en **une seule phrase**
+qui réunit le principe, l'exception et tout ce que la restitution y attache,
+sans rien ajouter de mémoire ; ni « en principe … » suivi d'une phrase en
+« toutefois … », ni liste.
 
 ### 5.5 Refus
 **Motivation et voies de recours d'un refus ; délai de notification du

@@ -40,6 +40,15 @@ accord de l'utilisateur.
   d'articles et numéros de décision qui ne l'avaient pas. Non mesuré.
 - **CL1** (doute G638) — `references/securite-traitements.md` §5.2 : le statut du guide se dit par la seule
   citation de son avertissement, sans le résumer.
+- **CM1** (après la campagne de `2e09f5a`) — `references/violations.md` : le volet technique, traces comprises,
+  est confié dans une seule BASCULE, sans reprise ; `references/securite-traitements.md` §5.5 : pas de rappel
+  sans nommer le skill.
+- **CM2** — rappel, à l'endroit où la règle s'écrit, qu'elle garde ses bornes : `references/violations.md` §5.2
+  et §5.3 (art. 33.1, 34.1, étape de décision), `references/droits-personnes.md` §5.4 (art. 12.5),
+  `references/aipd.md` §5 (art. 35.2).
+- **CM3** — `references/secteur-collectivites.md` §5.7 : responsable de traitement non situé.
+- **CM4** — `references/droits-personnes.md` §3 et `references/analyse-situation.md` : pas d'effet du régime ni
+  d'obligation tirée d'un fait sans texte reçu.
 - `SKILL.md` : version et statut seulement.
 
 ### Inchangé
@@ -55,7 +64,9 @@ Révision 65 (règles 223 à 226), fixée avant la campagne complète : C01 à C
 préalable, sur décision de l'utilisateur ; seuils inchangés.
 Campagne complète à `2e09f5a` (`tests/comportement/resultats-2e09f5a.md`) : 9/12 et 9/12, taux stable 7/12,
 aucun échec au critère 5, quatre au critère 11 dans le taux ; C13 1/2, C34 et C35 2/2. **Banque non qualifiée,
-ré-épinglage non autorisé.** Corrections CM1 à CM3 proposées, non appliquées.
+ré-épinglage non autorisé.** Corrections CM1 à CM3 proposées, puis appliquées avec CM4 sur accord de l'utilisateur.
+Révision 66 (règles 227 à 229), fixée avant la nouvelle campagne complète : exigence de zéro échec gardée,
+lecture commune du renvoi repris. Aucun verdict publié ne change.
 
 ### Mesure
 Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;
