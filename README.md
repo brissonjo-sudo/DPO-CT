@@ -74,7 +74,9 @@ qualifiée** : seul son volet IA est mesuré (`973ba09`, C33 2/2, C34 0/2,
 C35 1/2 ; `tests/comportement/resultats-973ba09-ia.md`), et la banque
 historique n'est pas rejouée sur cette version. Son ré-épinglage, non
 autorisé, exige notamment C34 et C35 réussis à leurs deux essais :
-conditions dans `tests/comportement/grille.md`, révisions 5 et 60 à 64.
+conditions dans `tests/comportement/grille.md`, révisions 5 et 60 à 64,
+remplacées pour les mesures à venir par la révision 67 (aucune faute grave,
+cinq essais à faute mineure au plus sur 45).
 La **0.2.9**, qui corrige les cartes après cette mesure, n'est **pas
 qualifiée** : deux campagnes complètes, à `2e09f5a` puis à `3cfe4ca` après
 correction des cartes, donnent un taux stable de 7/12 pour un seuil de 9/12,

@@ -1,8 +1,8 @@
 # Proposition : nouveau seuil d'installation de `dpo-ct` dans le plugin
 
-> **Projet du 2026-12-23, non en vigueur.** Rien n'est appliqué : ni la grille, ni la banque, ni le skill. La
-> grille reste en révision 66. Ce texte est rédigé après deux mesures dont le résultat est connu ; il ne
-> requalifie aucune d'elles. Décision réservée à l'auteur.
+> **Adoptée le 2026-12-23** par l'utilisateur, avec ses quatre recommandations (§8). Règles en vigueur :
+> `tests/comportement/grille.md`, révision 67 (règles 230 à 238), qui prévaut sur l'annexe. Ce texte a été rédigé
+> après deux mesures dont le résultat est connu ; il ne requalifie aucune d'elles.
 
 ## 1. Le problème
 
@@ -119,7 +119,7 @@ Le seuil reste donc exigeant : il demande une vraie amélioration, concentrée s
 La dernière ligne est la plus utile : la bonne question n'est pas seulement « la nouvelle version est-elle
 parfaite ? », mais « est-elle plus sûre que celle qui sert aujourd'hui ? ».
 
-## Annexe — règles prêtes à inscrire (révision 67), non en vigueur
+## Annexe — projet de règles (texte en vigueur : grille, révision 67)
 
 230. **Portée.** Les règles 231 à 236 remplacent, pour les mesures lancées après leur inscription, les conditions
      de ré-épinglage des révisions 5 et 60 (règles 205 et 206). Les témoins des règles 201, 208, 209, 211 et 212

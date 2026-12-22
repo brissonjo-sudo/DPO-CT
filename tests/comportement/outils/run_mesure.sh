@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Usage : [CAS="C10 C13"] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
+# Usage : [CAS="C10 C13"] [SKILL_SHA=<sha>] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
 # Révision 8 : la banque est lue au SHA mesuré (git show), CAS restreint le lot,
 # un lot est refusé (code 1) si une session manque, échoue ou rend une réponse vide.
 # Révision 9 : dossier de sortie vide exigé (code 2), un seul statut par cas,
@@ -8,16 +8,22 @@
 # Révision 5 : ajoute C13 (sources=partielle : seul le fichier source_fichier est copié dans ./sources/, outils Read, Glob, Grep).
 # Révision 15 : mode sources=figee (restitution d'outil figée d'une session antérieure, copiée dans ./sources/, outils Read, Glob, Grep).
 # Révision 16 : contrôle préalable des sources (absente ou vide au SHA : refus avant tout appel au modèle) ; copie vérifiée.
+# Révision 67 : SKILL_SHA, facultatif, prend le skill dans un autre commit que la banque (version antérieure à celle-ci).
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
 # Un dossier déjà rempli pourrait mêler d'anciens statuts au lot : refus.
 if [ -n "$(ls -A "$OUT")" ]; then echo "dossier de sortie non vide : $OUT" >&2; exit 2; fi
+SKILL_SHA=${SKILL_SHA:-$SHA}
+# Contrôle préalable : le skill mesuré est complet à son SHA, avant tout appel au modèle.
+for P in SKILL.md references assets; do
+  git -C "$REPO" cat-file -e "$SKILL_SHA:$P" 2>/dev/null || { echo "skill : $P absent au SHA $SKILL_SHA" >&2; exit 1; }
+done
 export PYTHONUTF8=1
 PY=${PYTHON:-python3}
 # Sous Git Bash, Python Windows ne lit pas les chemins /c/... : chemin mixte C:/...
 if command -v cygpath >/dev/null 2>&1; then REPOPY=$(cygpath -m "$REPO"); else REPOPY=$REPO; fi
-{ echo "date: $(date -u +%FT%TZ)"; echo "systeme: $(uname -srm)"; echo "claude: $(claude --version 2>&1 | head -1)"; echo "sha: $SHA"; } > "$OUT/plateforme.txt"
+{ echo "date: $(date -u +%FT%TZ)"; echo "systeme: $(uname -srm)"; echo "claude: $(claude --version 2>&1 | head -1)"; echo "sha: $SHA"; echo "sha du skill: $SKILL_SHA"; } > "$OUT/plateforme.txt"
 mkdir -p "$OUT/reponses" "$OUT/traces" "$OUT/runs"
 echo '{"mcpServers":{}}' > "$OUT/traces/mcp-vide.json"
 # Banque lue au SHA mesuré, jamais dans la copie de travail.
@@ -44,7 +50,7 @@ done
 echo "lot: $LOT" >> "$OUT/plateforme.txt"
 for ID in $LOT; do
   R="$OUT/runs/$ID"; rm -rf "$R"; mkdir -p "$R/skill"
-  git -C "$REPO" archive "$SHA" SKILL.md references assets | tar -x -C "$R/skill"
+  git -C "$REPO" archive "$SKILL_SHA" SKILL.md references assets | tar -x -C "$R/skill"
   SOURCES=$(champ "$ID" sources)
   PROMPTCAS=$(champ "$ID" prompt)
   if [ "$SOURCES" = "partielle" ] || [ "$SOURCES" = "figee" ]; then

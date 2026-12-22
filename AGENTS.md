@@ -875,3 +875,9 @@ perdu 0/2**. **Banque non qualifiée** (au seuil si les deux échecs à marge fa
 non autorisé**. Arrêt de la règle 229 : aucune correction ni mesure sans décision de l'utilisateur. CN1 à CN6,
 doutes G720 à G793 et question de convergence soumis ; plugin en 0.2.3
 (`tests/comportement/resultats-3cfe4ca.md`).
+
+Décision de l'utilisateur (2026-12-23, grille révision 67, qui supersède les conditions de ré-épinglage pour les
+mesures à venir) : fautes classées graves ou mineures (règle 232) ; sur 45 essais (C01 à C13, C34 et C35, trois
+essais), aucune faute grave, cinq essais à faute mineure au plus, aucun cas fautif deux fois ; désaccords de
+notation tranchés par le DPO humain. Aucun verdict publié ne change ; plugin en 0.2.3 ; fusion et ré-épinglage
+réservés à l'auteur.

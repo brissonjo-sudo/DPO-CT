@@ -112,6 +112,41 @@ class RunMesureTests(unittest.TestCase):
         sha = subprocess.run(git[:3] + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
         return depot, sha
 
+    def test_skill_d_un_autre_commit(self) -> None:
+        """SKILL_SHA : le skill vient de son commit, la banque du SHA mesuré."""
+        depot, ancien = self.depot_figee("trace fictive\n")
+        git = ["git", "-C", str(depot), "-c", "user.name=test", "-c", "user.email=test@example.invalid"]
+        ancien_skill = (depot / "SKILL.md").read_text(encoding="utf-8")
+        (depot / "SKILL.md").write_text(ancien_skill + "\nversion suivante\n", encoding="utf-8")
+        subprocess.run(git + ["commit", "-q", "-am", "suite"], check=True)
+        sha = subprocess.run(git[:3] + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        base = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}", CAS="C99")
+        attendus = {ancien: ancien_skill, "": ancien_skill + "\nversion suivante\n"}
+        for skill_sha, contenu in attendus.items():
+            out = self.tmp / f"essai-{skill_sha[:7] or 'defaut'}"
+            result = subprocess.run(
+                ["bash", str(SCRIPT), sha, str(out), str(depot)],
+                capture_output=True, text=True, env=dict(base, SKILL_SHA=skill_sha), timeout=300,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            copie = out / "runs" / "C99" / "skill" / "SKILL.md"
+            self.assertEqual(copie.read_text(encoding="utf-8"), contenu)
+            self.assertIn(f"sha du skill: {skill_sha or sha}", (out / "plateforme.txt").read_text(encoding="utf-8"))
+
+    def test_skill_absent_refuse_avant_appel(self) -> None:
+        journal = self.tmp / "appels.log"
+        out = self.tmp / "essai"
+        env = dict(
+            os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}",
+            CAS="C01", CLAUDE_LOG=str(journal), SKILL_SHA="0" * 40,
+        )
+        result = subprocess.run(
+            ["bash", str(SCRIPT), self.sha, str(out), str(REPO)], capture_output=True, text=True, env=env, timeout=300
+        )
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("absent au SHA", result.stderr)
+        self.assertFalse(journal.exists())
+
     def lancer_depot(self, depot: Path, sha: str, out: Path) -> tuple[subprocess.CompletedProcess[str], Path]:
         journal = self.tmp / "appels.log"
         env = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}", CAS="C99", CLAUDE_LOG=str(journal))

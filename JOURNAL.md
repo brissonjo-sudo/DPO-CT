@@ -1849,3 +1849,11 @@ Une entrée par cas, au format ci-dessous.
 - Constat : `docs/proposition-seuil-installation.md` distingue faute grave (aucune) et faute mineure (5 essais sur
   45 au plus). Aucune des deux campagnes de la 0.2.9 ne le passerait, d'après un classement indicatif.
 - Statut : soumis à l'auteur ; grille en révision 66, banque et skill inchangés, aucun verdict modifié.
+
+### 2026-12-23 — seuil d'installation à deux gravités adopté (grille révision 67)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : accord de l'utilisateur sur les quatre recommandations de la proposition.
+- Constat : règles 230 à 238 fixées avant tout lancement ; elles supersèdent, pour les mesures à venir, les
+  conditions de ré-épinglage des révisions 5 et 60. Le lanceur accepte un skill pris dans un autre commit.
+- Statut : en vigueur ; aucun verdict publié modifié, la 0.2.9 reste non qualifiée. Mesure à suivre (règle 237).

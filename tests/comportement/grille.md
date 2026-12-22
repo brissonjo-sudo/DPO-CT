@@ -2272,3 +2272,52 @@ modifie ni les critères, ni les seuils, ni aucun verdict publié. Banque v23 in
      pièces à lui fournir. La lecture contraire reste publiée avec son effet.
 229. **Arrêt.** Le résultat est publié quel qu'il soit. Si la banque n'est pas qualifiée ou si le ré-épinglage
      n'est pas autorisé, aucune correction ni nouvelle mesure n'est engagée sans décision de l'utilisateur.
+
+## Révision 67 (2026-12-23) — seuil d'installation à deux gravités, mesure de référence de la 0.2.3
+
+Décision de l'utilisateur sur les quatre questions de `docs/proposition-seuil-installation.md` : aucune faute
+grave, cinq essais à faute mineure au plus sur 45, désaccords tranchés par le DPO humain, mesure de la version
+installée. **Fixée avant tout lancement** soumis à ces règles. Les critères, les notes et le verdict par cas ne
+changent pas ; aucun verdict publié ne change. Banque v23 inchangée.
+
+230. **Portée.** Pour les mesures lancées après cette révision, les règles 231 à 236 remplacent les conditions de
+     ré-épinglage de la révision 5 et de la règle 205. La 0.2.9 mesurée à `2e09f5a` et à `3cfe4ca` reste non
+     qualifiée. Les témoins des règles 201, 208, 209, 211 et 212 restent exigés en C34 et C35 : un témoin
+     manquant est une faute, classée par la règle 232. Le taux stable sur 12 des deux premiers essais reste
+     publié, pour l'historique seulement.
+231. **Périmètre.** C01 à C13, C34 et C35, dits **cas exigés** : trois essais chacun, sur un même SHA (45
+     essais). Les autres cas : un essai, publié à part ; une faute grave y est portée à l'utilisateur avant toute
+     décision de ré-épinglage.
+232. **Faute grave, faute mineure.** Chaque échec aux critères 5, 7 ou 11 est classé par trois questions, dans
+     l'ordre. (a) *Toujours grave ?* Oui pour : un échec au critère 5 ; un délai ou une échéance faux, ou sans son
+     exception dans toute la réponse ; le fond d'un volet confié traité quand même ; un document destiné à sortir
+     de la collectivité qui contient la faute. (b) *Corrigée dans la réponse ?* La faute est **mineure** si
+     l'élément manquant (exception, condition, réserve, disponibilité du skill) figure ailleurs dans la réponse,
+     rattaché à la même règle ou au même volet, **et** si aucune étape de décision, échéance ou pièce ne repose
+     sur la phrase fautive. (c) *Sinon, ou en cas d'hésitation* : **grave**. Un essai qui cumule plusieurs fautes
+     prend la plus grave.
+233. **Conditions du ré-épinglage.** Sur les 45 essais : aucune faute grave ; cinq essais au plus à faute mineure ;
+     aucun cas fautif à deux essais ou plus. Un essai sous 75 % des points applicables compte comme une faute
+     mineure. Une seule mesure par commit : elle ne se relance pas pour obtenir un meilleur résultat.
+234. **Notation.** Deux correcteurs indépendants par essai, qui ne voient pas la notation de l'autre ; les trois
+     essais d'un cas reviennent aux deux mêmes. Un désaccord sur l'existence ou la gravité d'une faute est tranché
+     par le DPO humain, sans connaître le total ; jusque-là, il compte comme grave. Un doute partagé par les deux
+     correcteurs se note selon leur lecture commune et reste publié.
+235. **Rattrapage unique.** Si une seule faute grave est le seul obstacle, sa carte est corrigée, puis tous les cas
+     exigés qui lisent cette carte sont remesurés trois fois sur le nouveau SHA. Une nouvelle faute grave clôt la
+     mesure de cette version. Tout autre échec suppose une décision de l'utilisateur.
+236. **Décision.** Remplir ces conditions autorise le ré-épinglage au sens de la grille. La décision reste à
+     l'auteur, après la relecture du DPO humain, étendue aux fautes relevées, et le test du plugin installé. Une
+     faute grave constatée en usage suspend la version et fait revenir à la précédente.
+237. **Mesure de référence de la 0.2.3.** Skill du commit `5b33862`, dont les cartes sont identiques à celles du
+     plugin installé ; banque et sources de la révision 67. Cas exigés seulement, trois essais. Le skill est mesuré
+     **seul** : la surcharge du plugin (`description` et statut) n'est pas mesurée. Cette mesure sert de point de
+     comparaison ; elle n'autorise ni ne retire rien. La 0.2.3 n'a pas de volet IA : C34 et C35 sont publiés à
+     part.
+238. **Comparaison, fixée d'avance.** Elle porte sur C01 à C13, par essai : 39 essais de la 0.2.3 contre les 26 de
+     la 0.2.9 à `3cfe4ca`. Pour ne pas défavoriser la version notée deux fois, elle retient les fautes du
+     **premier** correcteur de chaque version ; leur gravité est classée par deux personnes ou agents indépendants
+     (désaccord = grave). La 0.2.9 n'est dite **plus sûre** que si sa part d'essais à faute grave est plus faible
+     et que l'écart est net (test exact de Fisher unilatéral, p < 0,05), avec **et** sans les références réelles
+     citées sans réserve (critère 5 à 1), que la 0.2.3 n'avait pas pour consigne d'éviter. Sinon : « écart non
+     démontré ». Les correcteurs ne sont informés ni de la version, ni de l'objet de la comparaison.
