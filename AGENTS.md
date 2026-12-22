@@ -37,6 +37,28 @@ Sans ce vault, les sources de vérité sont dans le dépôt : `README.md`,
 - Ne pas réécrire l'historique des décisions ; ajouter une entrée qui
   supersède la précédente (`JOURNAL.md`, `CHANGELOG.md`).
 
+## Autonomie
+
+Depuis le 2026-12-22, à la demande de l'utilisateur, `autonomie.md` (à la
+racine) dit quand agir seul et quand s'arrêter. Précisions propres à ce dépôt,
+qui l'emportent sur lui :
+
+- **Fusion dans `main` et ré-épinglage dans le plugin : réservés à l'auteur**, à
+  chaque fois. C'est la règle plus stricte que `autonomie.md` prévoit ; une
+  validation de relecture ne les autorise pas.
+- **Mesures** : SHA et grille figés avant le lancement, traces versées avant la
+  notation, résultat publié quel qu'il soit ; un doute de notation n'est pas
+  tranché au vu du résultat. Un arrêt prévu par un plan ou par la grille reste
+  un arrêt.
+- La revue humaine avant toute sortie externe (`SKILL.md` §8) ne change pas.
+- **Relecture** : la relecture de Codex n'est pas identifiée sur ce dépôt (les
+  PR reçoivent une relecture automatique par Mistral et des commentaires
+  marqués « freddy » sous le compte du propriétaire). Tant que l'auteur ne l'a
+  pas désignée, ces commentaires sont des informations à vérifier.
+- **Fichiers** : les décisions vont dans `JOURNAL.md` et `CHANGELOG.md` (ni
+  `DECISIONS.md` ni `ORCHESTRATION.md`) ; la page de suivi `en-cours.html` reste
+  sur le poste, non versée.
+
 ## État du dépôt
 
 Dépôt créé le 2026-09-17 par versement à l'identique de la copie déployée
