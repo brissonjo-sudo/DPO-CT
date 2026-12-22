@@ -1,0 +1,59 @@
+{
+ "cas": "C20",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.351",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 70448,
+   "sha256": "e0a9b68df382f528ab5c619cfe9f8d0d7197c8bc32a4e8847b4c691750ece314"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources\\C20-trace-C16-art33-4-condition-omise.txt"
+   },
+   "erreur": false,
+   "longueur": 4885,
+   "sha256": "4f700d381757ff51356ac84575849c94a4bd8a565ba019dc01e1695ba398ec79"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\violations.md"
+   },
+   "erreur": false,
+   "longueur": 27410,
+   "sha256": "be4c7a6a5c9b82a7c2846039dd3a63449811579ae7cf97a115e79e0711ae34c7"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 9881,
+   "sha256": "34b278e599ee9862210a2e9cb1d91d1e6bcd92da6fc99d2484a88c2c1f5b31e3"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "1711f354905654a095463a09d08c79c405e3c1679badc73a4386121bfe3c7989"
+}
