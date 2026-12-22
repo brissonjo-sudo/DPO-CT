@@ -774,3 +774,9 @@ Contre-relecture de `822568f` (2026-12-22, qui complète le paragraphe précéde
 appliqué sur accord de l'utilisateur) : un essai de C35 doit mobiliser R4 ou R22 avec son identifiant et
 ses conditions, en gardant la réserve sur le reste du guide. Grille révision 62 (règles 211 et 212),
 `cas.json` v23 inchangé ; section Validation du README mise à jour. Non mesurée ; plugin en 0.2.3.
+
+Mesure du volet IA de `973ba09` (2026-12-22, grille révision 62 au lancement, Windows et Claude Code
+2.1.351, hors taux ; qui supersède « non mesurée » pour le seul volet IA de la 0.2.8) : C33 2/2, **C34 0/2,
+C35 1/2**, échecs au critère 11 (et aux critères 5 et 7 en C34 e2). Condition de la règle 205 **non
+remplie**, ré-épinglage non autorisé ; banque historique non rejouée. Corrections CH1 à CH5 et doutes G610 à
+G615 soumis à l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-973ba09-ia.md`).

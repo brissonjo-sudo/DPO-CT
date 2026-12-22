@@ -48,6 +48,11 @@ Règlement européen sur l'IA, doctrine CNIL sur l'IA, transposition de NIS2.
 **Non mesurée.** La 0.2.7 dont elle part est mesurée, non qualifiée. Plugin en
 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
 
+Après la fusion (qui supersède « Non mesurée » pour le seul volet IA) : mesure de
+`973ba09`, C33 2/2, C34 0/2, C35 1/2 ; ré-épinglage non autorisé
+(`tests/comportement/resultats-973ba09-ia.md`). Corrections CH1 à CH5 proposées,
+non appliquées.
+
 ## [0.2.7] — 2026-12-12
 
 ### Contexte

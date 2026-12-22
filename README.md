@@ -70,8 +70,10 @@ celle-ci relève de la banque de cas `tests/comportement/`.
 close après deux contrôles non passés
 (`tests/comportement/resultats-08407b6-controle.md`,
 `tests/comportement/resultats-9891dfd-sexies.md`). La **0.2.8 n'est pas
-mesurée**, et aucune mesure antérieure ne vaut pour son volet IA. Son
-ré-épinglage exige notamment C34 et C35 réussis à leurs deux essais :
+qualifiée** : seul son volet IA est mesuré (`973ba09`, C33 2/2, C34 0/2,
+C35 1/2 ; `tests/comportement/resultats-973ba09-ia.md`), et la banque
+historique n'est pas rejouée sur cette version. Son ré-épinglage, non
+autorisé, exige notamment C34 et C35 réussis à leurs deux essais :
 conditions dans `tests/comportement/grille.md`, révisions 5 et 60 à 62.
 
 Historique des mesures de la 0.2.7 (dernière
