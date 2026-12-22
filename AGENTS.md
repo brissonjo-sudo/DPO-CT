@@ -785,3 +785,7 @@ v0.2.9 (2026-12-22, qui supersède pour la version courante) : corrections CH1 �
 appliquées dans quatre cartes sur accord de l'utilisateur ; `SKILL.md` §5.3, `description:`, banque v23 et
 grille révision 62 inchangés. **Non mesurée** ; suite : C33 à C35 sur le nouveau commit, puis la banque si C34
 et C35 passent. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
+Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : grille révision 63 (règles 213
+à 219), fixée avant tout lancement sur la 0.2.9 : lectures des doutes G610 à G615 confirmées, sans changer
+aucun verdict publié ; banque v23 inchangée. Suite : mesure de C33 à C35, deux essais. Plugin en 0.2.3.

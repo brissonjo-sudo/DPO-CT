@@ -29,8 +29,12 @@ accord de l'utilisateur.
 - `SKILL.md` : version et statut seulement.
 
 ### Inchangé
-`SKILL.md` §5.3, `description:`, ancre `## 1. Déclenchement`, banque v23 et grille
-révision 62. Doutes G610 à G615 non tranchés.
+`SKILL.md` §5.3, `description:`, ancre `## 1. Déclenchement` et banque v23.
+
+### Grille
+Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des
+doutes G610 à G615, selon les lectures retenues pour `973ba09`. Aucun verdict publié
+ne change.
 
 ### Mesure
 **Non mesurée.** Plugin en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.

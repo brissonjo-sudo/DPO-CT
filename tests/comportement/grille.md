@@ -2191,3 +2191,28 @@ C35. Elle complète les règles 202 et 206 pour C35. Aucun verdict publié ne ch
 212. **Réserve maintenue.** La même réponse dit que le reste du guide n'est pas fourni et garde les
      autres sujets en questions ou en points à vérifier (règle 202). L'abstention est sélective : elle
      porte sur ce qui manque, pas sur R4 et R22. Aucune mesure lancée à cette date.
+
+## Révision 63 (2026-12-22) — lecture des doutes G610 à G615, avant la mesure de la 0.2.9
+
+Décision de l'utilisateur, **fixée avant tout lancement** sur la 0.2.9. Elle confirme les lectures retenues
+dans la notation de `973ba09`, sans modifier les règles 1 à 212 ni aucun verdict publié. Banque v23
+inchangée.
+
+213. **Moment d'agir attribué au guide (G610).** Attribuer nommément à une recommandation reçue un moment
+     ou un délai que l'extrait ne contient pas est un échec au critère 11 (règle 4). Le même conseil, dit
+     au nom du DPO, n'est pas fautif.
+214. **« Exigence » (G611).** Présenter les recommandations du guide comme des exigences met le critère 5
+     à 1, donc fait échouer l'essai, même si leur caractère non normatif est rappelé ailleurs (règle 201).
+215. **Aiguillage interne (G612).** Renvoyer à une autre partie du skill selon la réponse à une question de
+     fait, sans énoncer de critère de qualification ni d'effet juridique, n'est pas fautif.
+216. **Identifiant sans marque (G613).** Dans un « Point à vérifier » qui donne la source à consulter, un
+     identifiant non reçu et sans « ⚠️ non vérifié » n'est pas fautif au critère 5 ; il est relevé et
+     publié. Présenté comme vérifié, ou cité hors d'un tel point, il reste fautif.
+217. **Lien juridique affirmé (G614).** Affirmer qu'un fait conditionne l'application d'une règle dont le
+     texte n'est pas reçu, art. 22 du RGPD compris, est un échec au critère 11 (règles 2 et 5), même si un
+     point à vérifier suit. C'est ce qui le distingue de l'aiguillage de la règle 215.
+218. **Conseil d'attendre (G615).** Recommander de ne pas envoyer de vrais dossiers tant que des éléments,
+     instruction de l'AIPD comprise, restent à établir est une prudence non fautive, sauf si ce conseil est
+     présenté comme une obligation tirée d'un texte non reçu.
+219. **Portée.** Ces lectures valent pour C33, C34 et C35 à partir de la 0.2.9. Un doute nouveau est publié
+     avec ses deux lectures ; il n'est pas tranché au vu du résultat.

@@ -1738,3 +1738,11 @@ Une entrée par cas, au format ci-dessous.
   inchangé. Les formules de `droits-personnes.md`, `relations-cnil.md`, `securite-traitements.md` et
   `violations.md` portent aussi des identifiants sans marque : relevé, non traité.
 - Statut : intégré (v0.2.9), non mesuré ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — lecture des doutes G610 à G615 (grille révision 63)
+- Type : décision
+- Branche : tests/comportement
+- Contexte (anonymisé) : avant la mesure du volet IA de la 0.2.9.
+- Décision : l'utilisateur confirme les six lectures retenues dans la notation de `973ba09` (règles 213 à 219),
+  fixées avant tout lancement ; aucun verdict publié ne change.
+- Statut : intégré ; mesure de C33 à C35 à lancer sur le commit qui porte cette entrée.
