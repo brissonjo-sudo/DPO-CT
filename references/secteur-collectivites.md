@@ -264,7 +264,7 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   - **l'agent, à ses propres fins** : exception d'activité personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ; CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14.
     > Sortie sans texte reçu : « Point à vérifier — exception d'activité
     > personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ;
-    > CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14 ».
+    > CJUE, C-212/13 (⚠️ non vérifié) ; déclaration CEPD 1/2026, points 13 et 14 ».
     Formule reprise mot pour mot, identifiants compris (C-212/13 ; déclaration
     CEPD 1/2026, points 13 et 14) ; jamais réduite à une mention générique.
   - **la collectivité** : responsabilité de la collectivité pour une captation initiée par un agent, base légale et utilisation ultérieure — RGPD, art. 4 point 7, art. 5.1.c et art. 6.

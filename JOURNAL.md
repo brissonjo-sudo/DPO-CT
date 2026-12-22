@@ -1795,3 +1795,11 @@ Une entrée par cas, au format ci-dessous.
 - Action proposée : arbitrer G638 ou le lever dans la carte, marquer les identifiants des autres cartes,
   puis mesurer C34, C35 et la banque sur un même commit.
 - Statut : à décider par l'utilisateur ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — références marquées dans les formules de sortie (v0.2.9)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : remarque de relecture, à traiter avant toute qualification de la banque complète.
+- Constat : des formules de sortie portaient des identifiants d'articles et des numéros de décision sans la
+  marque « non vérifié ». Marque ajoutée ; aucun identifiant changé.
+- Statut : à mesurer avec la banque complète ; non mesuré à ce commit.

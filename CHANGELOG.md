@@ -34,6 +34,10 @@ accord de l'utilisateur.
   conditions, au lieu d'être reformulé ; la sélection est dite incomplète.
 - **CK2** — même carte, §5.5 : un seul renvoi complet ; une reprise du nom du skill
   redit sa disponibilité.
+- **Références non vérifiées** (après la mesure de `b8ae22e`, remarque de relecture) —
+  `droits-personnes.md`, `relations-cnil.md`, `securite-traitements.md`, `violations.md` et
+  `secteur-collectivites.md` : « ⚠️ non vérifié » ajouté, dans les formules de sortie, aux identifiants
+  d'articles et numéros de décision qui ne l'avaient pas. Non mesuré.
 - `SKILL.md` : version et statut seulement.
 
 ### Inchangé

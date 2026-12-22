@@ -44,7 +44,7 @@ des référentiels ANSSI → doctrine d'appui seulement
 ## 4. Variables à lever
 
 - **Régime applicable** : RGPD ou Police-Justice (STOP RÉGIME, `SKILL.md` §5.2.b). Exigences de journalisation et de sécurité du titre III de la loi 78-17 — art. 101 (LEGIARTI000037817668) et art. 99 (LEGIARTI000037817663).
-  > Sortie sans texte reçu : « Point à vérifier — exigences de journalisation et de sécurité du titre III de la loi 78-17 — loi 78-17, art. 101 (LEGIARTI000037817668) et art. 99 (LEGIARTI000037817663) ».
+  > Sortie sans texte reçu : « Point à vérifier — exigences de journalisation et de sécurité du titre III de la loi 78-17 — loi 78-17, art. 101 (LEGIARTI000037817668) (⚠️ non vérifié) et art. 99 (LEGIARTI000037817663) (⚠️ non vérifié) ».
 - **Responsable de traitement** et opérateur technique (DSI interne, EPCI
   mutualisé, prestataire → `sous-traitance-transferts.md`).
 - **Données** : catégories, données sensibles, NIR, données pénales ?

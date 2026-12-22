@@ -95,13 +95,13 @@ limite signalée, fond non traité).
 - **Contrôle du juge sur le refus de la CNIL de donner suite à une plainte, et
   silence de la CNIL** — CE, 31/12/2025, n° 497866 ; décret 2019-536, art. 10
   (version consolidée à lire).
-  > Sortie sans texte reçu : « Point à vérifier — contrôle du juge sur le refus de la CNIL de donner suite à une plainte, et silence de la CNIL — CE, 31/12/2025, n° 497866 ; décret 2019-536, art. 10 (version consolidée à lire) ».
+  > Sortie sans texte reçu : « Point à vérifier — contrôle du juge sur le refus de la CNIL de donner suite à une plainte, et silence de la CNIL — CE, 31/12/2025, n° 497866 (⚠️ non vérifié) ; décret 2019-536, art. 10 (version consolidée à lire) ».
 
 ### 5.3 Contrôles
 
 - **Modalités de contrôle de la CNIL et portée d'un contrôle en ligne** —
   loi 78-17, art. 19 (LEGIARTI000049579278).
-  > Sortie sans texte reçu : « Point à vérifier — modalités de contrôle de la CNIL et portée d'un contrôle en ligne — loi 78-17, art. 19 (LEGIARTI000049579278) ».
+  > Sortie sans texte reçu : « Point à vérifier — modalités de contrôle de la CNIL et portée d'un contrôle en ligne — loi 78-17, art. 19 (LEGIARTI000049579278) (⚠️ non vérifié) ».
 - **Conditions d'un contrôle sur place et droit d'opposition à la visite** —
   loi 78-17, art. 19 I et II.
   > Sortie sans texte reçu : « Point à vérifier — conditions d'un contrôle sur place et droit d'opposition à la visite — loi 78-17, art. 19 I et II ».
@@ -117,22 +117,22 @@ limite signalée, fond non traité).
 ### 5.4 Mise en demeure et sanction
 
 - **Mise en demeure** — loi 78-17, art. 20 I et III (LEGIARTI000049578536).
-  > Sortie sans texte reçu : « Point à vérifier — mise en demeure : prononcé, délai, publicité, avertissement préalable — loi 78-17, art. 20 I et III (LEGIARTI000049578536) ».
+  > Sortie sans texte reçu : « Point à vérifier — mise en demeure : prononcé, délai, publicité, avertissement préalable — loi 78-17, art. 20 I et III (LEGIARTI000049578536) (⚠️ non vérifié) ».
 - **Procédure de sanction** (formation restreinte) — loi 78-17, articles à
   identifier en session.
   > Sortie sans texte reçu : « Point à vérifier — procédure de sanction devant la formation restreinte — loi 78-17, articles à identifier en session ».
 - **Procédure simplifiée** — loi 78-17, art. 22-1 (LEGIARTI000054142442) ;
   décision n° 2025-1154 QPC.
-  > Sortie sans texte reçu : « Point à vérifier — procédure simplifiée de sanction et droit de se taire en son sein — loi 78-17, art. 22-1 (LEGIARTI000054142442) ; décision n° 2025-1154 QPC ».
+  > Sortie sans texte reçu : « Point à vérifier — procédure simplifiée de sanction et droit de se taire en son sein — loi 78-17, art. 22-1 (LEGIARTI000054142442) (⚠️ non vérifié) ; décision n° 2025-1154 QPC (⚠️ non vérifié) ».
 - **Droit de se taire devant la formation restreinte et état de l'art. 22** —
   décision du Conseil constitutionnel n° 2025-1154 QPC ; loi 78-17, art. 22
   (LEGIARTI000054928123) ; CE, 16/10/2026, n° 499597. **Vérifier en session**
   l'état de l'art. 22 et la procédure suivie avant toute réponse à la
   formation restreinte.
-  > Sortie sans texte reçu : « Point à vérifier — droit de se taire devant la formation restreinte et état de l'art. 22 de la loi 78-17 — décision du Conseil constitutionnel n° 2025-1154 QPC ; loi 78-17, art. 22 (LEGIARTI000054928123) ; CE, 16/10/2026, n° 499597 ».
+  > Sortie sans texte reçu : « Point à vérifier — droit de se taire devant la formation restreinte et état de l'art. 22 de la loi 78-17 — décision du Conseil constitutionnel n° 2025-1154 QPC (⚠️ non vérifié) ; loi 78-17, art. 22 (LEGIARTI000054928123) (⚠️ non vérifié) ; CE, 16/10/2026, n° 499597 (⚠️ non vérifié) ».
 - **Pouvoirs de la CNIL vis-à-vis des collectivités** — loi 78-17, art. 20 et
   art. 21 (LEGIARTI000049578536 et LEGIARTI000054138897).
-  > Sortie sans texte reçu : « Point à vérifier — pouvoirs de la CNIL à l'égard des collectivités — loi 78-17, art. 20 et art. 21 (LEGIARTI000049578536 et LEGIARTI000054138897) ».
+  > Sortie sans texte reçu : « Point à vérifier — pouvoirs de la CNIL à l'égard des collectivités — loi 78-17, art. 20 et art. 21 (LEGIARTI000049578536 et LEGIARTI000054138897) (⚠️ non vérifié) ».
 - **Amende et astreinte** — loi 78-17, art. 20 IV 2° et 7° ; RGPD,
   art. 83.4, 83.5 et 83.7.
   > Sortie sans texte reçu : « Point à vérifier — plafonds d'amende et d'astreinte applicables aux collectivités — loi 78-17, art. 20 IV 2° et 7° ; RGPD, art. 83.4, 83.5 et 83.7 ».
@@ -150,7 +150,7 @@ limite signalée, fond non traité).
 - **Conseil en amont** — mission de conseil de la CNIL à l'égard des
   collectivités : loi 78-17, art. 8 I 1° (LEGIARTI000054142440). Anonymise le
   cas.
-  > Sortie sans texte reçu : « Point à vérifier — mission de conseil de la CNIL à l'égard des collectivités — loi 78-17, art. 8 I 1° (LEGIARTI000054142440) ».
+  > Sortie sans texte reçu : « Point à vérifier — mission de conseil de la CNIL à l'égard des collectivités — loi 78-17, art. 8 I 1° (LEGIARTI000054142440) (⚠️ non vérifié) ».
 
 ## 6. Procédures et délais
 
@@ -174,18 +174,18 @@ mesures ; art. 36 (consultation préalable) ; toute décision de la
 formation restreinte citée ; toute évolution récente de la loi 78-17 sur
 la procédure répressive (art. 22 ; décision n° 2025-1154 QPC ; loi
 n° 2026-403 du 26/05/2026).
-> Sortie sans texte reçu : « Point à vérifier — montants d'amende et d'astreinte et évolution de la procédure répressive — loi 78-17, art. 20, 22 et 22-1 ; décision n° 2025-1154 QPC ; loi n° 2026-403 du 26/05/2026 ».
+> Sortie sans texte reçu : « Point à vérifier — montants d'amende et d'astreinte et évolution de la procédure répressive — loi 78-17, art. 20, 22 et 22-1 ; décision n° 2025-1154 QPC (⚠️ non vérifié) ; loi n° 2026-403 du 26/05/2026 ».
 
 ## 8. Pièges & confusions fréquentes
 
 - **Conduite de la réponse à une plainte transmise** — loi 78-17 et décret 2019-536, procédure de traitement des réclamations.
   > Sortie sans texte reçu : « Point à vérifier — nature d'une plainte transmise par la CNIL (demande d'explications ou procédure répressive) — loi 78-17 et décret 2019-536, procédure de traitement des réclamations, à lire en session ».
 - **Contrôle en ligne** — loi 78-17, art. 19 (LEGIARTI000049579278).
-  > Sortie sans texte reçu : « Point à vérifier — modalités de contrôle de la CNIL et portée d'un contrôle en ligne — loi 78-17, art. 19 (LEGIARTI000049579278) ».
+  > Sortie sans texte reçu : « Point à vérifier — modalités de contrôle de la CNIL et portée d'un contrôle en ligne — loi 78-17, art. 19 (LEGIARTI000049579278) (⚠️ non vérifié) ».
 - **Interlocuteur de la CNIL et mandat du DPO** — loi 78-17, dispositions de procédure ; décret 2019-536.
   > Sortie sans texte reçu : « Point à vérifier — destinataire des actes de la CNIL (responsable de traitement ou DPO) — loi 78-17, dispositions de procédure, à identifier en session ; décret 2019-536 (version consolidée à lire) ».
 - **Plan d'action adressé à la CNIL** — loi 78-17, art. 20 I et III (LEGIARTI000049578536).
-  > Sortie sans texte reçu : « Point à vérifier — mise en demeure : prononcé, délai, publicité, avertissement préalable — loi 78-17, art. 20 I et III (LEGIARTI000049578536) ».
+  > Sortie sans texte reçu : « Point à vérifier — mise en demeure : prononcé, délai, publicité, avertissement préalable — loi 78-17, art. 20 I et III (LEGIARTI000049578536) (⚠️ non vérifié) ».
 - **Plafonds d'amende applicables aux collectivités** — loi 78-17, art. 20 IV ; RGPD, art. 83.
   > Sortie sans texte reçu : « Point à vérifier — plafonds d'amende applicables aux collectivités — loi 78-17, art. 20 IV ; RGPD, art. 83 ».
 - **Notification de violation et procédure CNIL** — renvoi `references/violations.md`.

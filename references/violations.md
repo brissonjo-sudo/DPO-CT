@@ -129,7 +129,7 @@ recommande (garde-fou §5.2.a du `SKILL.md`).
 - **Régime** : RGPD ou Police-Justice, d'après la seule finalité du
   traitement ? Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
   RÉGIME, `SKILL.md` §5.2.b).
-  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD ».
+  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) (⚠️ non vérifié) ; art. 31, 33 et 34 RGPD ».
 - **Nature de l'atteinte** : confidentialité / intégrité / disponibilité.
 - **Catégories de données** : sensibles (art. 9 — à confirmer), sociales,
   NIR, données de mineurs ?
@@ -192,7 +192,7 @@ T0 :
   > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à l'autorité de contrôle et communication aux personnes — RGPD, art. 33 et art. 34 ».
 - **Notification d'une violation signalée par la CNIL** — CE,
   22/07/2022, n° 449694 ; art. 32 et 33 RGPD.
-  > Sortie sans texte reçu : « Point à vérifier — notification d'une violation signalée par la CNIL — CE, 22/07/2022, n° 449694 ; art. 32 et 33 RGPD ».
+  > Sortie sans texte reçu : « Point à vérifier — notification d'une violation signalée par la CNIL — CE, 22/07/2022, n° 449694 (⚠️ non vérifié) ; art. 32 et 33 RGPD ».
 
 ### 5.4 Grille d'évaluation du risque
 - **Grille d'évaluation du risque et de la gravité** — méthodologie ENISA et
@@ -246,7 +246,7 @@ T0 :
 ### 5.8 Régime Police-Justice (titre III)
 - **Régime de notification des violations en titre III** — loi 78-17,
   art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD.
-  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD ».
+  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) (⚠️ non vérifié) ; art. 31, 33 et 34 RGPD ».
 
 Afficher le STOP RÉGIME (`SKILL.md` §5.2.b) ; la ligne de régime dépend de
 la seule finalité du traitement.

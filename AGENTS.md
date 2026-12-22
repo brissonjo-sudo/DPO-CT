@@ -818,3 +818,7 @@ Troisième mesure du volet IA de la 0.2.9 à `b8ae22e` (2026-12-22, grille révi
 sous les lectures retenues ; condition de la règle 205 remplie sur ce commit mais dépendante du doute G638,
 non arbitré. Banque historique non rejouée : 0.2.9 non qualifiée, ré-épinglage non autorisé. G638 à G651
 publiés ; plugin en 0.2.3 (`tests/comportement/resultats-b8ae22e-ia.md`).
+
+Références marquées (2026-12-22, qui complète le paragraphe précédent ; remarque de relecture) : « ⚠️ non
+vérifié » ajouté aux identifiants des formules de sortie de cinq cartes, après la mesure de `b8ae22e`. Non
+mesuré : toute conclusion sur le commit courant exige une nouvelle mesure. Plugin en 0.2.3.

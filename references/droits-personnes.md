@@ -95,7 +95,7 @@ le 2026-12-10 : à relire en session avant usage.
 > Sortie sans texte reçu : « Point à vérifier — obligation d'informer sur chaque droit, et exclusions de portabilité et d'opposition — RGPD, art. 13.2 b), art. 20.3 et art. 21.1 ».
 
 **Mentions nationales d'information** — loi 78-17, art. 48 (LEGIARTI000043887431) et art. 85.
-> Sortie sans texte reçu : « Point à vérifier — mentions nationales d'information (directives post-mortem, mineur de moins de 15 ans, exceptions) — loi 78-17, art. 48 (LEGIARTI000043887431) et art. 85 ».
+> Sortie sans texte reçu : « Point à vérifier — mentions nationales d'information (directives post-mortem, mineur de moins de 15 ans, exceptions) — loi 78-17, art. 48 (LEGIARTI000043887431) (⚠️ non vérifié) et art. 85 ».
 
 Générateur → `assets/mention-information-modele.md`.
 
@@ -103,7 +103,7 @@ Générateur → `assets/mention-information-modele.md`.
 - **Accès** — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ; loi 78-17,
   art. 49 al. 1. Articulation avec l'accès aux documents administratifs
   (§5.8).
-  > Sortie sans texte reçu : « Point à vérifier — contenu et limites du droit d'accès, y compris données inexistantes ou détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ; loi 78-17, art. 49 al. 1 ».
+  > Sortie sans texte reçu : « Point à vérifier — contenu et limites du droit d'accès, y compris données inexistantes ou détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 (⚠️ non vérifié) ; loi 78-17, art. 49 al. 1 ».
 - **Rectification** — RGPD, droit de rectification (article à identifier en
   session).
   > Sortie sans texte reçu : « Point à vérifier — contenu du droit de rectification et actes authentiques — RGPD, droit de rectification (article à identifier en session) ».
@@ -121,7 +121,7 @@ Générateur → `assets/mention-information-modele.md`.
   > Sortie sans texte reçu : « Point à vérifier — champ du droit à la portabilité et exclusion pour les missions d'intérêt public — RGPD, art. 20.1 et art. 20.3 ».
 - **Directives post-mortem et droits des héritiers** — loi 78-17, art. 84 et
   art. 85 (LEGIARTI000037813984 et LEGIARTI000039280582).
-  > Sortie sans texte reçu : « Point à vérifier — droits des héritiers et directives post-mortem — loi 78-17, art. 84 et art. 85 (LEGIARTI000037813984 et LEGIARTI000039280582) ».
+  > Sortie sans texte reçu : « Point à vérifier — droits des héritiers et directives post-mortem — loi 78-17, art. 84 et art. 85 (LEGIARTI000037813984 et LEGIARTI000039280582) (⚠️ non vérifié) ».
 - **Décision individuelle automatisée** — RGPD, art. 22 ; jurisprudence, non
   lue.
   > Sortie sans texte reçu : « Point à vérifier — droit de ne pas faire l'objet d'une décision automatisée, exceptions et garanties — RGPD, art. 22 ; jurisprudence, non lue ».
@@ -129,12 +129,12 @@ Générateur → `assets/mention-information-modele.md`.
 ### 5.3 Délais
 **Délai de réponse, prolongation et point de départ** — RGPD, art. 12.3 ; CE,
 31/12/2025, n° 497866.
-> Sortie sans texte reçu : « Point à vérifier — délai de réponse à une demande d'exercice de droits, prolongation et point de départ — RGPD, art. 12.3 ; CE, 31/12/2025, n° 497866 ».
+> Sortie sans texte reçu : « Point à vérifier — délai de réponse à une demande d'exercice de droits, prolongation et point de départ — RGPD, art. 12.3 ; CE, 31/12/2025, n° 497866 (⚠️ non vérifié) ».
 
 ### 5.4 Gratuité
 **Gratuité de la réponse et demandes manifestement infondées ou excessives** —
 RGPD, art. 12.5 ; loi 78-17, art. 109 (LEGIARTI000037817694).
-> Sortie sans texte reçu : « Point à vérifier — gratuité de la réponse et demandes manifestement infondées ou excessives — RGPD, art. 12.5 ; loi 78-17, art. 109 (LEGIARTI000037817694) ».
+> Sortie sans texte reçu : « Point à vérifier — gratuité de la réponse et demandes manifestement infondées ou excessives — RGPD, art. 12.5 ; loi 78-17, art. 109 (LEGIARTI000037817694) (⚠️ non vérifié) ».
 
 ### 5.5 Refus
 **Motivation et voies de recours d'un refus ; délai de notification du
@@ -167,7 +167,7 @@ administratifs** — RGPD, art. 15 ; CRPA (accès aux documents administratifs),
 **Droits en titre III : exercice direct, restrictions, voie indirecte via la
 CNIL, recours** — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à
 LEGIARTI000037817698).
-> Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) ».
+> Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) (⚠️ non vérifié) ».
 
 **Opposition et dossiers judiciaires en titre III** — loi 78-17, art. 110 et
 art. 111.
@@ -184,13 +184,13 @@ conséquence (ni destruction, ni échéance).
 
 **Information du public par un système de vidéoprotection** — CSI,
 art. **R. 253-6** (LEGIARTI000048476439).
-> Sortie sans texte reçu : « Point à vérifier — information du public par un système de vidéoprotection — code de la sécurité intérieure, art. R. 253-6 (LEGIARTI000048476439) ».
+> Sortie sans texte reçu : « Point à vérifier — information du public par un système de vidéoprotection — code de la sécurité intérieure, art. R. 253-6 (LEGIARTI000048476439) (⚠️ non vérifié) ».
 Qualifier d'abord le régime
 **finalité par finalité** (`analyse-situation.md` §2), puis :
 - **titre II** (RGPD) : droits des personnes filmées, dont le droit d'obtenir
   une copie, et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52
   (LEGIARTI000037823118) ;
-  > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre II et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52 (LEGIARTI000037823118) ».
+  > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre II et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52 (LEGIARTI000037823118) (⚠️ non vérifié) ».
 - **titre III** (Police-Justice) : droits des personnes filmées et motifs de
   restriction — loi 78-17, art. 105 à 108 ; CSI, art. R. 253-6 III ;
   > Sortie sans texte reçu : « Point à vérifier — droits des personnes filmées en titre III et motifs de restriction — loi 78-17, art. 105 à 108 ; CSI, art. R. 253-6 III ».
@@ -204,7 +204,7 @@ Qualifier d'abord le régime
   > Sortie sans texte reçu : « Point à vérifier — opposition pour les traitements de vidéoprotection — RGPD, art. 21 ; loi 78-17, art. 110 et 117 ».
 - **images déjà détruites** au terme de la durée de conservation : voir
   l'accès au §5.2.
-  > Sortie sans texte reçu : « Point à vérifier — accès à des images déjà détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 ».
+  > Sortie sans texte reçu : « Point à vérifier — accès à des images déjà détruites — RGPD, art. 15 ; CE, 20/10/2026, n° 511156 (⚠️ non vérifié) ».
 - **protection des tiers filmés** — RGPD, art. 15.4 ; CSI.
   > Sortie sans texte reçu : « Point à vérifier — modalités de protection des tiers filmés — RGPD, art. 15.4 ; CSI ».
 - **éléments pour retrouver les images** (date, heure, lieu, description) :
@@ -272,7 +272,7 @@ Vérifier la source officielle avant de conclure sur :
 - **Motivation et voies de recours d'un refus** — RGPD, art. 12.4.
   > Sortie sans texte reçu : « Point à vérifier — motivation et voies de recours d'un refus, et délai de notification du refus — RGPD, art. 12.4 ».
 - **Régime applicable à un fichier Police-Justice** — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698).
-  > Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) ».
+  > Sortie sans texte reçu : « Point à vérifier — droits en titre III : exercice direct, restrictions, voie indirecte via la CNIL, recours — loi 78-17, art. 104 à 108 (LEGIARTI000037817684 à LEGIARTI000037817698) (⚠️ non vérifié) ».
 - **Statut du CCAS** — code de l'action sociale et des familles.
   > Sortie sans texte reçu : « Point à vérifier — statut du CCAS et responsable de traitement concerné — code de l'action sociale et des familles ».
 

@@ -81,6 +81,8 @@ C35 2/2 ; puis `7d9c892`, C34 0/2 et C35 2/2 ;
 `tests/comportement/resultats-7d9c892-ia.md`). Après les corrections
 CK1 et CK2, à `b8ae22e` : C34 2/2 et C35 2/2 sous les lectures retenues,
 dépendant d'un doute non arbitré (`tests/comportement/resultats-b8ae22e-ia.md`).
+Les références non vérifiées marquées ensuite dans les cartes ne sont pas
+mesurées.
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais
