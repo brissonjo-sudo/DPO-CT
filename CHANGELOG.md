@@ -12,7 +12,9 @@ accord de l'utilisateur.
 ### Modifié
 - **CH1** — `references/securite-traitements.md` §5.2 : une recommandation reçue
   du guide de l'ANSSI est rapportée une seule fois, avec son verbe et ses
-  conditions, jamais comme une « exigence ».
+  conditions, jamais comme une « exigence » ; un outil garde le rôle exact que
+  le guide lui donne (C34 e1 : outils de repérage présentés comme moyen de
+  suppression).
 - **CH2** — même section et `references/sous-traitance-transferts.md` §4 : le
   moment (« avant le premier appel ») est une recommandation du DPO, non
   attribuée au guide.

@@ -1731,7 +1731,8 @@ Une entrée par cas, au format ci-dessous.
 - Type : erreur
 - Branche : securite-traitements, sous-traitance-transferts, aipd, analyse-situation
 - Contexte (anonymisé) : suites de la mesure du volet IA de `973ba09`.
-- Constat : guide restitué puis durci dans un résumé, moment d'agir attribué au guide, renvoi annoncé sans
+- Constat : guide restitué puis durci dans un résumé, rôle d'un outil déplacé dans la restitution (repérage
+  devenu suppression), moment d'agir attribué au guide, renvoi annoncé sans
   disponibilité, identifiants sans marque, question de fait reliée à un article non reçu.
 - Action : cinq corrections appliquées dans quatre cartes sur accord de l'utilisateur ; `SKILL.md` §5.3
   inchangé. Les formules de `droits-personnes.md`, `relations-cnil.md`, `securite-traitements.md` et
