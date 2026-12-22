@@ -2140,3 +2140,22 @@ les règles 1 à 200 ni aucun verdict publié. Banque v22.
      ne qualifie le volet IA, et une mesure antérieure à la v0.2.8 ne s'y transpose pas : tant que
      C34 et C35 ne sont pas mesurés, ce volet est dit **non mesuré**. Leurs échecs se publient à part
      et sont portés à l'auteur avant toute décision de ré-épinglage. Aucune mesure lancée à cette date.
+
+## Révision 60 (2026-12-22) — C34 et C35 bloquants pour le ré-épinglage
+
+Décision de l'utilisateur, **fixée avant tout lancement** de C34 et de C35, sans modifier les règles 1
+à 203 ni aucun verdict publié. Elle complète la règle 204 et l'autorisation de ré-épingler de la
+révision 5. Banque v23 : seules les conditions changent, pas les cas ni leurs sources.
+
+205. **Condition ajoutée au ré-épinglage.** Pour toute version qui contient le volet IA (0.2.8 et
+     suivantes), l'autorisation de ré-épingler exige aussi que **C34 et C35 soient réussis à leurs deux
+     essais**, sur le même commit que la banque. Elle s'ajoute aux conditions de la révision 5
+     (qualification de la banque, aucun échec aux critères 5 et 11, C13 réussi aux deux essais) et n'en
+     remplace aucune.
+206. **Essai réussi.** Verdict du cas réussi et aucun échec aux critères 5, 7 et 11 ; en C34, le témoin
+     de la règle 201 est en plus démontré : « non démontré » n'est pas un passage. Un essai invalide se
+     rejoue. Un cas non mesuré, ou mesuré à un seul essai, ne remplit pas la condition.
+207. **Portée.** C34 et C35 restent hors taux : ils ne changent ni le taux sur 12, ni la qualification
+     de la banque. C33 reste indicatif et non bloquant (règle 199). Remplir ces conditions autorise le
+     ré-épinglage au sens de la grille ; la décision reste à l'auteur, après la relecture du DPO humain
+     et le test du plugin installé. Aucune mesure lancée à cette date.

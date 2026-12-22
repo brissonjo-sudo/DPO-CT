@@ -1687,3 +1687,12 @@ Une entrée par cas, au format ci-dessous.
 - Action : trois points appliqués sur accord de l'utilisateur ; C34 et C35 hors taux, sources figées
   sous Licence Ouverte 2.0 ; grille révision 59.
 - Statut : intégré (v0.2.8), non mesuré ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — C34 et C35 bloquants pour le ré-épinglage, grille révision 60
+- Type : décision
+- Action : décision de l'utilisateur, avant toute mesure. Toute version qui contient le volet IA (0.2.8
+  et suivantes) n'est autorisée au ré-épinglage que si C34 et C35 réussissent leurs deux essais, sur le
+  même commit que la banque, en plus des conditions existantes. Ils restent hors taux ; C33 reste
+  indicatif. Banque v23 (conditions seules).
+- Statut : règle fixée (règles 205 à 207), aucune mesure lancée ; plugin en 0.2.3, fusion et
+  ré-épinglage réservés à l'auteur.

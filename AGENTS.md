@@ -759,3 +759,8 @@ appliqué sur accord de l'utilisateur) : lien officiel vers ANSSI-PA-119 dans la
 données au fournisseur du modèle interrogé avant le premier appel, témoins C34 (source reçue) et C35
 (source partielle) hors taux, `cas.json` v22, grille révision 59. `SKILL.md` inchangé. Non mesurée ; la
 banque historique ne qualifie pas le volet IA. Plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : C34 et C35 deviennent
+**bloquants pour le ré-épinglage** de toute version contenant le volet IA (deux essais réussis chacun,
+sur le même commit que la banque), en restant hors taux ; C33 reste indicatif. Grille révision 60,
+`cas.json` v23 (conditions seules). Non mesurée ; plugin en 0.2.3.
