@@ -67,6 +67,9 @@ aucun échec au critère 5, quatre au critère 11 dans le taux ; C13 1/2, C34 et
 ré-épinglage non autorisé.** Corrections CM1 à CM3 proposées, puis appliquées avec CM4 sur accord de l'utilisateur.
 Révision 66 (règles 227 à 229), fixée avant la nouvelle campagne complète : exigence de zéro échec gardée,
 lecture commune du renvoi repris. Aucun verdict publié ne change.
+Seconde campagne complète à `3cfe4ca` (2026-12-23, `tests/comportement/resultats-3cfe4ca.md`) : 10/12 et 9/12,
+taux stable 7/12, aucun échec au critère 5, trois au critère 11 dans le taux ; C13, C34 et C35 2/2, verrou C18
+0/2. **Banque non qualifiée, ré-épinglage non autorisé.** CN1 à CN6 proposées, non appliquées (règle 229).
 
 ### Mesure
 Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;

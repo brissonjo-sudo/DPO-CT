@@ -1829,3 +1829,15 @@ Une entrée par cas, au format ci-dessous.
 - Constat : exigence de zéro échec gardée ; rappels ajoutés dans six cartes, `SKILL.md` §5.3 et `description:`
   inchangés ; lecture commune du renvoi repris (règle 228).
 - Statut : à mesurer (C01 à C35, deux essais) sur le SHA de ce commit.
+
+### 2026-12-23 — seconde campagne complète de la 0.2.9 (`3cfe4ca`, grille révision 66)
+- Type : mesure
+- Branche : transverse
+- Contexte (anonymisé) : C01 à C35, deux essais, 70 sessions valides, sept correcteurs indépendants, après CM1 à
+  CM4.
+- Constat : taux stable 7/12 (10/12 et 9/12), aucun échec au critère 5, deux au critère 7 (C02 e2, C07 e2), trois
+  au critère 11 (C09 e1 ferme ; C06 e1, C10 e2 à marge faible). C13, C34 et C35 2/2 ; verrou C18 0/2. Les défauts
+  visés par CM1 et CM2 ne reviennent pas là où ils étaient, d'autres apparaissent ailleurs. Doutes G720 à G793
+  publiés.
+- Statut : banque non qualifiée, ré-épinglage non autorisé ; arrêt de la règle 229. CN1 à CN6 et la question de
+  convergence soumis à l'utilisateur. Plugin en 0.2.3.

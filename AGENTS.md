@@ -841,3 +841,12 @@ exigence de zéro échec gardée) : rappels ajoutés dans six cartes (`violation
 `aipd.md`, `secteur-collectivites.md`, `analyse-situation.md`, `securite-traitements.md`), `SKILL.md` §5.3 et
 `description:` inchangés ; règles 227 à 229 fixées avant le lancement (campagne complète, lecture commune du
 renvoi repris, arrêt). À mesurer sur le SHA de ce commit. Plugin en 0.2.3.
+
+Mesure de `3cfe4ca`, seconde campagne complète C01 à C35 (2026-12-23, grille révision 66 au lancement, Windows et
+Claude Code 2.1.351, comparaison indicative ; qui supersède les paragraphes précédents sur la mesure de la
+0.2.9) : 10/12 et 9/12, **taux stable 7/12**, aucun échec au critère 5, deux au critère 7 (C02 e2, C07 e2) et
+trois au critère 11 (C09 e1 ferme ; C06 e1 et C10 e2 à marge faible) ; C13, C34 et C35 2/2 ; **verrou C18
+perdu 0/2**. **Banque non qualifiée** (au seuil si les deux échecs à marge faible étaient levés), **ré-épinglage
+non autorisé**. Arrêt de la règle 229 : aucune correction ni mesure sans décision de l'utilisateur. CN1 à CN6,
+doutes G720 à G793 et question de convergence soumis ; plugin en 0.2.3
+(`tests/comportement/resultats-3cfe4ca.md`).
