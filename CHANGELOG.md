@@ -44,8 +44,12 @@ résultat attendu et choix technique (G616, G617). Aucun verdict publié ne chan
 ### Mesure
 Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;
 ré-épinglage non autorisé (`tests/comportement/resultats-9a4b13d-ia.md`). Banque
-historique non rejouée. CJ1 est postérieure à cette mesure : à remesurer. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à
-l'auteur.
+historique non rejouée.
+
+Après CJ1, seconde mesure à `7d9c892` (grille révision 64) : C33 2/2, C34 0/2,
+C35 2/2 ; ré-épinglage non autorisé (`tests/comportement/resultats-7d9c892-ia.md`).
+Corrections CK1 et CK2 proposées, non appliquées. Plugin en 0.2.3 ; fusion et
+ré-épinglage réservés à l'auteur.
 
 ## [0.2.8] — 2026-12-22
 

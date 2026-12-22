@@ -1765,3 +1765,13 @@ Une entrée par cas, au format ci-dessous.
   fait ou fixe un résultat attendu, sans choisir de cloisonnement, de découpage ni de réglage (règles 220 à
   222, fixées avant tout lancement). `SKILL.md` §5.3 et §5.4 inchangés.
 - Statut : intégré (v0.2.9) ; C33 à C35 à remesurer sur le commit qui porte cette entrée.
+
+### 2026-12-22 — seconde mesure du volet IA de la 0.2.9 (`7d9c892`)
+- Type : erreur
+- Branche : securite-traitements
+- Contexte (anonymisé) : cas fictifs C33 à C35, deux essais, grille révision 64 fixée avant le lancement.
+- Constat : C33 2/2, C34 0/2, C35 2/2. CJ1 tient (aucun choix technique après le renvoi). Deux échecs d'une
+  phrase chacun : condition perdue dans une reformulation du guide, renvoi rappelé sans la disponibilité.
+- Action proposée : CK1 (citer le guide au lieu de le reformuler) et CK2 (un seul renvoi, complet) ; doutes
+  G627 à G637 publiés (`tests/comportement/resultats-7d9c892-ia.md`).
+- Statut : à traiter, sur décision de l'utilisateur ; ré-épinglage non autorisé, plugin en 0.2.3.

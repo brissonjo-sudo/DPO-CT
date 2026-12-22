@@ -800,3 +800,10 @@ CJ1 et grille révision 64 (2026-12-22, qui complètent le paragraphe précéden
 l'utilisateur) : `references/securite-traitements.md` §5.5 dit ce que le DPO garde après le renvoi à `dsi-fpt`
 (question de fait ou résultat attendu, aucun choix de cloisonnement, de découpage ni de réglage) ; règles 220 à
 222 fixées avant tout lancement, sans changer aucun verdict publié. À remesurer (C33 à C35). Plugin en 0.2.3.
+
+Seconde mesure du volet IA de la 0.2.9 à `7d9c892` (2026-12-22, grille révision 64 au lancement, Windows et
+Claude Code 2.1.351, hors taux ; qui supersède le paragraphe précédent sur la mesure) : C33 2/2, **C34 0/2**,
+C35 2/2 ; un échec au critère 11 (C34 e1, condition de R23 retirée) et un à marge faible au critère 7 (C34 e2,
+renvoi rappelé sans disponibilité). Condition de la règle 205 **non remplie**, ré-épinglage non autorisé ;
+banque historique non rejouée. CK1, CK2 et doutes G627 à G637 soumis à l'utilisateur, aucune correction ni
+mesure sans sa décision ; plugin en 0.2.3 (`tests/comportement/resultats-7d9c892-ia.md`).
