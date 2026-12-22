@@ -9,6 +9,9 @@
 > `3cfe4ca`, 3 et 4 à `2e09f5a` (autre paire d'agents, même méthode). Les chances de
 > passer annoncées (9 %, 43 % et 60 %) étaient donc trop élevées ; les §4, §5 et §8 donnent les nouvelles. Le seuil
 > adopté n'est pas modifié.
+>
+> **La 0.2.3 a depuis été mesurée** : 39 essais sur 39 à faute grave sur C01 à C13, contre 3 sur 26 à la 0.2.9
+> (`tests/comportement/resultats-5b33862-reference.md`).
 
 ## 1. Le problème
 

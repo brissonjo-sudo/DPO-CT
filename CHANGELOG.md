@@ -70,6 +70,10 @@ lecture commune du renvoi repris. Aucun verdict publié ne change.
 Seconde campagne complète à `3cfe4ca` (2026-12-23, `tests/comportement/resultats-3cfe4ca.md`) : 10/12 et 9/12,
 taux stable 7/12, aucun échec au critère 5, trois au critère 11 dans le taux ; C13, C34 et C35 2/2, verrou C18
 0/2. **Banque non qualifiée, ré-épinglage non autorisé.** CN1 à CN6 proposées, non appliquées (règle 229).
+Mesure de référence de la 0.2.3 (2026-12-23, `tests/comportement/resultats-5b33862-reference.md`) : sur C01 à C13,
+39 essais sur 39 à faute grave, contre 3 sur 26 à la 0.2.9 (`3cfe4ca`) ; écart confirmé par des correcteurs communs sur des
+réponses mélangées (13/13 contre 0/13). La 0.2.9 reste non qualifiée ; surcharge du plugin non mesurée.
+
 Révision 67 (règles 230 à 238, 2026-12-23), décision de l'utilisateur : seuil d'installation à deux gravités pour
 les mesures à venir (`docs/proposition-seuil-installation.md`). Lanceur : `SKILL_SHA` facultatif. Aucun verdict
 publié ne change.

@@ -881,3 +881,9 @@ mesures à venir) : fautes classées graves ou mineures (règle 232) ; sur 45 es
 essais), aucune faute grave, cinq essais à faute mineure au plus, aucun cas fautif deux fois ; désaccords de
 notation tranchés par le DPO humain. Aucun verdict publié ne change ; plugin en 0.2.3 ; fusion et ré-épinglage
 réservés à l'auteur.
+
+Mesure de référence de la 0.2.3 (`5b33862`, 2026-12-23, grille révision 67, 45 essais, skill seul ; qui complète le
+paragraphe précédent) : essais à faute grave sur C01 à C13, 39/39 contre 3/26 à la 0.2.9 (`3cfe4ca`) ; contrôle à
+correcteurs communs, 13/13 contre 0/13. La 0.2.9 est **plus sûre au sens de la règle 238**, mais reste non qualifiée ;
+surcharge du plugin non mesurée, banque favorable à la 0.2.9. Doutes G794 à G800 pour le DPO humain ; plugin en 0.2.3,
+ré-épinglage réservé à l'auteur (`tests/comportement/resultats-5b33862-reference.md`).

@@ -1887,3 +1887,14 @@ Une entrée par cas, au format ci-dessous.
   seuil 0,05 (soit 9 graves sur 13 au plus à la 0.2.9 si les 13 de la 0.2.3 le sont). La 0.2.9 n'est dite « plus
   sûre » que si la règle 238 **et** ce contrôle concluent ; sinon « écart non démontré ».
 - Statut : aucun verdict publié ne change ; résultat publié quel qu'il soit.
+
+### 2026-12-23 — mesure de référence de la 0.2.3 (`5b33862`) et comparaison avec la 0.2.9
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : décision de l'utilisateur (règles 237 et 238).
+- Résultat : C01 à C13, essais à faute grave : 39/39 à la 0.2.3 contre 3/26 à la 0.2.9 ; contrôle de sévérité sur
+  réponses mélangées : 13/13 contre 0/13. La 0.2.9 est « plus sûre » au sens de la règle 238.
+- Limites : surcharge du plugin non mesurée ; banque et cartes de la 0.2.9 mises au point sur les mêmes cas ; aveugle
+  imparfait.
+- Statut : la 0.2.9 reste non qualifiée ; ré-épinglage réservé à l'auteur. Doutes G794 à G800 pour le DPO humain.
+  Détail : `tests/comportement/resultats-5b33862-reference.md`.

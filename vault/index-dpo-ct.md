@@ -56,4 +56,5 @@ Dossier `../assets/` (six modèles de livrables).
 | Troisième mesure du volet IA de la 0.2.9 (`b8ae22e` : C34 2/2, C35 2/2, dépendant de G638 ; banque non rejouée) | `../tests/comportement/resultats-b8ae22e-ia.md` |
 | Campagne complète de la 0.2.9 (`2e09f5a` : stable 7/12, C34 2/2, C35 2/2 ; banque non qualifiée, ré-épinglage non autorisé) | `../tests/comportement/resultats-2e09f5a.md` |
 | Seconde campagne complète de la 0.2.9 (`3cfe4ca` : stable 7/12, C34 2/2, C35 2/2, C18 0/2 ; banque non qualifiée, ré-épinglage non autorisé) | `../tests/comportement/resultats-3cfe4ca.md` |
+| Mesure de référence de la 0.2.3 et comparaison avec la 0.2.9 (essais à faute grave : 39/39 contre 3/26 ; n'autorise pas le ré-épinglage) | `../tests/comportement/resultats-5b33862-reference.md` |
 | Ré-épinglage dans le plugin (note 0.2.6 ; les notes antérieures sont historiques) | `../docs/note-plugin-0.2.6.md` |
