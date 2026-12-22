@@ -53,6 +53,9 @@ Révision 64 (règles 220 à 222), fixée avant la nouvelle mesure : frontière 
 résultat attendu et choix technique (G616, G617). Aucun verdict publié ne change.
 Révision 65 (règles 223 à 226), fixée avant la campagne complète : C01 à C35, deux essais, sans lot ciblé
 préalable, sur décision de l'utilisateur ; seuils inchangés.
+Campagne complète à `2e09f5a` (`tests/comportement/resultats-2e09f5a.md`) : 9/12 et 9/12, taux stable 7/12,
+aucun échec au critère 5, quatre au critère 11 dans le taux ; C13 1/2, C34 et C35 2/2. **Banque non qualifiée,
+ré-épinglage non autorisé.** Corrections CM1 à CM3 proposées, non appliquées.
 
 ### Mesure
 Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;

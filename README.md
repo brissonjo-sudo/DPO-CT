@@ -76,13 +76,15 @@ historique n'est pas rejouée sur cette version. Son ré-épinglage, non
 autorisé, exige notamment C34 et C35 réussis à leurs deux essais :
 conditions dans `tests/comportement/grille.md`, révisions 5 et 60 à 64.
 La **0.2.9**, qui corrige les cartes après cette mesure, n'est **pas
-qualifiée** : seul son volet IA est mesuré, deux fois (`9a4b13d`, C34 1/2 et
+qualifiée** : campagne complète à `2e09f5a`, taux stable 7/12 pour un seuil de
+9/12, aucun échec au critère 5, ré-épinglage non autorisé
+(`tests/comportement/resultats-2e09f5a.md`). Son volet IA avait été mesuré
+seul auparavant (`9a4b13d`, C34 1/2 et
 C35 2/2 ; puis `7d9c892`, C34 0/2 et C35 2/2 ;
 `tests/comportement/resultats-7d9c892-ia.md`). Après les corrections
 CK1 et CK2, à `b8ae22e` : C34 2/2 et C35 2/2 sous les lectures retenues,
 dépendant d'un doute non arbitré (`tests/comportement/resultats-b8ae22e-ia.md`).
-Les références non vérifiées marquées ensuite dans les cartes ne sont pas
-mesurées.
+À `2e09f5a` : C34 2/2 et C35 2/2, sans dépendre de ce doute.
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

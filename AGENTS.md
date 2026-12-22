@@ -827,3 +827,11 @@ Campagne complète décidée par l'utilisateur (2026-12-22, qui complète le par
 (`references/securite-traitements.md` §5.2, avertissement du guide cité sans être résumé) et grille révision
 65 (règles 223 à 226 : C01 à C35, deux essais, sans lot ciblé préalable, seuils inchangés, G638 sous deux
 lectures), fixées avant le lancement. À mesurer sur le SHA de ce commit. Plugin en 0.2.3.
+
+Mesure de `2e09f5a`, campagne complète C01 à C35 (2026-12-22, grille révision 65 au lancement, Windows et
+Claude Code 2.1.351, comparaison indicative ; qui supersède les paragraphes précédents sur la mesure de la
+0.2.9) : 9/12 et 9/12, **taux stable 7/12**, aucun échec au critère 5, trois au critère 7 et quatre au critère
+11 dans le taux (C01 e2, C05 e1, C10 e1 fermes ; C09 e2 à marge faible) ; C13 1/2, C34 et C35 2/2. **Banque non
+qualifiée** (au seuil si toutes les lectures favorables étaient arbitrées), **ré-épinglage non autorisé** sous
+toutes les lectures. CM1 à CM3, doutes G652 à G719 et question de convergence soumis à l'utilisateur ; plugin
+en 0.2.3 (`tests/comportement/resultats-2e09f5a.md`).

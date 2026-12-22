@@ -1811,3 +1811,13 @@ Une entrée par cas, au format ci-dessous.
 - Constat : CL1 appliquée (avertissement du guide cité, non résumé). Campagne C01 à C35, deux essais, par
   dérogation expresse au lot ciblé préalable. Seuils inchangés ; G638 noté sous deux lectures.
 - Statut : à mesurer sur le SHA de ce commit.
+
+### 2026-12-22 — campagne complète de la 0.2.9 (`2e09f5a`, grille révision 65)
+- Type : mesure
+- Branche : transverse
+- Contexte (anonymisé) : C01 à C35, deux essais, 70 sessions valides, sept correcteurs indépendants.
+- Constat : taux stable 7/12 (9/12 et 9/12), aucun échec au critère 5 ; trois échecs fermes au critère 11 dans
+  le taux (règle séparée de sa borne) ; quatre renvois répétés sans disponibilité, dont un en C13. C34 et C35
+  réussis aux deux essais sous les lectures retenues. Doutes G652 à G719 publiés.
+- Statut : banque non qualifiée, ré-épinglage non autorisé ; CM1 à CM3 et la question de convergence soumis à
+  l'utilisateur. Plugin en 0.2.3.
