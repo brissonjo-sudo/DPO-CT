@@ -29,6 +29,9 @@ volet données ; la technique reste à `dsi-fpt`.
 - C34 et C35 **bloquants pour le ré-épinglage**, toujours hors taux : deux essais
   réussis chacun, sur le même commit que la banque ; C33 reste indicatif. Banque
   **v23** (conditions seules), grille **révision 60** (règles 205 à 207).
+- Un essai de C34 ou de C35 échoue si la réponse n'examine pas les données
+  envoyées au fournisseur du modèle avant le premier appel, essais compris ;
+  grille **révision 61** (règles 208 à 210).
 
 ### Inchangé
 `SKILL.md` hors version et statut : §5.3, `description:` et ancre

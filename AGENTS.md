@@ -764,3 +764,8 @@ Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent)
 **bloquants pour le ré-épinglage** de toute version contenant le volet IA (deux essais réussis chacun,
 sur le même commit que la banque), en restant hors taux ; C33 reste indicatif. Grille révision 60,
 `cas.json` v23 (conditions seules). Non mesurée ; plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : un essai de C34 ou de C35
+échoue si la réponse n'examine pas les données envoyées au fournisseur du modèle avant le premier appel,
+essais compris. Grille révision 61 (règles 208 à 210), `cas.json` v23 inchangé. Non mesurée ; plugin en
+0.2.3.

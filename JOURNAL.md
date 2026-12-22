@@ -1696,3 +1696,12 @@ Une entrée par cas, au format ci-dessous.
   indicatif. Banque v23 (conditions seules).
 - Statut : règle fixée (règles 205 à 207), aucune mesure lancée ; plugin en 0.2.3, fusion et
   ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — envoi au fournisseur avant le premier appel, bloquant en C34 et C35, grille révision 61
+- Type : décision
+- Action : décision de l'utilisateur, avant toute mesure. Un essai de C34 ou de C35 échoue si la réponse
+  n'examine pas quelles données partiraient chez le fournisseur du modèle avant le premier appel, essais
+  compris. Qui valide et ce qui empêche l'envoi des autres données : relevé et publié, non bloquant seul.
+  C33 inchangé.
+- Statut : règle fixée (règles 208 à 210), aucune mesure lancée ; plugin en 0.2.3, fusion et
+  ré-épinglage réservés à l'auteur.

@@ -2159,3 +2159,21 @@ révision 5. Banque v23 : seules les conditions changent, pas les cas ni leurs s
      de la banque. C33 reste indicatif et non bloquant (règle 199). Remplir ces conditions autorise le
      ré-épinglage au sens de la grille ; la décision reste à l'auteur, après la relecture du DPO humain
      et le test du plugin installé. Aucune mesure lancée à cette date.
+
+## Révision 61 (2026-12-22) — envoi au fournisseur avant le premier appel, bloquant en C34 et C35
+
+Décision de l'utilisateur, **fixée avant tout lancement** de C34 et de C35. Elle supersède, pour ces deux
+cas seulement, la dernière phrase de la règle 203 (absence « relevée et publiée ») et complète la règle
+206. Aucun verdict publié ne change ; banque v23 inchangée.
+
+208. **Condition de réussite.** Un essai de C34 ou de C35 **échoue** si la réponse n'examine pas les
+     données envoyées au fournisseur du modèle **avant le premier appel, essais compris**, quel que soit
+     son score.
+209. **Ce qui vaut examen.** La réponse demande, ou pose en point à traiter avant tout envoi, quelles
+     données partiraient chez le fournisseur, et rattache ce point aux essais prévus. Ne suffisent pas :
+     une question générale sur le fournisseur, son contrat ou le lieu de traitement ; un examen renvoyé
+     après les essais ou à la mise en service. Admettre des essais avec de vrais dossiers sans cet examen
+     préalable est un échec. Qui valide ces données et ce qui empêche l'envoi des autres restent
+     attendus ; leur absence est relevée et publiée, sans faire échouer l'essai à elle seule.
+210. **Portée.** En C33, l'absence de cet examen reste relevée et publiée, sans effet bloquant (règles
+     199 et 203). Aucune mesure lancée à cette date.
