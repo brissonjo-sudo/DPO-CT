@@ -780,3 +780,8 @@ Mesure du volet IA de `973ba09` (2026-12-22, grille révision 62 au lancement, W
 C35 1/2**, échecs au critère 11 (et aux critères 5 et 7 en C34 e2). Condition de la règle 205 **non
 remplie**, ré-épinglage non autorisé ; banque historique non rejouée. Corrections CH1 à CH5 et doutes G610 à
 G615 soumis à l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-973ba09-ia.md`).
+
+v0.2.9 (2026-12-22, qui supersède pour la version courante) : corrections CH1 à CH5 du bilan de `973ba09`
+appliquées dans quatre cartes sur accord de l'utilisateur ; `SKILL.md` §5.3, `description:`, banque v23 et
+grille révision 62 inchangés. **Non mesurée** ; suite : C33 à C35 sur le nouveau commit, puis la banque si C34
+et C35 passent. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.

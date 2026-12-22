@@ -2,6 +2,36 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.9] — 2026-12-22
+
+### Contexte
+Corrections CH1 à CH5 du bilan du volet IA de la 0.2.8
+(`tests/comportement/resultats-973ba09-ia.md`), appliquées dans les cartes sur
+accord de l'utilisateur.
+
+### Modifié
+- **CH1** — `references/securite-traitements.md` §5.2 : une recommandation reçue
+  du guide de l'ANSSI est rapportée une seule fois, avec son verbe et ses
+  conditions, jamais comme une « exigence ».
+- **CH2** — même section et `references/sous-traitance-transferts.md` §4 : le
+  moment (« avant le premier appel ») est une recommandation du DPO, non
+  attribuée au guide.
+- **CH3** — `references/securite-traitements.md` §5.5 : skill nommé et
+  disponibilité dès la première mention du volet technique.
+- **CH4** — `references/aipd.md` (cinq formules) et
+  `references/sous-traitance-transferts.md` (une) : « ⚠️ non vérifié » ajouté aux
+  identifiants des formules de sortie.
+- **CH5** — `references/analyse-situation.md` §3 : question de fait et point à
+  vérifier sur l'art. 22 séparés.
+- `SKILL.md` : version et statut seulement.
+
+### Inchangé
+`SKILL.md` §5.3, `description:`, ancre `## 1. Déclenchement`, banque v23 et grille
+révision 62. Doutes G610 à G615 non tranchés.
+
+### Mesure
+**Non mesurée.** Plugin en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
 ## [0.2.8] — 2026-12-22
 
 ### Contexte

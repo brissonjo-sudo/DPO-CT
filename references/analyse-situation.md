@@ -108,7 +108,11 @@ Tableau indicatif : **toujours vérifier** la qualification en cas d'enjeu
   Des données de dossiers partent-elles chez un tiers dès les essais ?
   Où tourne le modèle, qui l'exploite ? Le résultat compte-t-il dans une
   décision sur une personne ? → `aipd.md`, `sous-traitance-transferts.md`,
-  `securite-traitements.md` ; décision automatisée → `droits-personnes.md`.
+  `securite-traitements.md` ; lire aussi `droits-personnes.md` (décision
+  automatisée). En sortie, la question de fait sur l'effet du résultat et le
+  point à vérifier sur l'art. 22 restent **deux éléments séparés** : aucune
+  phrase ne fait dépendre l'un de l'autre, ni ne renvoie à une rubrique du
+  skill.
 - Traitement nouveau ou modification d'un existant (impact registre + AIPD).
 - Texte sectoriel imposant ou encadrant le traitement.
 

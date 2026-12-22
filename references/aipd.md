@@ -40,7 +40,7 @@ consolidée).
 ## 4. Variables à lever
 
 - **Régime** : RGPD ou Police-Justice ? Régime d'analyse d'impact et de consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631). Ne pas dérouler l'AIPD RGPD sans ce contrôle (STOP RÉGIME, `SKILL.md` §5.2.b).
-  > Sortie sans texte reçu : « Point à vérifier — régime d'analyse d'impact et de consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631) ».
+  > Sortie sans texte reçu : « Point à vérifier — régime d'analyse d'impact et de consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631, ⚠️ non vérifié) ».
 - **Responsable de traitement** : commune, EPCI, CCAS ? Responsabilité de la réalisation de l'AIPD — RGPD, art. 35.1 et art. 35.2.
   > Sortie sans texte reçu : « Point à vérifier — responsabilité de la réalisation de l'AIPD — RGPD, art. 35.1 et art. 35.2 ».
 - **État du projet** : pas encore déployé (situation nominale) ou déjà en
@@ -61,7 +61,7 @@ consolidée).
 - **Cas où l'AIPD est requise en particulier** — RGPD, art. 35.3.
   > Sortie sans texte reçu : « Point à vérifier — cas où l'AIPD est requise en particulier — RGPD, art. 35.3 ».
 - **Ordre d'analyse entre les listes CNIL et les critères G29/CEPD** — délibérations CNIL n° 2018-327 et n° 2019-118 (cnil.fr, versions datées).
-    > Sortie sans texte reçu : « Point à vérifier — contenu, nombre de types et ordre d'application des listes CNIL (AIPD requise / non requise) — délibérations CNIL n° 2018-327 et n° 2019-118, à consulter sur cnil.fr, version datée ».
+    > Sortie sans texte reçu : « Point à vérifier — contenu, nombre de types et ordre d'application des listes CNIL (AIPD requise / non requise) — délibérations CNIL n° 2018-327 et n° 2019-118 (⚠️ non vérifié), à consulter sur cnil.fr, version datée ».
 - **Recommandation de la CNIL en cas de doute** — doctrine CNIL, à consulter sur cnil.fr.
   > Sortie sans texte reçu : « Point à vérifier — portée de la recommandation de la CNIL en cas de doute — doctrine CNIL, à consulter sur cnil.fr ».
 - Obligation d'AIPD : réponse « AIPD à instruire », sans « oui » ni « non »
@@ -89,7 +89,7 @@ sont repris de la page CNIL « Ce qu'il faut savoir sur l'analyse d'impact »
 - **Dispositifs scolaires et périscolaires** (ENT, portails familles, biométrie de cantine — régime spécifique à vérifier).
 - **Outil intégrant de l'IA** (assistant relié à des documents internes, aide au tri ou à la décision) : usage réel, données et personnes concernées, effet du résultat sur la personne.
 - **Géolocalisation** (véhicules, agents, applications) ; volet RH → **BASCULE vers `drh-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
-  > Sortie sans texte reçu : « Point à vérifier — niveau de risque et critères atteints par les cas types de collectivité — listes CNIL en vigueur (délibérations n° 2018-327 et n° 2019-118) et critères G29/CEPD ».
+  > Sortie sans texte reçu : « Point à vérifier — niveau de risque et critères atteints par les cas types de collectivité — listes CNIL en vigueur (délibérations n° 2018-327 et n° 2019-118, ⚠️ non vérifié) et critères G29/CEPD ».
 
 Confronter chaque cas aux listes CNIL en vigueur avant de conclure ; avant
 leur lecture, réponse « AIPD à instruire », sans « oui » ni « non » sur
@@ -123,7 +123,7 @@ l'obligation.
 - **Effet de la consultation préalable sur la mise en œuvre du traitement** — RGPD, art. 36.
   > Sortie sans texte reçu : « Point à vérifier — effet de la consultation préalable sur la mise en œuvre du traitement — RGPD, art. 36 ».
 - **Régime Police-Justice** : analyse d'impact et consultation préalable — loi 78-17, art. 90 (LEGIARTI000037817631), art. 33 et art. 34. Sécurité et journalisation du titre III : `securite-traitements.md`.
-  > Sortie sans texte reçu : « Point à vérifier — consultation préalable et analyse d'impact en Police-Justice (déclencheurs, délais, destinataire) — loi 78-17, art. 90 (LEGIARTI000037817631), art. 33 et art. 34 ».
+  > Sortie sans texte reçu : « Point à vérifier — consultation préalable et analyse d'impact en Police-Justice (déclencheurs, délais, destinataire) — loi 78-17, art. 90 (LEGIARTI000037817631, ⚠️ non vérifié), art. 33 et art. 34 ».
 - **Alternatives à la consultation préalable** — RGPD, art. 36.1.
   > Sortie sans texte reçu : « Point à vérifier — déclencheur de la consultation préalable de l'autorité de contrôle — RGPD, art. 36.1 ».
 - **Autorité compétente et canal de la consultation** — RGPD, art. 55.
@@ -182,7 +182,7 @@ conclure sur :
 - **AIPD générique du sous-traitant** — valeur d'un document éditeur au regard de l'AIPD du responsable de traitement.
   > Sortie sans texte reçu : « Point à vérifier — valeur d'une AIPD fournie par le sous-traitant — RGPD, art. 35.1 ; doctrine CNIL ».
 - **Régime Police-Justice et trame RGPD** — loi 78-17, art. 90 (LEGIARTI000037817631), §5.5.
-  > Sortie sans texte reçu : « Point à vérifier — analyse d'impact et consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631) ».
+  > Sortie sans texte reçu : « Point à vérifier — analyse d'impact et consultation préalable en Police-Justice — loi 78-17, art. 90 (LEGIARTI000037817631, ⚠️ non vérifié) ».
 - **DPO rédacteur-valideur** — répartition des rôles dans l'AIPD (§5.2.a).
   > Sortie sans texte reçu : « Point à vérifier — répartition des rôles entre DPO et responsable de traitement dans l'AIPD — RGPD, art. 35.2 et art. 38.6 ».
 - **Condition de l'obligation d'AIPD et moment de sa réalisation** — RGPD, art. 35.1.

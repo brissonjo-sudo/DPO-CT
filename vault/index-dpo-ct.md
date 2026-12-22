@@ -1,6 +1,6 @@
 ---
 tags: [skill/dpo-ct, index]
-version: 0.2.8
+version: 0.2.9
 date: 2026-12-22
 ---
 

@@ -1726,3 +1726,14 @@ Une entrée par cas, au format ci-dessous.
 - Action proposée : CH1 à CH5, dans les cartes (`tests/comportement/resultats-973ba09-ia.md`) ; doutes
   G610 à G615 à trancher.
 - Statut : à traiter ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — corrections CH1 à CH5 dans les cartes (v0.2.9)
+- Type : erreur
+- Branche : securite-traitements, sous-traitance-transferts, aipd, analyse-situation
+- Contexte (anonymisé) : suites de la mesure du volet IA de `973ba09`.
+- Constat : guide restitué puis durci dans un résumé, moment d'agir attribué au guide, renvoi annoncé sans
+  disponibilité, identifiants sans marque, question de fait reliée à un article non reçu.
+- Action : cinq corrections appliquées dans quatre cartes sur accord de l'utilisateur ; `SKILL.md` §5.3
+  inchangé. Les formules de `droits-personnes.md`, `relations-cnil.md`, `securite-traitements.md` et
+  `violations.md` portent aussi des identifiants sans marque : relevé, non traité.
+- Statut : intégré (v0.2.9), non mesuré ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.

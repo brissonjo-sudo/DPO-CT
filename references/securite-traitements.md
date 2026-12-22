@@ -81,6 +81,8 @@ des référentiels ANSSI → doctrine d'appui seulement
   > Sortie sans texte reçu : « Point à vérifier — valeur des référentiels ANSSI pour fonder une affirmation normative — référentiels ANSSI (version à dater) ».
 - **Guide ANSSI sur l'IA générative reliée à un corpus documentaire** (ANSSI-PA-119) — données ingérées, droits d'accès, journaux, conservation ; mesures techniques → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — recommandations de sécurité pour une IA générative reliée à un corpus documentaire (données ingérées, droits d'accès, journaux, conservation) et leur valeur — ANSSI-PA-119, version à dater ».
+  - **Guide reçu en session** : rapporter chaque recommandation **une seule fois**, avec son identifiant, le verbe de la source (recommander, privilégier, éviter…), ses qualificatifs et ses conditions. Un résumé, une réponse courte ou une liste finale y renvoient par le seul identifiant, sans en redonner le contenu.
+  - Une recommandation du guide n'est **jamais** reprise comme une « exigence », une obligation ou un état acquis. Ce que le DPO en tire pour le projet, moment d'agir compris, se dit à part et en son nom (« Je recommande… »), sans l'attribuer au guide.
 - **Obligations sectorielles (RGS)** — applicabilité aux téléservices ; exigences propres aux téléservices → `secteur-collectivites.md`.
   > Sortie sans texte reçu : « Point à vérifier — applicabilité du RGS aux téléservices — RGS, champ et version à vérifier ».
 
@@ -117,7 +119,9 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
 - Mise en œuvre technique, architecture, PSSI → **BASCULE vers `dsi-fpt`**
   (disponibilité à indiquer ; si absent : limite signalée, fond non traité),
   annoncée avant tout volet technique, jamais regroupée en fin de réponse
-  (`SKILL.md` §5.4). Dans une AIPD, `dsi-fpt` **fournit les mesures
+  (`SKILL.md` §5.4). Dès la **première mention** du volet, réponse courte
+  comprise, la phrase nomme le skill et dit sa disponibilité ; sinon, ne pas
+  y mentionner le volet. Dans une AIPD, `dsi-fpt` **fournit les mesures
   techniques** ; le DPO **conduit** l'AIPD et évalue la couverture du risque.
   Si `dsi-fpt` n'est pas installé : signaler la limite, ne pas prescrire de
   solution technique.
