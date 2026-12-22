@@ -807,3 +807,8 @@ C35 2/2 ; un échec au critère 11 (C34 e1, condition de R23 retirée) et un à 
 renvoi rappelé sans disponibilité). Condition de la règle 205 **non remplie**, ré-épinglage non autorisé ;
 banque historique non rejouée. CK1, CK2 et doutes G627 à G637 soumis à l'utilisateur, aucune correction ni
 mesure sans sa décision ; plugin en 0.2.3 (`tests/comportement/resultats-7d9c892-ia.md`).
+
+CK1 et CK2 (2026-12-22, qui complètent le paragraphe précédent ; accord de l'utilisateur) :
+`references/securite-traitements.md` §5.2 (guide reçu cité en phrases entières, sans reformulation) et §5.5
+(un seul renvoi complet, disponibilité redite à chaque reprise du nom). Grille révision 64 inchangée. À
+remesurer (C33 à C35). Plugin en 0.2.3.

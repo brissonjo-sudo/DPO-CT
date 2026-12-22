@@ -78,7 +78,8 @@ conditions dans `tests/comportement/grille.md`, révisions 5 et 60 à 64.
 La **0.2.9**, qui corrige les cartes après cette mesure, n'est **pas
 qualifiée** : seul son volet IA est mesuré, deux fois (`9a4b13d`, C34 1/2 et
 C35 2/2 ; puis `7d9c892`, C34 0/2 et C35 2/2 ;
-`tests/comportement/resultats-7d9c892-ia.md`).
+`tests/comportement/resultats-7d9c892-ia.md`). Les corrections CK1 et CK2,
+postérieures, ne sont pas mesurées.
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

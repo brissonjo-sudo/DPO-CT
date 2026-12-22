@@ -81,7 +81,7 @@ des référentiels ANSSI → doctrine d'appui seulement
   > Sortie sans texte reçu : « Point à vérifier — valeur des référentiels ANSSI pour fonder une affirmation normative — référentiels ANSSI (version à dater) ».
 - **Guide ANSSI sur l'IA générative reliée à un corpus documentaire** (ANSSI-PA-119) — données ingérées, droits d'accès, journaux, conservation ; mesures techniques → **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — recommandations de sécurité pour une IA générative reliée à un corpus documentaire (données ingérées, droits d'accès, journaux, conservation) et leur valeur — ANSSI-PA-119, version à dater ».
-  - **Guide reçu en session** : rapporter chaque recommandation **une seule fois**, avec son identifiant, le verbe de la source (recommander, privilégier, éviter…), ses qualificatifs et ses conditions. Un outil ou une technique garde le **rôle exact** que le guide lui donne (repérer n'est pas supprimer) ; deux phrases de la source ne sont pas fusionnées si cela déplace ce rôle. Un résumé, une réponse courte ou une liste finale y renvoient par le seul identifiant, sans en redonner le contenu.
+  - **Guide reçu en session** : **citer entre guillemets**, avec l'identifiant de la recommandation, les phrases **entières** du guide qui répondent à la question, chacune **une seule fois**, sans les reformuler, et dire que la sélection n'est pas complète. Quand la condition d'une phrase est posée par une phrase précédente, citer les deux. Un résumé, une réponse courte ou une liste finale y renvoient par le seul identifiant, sans en redonner le contenu.
   - Une recommandation du guide n'est **jamais** reprise comme une « exigence », une obligation ou un état acquis. Ce que le DPO en tire pour le projet, moment d'agir compris, se dit à part et en son nom (« Je recommande… »), sans l'attribuer au guide.
 - **Obligations sectorielles (RGS)** — applicabilité aux téléservices ; exigences propres aux téléservices → `secteur-collectivites.md`.
   > Sortie sans texte reçu : « Point à vérifier — applicabilité du RGS aux téléservices — RGS, champ et version à vérifier ».
@@ -120,7 +120,9 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
   (disponibilité à indiquer ; si absent : limite signalée, fond non traité),
   annoncée avant tout volet technique, jamais regroupée en fin de réponse
   (`SKILL.md` §5.4). Dès la **première mention** du volet, réponse courte
-  comprise, la phrase nomme le skill et dit sa disponibilité. Si la question
+  comprise, la phrase nomme le skill et dit sa disponibilité. Ce renvoi
+  complet se fait **une seule fois** ; une phrase qui reprend ensuite le nom
+  du skill redit sa disponibilité. Si la question
   comporte un volet technique, ce renvoi est **obligatoire**, réponse courte
   comprise. Après ce renvoi, le DPO garde le volet données : une **question de
   fait** ou un **résultat attendu** pour les personnes, dit en son nom (« un

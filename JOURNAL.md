@@ -1775,3 +1775,12 @@ Une entrée par cas, au format ci-dessous.
 - Action proposée : CK1 (citer le guide au lieu de le reformuler) et CK2 (un seul renvoi, complet) ; doutes
   G627 à G637 publiés (`tests/comportement/resultats-7d9c892-ia.md`).
 - Statut : à traiter, sur décision de l'utilisateur ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — corrections CK1 et CK2 (v0.2.9)
+- Type : décision
+- Branche : securite-traitements
+- Contexte (anonymisé) : bilan de la mesure de `7d9c892` ; accord de l'utilisateur.
+- Constat : le guide reçu est désormais cité en phrases entières (CK1) ; un seul renvoi complet au skill
+  technique (CK2). Grille révision 64 et banque v23 inchangées.
+- Statut : à remesurer (C33 à C35, deux essais) ; non mesuré à ce commit. Supersède le statut « à traiter »
+  de l'entrée précédente.

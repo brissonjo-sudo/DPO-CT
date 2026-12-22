@@ -29,6 +29,11 @@ accord de l'utilisateur.
 - **CJ1** (après la mesure de `9a4b13d`) — `references/securite-traitements.md` §5.5 :
   après le renvoi au skill technique, le DPO pose une question de fait ou fixe un
   résultat attendu ; il ne choisit ni cloisonnement, ni découpage, ni réglage.
+- **CK1** (après la mesure de `7d9c892`) — `references/securite-traitements.md` §5.2 :
+  le guide reçu est cité entre guillemets, en phrases entières avec leurs
+  conditions, au lieu d'être reformulé ; la sélection est dite incomplète.
+- **CK2** — même carte, §5.5 : un seul renvoi complet ; une reprise du nom du skill
+  redit sa disponibilité.
 - `SKILL.md` : version et statut seulement.
 
 ### Inchangé
@@ -48,7 +53,7 @@ historique non rejouée.
 
 Après CJ1, seconde mesure à `7d9c892` (grille révision 64) : C33 2/2, C34 0/2,
 C35 2/2 ; ré-épinglage non autorisé (`tests/comportement/resultats-7d9c892-ia.md`).
-Corrections CK1 et CK2 proposées, non appliquées. Plugin en 0.2.3 ; fusion et
+CK1 et CK2, appliquées ensuite, sont à remesurer. Plugin en 0.2.3 ; fusion et
 ré-épinglage réservés à l'auteur.
 
 ## [0.2.8] — 2026-12-22
