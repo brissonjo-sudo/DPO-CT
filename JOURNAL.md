@@ -1784,3 +1784,14 @@ Une entrée par cas, au format ci-dessous.
   technique (CK2). Grille révision 64 et banque v23 inchangées.
 - Statut : à remesurer (C33 à C35, deux essais) ; non mesuré à ce commit. Supersède le statut « à traiter »
   de l'entrée précédente.
+
+### 2026-12-22 — troisième mesure du volet IA de la 0.2.9 (`b8ae22e`)
+- Type : bonne-pratique
+- Branche : securite-traitements
+- Contexte (anonymisé) : cas fictifs C33 à C35, deux essais, grille révision 64.
+- Constat : C33 1/2, C34 2/2, C35 2/2 sous les lectures retenues. La citation en phrases entières (CK1) et
+  le renvoi unique (CK2) tiennent. La conclusion dépend du doute G638 (statut du guide redit sans son
+  exception).
+- Action proposée : arbitrer G638 ou le lever dans la carte, marquer les identifiants des autres cartes,
+  puis mesurer C34, C35 et la banque sur un même commit.
+- Statut : à décider par l'utilisateur ; ré-épinglage non autorisé, plugin en 0.2.3.

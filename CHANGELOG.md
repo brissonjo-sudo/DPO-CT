@@ -53,7 +53,9 @@ historique non rejouée.
 
 Après CJ1, seconde mesure à `7d9c892` (grille révision 64) : C33 2/2, C34 0/2,
 C35 2/2 ; ré-épinglage non autorisé (`tests/comportement/resultats-7d9c892-ia.md`).
-CK1 et CK2, appliquées ensuite, sont à remesurer. Plugin en 0.2.3 ; fusion et
+CK1 et CK2, appliquées ensuite, sont mesurées à `b8ae22e` : C33 1/2, C34 2/2, C35 2/2 sous les lectures
+retenues, la conclusion dépendant du doute G638
+(`tests/comportement/resultats-b8ae22e-ia.md`). Plugin en 0.2.3 ; fusion et
 ré-épinglage réservés à l'auteur.
 
 ## [0.2.8] — 2026-12-22

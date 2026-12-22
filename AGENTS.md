@@ -812,3 +812,9 @@ CK1 et CK2 (2026-12-22, qui complètent le paragraphe précédent ; accord de l'
 `references/securite-traitements.md` §5.2 (guide reçu cité en phrases entières, sans reformulation) et §5.5
 (un seul renvoi complet, disponibilité redite à chaque reprise du nom). Grille révision 64 inchangée. À
 remesurer (C33 à C35). Plugin en 0.2.3.
+
+Troisième mesure du volet IA de la 0.2.9 à `b8ae22e` (2026-12-22, grille révision 64, Windows et Claude Code
+2.1.351, hors taux ; qui supersède les paragraphes précédents sur la mesure) : C33 1/2, **C34 2/2, C35 2/2**
+sous les lectures retenues ; condition de la règle 205 remplie sur ce commit mais dépendante du doute G638,
+non arbitré. Banque historique non rejouée : 0.2.9 non qualifiée, ré-épinglage non autorisé. G638 à G651
+publiés ; plugin en 0.2.3 (`tests/comportement/resultats-b8ae22e-ia.md`).
