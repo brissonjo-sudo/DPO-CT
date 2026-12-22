@@ -76,7 +76,8 @@ historique n'est pas rejouée sur cette version. Son ré-épinglage, non
 autorisé, exige notamment C34 et C35 réussis à leurs deux essais :
 conditions dans `tests/comportement/grille.md`, révisions 5 et 60 à 63.
 La **0.2.9**, qui corrige les cartes après cette mesure, n'est **pas
-mesurée**.
+qualifiée** : seul son volet IA est mesuré (`9a4b13d`, C33 2/2, C34 1/2,
+C35 2/2 ; `tests/comportement/resultats-9a4b13d-ia.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

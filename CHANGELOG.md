@@ -37,7 +37,10 @@ doutes G610 à G615, selon les lectures retenues pour `973ba09`. Aucun verdict p
 ne change.
 
 ### Mesure
-**Non mesurée.** Plugin en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;
+ré-épinglage non autorisé (`tests/comportement/resultats-9a4b13d-ia.md`). Banque
+historique non rejouée. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à
+l'auteur.
 
 ## [0.2.8] — 2026-12-22
 

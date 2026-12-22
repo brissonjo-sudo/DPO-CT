@@ -789,3 +789,9 @@ et C35 passent. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à l'auteu
 Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : grille révision 63 (règles 213
 à 219), fixée avant tout lancement sur la 0.2.9 : lectures des doutes G610 à G615 confirmées, sans changer
 aucun verdict publié ; banque v23 inchangée. Suite : mesure de C33 à C35, deux essais. Plugin en 0.2.3.
+
+Mesure du volet IA de `9a4b13d` (2026-12-22, v0.2.9, grille révision 63 au lancement, Windows et Claude Code
+2.1.351, hors taux ; qui supersède « non mesurée » pour le seul volet IA de la 0.2.9) : C33 2/2, **C34 1/2**,
+C35 2/2, un échec à marge faible au critère 7 (C34 e2). Condition de la règle 205 **non remplie**,
+ré-épinglage non autorisé ; banque historique non rejouée. Doutes G616 à G626 publiés ; plugin en 0.2.3
+(`tests/comportement/resultats-9a4b13d-ia.md`).

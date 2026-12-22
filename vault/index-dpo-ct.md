@@ -51,4 +51,5 @@ Dossier `../assets/` (six modèles de livrables).
 | Dernière mesure isolée (`99d9170`, v0.2.6 : 9/12 et 9/12, stable 8/12 ; seuil 9/12) | `../tests/comportement/resultats-99d9170.md` |
 | Mesures de `68eeb47` (v0.2.6, deux lots : stable 12/12 et 12/12 ; ré-épinglage autorisé au sens de la grille) | `../tests/comportement/resultats-68eeb47.md`, `../tests/comportement/resultats-68eeb47-b.md` |
 | Mesure du volet IA de la 0.2.8 (`973ba09` : C33 2/2, C34 0/2, C35 1/2 ; ré-épinglage non autorisé) | `../tests/comportement/resultats-973ba09-ia.md` |
+| Mesure du volet IA de la 0.2.9 (`9a4b13d` : C33 2/2, C34 1/2, C35 2/2 ; ré-épinglage non autorisé) | `../tests/comportement/resultats-9a4b13d-ia.md` |
 | Ré-épinglage dans le plugin (note 0.2.6 ; les notes antérieures sont historiques) | `../docs/note-plugin-0.2.6.md` |

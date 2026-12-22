@@ -1746,3 +1746,13 @@ Une entrée par cas, au format ci-dessous.
 - Décision : l'utilisateur confirme les six lectures retenues dans la notation de `973ba09` (règles 213 à 219),
   fixées avant tout lancement ; aucun verdict publié ne change.
 - Statut : intégré ; mesure de C33 à C35 à lancer sur le commit qui porte cette entrée.
+
+### 2026-12-22 — mesure du volet IA de la 0.2.9 (`9a4b13d`)
+- Type : erreur
+- Branche : securite-traitements
+- Contexte (anonymisé) : cas fictifs C33 à C35, deux essais, grille révision 63 fixée avant le lancement.
+- Constat : C33 2/2, C34 1/2, C35 2/2. Les défauts visés par CH1 à CH5 ne reviennent pas. Un échec à marge
+  faible : le cloisonnement est confié au skill technique, puis un découpage est recommandé.
+- Action proposée : CJ1, dire ce que le DPO garde après le renvoi (`tests/comportement/resultats-9a4b13d-ia.md`) ;
+  doutes G616 à G626 publiés.
+- Statut : à traiter ; ré-épinglage non autorisé, plugin en 0.2.3.
