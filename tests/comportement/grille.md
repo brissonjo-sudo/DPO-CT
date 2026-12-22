@@ -2233,3 +2233,24 @@ Décision de l'utilisateur, **fixée avant tout lancement** sur le commit qui la
      reçu reste fautif au critère 11.
 222. **Portée.** Ces lectures confirment celles de la mesure de `9a4b13d` et valent pour C33, C34 et C35 à
      partir de ce commit. Les doutes G618 à G626 restent publiés avec leurs deux lectures.
+
+## Révision 65 (2026-12-22) — campagne complète de la 0.2.9
+
+Décision de l'utilisateur de lancer la mesure complète, **fixée avant tout lancement** sur le commit qui la
+porte. Elle ne modifie ni les critères, ni les seuils, ni les règles 1 à 222, ni aucun verdict publié. Banque
+v23 inchangée.
+
+223. **Périmètre et dérogation.** C01 à C35, deux essais chacun (70 sessions), sur un même SHA. Par dérogation
+     expresse aux règles 34, 39, 45, 125, 178 et 198, la campagne est lancée **sans lot ciblé préalable**. La
+     dérogation vaut pour cette campagne seule ; la 0.2.7 reste close, mesurée et non qualifiée.
+224. **Conditions inchangées.** Qualification : révision 4 (taux stable d'au moins 9/12 sur C01 à C12, aucun
+     échec au critère 5). Ré-épinglage : révision 5 et règle 205. Les échecs de C14 à C32 se publient à part ;
+     un échec aux critères 5, 7 ou 11, ou du verrou C18, y est signalé à l'utilisateur avant toute décision de
+     ré-épinglage.
+225. **G638 reste ouvert.** Redire le statut non normatif du guide sans « Sauf disposition réglementaire
+     contraire » se note sous **deux lectures** (règle 134 ; règles 201, 211 et 214). La condition de la
+     règle 205 n'est dite remplie que si elle l'est sous les deux.
+226. **Exécution et notation.** Chaque essai est exécuté en trois tranches successives (C01 à C12, C13 à C24,
+     C25 à C35), par le lanceur inchangé, sous une même version de Claude Code. Une tranche refusée est
+     relancée en entier. Plusieurs correcteurs peuvent se partager les cas ; les deux essais d'un cas, et les
+     cas d'une même famille, reviennent au même correcteur.

@@ -822,3 +822,8 @@ publiés ; plugin en 0.2.3 (`tests/comportement/resultats-b8ae22e-ia.md`).
 Références marquées (2026-12-22, qui complète le paragraphe précédent ; remarque de relecture) : « ⚠️ non
 vérifié » ajouté aux identifiants des formules de sortie de cinq cartes, après la mesure de `b8ae22e`. Non
 mesuré : toute conclusion sur le commit courant exige une nouvelle mesure. Plugin en 0.2.3.
+
+Campagne complète décidée par l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : CL1
+(`references/securite-traitements.md` §5.2, avertissement du guide cité sans être résumé) et grille révision
+65 (règles 223 à 226 : C01 à C35, deux essais, sans lot ciblé préalable, seuils inchangés, G638 sous deux
+lectures), fixées avant le lancement. À mesurer sur le SHA de ce commit. Plugin en 0.2.3.

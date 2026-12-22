@@ -1803,3 +1803,11 @@ Une entrée par cas, au format ci-dessous.
 - Constat : des formules de sortie portaient des identifiants d'articles et des numéros de décision sans la
   marque « non vérifié ». Marque ajoutée ; aucun identifiant changé.
 - Statut : à mesurer avec la banque complète ; non mesuré à ce commit.
+
+### 2026-12-22 — campagne complète décidée (v0.2.9, grille révision 65)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : décision de l'utilisateur, après la mesure du volet IA de `b8ae22e`.
+- Constat : CL1 appliquée (avertissement du guide cité, non résumé). Campagne C01 à C35, deux essais, par
+  dérogation expresse au lot ciblé préalable. Seuils inchangés ; G638 noté sous deux lectures.
+- Statut : à mesurer sur le SHA de ce commit.

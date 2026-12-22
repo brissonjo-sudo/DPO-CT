@@ -38,6 +38,8 @@ accord de l'utilisateur.
   `droits-personnes.md`, `relations-cnil.md`, `securite-traitements.md`, `violations.md` et
   `secteur-collectivites.md` : « ⚠️ non vérifié » ajouté, dans les formules de sortie, aux identifiants
   d'articles et numéros de décision qui ne l'avaient pas. Non mesuré.
+- **CL1** (doute G638) — `references/securite-traitements.md` §5.2 : le statut du guide se dit par la seule
+  citation de son avertissement, sans le résumer.
 - `SKILL.md` : version et statut seulement.
 
 ### Inchangé
@@ -49,6 +51,8 @@ doutes G610 à G615, selon les lectures retenues pour `973ba09`. Aucun verdict p
 ne change.
 Révision 64 (règles 220 à 222), fixée avant la nouvelle mesure : frontière entre
 résultat attendu et choix technique (G616, G617). Aucun verdict publié ne change.
+Révision 65 (règles 223 à 226), fixée avant la campagne complète : C01 à C35, deux essais, sans lot ciblé
+préalable, sur décision de l'utilisateur ; seuils inchangés.
 
 ### Mesure
 Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;
