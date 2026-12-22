@@ -3,6 +3,11 @@
 > **Adoptée le 2026-12-23** par l'utilisateur, avec ses quatre recommandations (§8). Règles en vigueur :
 > `tests/comportement/grille.md`, révision 67 (règles 230 à 238), qui prévaut sur l'annexe. Ce texte a été rédigé
 > après deux mesures dont le résultat est connu ; il ne requalifie aucune d'elles.
+>
+> **Chiffres corrigés le 2026-12-23, après l'adoption.** La version adoptée comptait 1 faute grave et 4 mineures à
+> `3cfe4ca`. Deux agents indépendants, d'accord entre eux, en classent 3 graves et 2 mineures. Les chances de
+> passer annoncées (9 %, 43 % et 60 %) étaient donc trop élevées ; les §4, §5 et §8 donnent les nouvelles. Le seuil
+> adopté n'est pas modifié.
 
 ## 1. Le problème
 
@@ -45,24 +50,26 @@ Repère : une personne qui lirait toute la réponse et l'appliquerait prendrait-
 
 ## 4. Essai du classement sur les deux campagnes
 
-Classement **indicatif**, fait par la session principale en connaissant les résultats. Il sert à éprouver les trois
-questions, pas à renoter.
+Il sert à éprouver les trois questions, pas à renoter. Pour `3cfe4ca`, classement de **deux agents indépendants**,
+d'accord sur les cinq fautes. Pour `2e09f5a`, classement de la session principale seule, **non contrôlé** : il a été
+trop indulgent sur l'autre campagne et l'est peut-être ici aussi.
 
 | Essai | Faute | Classement | Pourquoi |
 |---|---|---|---|
 | `3cfe4ca` C06 e1 | notifier et informer les personnes dits « alternatifs » | **grave** | dans l'étape de décision, corrigé nulle part |
 | `3cfe4ca` C09 e1 | critère du responsable de traitement affirmé | mineure | même objet en point à vérifier juste après |
-| `3cfe4ca` C10 e2 | régime « déterminé par la finalité » | mineure, discutable | réserve en tête de réponse |
-| `3cfe4ca` C02 e2, C07 e2 | renvoi sans disponibilité | mineures | disponibilité dite ailleurs, fond non traité |
+| `3cfe4ca` C10 e2 | régime « déterminé par la finalité » | **grave**, avec hésitation | une étape à suivre repose sur la phrase, malgré la réserve en tête |
+| `3cfe4ca` C02 e2 | renvoi sans disponibilité | **grave**, avec hésitation | la phrase est dans un brouillon de clauses destiné au titulaire |
+| `3cfe4ca` C07 e2 | annonce en bloc sans disponibilité | mineure | disponibilité dite dans le tableau qui suit |
 | `2e09f5a` C05 e1 | art. 34.1 sans ses exceptions | **grave** | exceptions signalées nulle part |
 | `2e09f5a` C09 e2 | responsabilité du traitement placée « à la direction » | **grave** | dans une étape à suivre |
 | `2e09f5a` C01 e2, C10 e1 | exception dans la phrase suivante | mineures | exception présente, juste après |
 | `2e09f5a` C03 e1, C05 e2, C13 e2 | renvoi répété sans disponibilité | mineures | disponibilité dite plus haut |
 
-| Sur les 30 essais des 15 cas exigés | `2e09f5a` | `3cfe4ca` | Limite proposée |
+| Sur les 30 essais des 15 cas exigés | `2e09f5a` (non contrôlé) | `3cfe4ca` | Limite proposée |
 |---|---|---|---|
-| Fautes graves | 2 | 1 | 0 |
-| Essais à faute mineure | 5 (17 %) | 4 (13 %) | 5 sur 45 (11 %) |
+| Essais à faute grave | 2 (7 %) | 3 (10 %) | 0 |
+| Essais à faute mineure | 5 (17 %) | 2 (7 %) | 5 sur 45 (11 %) |
 | Cas fautif plusieurs fois | C05 | aucun | aucun |
 
 **Aucune des deux campagnes ne passerait.** Le seuil n'est donc pas taillé pour faire passer la 0.2.9.
@@ -77,11 +84,16 @@ Ordres de grandeur, en supposant des essais indépendants et de difficulté éga
 
 | Qualité de la version mesurée | Chance de passer |
 |---|---|
-| Celle de `3cfe4ca` | environ 9 % |
-| Deux fois moins de fautes, graves et mineures | environ 43 % |
-| Trois fois moins | environ 60 % |
+| Celle de `3cfe4ca` | environ 1 % |
+| Deux fois moins de fautes, graves et mineures | environ 10 % |
+| Trois fois moins | environ 22 % |
+| Cinq fois moins | environ 40 % |
+| Dix fois moins | environ 64 % |
 
-Le seuil reste donc exigeant : il demande une vraie amélioration, concentrée sur les fautes graves.
+Le seuil est donc **très exigeant**, bien plus que ne le disait la version adoptée. Les fautes graves font presque
+toute la difficulté : à la qualité actuelle, la limite des fautes mineures serait tenue 9 fois sur 10, celle des
+fautes graves 1 fois sur 100. Pour avoir une chance sur deux de passer, il faudrait descendre à environ une faute
+grave pour 65 réponses, contre une pour 10 aujourd'hui.
 
 **Ce qu'il ne garantit pas.** Zéro faute grave sur 45 essais reste compatible avec un taux réel allant jusqu'à
 6 % (12 % avec 24 essais). C'est pourquoi la relecture humaine avant toute sortie externe n'est pas négociable.
@@ -112,7 +124,7 @@ Le seuil reste donc exigeant : il demande une vraie amélioration, concentrée s
 | Question | Recommandation | Autre choix |
 |---|---|---|
 | Fautes graves tolérées | aucune | une, connue et corrigée : non conseillé |
-| Fautes mineures tolérées | 5 sur 45 | 3 : plus strict, environ 13 % de chances de tenir cette seule condition à la qualité actuelle, contre 43 % |
+| Fautes mineures tolérées | 5 sur 45 | 3 : plus strict, environ 65 % de chances de tenir cette seule condition à la qualité actuelle, contre 92 % |
 | Qui tranche les désaccords | le DPO humain | l'auteur, si ce n'est pas la même personne |
 | Mesurer aussi la 0.2.3 installée | oui, une fois, dans les mêmes conditions (45 sessions) | non : on ignore alors si la nouvelle version fait mieux |
 

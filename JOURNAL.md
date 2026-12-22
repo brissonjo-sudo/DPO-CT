@@ -1857,3 +1857,11 @@ Une entrée par cas, au format ci-dessous.
 - Constat : règles 230 à 238 fixées avant tout lancement ; elles supersèdent, pour les mesures à venir, les
   conditions de ré-épinglage des révisions 5 et 60. Le lanceur accepte un skill pris dans un autre commit.
 - Statut : en vigueur ; aucun verdict publié modifié, la 0.2.9 reste non qualifiée. Mesure à suivre (règle 237).
+
+### 2026-12-23 — chiffres de la proposition de seuil corrigés
+- Type : correction
+- Branche : transverse
+- Contexte (anonymisé) : classement de gravité refait par deux agents indépendants sur les cinq fautes de `3cfe4ca`.
+- Constat : 3 fautes graves et 2 mineures, au lieu de 1 et 4 selon la session principale. À qualité égale, la chance
+  de tenir le seuil est d'environ 1 %, non 9 %.
+- Statut : `docs/proposition-seuil-installation.md` corrigé ; seuil de la révision 67 inchangé.
