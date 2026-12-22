@@ -1865,3 +1865,10 @@ Une entrée par cas, au format ci-dessous.
 - Constat : 3 fautes graves et 2 mineures, au lieu de 1 et 4 selon la session principale. À qualité égale, la chance
   de tenir le seuil est d'environ 1 %, non 9 %.
 - Statut : `docs/proposition-seuil-installation.md` corrigé ; seuil de la révision 67 inchangé.
+
+### 2026-12-23 — classement de gravité de `2e09f5a` contrôlé
+- Type : correction
+- Branche : transverse
+- Contexte (anonymisé) : demande de l'utilisateur ; deux agents indépendants, sept réponses, huit passages.
+- Constat : 3 réponses à faute grave et 4 à faute mineure, au lieu de 2 et 5 ; accord complet entre les deux agents.
+- Statut : `docs/proposition-seuil-installation.md` corrigé ; seuil et verdicts publiés inchangés.

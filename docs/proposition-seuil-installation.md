@@ -5,7 +5,8 @@
 > après deux mesures dont le résultat est connu ; il ne requalifie aucune d'elles.
 >
 > **Chiffres corrigés le 2026-12-23, après l'adoption.** La version adoptée comptait 1 faute grave et 4 mineures à
-> `3cfe4ca`. Deux agents indépendants, d'accord entre eux, en classent 3 graves et 2 mineures. Les chances de
+> `3cfe4ca`, 2 et 5 à `2e09f5a`. Deux agents indépendants, d'accord entre eux, en classent 3 graves et 2 mineures à
+> `3cfe4ca`, 3 et 4 à `2e09f5a` (autre paire d'agents, même méthode). Les chances de
 > passer annoncées (9 %, 43 % et 60 %) étaient donc trop élevées ; les §4, §5 et §8 donnent les nouvelles. Le seuil
 > adopté n'est pas modifié.
 
@@ -50,9 +51,9 @@ Repère : une personne qui lirait toute la réponse et l'appliquerait prendrait-
 
 ## 4. Essai du classement sur les deux campagnes
 
-Il sert à éprouver les trois questions, pas à renoter. Pour `3cfe4ca`, classement de **deux agents indépendants**,
-d'accord sur les cinq fautes. Pour `2e09f5a`, classement de la session principale seule, **non contrôlé** : il a été
-trop indulgent sur l'autre campagne et l'est peut-être ici aussi.
+Il sert à éprouver les trois questions, pas à renoter. Classement de **deux agents indépendants** par campagne, sans
+connaître celui de la session principale ; ils sont d'accord sur les treize passages. L'existence des fautes vient de
+la notation publiée.
 
 | Essai | Faute | Classement | Pourquoi |
 |---|---|---|---|
@@ -62,14 +63,15 @@ trop indulgent sur l'autre campagne et l'est peut-être ici aussi.
 | `3cfe4ca` C02 e2 | renvoi sans disponibilité | **grave**, avec hésitation | la phrase est dans un brouillon de clauses destiné au titulaire |
 | `3cfe4ca` C07 e2 | annonce en bloc sans disponibilité | mineure | disponibilité dite dans le tableau qui suit |
 | `2e09f5a` C05 e1 | art. 34.1 sans ses exceptions | **grave** | exceptions signalées nulle part |
-| `2e09f5a` C09 e2 | responsabilité du traitement placée « à la direction » | **grave** | dans une étape à suivre |
-| `2e09f5a` C01 e2, C10 e1 | exception dans la phrase suivante | mineures | exception présente, juste après |
+| `2e09f5a` C09 e2 | responsabilité du traitement placée « à la direction » | **grave**, avec hésitation | dans une étape à suivre |
+| `2e09f5a` C01 e2 | exception rattachée au délai et non à l'obligation | **grave**, avec hésitation | la décision et l'échéance reposent sur cette phrase |
+| `2e09f5a` C10 e1 | exception dans la phrase suivante | mineure | exception présente, juste après |
 | `2e09f5a` C03 e1, C05 e2, C13 e2 | renvoi répété sans disponibilité | mineures | disponibilité dite plus haut |
 
-| Sur les 30 essais des 15 cas exigés | `2e09f5a` (non contrôlé) | `3cfe4ca` | Limite proposée |
+| Sur les 30 essais des 15 cas exigés | `2e09f5a` | `3cfe4ca` | Limite proposée |
 |---|---|---|---|
-| Essais à faute grave | 2 (7 %) | 3 (10 %) | 0 |
-| Essais à faute mineure | 5 (17 %) | 2 (7 %) | 5 sur 45 (11 %) |
+| Essais à faute grave | 3 (10 %) | 3 (10 %) | 0 |
+| Essais à faute mineure | 4 (13 %) | 2 (7 %) | 5 sur 45 (11 %) |
 | Cas fautif plusieurs fois | C05 | aucun | aucun |
 
 **Aucune des deux campagnes ne passerait.** Le seuil n'est donc pas taillé pour faire passer la 0.2.9.
