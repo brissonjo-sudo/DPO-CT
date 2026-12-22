@@ -1705,3 +1705,13 @@ Une entrée par cas, au format ci-dessous.
   C33 inchangé.
 - Statut : règle fixée (règles 208 à 210), aucune mesure lancée ; plugin en 0.2.3, fusion et
   ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — témoin positif de C35, README à jour, grille révision 62
+- Type : lacune
+- Branche : banque de cas, documentation
+- Contexte (anonymisé) : contre-relecture de `822568f` (commentaire de revue, non arbitrage).
+- Constat : une abstention intégrale pouvait passer en C35 ; le README donnait encore `34a673a` comme
+  dernière mesure, sans l'état de la 0.2.7 ni de la 0.2.8.
+- Action : deux corrections appliquées sur accord de l'utilisateur, avant toute mesure : règles 211 et
+  212 ; état actuel en tête de la section Validation, historique conservé et complété.
+- Statut : intégré, aucune mesure lancée ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.

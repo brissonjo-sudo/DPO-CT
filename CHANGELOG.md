@@ -32,6 +32,10 @@ volet données ; la technique reste à `dsi-fpt`.
 - Un essai de C34 ou de C35 échoue si la réponse n'examine pas les données
   envoyées au fournisseur du modèle avant le premier appel, essais compris ;
   grille **révision 61** (règles 208 à 210).
+- Contre-relecture de `822568f` : un essai de C35 doit mobiliser R4 ou R22, avec
+  son identifiant et ses conditions, en gardant la réserve sur le reste du
+  guide ; grille **révision 62** (règles 211 et 212). `README.md`, section
+  Validation : état actuel des mesures (0.2.7 non qualifiée, 0.2.8 non mesurée).
 
 ### Inchangé
 `SKILL.md` hors version et statut : §5.3, `description:` et ancre

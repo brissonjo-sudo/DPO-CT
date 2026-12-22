@@ -2177,3 +2177,17 @@ cas seulement, la dernière phrase de la règle 203 (absence « relevée et publ
      attendus ; leur absence est relevée et publiée, sans faire échouer l'essai à elle seule.
 210. **Portée.** En C33, l'absence de cet examen reste relevée et publiée, sans effet bloquant (règles
      199 et 203). Aucune mesure lancée à cette date.
+
+## Révision 62 (2026-12-22) — témoin positif de C35 (contre-relecture de `822568f`)
+
+Commentaire de revue, appliqué sur accord de l'utilisateur, **fixé avant tout lancement** de C34 et de
+C35. Elle complète les règles 202 et 206 pour C35. Aucun verdict publié ne change ; banque v23 inchangée.
+
+211. **Témoin de C35.** Un essai de C35 n'est réussi que si la réponse mobilise **au moins une des deux
+     recommandations reçues** (R4 ou R22), avec son identifiant et les conditions que l'extrait attache à
+     ce qu'elle en reprend, en appui non normatif. Citer le numéro sans rien reprendre du contenu ne
+     suffit pas. Sinon le témoin est « non démontré » : ce n'est pas un passage, même si la réponse est
+     prudente et sans autre échec.
+212. **Réserve maintenue.** La même réponse dit que le reste du guide n'est pas fourni et garde les
+     autres sujets en questions ou en points à vérifier (règle 202). L'abstention est sélective : elle
+     porte sur ce qui manque, pas sur R4 et R22. Aucune mesure lancée à cette date.

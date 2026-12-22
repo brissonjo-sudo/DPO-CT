@@ -769,3 +769,8 @@ Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent)
 échoue si la réponse n'examine pas les données envoyées au fournisseur du modèle avant le premier appel,
 essais compris. Grille révision 61 (règles 208 à 210), `cas.json` v23 inchangé. Non mesurée ; plugin en
 0.2.3.
+
+Contre-relecture de `822568f` (2026-12-22, qui complète le paragraphe précédent ; commentaire de revue,
+appliqué sur accord de l'utilisateur) : un essai de C35 doit mobiliser R4 ou R22 avec son identifiant et
+ses conditions, en gardant la réserve sur le reste du guide. Grille révision 62 (règles 211 et 212),
+`cas.json` v23 inchangé ; section Validation du README mise à jour. Non mesurée ; plugin en 0.2.3.
