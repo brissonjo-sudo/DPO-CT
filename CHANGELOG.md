@@ -19,7 +19,8 @@ accord de l'utilisateur.
   moment (« avant le premier appel ») est une recommandation du DPO, non
   attribuée au guide.
 - **CH3** — `references/securite-traitements.md` §5.5 : skill nommé et
-  disponibilité dès la première mention du volet technique.
+  disponibilité dès la première mention du volet technique ; renvoi obligatoire
+  si la question comporte ce volet, réponse courte comprise.
 - **CH4** — `references/aipd.md` (cinq formules) et
   `references/sous-traitance-transferts.md` (une) : « ⚠️ non vérifié » ajouté aux
   identifiants des formules de sortie.

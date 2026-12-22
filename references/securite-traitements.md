@@ -120,8 +120,9 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
   (disponibilité à indiquer ; si absent : limite signalée, fond non traité),
   annoncée avant tout volet technique, jamais regroupée en fin de réponse
   (`SKILL.md` §5.4). Dès la **première mention** du volet, réponse courte
-  comprise, la phrase nomme le skill et dit sa disponibilité ; sinon, ne pas
-  y mentionner le volet. Dans une AIPD, `dsi-fpt` **fournit les mesures
+  comprise, la phrase nomme le skill et dit sa disponibilité. Si la question
+  comporte un volet technique, ce renvoi est **obligatoire**, réponse courte
+  comprise. Dans une AIPD, `dsi-fpt` **fournit les mesures
   techniques** ; le DPO **conduit** l'AIPD et évalue la couverture du risque.
   Si `dsi-fpt` n'est pas installé : signaler la limite, ne pas prescrire de
   solution technique.
