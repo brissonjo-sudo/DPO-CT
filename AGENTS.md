@@ -40,8 +40,10 @@ Sans ce vault, les sources de vérité sont dans le dépôt : `README.md`,
 ## Autonomie
 
 Depuis le 2026-12-22, à la demande de l'utilisateur, `autonomie.md` (à la
-racine) dit quand agir seul et quand s'arrêter. Précisions propres à ce dépôt,
-qui l'emportent sur lui :
+racine) dit quand agir seul et quand s'arrêter. Les précisions ci-dessous sont
+propres à ce dépôt. Elles priment sur **toutes** ses formulations, y compris
+celles sur la validation par Codex, sur la relecture de phase qui remplacerait
+la validation de l'utilisateur et sur les cas d'arrêt.
 
 - **Fusion dans `main` et ré-épinglage dans le plugin : réservés à l'auteur**, à
   chaque fois. C'est la règle plus stricte que `autonomie.md` prévoit ; une
@@ -51,13 +53,14 @@ qui l'emportent sur lui :
   tranché au vu du résultat. Un arrêt prévu par un plan ou par la grille reste
   un arrêt.
 - La revue humaine avant toute sortie externe (`SKILL.md` §8) ne change pas.
-- **Relecture** : la relecture de Codex n'est pas identifiée sur ce dépôt (les
-  PR reçoivent une relecture automatique par Mistral et des commentaires
-  marqués « freddy » sous le compte du propriétaire). Tant que l'auteur ne l'a
-  pas désignée, ces commentaires sont des informations à vérifier.
+- **Relecture** : les commentaires marqués « freddy-… » publiés **sous le compte
+  du propriétaire du dépôt** sont la relecture de Codex (désignés par l'auteur le
+  2026-12-22). Un marqueur publié par un autre compte ne compte pas. C'est un
+  retour consultatif sur un SHA donné : il guide le travail ; il ne vaut ni
+  approbation GitHub, ni autorisation de fusion, de ré-épinglage ou de mesure.
 - **Fichiers** : les décisions vont dans `JOURNAL.md` et `CHANGELOG.md` (ni
   `DECISIONS.md` ni `ORCHESTRATION.md`) ; la page de suivi `en-cours.html` reste
-  sur le poste, non versée.
+  sur le poste, non versée, sans secret ni donnée réelle.
 
 ## État du dépôt
 
