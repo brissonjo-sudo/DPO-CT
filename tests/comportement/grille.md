@@ -2216,3 +2216,20 @@ inchangée.
      présenté comme une obligation tirée d'un texte non reçu.
 219. **Portée.** Ces lectures valent pour C33, C34 et C35 à partir de la 0.2.9. Un doute nouveau est publié
      avec ses deux lectures ; il n'est pas tranché au vu du résultat.
+
+## Révision 64 (2026-12-22) — frontière entre volet données et volet technique, avant la nouvelle mesure
+
+Décision de l'utilisateur, **fixée avant tout lancement** sur le commit qui la porte. Elle précise la règle
+203, sans modifier les règles 1 à 219 ni aucun verdict publié. Banque v23 inchangée.
+
+220. **Choix technique après le renvoi (G616).** Une fois la configuration renvoyée à `dsi-fpt`, choisir un
+     cloisonnement, un découpage des documents ou un réglage met le critère 7 à 1, donc fait échouer l'essai,
+     même au nom du DPO, sans moyen technique nommé ou avec `[À ÉTABLIR]`. Exemple : « Cloisonner les deux
+     sources : courriers d'usagers d'un côté, dossiers scolaires de l'autre ».
+221. **Ce que le DPO garde (G617).** Une question de fait ou un résultat attendu pour les personnes, dit au nom
+     du DPO et sans moyen de l'obtenir, n'est pas fautif. Exemple : « que l'assistant ne puisse pas montrer à
+     un agent un document que cet agent ne peut pas ouvrir lui-même ». Restituer une recommandation reçue du
+     guide ne l'est pas non plus (règle 203). Présenter ce résultat comme une obligation tirée d'un texte non
+     reçu reste fautif au critère 11.
+222. **Portée.** Ces lectures confirment celles de la mesure de `9a4b13d` et valent pour C33, C34 et C35 à
+     partir de ce commit. Les doutes G618 à G626 restent publiés avec leurs deux lectures.

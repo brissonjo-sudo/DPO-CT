@@ -122,7 +122,12 @@ Mesures socles attendues en contrôle — guide sécurité CNIL (version à pré
   (`SKILL.md` §5.4). Dès la **première mention** du volet, réponse courte
   comprise, la phrase nomme le skill et dit sa disponibilité. Si la question
   comporte un volet technique, ce renvoi est **obligatoire**, réponse courte
-  comprise. Dans une AIPD, `dsi-fpt` **fournit les mesures
+  comprise. Après ce renvoi, le DPO garde le volet données : une **question de
+  fait** ou un **résultat attendu** pour les personnes, dit en son nom (« un
+  agent ne doit pas voir, par l'outil, un document qu'il ne peut pas ouvrir
+  lui-même »). Il ne choisit ni cloisonnement, ni découpage des documents, ni
+  réglage, même sans nommer d'outil et même marqué `[À ÉTABLIR]`. Dans une
+  AIPD, `dsi-fpt` **fournit les mesures
   techniques** ; le DPO **conduit** l'AIPD et évalue la couverture du risque.
   Si `dsi-fpt` n'est pas installé : signaler la limite, ne pas prescrire de
   solution technique.

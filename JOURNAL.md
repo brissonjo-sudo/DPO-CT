@@ -1756,3 +1756,12 @@ Une entrée par cas, au format ci-dessous.
 - Action proposée : CJ1, dire ce que le DPO garde après le renvoi (`tests/comportement/resultats-9a4b13d-ia.md`) ;
   doutes G616 à G626 publiés.
 - Statut : à traiter ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — frontière technique précisée (CJ1, grille révision 64)
+- Type : décision
+- Branche : securite-traitements, tests/comportement
+- Contexte (anonymisé) : suites de la mesure de `9a4b13d`.
+- Décision : plan approuvé par l'utilisateur. Après le renvoi au skill technique, le DPO pose une question de
+  fait ou fixe un résultat attendu, sans choisir de cloisonnement, de découpage ni de réglage (règles 220 à
+  222, fixées avant tout lancement). `SKILL.md` §5.3 et §5.4 inchangés.
+- Statut : intégré (v0.2.9) ; C33 à C35 à remesurer sur le commit qui porte cette entrée.

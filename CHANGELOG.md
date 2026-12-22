@@ -26,6 +26,9 @@ accord de l'utilisateur.
   identifiants des formules de sortie.
 - **CH5** — `references/analyse-situation.md` §3 : question de fait et point à
   vérifier sur l'art. 22 séparés.
+- **CJ1** (après la mesure de `9a4b13d`) — `references/securite-traitements.md` §5.5 :
+  après le renvoi au skill technique, le DPO pose une question de fait ou fixe un
+  résultat attendu ; il ne choisit ni cloisonnement, ni découpage, ni réglage.
 - `SKILL.md` : version et statut seulement.
 
 ### Inchangé
@@ -35,11 +38,13 @@ accord de l'utilisateur.
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des
 doutes G610 à G615, selon les lectures retenues pour `973ba09`. Aucun verdict publié
 ne change.
+Révision 64 (règles 220 à 222), fixée avant la nouvelle mesure : frontière entre
+résultat attendu et choix technique (G616, G617). Aucun verdict publié ne change.
 
 ### Mesure
 Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;
 ré-épinglage non autorisé (`tests/comportement/resultats-9a4b13d-ia.md`). Banque
-historique non rejouée. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à
+historique non rejouée. CJ1 est postérieure à cette mesure : à remesurer. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à
 l'auteur.
 
 ## [0.2.8] — 2026-12-22

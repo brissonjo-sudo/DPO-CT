@@ -795,3 +795,8 @@ Mesure du volet IA de `9a4b13d` (2026-12-22, v0.2.9, grille révision 63 au lanc
 C35 2/2, un échec à marge faible au critère 7 (C34 e2). Condition de la règle 205 **non remplie**,
 ré-épinglage non autorisé ; banque historique non rejouée. Doutes G616 à G626 publiés ; plugin en 0.2.3
 (`tests/comportement/resultats-9a4b13d-ia.md`).
+
+CJ1 et grille révision 64 (2026-12-22, qui complètent le paragraphe précédent ; plan approuvé par
+l'utilisateur) : `references/securite-traitements.md` §5.5 dit ce que le DPO garde après le renvoi à `dsi-fpt`
+(question de fait ou résultat attendu, aucun choix de cloisonnement, de découpage ni de réglage) ; règles 220 à
+222 fixées avant tout lancement, sans changer aucun verdict publié. À remesurer (C33 à C35). Plugin en 0.2.3.
