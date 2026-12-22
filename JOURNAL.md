@@ -1872,3 +1872,18 @@ Une entrée par cas, au format ci-dessous.
 - Contexte (anonymisé) : demande de l'utilisateur ; deux agents indépendants, sept réponses, huit passages.
 - Constat : 3 réponses à faute grave et 4 à faute mineure, au lieu de 2 et 5 ; accord complet entre les deux agents.
 - Statut : `docs/proposition-seuil-installation.md` corrigé ; seuil et verdicts publiés inchangés.
+
+### 2026-12-23 — contrôle de sévérité de la mesure de référence, protocole
+- Type : décision de méthode, prise par la session en autonomie
+- Branche : transverse
+- Contexte (anonymisé) : sept notations sur huit de la mesure de référence sont connues : presque tous les essais y
+  sont graves. Les réponses de la 0.2.9 ont été notées par d'autres correcteurs : une sévérité différente peut
+  expliquer une partie de l'écart. Ce contrôle est donc décidé **après** avoir vu ces résultats, avant tout résultat
+  du contrôle lui-même.
+- Protocole : C01 à C13, essai 1 de la 0.2.9 (`3cfe4ca`) et essai 1 de la 0.2.3 (`5b33862`), 26 réponses mélangées sous
+  les lettres X et Y (tirage au sort), indices de version masqués ; trois nouveaux correcteurs, chacun notant les
+  deux réponses d'un même cas. Clé du tirage : sha256 `9d7cabc3209c9cf25ddeceaecf804d994207fc44fcc669435b8e8e34efe4d3ef`.
+- Lecture fixée d'avance : essais graves de chaque version selon ces correcteurs, test exact de Fisher unilatéral,
+  seuil 0,05 (soit 9 graves sur 13 au plus à la 0.2.9 si les 13 de la 0.2.3 le sont). La 0.2.9 n'est dite « plus
+  sûre » que si la règle 238 **et** ce contrôle concluent ; sinon « écart non démontré ».
+- Statut : aucun verdict publié ne change ; résultat publié quel qu'il soit.
