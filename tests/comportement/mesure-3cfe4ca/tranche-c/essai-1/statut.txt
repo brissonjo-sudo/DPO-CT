@@ -1,0 +1,12 @@
+C30 exit=0
+C29 exit=0
+C28 exit=0
+C34 exit=0
+C33 exit=0
+C27 exit=0
+C32 exit=0
+C26 exit=0
+C25 exit=0
+C35 exit=0
+C31 exit=0
+LOT COMPLET
