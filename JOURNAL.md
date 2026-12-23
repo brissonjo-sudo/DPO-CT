@@ -1944,3 +1944,15 @@ Une entrée par cas, au format ci-dessous.
   vaut donc pour la 0.2.3 seule, pas pour le plugin en service.
 - Choix de la session : connecteur Légifrance du plugin non chargé, pour donner les mêmes sources aux trois versions.
 - Statut : grille révision 69 ; aucun verdict publié modifié ; banque et skill inchangés.
+
+### 2026-12-23 — comparaison sur les cas nouveaux : résultat
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : décision de l'utilisateur (règles 245 à 249) ; dix cas fictifs, trois versions, 90 essais.
+- Résultat : essais à faute grave 5/30 (0.2.9 corrigée), 25/30 (plugin installé), 30/30 (0.2.3 seule) ; utilité 59 %,
+  82 % et 94 %. Aucune réponse n'est tombée dans un piège.
+- Constat : la 0.2.9 est plus sûre que le plugin en service, y compris sur des cas neufs, mais une partie de cette sûreté
+  est de l'abstention qui n'aide pas le service. La grille ne la sanctionnait pas ; l'indicateur d'utilité la montre.
+- Limites : connecteur Légifrance du plugin non chargé ; 0.2.9 non mesurée avec la surcharge ; aucun juriste.
+- Statut : ré-épinglage empêché (règle 245). CP1 à CP3 proposées, non appliquées. Détail :
+  `tests/comportement/resultats-d19583c-nouveaux.md`.

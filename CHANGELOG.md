@@ -67,6 +67,8 @@ Révision 68 et `cas.json` v24 (2026-12-23) : dix cas nouveaux C36 à C45, hors 
 connaît pas le skill, et six cas en réserve (`tests/comportement/cas-nouveaux-origine.md`).
 Révision 69 (2026-12-23) : conditions de la comparaison sur ces cas, fixées avant le lancement ; une faute grave de la
 version corrigée empêche le ré-épinglage. Le lanceur sait mesurer le plugin installé (`PLUGIN_DIR`), avec trois tests.
+Résultat à `d19583c` (`tests/comportement/resultats-d19583c-nouveaux.md`) : essais à faute grave 5/30, contre 25/30 au
+plugin installé et 30/30 à la 0.2.3 seule ; utilité 59 % contre 82 % et 94 %. **Ré-épinglage empêché** (règle 245).
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

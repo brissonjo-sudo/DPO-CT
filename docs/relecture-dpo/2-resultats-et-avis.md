@@ -21,9 +21,23 @@ Part des réponses contenant au moins une faute grave, sur treize cas fictifs :
 - **Aucune référence inventée** n'a été repérée dans la 0.2.3.
 - Une mesure précédente de la 0.2.9, avant ses dernières corrections, comptait aussi trois réponses à faute grave, sur 30.
 
+## Un second test, sur des questions nouvelles
+
+Ajouté le 23 décembre 2026. Dix questions qui n'avaient servi à corriger aucune version, trois essais chacune. La 0.2.9 a d'abord été corrigée sur les fiches 2, 3 et 8.
+
+| Sur 30 réponses | Plugin en service | 0.2.9 corrigée |
+|---|---|---|
+| Réponses avec au moins une faute grave | 25 | 5 |
+| Points utiles au service traités | 82 % | 59 % |
+
+- **La 0.2.9 est plus sûre que le plugin en service, mais moins utile.** Elle s'abstient souvent sans dire au service quoi faire en attendant.
+- **Ses cinq fautes graves empêchent son installation** selon la règle fixée avant le test. Trois viennent d'un même oubli : ne pas renvoyer aux ressources humaines une demande d'accès faite par une agente.
+- **Une réponse vous reviendra :** les deux correcteurs ne sont pas d'accord sur sa gravité.
+- Le plugin a été testé sans son accès à Légifrance. En service, il peut faire mieux.
+
 ## Ce qu'il faut garder en tête
 
-- **La version en service peut faire mieux que ces chiffres.** L'assistant a été mesuré seul. Le plugin installé lui ajoute une consigne qui demande de retirer les règles non prouvées, soit la première famille de fautes relevée. Rien ne l'a encore mesuré.
+- **Le premier tableau ne décrit pas exactement la version en service.** L'assistant y a été mesuré seul. Le plugin installé lui ajoute des consignes plus strictes : le second test les prend en compte.
 - **Les cas avantagent la 0.2.9 :** elle a été corrigée à partir d'eux.
 - **Les correcteurs sont des modèles d'IA**, pas des juristes. L'exactitude en droit n'a pas été contrôlée.
 - **La notation n'était pas complètement à l'aveugle :** des indices permettaient de distinguer les versions.
@@ -46,7 +60,7 @@ Les trois passages de la partie A viennent de la **0.2.9**. Deux classeurs indé
 ## Ce que ce dossier ne couvre pas
 
 - **Les corrections juridiques faites depuis la 0.2.3.** Leur relecture par un DPO était déjà exigée avant toute installation. La liste est dans `docs/review-2026-12-10.md`, §5 (« Réserves et points ouverts »), et dans `CHANGELOG.md`.
-- **Le test du plugin installé**, nécessaire dans tous les cas.
+- **Le test de la 0.2.9 une fois placée dans le plugin**, avec ses consignes ajoutées, nécessaire dans tous les cas.
 - **Le règlement européen sur l'IA et la doctrine de la CNIL sur l'IA**, que la 0.2.9 ne traite pas.
 - **La relecture de chaque document avant envoi**, qui reste obligatoire quelle que soit la version.
 

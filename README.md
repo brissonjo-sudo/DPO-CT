@@ -97,9 +97,12 @@ de la grille, sans être qualifiée ; limites dans
 `tests/comportement/resultats-5b33862-reference.md`.
 
 Trois défauts relevés à `3cfe4ca` ont ensuite été corrigés (2026-12-23,
-CO1 à CO3) : le commit courant n'est **pas mesuré**. Dix cas nouveaux, C36 à
-C45, servent à comparer cette version, la 0.2.3 seule et le plugin installé
-(grille, révisions 68 et 69).
+CO1 à CO3). Sur dix cas nouveaux (C36 à C45, `d19583c`), les essais à faute
+grave sont 5 sur 30, contre 25 au plugin installé et 30 à la 0.2.3 seule : la
+0.2.9 est plus sûre que l'existant, mais moins utile (59 % des points attendus,
+contre 82 % au plugin). Ses fautes graves empêchent son ré-épinglage ; les cas
+exigés (règle 233) n'ont pas été remesurés
+(`tests/comportement/resultats-d19583c-nouveaux.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

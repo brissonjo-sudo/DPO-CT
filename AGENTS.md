@@ -899,3 +899,10 @@ l'utilisateur) : grille révision 69 (règles 245 à 249), fixée avant tout lan
 corrigé, 0.2.3 seule et plugin installé 1.5.4 ; une faute grave du commit corrigé y empêche le ré-épinglage. Lanceur :
 mode `PLUGIN_DIR`. Rectification : la surcharge du plugin contient un contrat local prioritaire, pas seulement une
 `description` ; la mesure de `5b33862` vaut pour la 0.2.3 seule. Banque v24 et skill inchangés ; plugin en 0.2.3.
+
+Comparaison sur les cas nouveaux (`d19583c`, 2026-12-23, grille révision 69, 90 essais, qui supersède « non mesurées »
+pour C36 à C45 seulement) : essais à faute grave 5/30 à la 0.2.9 corrigée, 25/30 au plugin installé 1.5.4, 30/30 à la
+0.2.3 seule. La 0.2.9 est **plus sûre que le plugin installé** au sens de la règle 249, mais **moins utile** (59 % des
+attentes contre 82 %) ; ses fautes graves (C40 e3, C42 e1, C43 aux trois essais) **empêchent le ré-épinglage** (règle
+245). Règle 233 non mesurée sur ce commit : non qualifiée. CP1 à CP3 et doutes G801 à G806 soumis ; aucune correction ni
+mesure sans décision de l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-d19583c-nouveaux.md`).
