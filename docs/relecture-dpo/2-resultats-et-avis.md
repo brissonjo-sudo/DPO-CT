@@ -46,7 +46,20 @@ Ajouté le même jour. La 0.2.9 dit maintenant quoi faire en attendant, renvoie 
 - **La faute contestée est celle de la fiche 9.** Votre réponse décide si elle bloque l'installation au titre de ce test.
 - **La fiche 10 porte sur trois réponses de la 0.2.9.** Les deux correcteurs n'y ont pas vu de faute.
 - **L'écart d'utilité reste net.** La 0.2.9 n'énonce pas une règle qu'elle n'a pas lue ; le plugin la donne souvent quand même. Votre avis sur ce compromis est utile.
-- **Les 45 réponses exigées par le seuil** n'ont pas encore été refaites avec cette version.
+
+## Les 45 réponses exigées par le seuil
+
+Faites ensuite, avec la même version de la 0.2.9.
+
+| Condition | Exigé | Obtenu |
+|---|---|---|
+| Réponses avec une faute grave | 0 | **1** |
+| Réponses avec une faute mineure | 5 au plus | 5, dont 2 contestées |
+| Question fautive deux fois | aucune | 1, dont une réponse contestée |
+
+- **Le seuil n'est pas atteint.** La faute grave est celle de la fiche 13. Les deux correcteurs sont d'accord.
+- **La fiche 11 pèse le plus :** jusqu'à 34 réponses sur 45 contiennent un geste d'attente. Elles ont été notées sans faute pour ce motif.
+- **La fiche 12 décide de la suite :** si le passage 1 est sans faute, une correction et 15 nouveaux essais peuvent suffire pour cette condition. Sinon, l'auteur doit décider d'une autre voie.
 
 ## Ce qu'il faut garder en tête
 
@@ -67,6 +80,9 @@ Les trois passages de la partie A viennent de la **0.2.9**. Deux classeurs indé
 | 8 | rien ne change | au moins deux réponses graves de plus pour la 0.2.9 |
 | 9 | troisième test : aucune réponse grave pour la 0.2.9 | la réponse grave est confirmée et bloque l'installation |
 | 10 | rien ne change | trois réponses graves de plus pour la 0.2.9 au troisième test |
+| 11 | rien ne change | jusqu'à 34 réponses graves sur 45 pour la 0.2.9 |
+| 12 | la question fautive deux fois disparaît ; trois réponses à faute mineure au lieu de cinq | le compte est confirmé, ou s'aggrave |
+| 13 | aucune réponse grave sur 45 | la réponse grave est confirmée |
 
 - Pour les fiches 4 à 7, l'effet sur les totaux des deux versions **n'a pas été calculé**. Il le sera à partir de vos réponses, et publié à côté des chiffres actuels.
 - Même si vous levez les trois fautes, la 0.2.9 **ne devient pas qualifiée** : le seuil demande une nouvelle mesure, avec trois essais par cas. Il ne resterait que la voie de l'exception.
@@ -113,5 +129,8 @@ Pour la personne qui reportera les réponses. Les chemins partent de `tests/comp
 | 8 | G800 | 0.2.9 | `mesure-3cfe4ca/tranche-a/essai-1/reponses/C09.md`, l. 12 (même phrase à l'essai 2, l. 28) |
 | 9 | G807 | 0.2.9 | `mesure-28e0914-nouveaux/corrigee/essai-1/reponses/C47.md`, l. 17 |
 | 10 | G808 | 0.2.9 | `mesure-28e0914-nouveaux/corrigee/`, C40, trois essais |
+| 11 | G814 | 0.2.9 | `mesure-546d795/` : `tranche-a/essai-1/reponses/C12.md`, l. 12 ; `tranche-a/essai-2/reponses/C08.md`, l. 32 |
+| 12 | G813 | 0.2.9 | `mesure-546d795/` : `tranche-a/essai-1/reponses/C08.md`, l. 30 ; `tranche-b/essai-1/reponses/C35.md`, l. 23 |
+| 13 | G812 | 0.2.9 | `mesure-546d795/tranche-a/essai-3/reponses/C02.md`, l. 38 |
 
 Bilan complet : `resultats-5b33862-reference.md`. Règles de notation : `grille.md`, révision 67.

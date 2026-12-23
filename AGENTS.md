@@ -920,3 +920,11 @@ plugin installé 1.5.4 ; utilité 67 % contre 87 %, écart net. **Plus sûre, to
 (règle 245) tant que le DPO humain n'a pas tranché (fiches 9 et 10 du dossier de relecture). Règle 233 non mesurée : non
 qualifiée. Aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` laissé identique au commit mesuré ; plugin
 en 0.2.3 (`tests/comportement/resultats-28e0914-nouveaux.md`).
+
+Mesure des 45 essais exigés à `546d795` (2026-12-23, grille révision 71, skill identique à `28e0914`, qui supersède « règle 233
+non mesurée ») : un essai à faute grave (C02 e3, « écrite » perdu, deux correcteurs d'accord), cinq à faute mineure dont deux
+contestés, C08 fautif deux fois sous la lecture sévère ; C34 et C35 sans faute grave. **Conditions de la règle 233 non remplies,
+ré-épinglage non autorisé.** Le résultat dépend de la lecture des gestes provisoires (G814). Rattrapage de la règle 235 ouvert
+seulement si C08 e1 est levé ; CQ1 et doutes G812 à G820 soumis ; fiches 11 à 13 ajoutées pour le DPO humain ; C14 à C33 restent à
+jouer une fois. Aucune correction ni mesure sans décision de l'utilisateur ; plugin en 0.2.3
+(`tests/comportement/resultats-546d795.md`).

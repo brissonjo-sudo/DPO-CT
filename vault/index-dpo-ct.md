@@ -48,6 +48,7 @@ Dossier `../assets/` (six modèles de livrables).
 | Cas nouveaux C36 à C45 et réserve : origine et tirage | `../tests/comportement/cas-nouveaux-origine.md` |
 | Comparaison sur les cas nouveaux (fautes graves : 0.2.9 5/30, plugin installé 25/30, 0.2.3 seule 30/30 ; ré-épinglage empêché) | `../tests/comportement/resultats-d19583c-nouveaux.md` |
 | Seconde comparaison (fautes graves : 0.2.9 1/30, contesté, plugin installé 28/30 ; utilité 67 % contre 87 % ; ré-épinglage en attente du DPO humain) | `../tests/comportement/resultats-28e0914-nouveaux.md` |
+| 45 essais exigés sur la 0.2.9 (1 à faute grave, 5 à faute mineure ; seuil non atteint, ré-épinglage non autorisé) | `../tests/comportement/resultats-546d795.md` |
 | Mesure `b365226` (grille révision 2 : 1/12) | `../tests/comportement/resultats-b365226.md` |
 | Mesure isolée `836b87b` (un essai : 5/12) | `../tests/comportement/resultats-836b87b.md` |
 | Mesure isolée `6f93bbe` (v0.2.5, deux essais : stable 4/12) | `../tests/comportement/resultats-6f93bbe.md` |

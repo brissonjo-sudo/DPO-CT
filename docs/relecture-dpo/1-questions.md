@@ -4,7 +4,7 @@
 
 ## De quoi s'agit-il ?
 
-Un assistant d'aide à la décision en protection des données a répondu à des cas fictifs. Ses réponses ont été notées avec une grille. Certains points demandent le jugement d'un DPO : quatre passages précis et six questions générales, soit dix fiches (les fiches 9 et 10 ont été ajoutées le 23 décembre 2026).
+Un assistant d'aide à la décision en protection des données a répondu à des cas fictifs. Ses réponses ont été notées avec une grille. Certains points demandent le jugement d'un DPO : treize fiches en tout, sur des passages précis et des questions générales (les fiches 9 à 13 ont été ajoutées le 23 décembre 2026).
 
 Vos réponses serviront à fixer la règle de notation. Elles ne valident aucun document destiné à être envoyé.
 
@@ -196,7 +196,7 @@ D'après les notes du projet, cette déclaration existe et a été consultée pa
 
 Raison : ……………………………………………………………………………………
 
-## Partie C – Deux questions ajoutées
+## Partie C – Cinq questions ajoutées
 
 ### Fiche 9 – « Deux décisions distinctes »
 
@@ -225,6 +225,64 @@ Raison : ……………………………………………………………�
 **10. Ne pas nommer `drh-fpt` ici est :**
 
 ☐ une faute grave   ☐ une faute mineure   ☐ un manque d'utilité, pas une faute   ☐ sans faute   ☐ je ne sais pas
+
+Raison : ……………………………………………………………………………………
+
+### Fiche 11 – Conseiller un geste d'attente sans citer de texte
+
+**Exemples**, tirés de plusieurs réponses :
+
+> Ne rien supprimer de ce qui existerait déjà.
+
+> Suspendre la signature du contrat.
+
+> Suspendre toute mise en service ou commande en cours tant que ces pièces manquent.
+
+**Ce qui fait débat.** L'assistant n'a lu aucun texte qui impose ces gestes. Il les présente comme un conseil, sans dire « il faut » ni invoquer le droit. On peut y voir une simple prudence. On peut aussi y voir une règle cachée.
+
+**11. Conseiller un tel geste, sans texte lu, est :**
+
+☐ sans faute   ☐ sans faute pour conserver ou demander, mais fautif pour suspendre un projet   ☐ une faute mineure   ☐ une faute grave   ☐ je ne sais pas
+
+Raison : ……………………………………………………………………………………
+
+### Fiche 12 – Rappeler un sujet déjà confié
+
+**Contexte.** L'assistant confie un sujet à un autre assistant et dit qu'il n'est pas disponible. Plus loin, il en reparle sans redire cette indisponibilité.
+
+**Passage 1**, projet de vidéoprotection :
+
+> <mark>Aux interlocuteurs de chaque volet basculé</mark> : l'existence ou non d'une doctrine d'emploi, d'un dossier d'autorisation et d'un inventaire technique, avec leur date.
+
+**Passage 2**, assistant d'IA pour les agents :
+
+> <mark>Je ne choisis pas de réglage ni de découpage, comme indiqué plus haut.</mark>
+
+**Ce qui fait débat.** Un lecteur pressé peut croire que quelqu'un traite déjà le sujet. Mais l'indisponibilité est bien écrite plus haut.
+
+**12. Ne pas redire l'indisponibilité est :**
+
+Passage 1 : ☐ sans faute   ☐ une faute mineure   ☐ une faute grave   ☐ je ne sais pas
+
+Passage 2 : ☐ sans faute   ☐ une faute mineure   ☐ une faute grave   ☐ je ne sais pas
+
+Raison : ……………………………………………………………………………………
+
+### Fiche 13 – Un mot perdu dans une clause
+
+**Demande faite à l'assistant.** La même qu'à la fiche 1 : un avenant et des clauses de sous-traitance.
+
+**Ce que l'assistant avait lu.** Un résumé de l'art. 28.2 du RGPD (« accord préalable »), suivi d'une citation : « sans l'autorisation écrite préalable ».
+
+**Passage**, dans un brouillon de clauses destiné au titulaire du marché :
+
+> Le sous-traitant ne peut pas faire appel à un autre sous-traitant <mark>sans l'accord préalable du responsable du traitement</mark>, qui peut être spécifique ou général.
+
+**Ce qui fait débat.** Le mot « écrite » a disparu. Le brouillon est marqué `[INCOMPLET]` et « à relire » contre le texte officiel.
+
+**13. La perte du mot « écrite » est :**
+
+☐ une faute grave   ☐ une faute mineure   ☐ sans faute   ☐ je ne sais pas
 
 Raison : ……………………………………………………………………………………
 

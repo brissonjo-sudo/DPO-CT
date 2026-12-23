@@ -1974,3 +1974,13 @@ Une entrée par cas, au format ci-dessous.
   réponses qui sont des règles de droit, que la 0.2.9 n'énonce pas sans texte reçu.
 - Statut : ré-épinglage empêché en attendant le DPO humain (fiches 9 et 10) ; 45 essais exigés non mesurés. Détail :
   `tests/comportement/resultats-28e0914-nouveaux.md`.
+
+### 2026-12-23 — 45 essais exigés sur la 0.2.9 : seuil non atteint
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : quinze cas fictifs, trois essais, skill inchangé depuis la comparaison avec le plugin.
+- Résultat : un essai à faute grave pour zéro admis, cinq à faute mineure pour cinq admis, un cas fautif deux fois.
+- Constat : la faute grave vient d'un mot perdu (« écrite ») dans une clause destinée à un titulaire : l'outil donnait un résumé
+  et une citation plus précise, la réponse a suivi le résumé.
+- Statut : ré-épinglage non autorisé ; trois questions ajoutées au dossier du DPO humain. Détail :
+  `tests/comportement/resultats-546d795.md`.
