@@ -45,6 +45,7 @@ Dossier `../assets/` (six modèles de livrables).
 |---|---|
 | Dernière review complète (constats, scores, réserves) | `../docs/review-2026-12-10.md` |
 | Banque de cas et grille de notation | `../tests/comportement/` |
+| Cas nouveaux C36 à C45 et réserve : origine et tirage | `../tests/comportement/cas-nouveaux-origine.md` |
 | Mesure `b365226` (grille révision 2 : 1/12) | `../tests/comportement/resultats-b365226.md` |
 | Mesure isolée `836b87b` (un essai : 5/12) | `../tests/comportement/resultats-836b87b.md` |
 | Mesure isolée `6f93bbe` (v0.2.5, deux essais : stable 4/12) | `../tests/comportement/resultats-6f93bbe.md` |

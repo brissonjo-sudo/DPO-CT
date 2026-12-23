@@ -96,6 +96,10 @@ skill seul, sans la surcharge du plugin) : sur C01 à C13, 39 essais sur 39
 de la grille, sans être qualifiée ; limites dans
 `tests/comportement/resultats-5b33862-reference.md`.
 
+Trois défauts relevés à `3cfe4ca` ont ensuite été corrigés (2026-12-23,
+CO1 à CO3) : le commit courant n'est **pas mesuré**. Dix cas nouveaux, C36 à
+C45, sont prêts mais pas lancés (grille, révision 68).
+
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais
 par cas, révision 21 : taux stable 9/12, banque qualifiée, trois échecs au

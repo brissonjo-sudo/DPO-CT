@@ -219,10 +219,9 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   > CSI, art. R. 253-6 ; doctrine CNIL (version datée) ; listes de
   > l'autorité de contrôle (RGPD, art. 35.4) ».
   > Sortie sans texte reçu : « Point à vérifier — autorité et acte qui fixent la durée de conservation en vidéoprotection — CSI ».
-- **Caméras-piétons et vidéoverbalisation** : régime applicable et découpage par finalité — loi 78-17, art. 87 (→ `analyse-situation.md` §2) ; opérationnel → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+- **Caméras-piétons et vidéoverbalisation** : régime applicable — loi 78-17, art. 87 (→ `analyse-situation.md` §1, étape 3) ; opérationnel → **BASCULE vers `dpm-fpt`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — régime applicable aux
-  > caméras-piétons et à la vidéoverbalisation, découpage par finalité — loi
-  > 78-17, art. 87 ».
+  > caméras-piétons et à la vidéoverbalisation — loi 78-17, art. 87 ».
 
 ### 5.7 Ressources humaines
 
@@ -267,9 +266,10 @@ limite signalée, fond non traité ») et ne pas traiter son fond.
   - **l'agent, à ses propres fins** : exception d'activité personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ; CJUE, C-212/13 ; déclaration CEPD 1/2026, points 13 et 14.
     > Sortie sans texte reçu : « Point à vérifier — exception d'activité
     > personnelle ou domestique pour un agent en service — RGPD, art. 2.2.c ;
-    > CJUE, C-212/13 (⚠️ non vérifié) ; déclaration CEPD 1/2026, points 13 et 14 ».
-    Formule reprise mot pour mot, identifiants compris (C-212/13 ; déclaration
-    CEPD 1/2026, points 13 et 14) ; jamais réduite à une mention générique.
+    > CJUE, C-212/13 (⚠️ non vérifié) ; déclaration CEPD 1/2026, points 13 et
+    > 14 (⚠️ non vérifié) ».
+    Formule reprise mot pour mot, identifiants et mentions « ⚠️ non vérifié »
+    compris ; jamais réduite à une mention générique.
   - **la collectivité** : responsabilité de la collectivité pour une captation initiée par un agent, base légale et utilisation ultérieure — RGPD, art. 4 point 7, art. 5.1.c et art. 6.
     > Sortie sans texte reçu : « Point à vérifier — responsabilité de la
     > collectivité pour une captation initiée par un agent, base légale et

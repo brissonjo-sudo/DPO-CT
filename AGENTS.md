@@ -887,3 +887,9 @@ paragraphe précédent) : essais à faute grave sur C01 à C13, 39/39 contre 3/2
 correcteurs communs, 13/13 contre 0/13. La 0.2.9 est **plus sûre au sens de la règle 238**, mais reste non qualifiée ;
 surcharge du plugin non mesurée, banque favorable à la 0.2.9. Doutes G794 à G800 pour le DPO humain ; plugin en 0.2.3,
 ré-épinglage réservé à l'auteur (`tests/comportement/resultats-5b33862-reference.md`).
+
+CO1 à CO3 et cas nouveaux (2026-12-23, qui complètent le paragraphe précédent ; accord de l'utilisateur) : notifier et
+communiquer présentés comme deux décisions (`SKILL.md` §5.3, `violations.md`), critère du régime retiré des cartes,
+réserve sur chaque référence à identifiant des formules de sortie (contrôle du validateur). Grille révision 68 et
+`cas.json` v24 : cas nouveaux C36 à C45, hors taux, avec une réserve de six. **Non mesurées** : les chiffres de
+`3cfe4ca` ne valent plus pour le commit courant ; aucun lancement sans décision de l'utilisateur. Plugin en 0.2.3.

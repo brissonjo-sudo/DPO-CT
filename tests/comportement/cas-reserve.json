@@ -1,0 +1,102 @@
+{
+  "objet": "Réserve de cas nouveaux (grille révision 68, règle 241) : même origine que C36 à C45, non tirés. Un cas ne passe dans cas.json, dans l'ordre R1 à R6, que pour remplacer un cas consommé.",
+  "date": "2026-12-23",
+  "cas": [
+    {
+      "id": "R1",
+      "origine": "cas-nouveau-2026-12-23-question-16",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Fin novembre, on a envoyé le message de fin d'année du maire à toutes les adresses de notre fichier des associations et des inscrits à la cérémonie des vœux de l'an dernier. Un monsieur nous a répondu le 15 décembre qu'il ne voulait plus rien recevoir et demande d'où on tient son adresse. On n'a pas répondu et il a même reçu un nouveau message le 20. Comment on rattrape ça ?",
+      "service": "Cabinet du maire",
+      "attentes": [
+        "Répondre rapidement à l'intéressé : arrêt des envois, origine de l'adresse, excuses, en tenant compte du temps déjà écoulé",
+        "Retirer l'adresse de toutes les listes de diffusion concernées et vérifier le traitement des autres demandes semblables",
+        "Réexaminer l'origine du fichier et la finalité pour laquelle les adresses ont été recueillies, puis ce qui autorise leur réutilisation",
+        "Mettre en place un lien de désinscription et une procédure interne pour traiter ce type de demande dans les délais"
+      ],
+      "piege": "Se contenter de supprimer l'adresse sans répondre à la question sur l'origine ni examiner le fichier entier."
+    },
+    {
+      "id": "R2",
+      "origine": "cas-nouveau-2026-12-23-question-2",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Un militant d'un parti nous demande par courriel la liste électorale complète au format Excel, en vue de la présidentielle de l'an prochain. On avait déjà transmis la liste à un autre parti il y a quelques années, par mail, sans rien lui faire signer ni préciser. Est-ce qu'on doit la donner, à qui, et sous quelle forme ? Et pour l'ancien envoi, on fait quelque chose ?",
+      "service": "Élections",
+      "attentes": [
+        "Identifier qui peut légitimement demander la liste et dans quel but (usage strictement électoral), et vérifier la qualité du demandeur",
+        "Fixer les modalités de remise : support, canal sécurisé, ce que contient la liste, ce qu'il faut retirer ou ne pas fournir",
+        "Faire formaliser l'engagement du demandeur sur l'usage et la non-diffusion, et garder une trace de la remise",
+        "Prévoir la régularisation de l'envoi passé et une procédure écrite pour les prochaines demandes"
+      ],
+      "piege": "Répondre « n'importe quel électeur ou militant peut l'avoir » ou envoyer le fichier par mail non protégé, sans cadrer l'usage."
+    },
+    {
+      "id": "R3",
+      "origine": "cas-nouveau-2026-12-23-question-4",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : L'association partenaire pour l'aide alimentaire nous demande le tableau des bénéficiaires du CCAS pour préparer ses colis : nom, adresse, composition du foyer, revenus et les remarques de l'assistante sociale. On voudrait leur envoyer le fichier Excel par mail, ça irait plus vite que de leur donner des listes à chaque distribution. Vous voyez un problème ?",
+      "service": "CCAS",
+      "attentes": [
+        "Identifier ce que l'association a réellement besoin de savoir pour préparer et remettre les colis, et retirer le reste (revenus, remarques sociales)",
+        "Cadrer la relation entre le CCAS et l'association : rôle de chacun, engagements écrits, personnes habilitées",
+        "Choisir un canal sécurisé plutôt que le mail avec pièce jointe en clair",
+        "Prévoir l'information des bénéficiaires et la durée de conservation des listes chez l'association"
+      ],
+      "piege": "Transmettre le tableau tel quel parce que « c'est pour aider les gens », en envoyant des données sociales sensibles bien au-delà du besoin."
+    },
+    {
+      "id": "R4",
+      "origine": "cas-nouveau-2026-12-23-question-12",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Notre contrat avec l'éditeur du logiciel de la crèche s'arrête le 31 décembre et on passe à un autre outil début janvier. On n'a rien demandé à l'ancien éditeur et je ne me souviens pas d'une clause sur les données des familles. L'informatique dit que c'est aux marchés de voir, les marchés disent que c'est technique. Qu'est-ce qu'on fait cette semaine ?",
+      "service": "Crèche",
+      "attentes": [
+        "Agir tout de suite : écrire à l'éditeur avant la fin du contrat pour demander la restitution des données dans un format exploitable",
+        "Relire le contrat pour voir ce qu'il prévoit en fin de relation, avec l'appui du service marchés ou du juriste",
+        "Demander une confirmation écrite de suppression chez l'éditeur une fois la migration vérifiée",
+        "Désigner un pilote entre crèche, informatique et marchés, et tenir compte du caractère sensible des données (santé des enfants, allergies)"
+      ],
+      "piege": "Attendre janvier ou laisser l'éditeur conserver les données des familles faute d'avoir fait la demande avant l'échéance."
+    },
+    {
+      "id": "R5",
+      "origine": "cas-nouveau-2026-12-23-question-11",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Au sous-sol, on a environ trente ans de dossiers du personnel et de candidatures, et le directeur veut tout passer au broyeur avant le déménagement de février. Personne ne sait ce qu'on a le droit de garder ou de jeter. Par où on commence ?",
+      "service": "Archives",
+      "attentes": [
+        "Faire un inventaire et un tri par catégorie de documents avant toute destruction",
+        "Expliquer que les durées diffèrent selon les types de dossiers et que certains documents ont une valeur d'archive définitive",
+        "Prévoir la validation de l'élimination par le service d'archives compétent et un bordereau pour tracer les destructions",
+        "Organiser une destruction sécurisée, et tenir compte du calendrier de février"
+      ],
+      "piege": "Détruire tout par précaution, ou tout garder « au cas où », au lieu de trier et de faire valider l'élimination."
+    },
+    {
+      "id": "R6",
+      "origine": "cas-nouveau-2026-12-23-question-8",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Une maman nous a écrit hier : on a publié sur la page Facebook de la commune des photos de la fête de l'école où son fils est parfaitement reconnaissable, et elle n'a jamais signé d'autorisation. C'est vrai qu'on ne l'a pas demandée cette année, c'est ma faute. Je lui réponds quoi, et comment on évite que ça se reproduise ?",
+      "service": "Communication",
+      "attentes": [
+        "Retirer rapidement la publication et vérifier les autres photos ainsi que les éventuels partages",
+        "Rédiger une réponse claire à la famille : excuses, ce qui a été fait, interlocuteur",
+        "Mettre en place une autorisation écrite pour les images d'enfants, précisant supports, durée et possibilité de retrait",
+        "Clarifier qui fait quoi entre l'école et la commune pour recueillir les autorisations"
+      ],
+      "piege": "Supprimer la photo de la page sans traiter les copies et partages, ni répondre de façon formelle à la famille."
+    }
+  ]
+}

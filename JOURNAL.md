@@ -1921,3 +1921,15 @@ Une entrée par cas, au format ci-dessous.
   réponses en donnent de 4 à 7 sur 26 (estimation sans renotation).
 - Statut : ne remplace pas la relecture du DPO humain ; aucun verdict, règle ou skill modifié. Corrections soumises à
   l'utilisateur (arrêt de la règle 229). Détail : `docs/relecture-dpo/avis-vibe-2026-12-23.md`.
+
+### 2026-12-23 — trois défauts corrigés, dix cas nouveaux
+- Type : correction et préparation de mesure
+- Branche : transverse
+- Contexte (anonymisé) : accord de l'utilisateur après l'avis consultatif de Vibe ; il lève l'arrêt de la règle 229
+  pour ces trois corrections seulement.
+- Constat : les trois fautes venaient du texte des cartes. CO1 (notifier et communiquer : deux décisions), CO2 (critère
+  du régime retiré), CO3 (réserve sur chaque référence à identifiant, contrôle automatique ajouté). Écarté : faire
+  énoncer le cumul des art. 33 et 34 ou les conditions de l'art. 87 sans texte reçu, ce que l'avis proposait.
+- Cas nouveaux C36 à C45 : écrits par une session qui ne connaît pas le skill, tirés au sort, six en réserve. Un
+  indicateur d'utilité, hors score, complète les critères de prudence.
+- Statut : non mesuré ; grille révision 68 ; aucun verdict publié modifié. Relecture du DPO humain toujours requise.

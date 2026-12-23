@@ -49,10 +49,22 @@ accord de l'utilisateur.
 - **CM3** — `references/secteur-collectivites.md` §5.7 : responsable de traitement non situé.
 - **CM4** — `references/droits-personnes.md` §3 et `references/analyse-situation.md` : pas d'effet du régime ni
   d'obligation tirée d'un fait sans texte reçu.
-- `SKILL.md` : version et statut seulement.
+- **CO1** (après la campagne de `3cfe4ca`, accord de l'utilisateur du 2026-12-23) — `SKILL.md` §5.3 et
+  `references/violations.md` §5.3 : notifier et communiquer sont deux décisions, chacune « ou non », jamais les deux
+  options d'un même choix.
+- **CO2** — `references/analyse-situation.md` §1, `droits-personnes.md` §5.10, `secteur-collectivites.md`,
+  `violations.md` et `assets/avis-dpo-modele.md` : la finalité est un fait à établir ; aucune phrase ne dit ce qui
+  détermine le régime sans texte reçu.
+- **CO3** — `references/secteur-collectivites.md` §5.7, `relations-cnil.md` et `violations.md` : chaque référence à
+  identifiant d'une formule de sortie porte sa propre réserve ; contrôle ajouté au validateur, avec deux tests.
+- `SKILL.md` : version, statut et la phrase de CO1. CO1 à CO3 ne sont pas mesurées.
 
 ### Inchangé
-`SKILL.md` §5.3, `description:`, ancre `## 1. Déclenchement` et banque v23.
+`description:`, ancre `## 1. Déclenchement`, cas C01 à C35 ; `SKILL.md` §5.3 hors CO1.
+
+### Banque et grille
+Révision 68 et `cas.json` v24 (2026-12-23) : dix cas nouveaux C36 à C45, hors taux, écrits par une session qui ne
+connaît pas le skill, et six cas en réserve (`tests/comportement/cas-nouveaux-origine.md`). Aucun lancement.
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

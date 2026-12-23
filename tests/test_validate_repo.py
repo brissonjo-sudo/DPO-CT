@@ -83,6 +83,23 @@ class ValidateRepoTests(unittest.TestCase):
         (self.root / "tests/comportement/sources/C17-trace-C10-a6c1c50-e1.txt").unlink()
         self.assertTrue(any("fichier source absent" in error for error in self.errors()))
 
+    def test_formule_reference_sans_reserve(self) -> None:
+        """Régression CO3 : une référence voisine marquée ne couvre pas celle qui ne l'est pas."""
+        self.edit("references/secteur-collectivites.md", "    > 14 (⚠️ non vérifié) ».", "    > 14 ».")
+        erreurs = [e for e in self.errors() if "référence sans réserve" in e]
+        self.assertEqual(len(erreurs), 1)
+        self.assertIn("déclaration CEPD 1/2026", erreurs[0])
+
+    def test_formule_double_reference_sans_reserve(self) -> None:
+        path = self.root / "references/aipd.md"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + "\n> Sortie sans texte reçu : « Point à vérifier — objet — RGPD, art. 5 » ;\n"
+            + "> « Point à vérifier — autre objet — CE, 01/01/2020, n° 123456 ».\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(any("n° 123456" in e for e in self.errors()))
+
     def test_futur_skill_reintroduit(self) -> None:
         self.edit("references/securite-traitements.md", "skill `dsi-fpt`", "futur skill DSI")
         self.assertTrue(any("futur" in e for e in self.errors()))

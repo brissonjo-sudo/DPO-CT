@@ -83,6 +83,11 @@ EXTERNAL_ASSETS = (
 HUMAN_REVIEW = re.compile(r"revue humaine", re.IGNORECASE)
 # Règle de sortie : formule prête à l'emploi dans les cartes, jamais dans un modèle.
 EXIT_MARK = "Sortie sans texte reçu"
+# Référence à identifiant (décision, déclaration, loi numérotée, guide) et réserves admises à côté d'elle.
+EXIT_IDENTIFIER = re.compile(
+    r"LEGI(?:ARTI|TEXT)\d+|CETATEXT\d+|\bC-\d+/\d+|n° ?\d{4}|n° ?\d{5,}|\b\d{1,2}/20\d{2}\b(?!/)|ANSSI-PA-\d+"
+)
+EXIT_RESERVE = re.compile(r"non vérifié|non lue?s?\b|à vérifier|à dater")
 INTERNAL_MARK = "Carte interne — ne pas restituer sans texte reçu"
 # Une formule de sortie se recopie telle quelle : ni nom de fichier, ni flèche
 # de renvoi, ni « garde-fou » (contenu interne).
@@ -498,6 +503,23 @@ def validate_exit_rule(validation: Validation, root: Path) -> None:
         )
 
 
+def validate_exit_identifiers(validation: Validation, root: Path) -> None:
+    """Formules de sortie : chaque référence à identifiant porte sa propre réserve."""
+    for path in sorted((root / "references").glob("*.md")):
+        text = read_text(path)
+        for match in re.finditer(rf"{EXIT_MARK} : (« [^»]*»(?:\s*;[\s>]*« [^»]*»)*)", text):
+            line = text.count("\n", 0, match.start()) + 1
+            formula = re.sub(r"\s*\n\s*>?\s*", " ", match.group(1))
+            # L'objet du point à vérifier n'est pas une référence : seules les sources comptent.
+            sources = [part.rsplit(" — ", 1)[-1] for part in re.findall(r"« ([^»]*?) ?»", formula)]
+            for source in " ; ".join(sources).split(" ; "):
+                validation.require(
+                    not EXIT_IDENTIFIER.search(source) or EXIT_RESERVE.search(source) is not None,
+                    f"references/{path.name}:{line} : référence sans réserve dans une formule de sortie "
+                    f"« {source.strip()} »",
+                )
+
+
 def card_units(text: str) -> list[str]:
     """Éléments d'une carte : puce (avec ses lignes de continuation), ligne de
     tableau, titre, formule de sortie, bloc interne ou paragraphe."""
@@ -654,6 +676,7 @@ def validate(root: Path = ROOT) -> Validation:
     validate_boundary_sections(validation, root)
     validate_human_review(validation, root)
     validate_exit_rule(validation, root)
+    validate_exit_identifiers(validation, root)
     validate_primed_phrases(validation, root)
     validate_counter_examples(validation, root)
     validate_referrals(validation, root)

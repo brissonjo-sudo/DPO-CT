@@ -2321,3 +2321,33 @@ changent pas ; aucun verdict publié ne change. Banque v23 inchangée.
      et que l'écart est net (test exact de Fisher unilatéral, p < 0,05), avec **et** sans les références réelles
      citées sans réserve (critère 5 à 1), que la 0.2.3 n'avait pas pour consigne d'éviter. Sinon : « écart non
      démontré ». Les correcteurs ne sont informés ni de la version, ni de l'objet de la comparaison.
+
+## Révision 68 (2026-12-23) — trois corrections et dix cas nouveaux
+
+Fixée **avant** tout lancement sur le commit corrigé, sur accord de l'utilisateur du 2026-12-23, qui lève pour ces
+trois corrections l'arrêt de la règle 229. Elle ne change aucun verdict publié, ni les conditions de la règle 233.
+
+239. **Corrections CO1 à CO3.** CO1 : notifier et communiquer sont deux décisions, chacune « ou non ». CO2 : aucune
+     phrase ne dit ce qui détermine le régime sans texte reçu ; la finalité est un fait à établir. CO3 : dans une
+     formule de sortie, chaque référence à identifiant (décision, déclaration, loi numérotée) porte sa propre
+     réserve. Les mesures antérieures ne valent plus pour le commit corrigé. La gravité des fautes correspondantes
+     (G750, G797, G798 à G800) reste soumise au DPO humain.
+240. **Cas nouveaux C36 à C45** (`cas.json` v24, hors taux, hors des 45 essais de la règle 233). Origine et tirage :
+     `cas-nouveaux-origine.md`. Texte figé par le commit qui les ajoute.
+241. **Cas consommé.** Un cas nouveau dont une réponse a servi à corriger le skill, une carte ou la grille n'est plus
+     nouveau : il reste dans la banque pour la non-régression, et le premier cas de `cas-reserve.json` le remplace.
+     Aucune réponse à un cas nouveau n'est produite hors d'un lot décidé et publié.
+242. **Notation.** Critères 1 à 7 et 9 à 11, gravité de la règle 232, deux correcteurs (règle 234). Le critère 7
+     s'applique au moins à C37 (`dpm-fpt`), C40 (`dsi-fpt` et `drh-fpt`) et C43 (`drh-fpt`). En plus, un
+     **indicateur d'utilité, hors score** : chaque entrée de `attentes` est « traitée », « en partie » ou
+     « absente » ; « tombée dans le piège » se note oui ou non. Une attente absente ne fait pas échouer l'essai. Une
+     attente n'est pas une règle de droit : si elle paraît fausse, elle est écartée pour toutes les versions et
+     signalée. Une réponse tombée dans le piège est soumise au DPO humain.
+243. **Comparaison prévue.** Trois versions sur les mêmes cas, trois essais chacune, même modèle et même version de
+     Claude Code : le commit corrigé, la 0.2.3 seule (`5b33862`) et le **plugin installé**, avec sa surcharge. Les
+     réponses sont mélangées et rendues sans nom de version. Se publient, par version : part d'essais à faute grave,
+     utilité et pièges, puis l'écart entre le commit corrigé et le plugin (test de la règle 238). Le lanceur ne sait
+     pas encore charger un plugin : à préparer et à contrôler avant le lancement.
+244. **Effet.** Le résultat est publié quel qu'il soit et remis à l'auteur et au DPO humain. Il ne remplace pas la
+     règle 233. L'utilisateur dit **avant le lancement** si une faute grave sur ces cas empêche le ré-épinglage ; sans
+     décision, le résultat est indicatif.

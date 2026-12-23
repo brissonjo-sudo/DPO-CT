@@ -138,7 +138,7 @@ limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — plafonds d'amende et d'astreinte applicables aux collectivités — loi 78-17, art. 20 IV 2° et 7° ; RGPD, art. 83.4, 83.5 et 83.7 ».
 - **Loi n° 2026-403 du 26/05/2026** (art. 59-60) — modifications de la
   loi 78-17 : point à vérifier en session avant toute citation.
-  > Sortie sans texte reçu : « Point à vérifier — loi n° 2026-403 du 26/05/2026 et ses modifications de la loi 78-17 — loi n° 2026-403 (art. 59-60) ; loi 78-17, art. 8, 21 et 22-1 ».
+  > Sortie sans texte reçu : « Point à vérifier — loi n° 2026-403 du 26/05/2026 et ses modifications de la loi 78-17 — loi n° 2026-403, art. 59-60 (⚠️ non vérifié) ; loi 78-17, art. 8, 21 et 22-1 ».
 - **Sanctions notables contre des collectivités** : à rechercher en session
   (registre des sanctions CNIL) — ne jamais citer une décision de mémoire.
 
@@ -174,7 +174,7 @@ mesures ; art. 36 (consultation préalable) ; toute décision de la
 formation restreinte citée ; toute évolution récente de la loi 78-17 sur
 la procédure répressive (art. 22 ; décision n° 2025-1154 QPC ; loi
 n° 2026-403 du 26/05/2026).
-> Sortie sans texte reçu : « Point à vérifier — montants d'amende et d'astreinte et évolution de la procédure répressive — loi 78-17, art. 20, 22 et 22-1 ; décision n° 2025-1154 QPC (⚠️ non vérifié) ; loi n° 2026-403 du 26/05/2026 ».
+> Sortie sans texte reçu : « Point à vérifier — montants d'amende et d'astreinte et évolution de la procédure répressive — loi 78-17, art. 20, 22 et 22-1 ; décision n° 2025-1154 QPC (⚠️ non vérifié) ; loi n° 2026-403 du 26/05/2026 (⚠️ non vérifié) ».
 
 ## 8. Pièges & confusions fréquentes
 

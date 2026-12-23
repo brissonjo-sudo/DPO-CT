@@ -128,8 +128,8 @@ recommande (garde-fou §5.2.a du `SKILL.md`).
 - **Responsable de traitement** concerné : commune, CCAS, EPCI, État (état
   civil, élections) ?
   > Sortie sans texte reçu : « Point à vérifier — responsable de traitement concerné — RGPD, art. 4 point 7 et art. 26. » Formule de statut d'un établissement (CCAS, etc.) : seulement si la demande nomme l'établissement.
-- **Régime** : RGPD ou Police-Justice, d'après la seule finalité du
-  traitement ? Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
+- **Régime** : la finalité du traitement est-elle pénale ? Question de fait
+  seule ; ce qui rattache à un régime reste un point à vérifier. Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
   RÉGIME, `SKILL.md` §5.2.b).
   > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) (⚠️ non vérifié) ; art. 31, 33 et 34 RGPD ».
 - **Nature de l'atteinte** : confidentialité / intégrité / disponibilité.
@@ -185,7 +185,7 @@ T0 :
 
 - **Week-ends et jours fériés dans le décompte du délai** — RGPD, art. 33 ;
   règlement (CEE, Euratom) n° 1182/71 ; lignes directrices du CEPD (non lus).
-  > Sortie sans texte reçu : « Point à vérifier — week-ends et jours fériés dans le décompte du délai — RGPD, art. 33 ; règlement (CEE, Euratom) n° 1182/71 ; lignes directrices du CEPD (non lus) ».
+  > Sortie sans texte reçu : « Point à vérifier — week-ends et jours fériés dans le décompte du délai — RGPD, art. 33 ; règlement (CEE, Euratom) n° 1182/71 (non lu) ; lignes directrices du CEPD (non lues) ».
 
 ### 5.3 Seuils de notification et de communication
 - **Seuil de notification à l'autorité de contrôle et documentation des violations** —
@@ -199,9 +199,12 @@ T0 :
   donne renvoie aux cas de l'art. 34.3, restitués juste après, chacun avec sa
   condition. Si l'art. 34.3 n'est pas reçu, l'art. 34.1 reste un point à
   vérifier.
-- **Étape de décision** (notifier, communiquer) : la condition de fond de
-  chaque option **renvoie** aux paragraphes restitués, exceptions comprises,
-  sans les redire en raccourci (« il faut … »).
+- **Étapes de décision** : **deux étapes séparées**, « Notifier ou non
+  l'autorité de contrôle », puis « Communiquer ou non aux personnes ». Dans
+  chacune, l'alternative est entre faire et ne pas faire, jamais entre
+  notifier et communiquer. La condition de fond **renvoie** aux paragraphes
+  restitués, exceptions comprises, sans les redire en raccourci
+  (« il faut … ») ; sans texte reçu, elle renvoie au point à vérifier.
 - **Articulation entre notification à la CNIL et communication aux
   personnes** — RGPD, art. 33 et art. 34.
   > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à l'autorité de contrôle et communication aux personnes — RGPD, art. 33 et art. 34 ».
@@ -263,8 +266,8 @@ T0 :
   art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD.
   > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) (⚠️ non vérifié) ; art. 31, 33 et 34 RGPD ».
 
-Afficher le STOP RÉGIME (`SKILL.md` §5.2.b) ; la ligne de régime dépend de
-la seule finalité du traitement.
+Afficher le STOP RÉGIME (`SKILL.md` §5.2.b) ; la ligne de régime pose la seule
+question de fait de la finalité, sans dire ce qui détermine le régime.
 
 ---
 

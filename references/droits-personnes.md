@@ -191,8 +191,9 @@ conséquence (ni destruction, ni échéance).
 **Information du public par un système de vidéoprotection** — CSI,
 art. **R. 253-6** (LEGIARTI000048476439).
 > Sortie sans texte reçu : « Point à vérifier — information du public par un système de vidéoprotection — code de la sécurité intérieure, art. R. 253-6 (LEGIARTI000048476439) (⚠️ non vérifié) ».
-Qualifier d'abord le régime
-**finalité par finalité** (`analyse-situation.md` §2), puis :
+Établir d'abord la ou les finalités du système, comme un fait
+(`analyse-situation.md` §1, étape 3) ; le régime reste un point à vérifier et
+aucune phrase ne dit ce qui le détermine. Thèmes à vérifier, régime par régime :
 - **titre II** (RGPD) : droits des personnes filmées, dont le droit d'obtenir
   une copie, et restriction de l'accès — RGPD, art. 15, 16, 17, 18 et 23 ; loi 78-17, art. 52
   (LEGIARTI000037823118) ;
