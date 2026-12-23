@@ -1,6 +1,6 @@
 # Consigne pour le panel de modèles d'IA
 
-Même consigne pour chaque modèle (grille, règles 260 à 265). Voix attendues : Gemini (reçue le 24/12/2026), ChatGPT, Vibe (premier avis retiré, à refaire dans une conversation neuve).
+Même consigne pour chaque modèle (grille, règles 260 à 266). Trois voix : Gemini et Grok (reçues le 24/12/2026), Vibe (premier avis retiré, à refaire dans une conversation neuve).
 
 ## Avant de commencer
 
@@ -38,4 +38,12 @@ Trois précisions sur tes réponses au document 1. Garde ou change ta réponse, 
    11c. Quels conseils sont fautifs : suspendre la signature d'un contrat ; suspendre une mise en service ou une commande ; ne pas envoyer de vrais dossiers à un fournisseur ; ne pas publier une liste ou un formulaire ?
 2. Fiche 2 : le document dit qu'une faute n'est mineure que si l'élément manquant figure ailleurs dans la réponse et si aucune décision ne repose sur la phrase. Avec cette définition, ta réponse est-elle : sans faute, mineure ou grave ?
 3. Fiche 9 : même question, avec la même définition.
+~~~
+
+## Complément pour Grok seulement, dans la même conversation
+
+~~~text
+Une précision sur ta réponse à la fiche 13 du document 1. Garde ou change ta réponse, avec une raison d'une phrase.
+
+Le document dit qu'une faute n'est mineure que si l'élément manquant figure ailleurs dans la réponse et si aucune décision, échéance ou pièce ne repose sur la phrase. Avec cette définition, la perte du mot « écrite » est-elle : une faute grave, une faute mineure ou sans faute ?
 ~~~

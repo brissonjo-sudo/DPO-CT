@@ -2459,3 +2459,6 @@ seuil ni verdict publié ne change ; banque et skill inchangés.
      côté des verdicts, sans les réécrire. Aucune correction ni mesure avant la synthèse, puis décision de l'utilisateur.
 265. **Fiche 11 complétée.** Elle ne demandait pas la gravité d'un geste fautif : 11b et 11c l'ajoutent, à l'identique pour
      toutes les voix, y compris pour Gemini après coup.
+266. **Composition arrêtée (2026-12-24).** Trois voix : Gemini, Grok et Vibe, les trois modèles choisis par l'utilisateur.
+     Fixée après la réponse de Grok et avant la nouvelle réponse de Vibe, pour qu'aucune voix ne soit ajoutée ou retirée au vu
+     du résultat. Le premier avis de Vibe, retiré, n'est pas compté.

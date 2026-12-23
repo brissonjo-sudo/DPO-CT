@@ -2001,3 +2001,11 @@ Une entrée par cas, au format ci-dessous.
 - Décision : `docs/relecture-dpo/avis-vibe-2026-12-23.md` est supprimé ; Vibe répond de nouveau selon la consigne du panel
   (règle 261). L'ancien avis n'a pas de voix et n'est plus une référence. Il reste dans l'historique Git.
 - Constat : les corrections CO1 à CO3, déjà faites et mesurées après cet avis, ne sont pas remises en cause.
+
+### 2026-12-24 — avis de Grok, panel arrêté à trois voix
+- Type : avis consultatif (modèle d'IA) et règle de vote
+- Branche : transverse
+- Constat : favorable sous conditions, comme Gemini. Les deux voix s'accordent sur huit fiches ou parties de fiche, dont la 12 : le
+  seuil des 45 essais reste non atteint quelle que soit la troisième voix. Elles divergent notamment sur les fiches 2, 6, 7, 9, 11 et 13.
+- Décision : panel arrêté à Gemini, Grok et Vibe (règle 266), avant la nouvelle réponse de Vibe.
+- Statut : fiche 13 reposée à Grok ; aucun verdict ni skill modifié. Détail : `docs/relecture-dpo/avis-grok-2026-12-24.md`.
