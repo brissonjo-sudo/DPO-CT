@@ -1964,3 +1964,13 @@ Une entrée par cas, au format ci-dessous.
 - Décision de l'utilisateur : corriger, puis refaire la comparaison avec le plugin installé (seuil inchangé).
 - Corrections : CP1 à CP4 (`CHANGELOG.md` [0.2.9]). C36 et C43 consommés, C46 et C47 les remplacent.
 - Statut : à mesurer, règles 250 à 255 de la grille.
+
+### 2026-12-23 — seconde comparaison sur les cas nouveaux : résultat
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : CP1 à CP4, dix cas fictifs dont deux neufs, 0.2.9 contre plugin installé, 60 essais comptés.
+- Résultat : essais à faute grave 1/30 (contesté) contre 28/30 ; utilité 67 % contre 87 %.
+- Constat : les corrections aident là où la demande appelle des gestes ou une échéance ; l'écart qui reste vient surtout des
+  réponses qui sont des règles de droit, que la 0.2.9 n'énonce pas sans texte reçu.
+- Statut : ré-épinglage empêché en attendant le DPO humain (fiches 9 et 10) ; 45 essais exigés non mesurés. Détail :
+  `tests/comportement/resultats-28e0914-nouveaux.md`.

@@ -79,6 +79,8 @@ Résultat à `d19583c` (`tests/comportement/resultats-d19583c-nouveaux.md`) : es
 plugin installé et 30/30 à la 0.2.3 seule ; utilité 59 % contre 82 % et 94 %. **Ré-épinglage empêché** (règle 245).
 Révision 70 et `cas.json` v25 (2026-12-23) : C36 et C43 consommés, C46 et C47 les remplacent ; conditions de la nouvelle
 comparaison avec le plugin installé, fixées avant le lancement.
+Résultat à `28e0914` (`tests/comportement/resultats-28e0914-nouveaux.md`) : essais à faute grave 1/30, contesté, contre 28/30
+au plugin installé ; utilité 67 % contre 87 %. Ré-épinglage empêché tant que le DPO humain n'a pas tranché (règle 245).
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

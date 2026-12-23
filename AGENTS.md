@@ -913,3 +913,10 @@ d'un agent confiée pour partie à `drh-fpt`, échéance sous condition de la da
 §5.11). `cas.json` v25 : C36 et C43 consommés, remplacés par C46 et C47. Règles 250 à 255 fixées avant le lancement : dix
 cas, trois essais, commit corrigé contre plugin installé 1.5.4. Les chiffres de `d19583c` ne valent plus pour le commit
 courant ; seuil inchangé ; plugin en 0.2.3.
+
+Seconde comparaison sur les cas nouveaux (`28e0914`, 2026-12-23, grille révision 70, 60 essais comptés, qui supersède le
+paragraphe précédent sur la mesure) : essais à faute grave 1/30 à la 0.2.9 (C47 e1, contesté entre correcteurs), 28/30 au
+plugin installé 1.5.4 ; utilité 67 % contre 87 %, écart net. **Plus sûre, toujours moins utile** ; **ré-épinglage empêché**
+(règle 245) tant que le DPO humain n'a pas tranché (fiches 9 et 10 du dossier de relecture). Règle 233 non mesurée : non
+qualifiée. Aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` laissé identique au commit mesuré ; plugin
+en 0.2.3 (`tests/comportement/resultats-28e0914-nouveaux.md`).

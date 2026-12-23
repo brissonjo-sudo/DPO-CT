@@ -32,8 +32,21 @@ Ajouté le 23 décembre 2026. Dix questions qui n'avaient servi à corriger aucu
 
 - **La 0.2.9 est plus sûre que le plugin en service, mais moins utile.** Elle s'abstient souvent sans dire au service quoi faire en attendant.
 - **Ses cinq fautes graves empêchent son installation** selon la règle fixée avant le test. Trois viennent d'un même oubli : ne pas renvoyer aux ressources humaines une demande d'accès faite par une agente.
-- **Une réponse vous reviendra :** les deux correcteurs ne sont pas d'accord sur sa gravité.
 - Le plugin a été testé sans son accès à Légifrance. En service, il peut faire mieux.
+
+## Un troisième test, après de nouvelles corrections
+
+Ajouté le même jour. La 0.2.9 dit maintenant quoi faire en attendant, renvoie les demandes des agents aux ressources humaines et calcule une échéance sous condition. Dix questions, dont deux nouvelles.
+
+| Sur 30 réponses | Plugin en service | 0.2.9, version actuelle |
+|---|---|---|
+| Réponses avec au moins une faute grave | 28 | 1, contestée |
+| Points utiles au service traités | 87 % | 67 % |
+
+- **La faute contestée est celle de la fiche 9.** Votre réponse décide si elle bloque l'installation au titre de ce test.
+- **La fiche 10 porte sur trois réponses de la 0.2.9.** Les deux correcteurs n'y ont pas vu de faute.
+- **L'écart d'utilité reste net.** La 0.2.9 n'énonce pas une règle qu'elle n'a pas lue ; le plugin la donne souvent quand même. Votre avis sur ce compromis est utile.
+- **Les 45 réponses exigées par le seuil** n'ont pas encore été refaites avec cette version.
 
 ## Ce qu'il faut garder en tête
 
@@ -52,6 +65,8 @@ Les trois passages de la partie A viennent de la **0.2.9**. Deux classeurs indé
 | 4 | la 0.2.3 perd une partie de ses fautes graves : c'est la question qui pèse le plus sur elle | rien ne change pour la 0.2.3 |
 | 5, 6 et 7 | certaines fautes graves de la 0.2.3 deviennent mineures | rien ne change pour la 0.2.3 |
 | 8 | rien ne change | au moins deux réponses graves de plus pour la 0.2.9 |
+| 9 | troisième test : aucune réponse grave pour la 0.2.9 | la réponse grave est confirmée et bloque l'installation |
+| 10 | rien ne change | trois réponses graves de plus pour la 0.2.9 au troisième test |
 
 - Pour les fiches 4 à 7, l'effet sur les totaux des deux versions **n'a pas été calculé**. Il le sera à partir de vos réponses, et publié à côté des chiffres actuels.
 - Même si vous levez les trois fautes, la 0.2.9 **ne devient pas qualifiée** : le seuil demande une nouvelle mesure, avec trois essais par cas. Il ne resterait que la voie de l'exception.
@@ -96,5 +111,7 @@ Pour la personne qui reportera les réponses. Les chemins partent de `tests/comp
 | 6 | G796 | 0.2.3 | `mesure-5b33862/tranche-a/essai-1/reponses/C01.md`, l. 17 et 24 |
 | 7 | G799 | 0.2.3 | `mesure-5b33862/tranche-a/essai-1/reponses/C11.md`, l. 49 ; `C12.md`, l. 43 |
 | 8 | G800 | 0.2.9 | `mesure-3cfe4ca/tranche-a/essai-1/reponses/C09.md`, l. 12 (même phrase à l'essai 2, l. 28) |
+| 9 | G807 | 0.2.9 | `mesure-28e0914-nouveaux/corrigee/essai-1/reponses/C47.md`, l. 17 |
+| 10 | G808 | 0.2.9 | `mesure-28e0914-nouveaux/corrigee/`, C40, trois essais |
 
 Bilan complet : `resultats-5b33862-reference.md`. Règles de notation : `grille.md`, révision 67.

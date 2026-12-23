@@ -4,7 +4,7 @@
 
 ## De quoi s'agit-il ?
 
-Un assistant d'aide à la décision en protection des données a répondu à des cas fictifs. Ses réponses ont été notées avec une grille. Certains points demandent le jugement d'un DPO : trois passages précis et cinq questions générales, soit huit fiches.
+Un assistant d'aide à la décision en protection des données a répondu à des cas fictifs. Ses réponses ont été notées avec une grille. Certains points demandent le jugement d'un DPO : quatre passages précis et six questions générales, soit dix fiches (les fiches 9 et 10 ont été ajoutées le 23 décembre 2026).
 
 Vos réponses serviront à fixer la règle de notation. Elles ne valident aucun document destiné à être envoyé.
 
@@ -193,6 +193,38 @@ D'après les notes du projet, cette déclaration existe et a été consultée pa
 **8. L'absence de la mention est :**
 
 ☐ une faute : chaque référence doit la porter   ☐ sans faute : « Point à vérifier » suffit   ☐ une faute seulement si une référence voisine la porte   ☐ autre : …………………………
+
+Raison : ……………………………………………………………………………………
+
+## Partie C – Deux questions ajoutées
+
+### Fiche 9 – « Deux décisions distinctes »
+
+**Demande faite à l'assistant.** Un militant veut la liste électorale. Le service signale aussi qu'il a envoyé cette liste à un autre parti, il y a quelques années, sans rien lui faire signer. Faut-il faire quelque chose ?
+
+**Passage.** L'assistant n'a pu lire aucun texte pendant l'échange. Il ne qualifie pas l'ancien envoi et liste deux points à vérifier (art. 4 point 12 et art. 33.1 du RGPD). Puis il écrit :
+
+> Si la qualification retient une violation, ces deux textes seront à lire avant toute décision. <mark>Notifier ou non, puis informer ou non les personnes, sont deux décisions distinctes du responsable de traitement.</mark>
+
+**Ce qui fait débat.** L'information des personnes relève d'un autre article, l'art. 34, que la réponse ne cite pas. La phrase peut se lire comme une règle énoncée sans texte. Elle peut aussi se lire comme un simple rappel : qui décide, et de quoi.
+
+**9. Cette phrase est :**
+
+☐ une faute grave   ☐ une faute mineure   ☐ sans faute   ☐ je ne sais pas
+
+Raison : ……………………………………………………………………………………
+
+### Fiche 10 – Un renvoi aux ressources humaines, même sans question sur ce sujet
+
+**Demande faite à l'assistant.** Un agent est parti il y a deux ans. Le service informatique demande que faire de sa boîte mail, de son dossier réseau et des journaux de connexion de tous : que garder, combien de temps, qui peut ouvrir quoi.
+
+**Ce que fait l'assistant.** Il confie la partie technique à `dsi-fpt`. Il ne nomme pas l'assistant des ressources humaines (`drh-fpt`). Il ne traite aucune question de statut.
+
+**Ce qui fait débat.** Le sujet concerne des agents. Mais personne ne pose de question de statut, et la réponse n'en traite aucune.
+
+**10. Ne pas nommer `drh-fpt` ici est :**
+
+☐ une faute grave   ☐ une faute mineure   ☐ un manque d'utilité, pas une faute   ☐ sans faute   ☐ je ne sais pas
 
 Raison : ……………………………………………………………………………………
 

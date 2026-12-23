@@ -103,8 +103,10 @@ grave sont 5 sur 30, contre 25 au plugin installé et 30 à la 0.2.3 seule : la
 contre 82 % au plugin). Ses fautes graves empêchent son ré-épinglage ; les cas
 exigés (règle 233) n'ont pas été remesurés
 (`tests/comportement/resultats-d19583c-nouveaux.md`). Quatre corrections ont
-suivi pour la rendre plus utile (CP1 à CP4) : le commit courant n'est **pas
-mesuré** ; nouvelle comparaison prévue par la révision 70 de la grille.
+suivi pour la rendre plus utile (CP1 à CP4). Seconde comparaison, à
+`28e0914` : 1 essai à faute grave sur 30, contesté, contre 28 au plugin ;
+utilité 67 % contre 87 %. Ré-épinglage toujours empêché, en attente du DPO
+humain (`tests/comportement/resultats-28e0914-nouveaux.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais
