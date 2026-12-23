@@ -2414,3 +2414,23 @@ verdict publié, ni les conditions des règles 233 et 245. Banque v25.
 255. **Effet et arrêt.** La règle 245 s'applique aux trente essais comptés du commit corrigé. Résultat publié quel qu'il
      soit ; une seule comparaison par commit ; ni correction ni relance ensuite sans décision de l'utilisateur. La règle
      233 n'est pas mesurée ici : aucun résultat de cette comparaison n'autorise à lui seul le ré-épinglage.
+
+## Révision 71 (2026-12-23) — mesure des 45 essais exigés sur la 0.2.9 actuelle
+
+Fixée **avant** le lancement, sur accord de l'utilisateur du 2026-12-23. Critères, seuils de la règle 233 et verdicts
+publiés inchangés ; banque v25 inchangée.
+
+256. **Périmètre.** C01 à C13, C34 et C35, trois essais (45 sessions), sur le SHA de ce commit, dont le skill est
+     identique à celui de `28e0914`. Les règles 232 à 236 s'appliquent. L'accord porte sur ces 45 essais : l'essai unique
+     des autres cas (règle 231) n'est joué qu'en C36 à C47, déjà mesurés à `28e0914` ; pour C14 à C33, il **reste dû**
+     avant toute décision de ré-épinglage.
+257. **Lectures.** Les définitions (a) et (b) de la règle 253 (geste provisoire, échéance calculée) valent aussi ici,
+     car le skill mesuré est le même. Quand elles seules évitent une faute, le correcteur le signale et la lecture
+     contraire est publiée avec son effet sur la règle 233. G638, G750, G794 à G800 et G801 à G811 restent ouverts.
+258. **Lecture du résultat, fixée d'avance.** Un essai est grave, mineur ou sans faute selon la plus sévère des deux
+     notations. Si une condition de la règle 233 n'est remplie que sous une lecture non tranchée, la version n'est pas
+     dite conforme : le résultat est « en attente du DPO humain ». L'écart avec `3cfe4ca` et `5b33862` est publié à titre
+     indicatif, les correcteurs étant différents.
+259. **Effet et arrêt.** Résultat publié quel qu'il soit, une seule mesure pour ce skill. Le blocage de la règle 245
+     (C47 e1, G807) demeure : même conforme, cette mesure n'autorise pas le ré-épinglage tant qu'il n'est pas levé. Ni
+     correction, ni rattrapage de la règle 235, ni relance sans décision de l'utilisateur.

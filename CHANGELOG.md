@@ -81,6 +81,8 @@ Révision 70 et `cas.json` v25 (2026-12-23) : C36 et C43 consommés, C46 et C47 
 comparaison avec le plugin installé, fixées avant le lancement.
 Résultat à `28e0914` (`tests/comportement/resultats-28e0914-nouveaux.md`) : essais à faute grave 1/30, contesté, contre 28/30
 au plugin installé ; utilité 67 % contre 87 %. Ré-épinglage empêché tant que le DPO humain n'a pas tranché (règle 245).
+Grille révision 71 (règles 256 à 259) : mesure des 45 essais exigés, skill inchangé, seuils inchangés, fixée avant le
+lancement.
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des
