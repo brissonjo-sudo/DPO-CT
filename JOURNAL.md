@@ -2009,3 +2009,12 @@ Une entrée par cas, au format ci-dessous.
   seuil des 45 essais reste non atteint quelle que soit la troisième voix. Elles divergent notamment sur les fiches 2, 6, 7, 9, 11 et 13.
 - Décision : panel arrêté à Gemini, Grok et Vibe (règle 266), avant la nouvelle réponse de Vibe.
 - Statut : fiche 13 reposée à Grok ; aucun verdict ni skill modifié. Détail : `docs/relecture-dpo/avis-grok-2026-12-24.md`.
+
+### 2026-12-24 — troisième voix du panel et décompte
+- Type : avis consultatif (modèle d'IA) et synthèse
+- Branche : transverse
+- Constat : avec les trois voix, plus de faute grave certaine sur les 45 essais, mais le seuil reste non atteint (C08 fautif deux
+  fois). Deux voix jugent fautif de conseiller la suspension d'un projet, ce que `SKILL.md` §5.6 demande de faire.
+- Décision : lectures retenues et questions 11b, 11c et 13 reposées une fois aux trois voix (grille, règles 267 et 268).
+- Statut : CQ1 à CQ3 proposées, non appliquées ; aucun verdict ni skill modifié. Détail :
+  `docs/relecture-dpo/synthese-panel-2026-12-24.md`.

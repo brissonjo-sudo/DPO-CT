@@ -941,3 +941,10 @@ Deuxième voix du panel : Grok (2026-12-24, `docs/relecture-dpo/avis-grok-2026-1
 trois voix, Gemini, Grok et Vibe (grille, règle 266) ; Vibe attendu. Accord des deux premières voix sur la fiche 12 : C08 reste
 fautif deux fois, donc **seuil des 45 essais non atteint quelle que soit la troisième voix**. Aucune correction ni mesure avant la
 synthèse ; plugin en 0.2.3.
+
+Trois voix reçues (2026-12-24, grille révision 73, qui supersède « Vibe attendu ») : décompte dans
+`docs/relecture-dpo/synthese-panel-2026-12-24.md`. Fiche 9 sans faute, fiche 13 mineure (2 voix contre 1, reposée), fiche 11 :
+suspendre un projet est fautif, gravité et portée ouvertes (11b, 11c reposées aux trois voix). **Seuil des 45 essais non atteint
+dans tous les cas** (C08 fautif deux fois), rattrapage de la règle 235 non ouvert ; blocage de la règle 245 non levé tant que 11b et
+11c sont ouvertes. Les trois voix sont favorables à une exception sous conditions. CQ1 à CQ3 proposées, non appliquées ; aucune
+mesure sans décision de l'utilisateur ; plugin en 0.2.3.

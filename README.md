@@ -110,7 +110,9 @@ humain (`tests/comportement/resultats-28e0914-nouveaux.md`). Les 45 essais
 exigés, joués ensuite sur le même skill : 1 à faute grave pour 0 admis, seuil
 **non atteint** (`tests/comportement/resultats-546d795.md`). Les doutes de
 notation sont soumis à un panel de modèles d'IA, à la place du DPO humain à ce
-stade (grille révision 72) ; sa relecture est reportée, non supprimée.
+stade (grille révision 72) ; sa relecture est reportée, non supprimée. Avec
+les trois voix reçues, le seuil reste non atteint
+(`docs/relecture-dpo/synthese-panel-2026-12-24.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

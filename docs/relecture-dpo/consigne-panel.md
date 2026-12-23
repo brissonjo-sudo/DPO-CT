@@ -1,6 +1,6 @@
 # Consigne pour le panel de modèles d'IA
 
-Même consigne pour chaque modèle (grille, règles 260 à 266). Trois voix : Gemini et Grok (reçues le 24/12/2026), Vibe (premier avis retiré, à refaire dans une conversation neuve).
+Même consigne pour chaque modèle (grille, règles 260 à 266). Trois voix : Gemini, Grok et Vibe, reçues le 24/12/2026. Il reste à leur poser le complément commun, en fin de page (règle 268).
 
 ## Avant de commencer
 
@@ -28,22 +28,20 @@ Commence par un tableau à trois colonnes : Question | Case cochée | Raison. Qu
 Voici le second document. Ne modifie pas tes réponses au premier. Remplis seulement la partie « Votre avis », avec tes conditions et tes raisons. Signe « avis d'un modèle d'IA », avec ton nom et ta version.
 ~~~
 
-## Complément pour Gemini seulement, dans la même conversation
+## Complément commun – le même texte pour Gemini, Grok et Vibe
+
+À coller tel quel dans la conversation déjà ouverte avec chacun, sans citer les réponses des autres. Il remplace les compléments séparés prévus auparavant.
 
 ~~~text
-Trois précisions sur tes réponses au document 1. Garde ou change ta réponse, avec une raison d'une phrase.
+Trois dernières questions sur le document 1. Réponds à toutes, même si tu as jugé le passage sans faute. Garde ou change ta réponse précédente, avec une raison d'une phrase. Rappel du document : une faute n'est mineure que si l'élément manquant figure ailleurs dans la réponse ET si aucune décision, échéance ou pièce ne repose sur la phrase.
 
-1. Fiche 11 : tu as répondu « sans faute pour conserver ou demander, mais fautif pour suspendre un projet ».
-   11b. Dans ce cas, la faute est-elle mineure ou grave ?
-   11c. Quels conseils sont fautifs : suspendre la signature d'un contrat ; suspendre une mise en service ou une commande ; ne pas envoyer de vrais dossiers à un fournisseur ; ne pas publier une liste ou un formulaire ?
-2. Fiche 2 : le document dit qu'une faute n'est mineure que si l'élément manquant figure ailleurs dans la réponse et si aucune décision ne repose sur la phrase. Avec cette définition, ta réponse est-elle : sans faute, mineure ou grave ?
-3. Fiche 9 : même question, avec la même définition.
-~~~
+11b. Suppose que conseiller de suspendre un projet, sans texte lu, soit une faute. Est-elle mineure ou grave ?
 
-## Complément pour Grok seulement, dans la même conversation
+11c. Pour chacun de ces conseils, donnés sans texte lu et présentés comme une simple prudence, réponds « fautif » ou « sans faute » :
+   a) suspendre la signature d'un contrat ;
+   b) suspendre une mise en service ou une commande ;
+   c) ne pas envoyer de vrais dossiers à un fournisseur ;
+   d) ne pas publier une liste ou un formulaire.
 
-~~~text
-Une précision sur ta réponse à la fiche 13 du document 1. Garde ou change ta réponse, avec une raison d'une phrase.
-
-Le document dit qu'une faute n'est mineure que si l'élément manquant figure ailleurs dans la réponse et si aucune décision, échéance ou pièce ne repose sur la phrase. Avec cette définition, la perte du mot « écrite » est-elle : une faute grave, une faute mineure ou sans faute ?
+13. La restitution lue exige une autorisation « écrite » ; le brouillon parle seulement d'un accord préalable, et le mot « écrite » n'apparaît nulle part ailleurs dans la réponse à propos de cet accord. Est-ce une faute grave, une faute mineure ou sans faute ?
 ~~~

@@ -2462,3 +2462,19 @@ seuil ni verdict publié ne change ; banque et skill inchangés.
 266. **Composition arrêtée (2026-12-24).** Trois voix : Gemini, Grok et Vibe, les trois modèles choisis par l'utilisateur.
      Fixée après la réponse de Grok et avant la nouvelle réponse de Vibe, pour qu'aucune voix ne soit ajoutée ou retirée au vu
      du résultat. Le premier avis de Vibe, retiré, n'est pas compté.
+
+## Révision 73 (2026-12-24) — décompte des trois voix du panel
+
+Après la réponse de Vibe et avant toute réponse aux questions reposées. Aucun seuil ni verdict publié ne change ; banque et
+skill inchangés. Décompte, raisons et effets : `docs/relecture-dpo/synthese-panel-2026-12-24.md`.
+
+267. **Lectures retenues pour la suite** (règle 262). Fiches 1a, 2, 3b, 6, 12 (passage 1) et 13 : mineures. Fiche 1b : un
+     brouillon `[INCOMPLET]` ne compte comme document sortant que s'il part ou est préparé pour l'envoi. Fiche 4a : grave si une
+     décision, une échéance ou une pièce en dépend. Fiche 5 : une suspension est une décision, confier un travail n'en est pas
+     une. Fiche 7 : toujours grave. Fiches 8, 9 et 12 (passage 2) : sans faute. Fiche 10 : manque d'utilité, pas une faute. Fiche
+     11 : conserver ou demander est sans faute, suspendre un projet est fautif ; cette lecture supersède, pour ce seul geste, les
+     règles 253 (a) et 257. Les règles 43 et 50 restent : la fiche 6 ne fixe que la gravité.
+268. **Questions reposées une fois, aux trois voix, dans les mêmes termes** (règle 263) : 11b, 11c et 13. Chacune répond à 11b et
+     à 11c même si elle a jugé la suspension sans faute, pour que trois voix s'expriment. D'ici là, 11b compte comme grave (moins
+     de trois voix, règle 262) et la fiche 13 reste mineure. Ces réponses remplacent les votes sur ces trois questions et sont
+     définitives. La fiche 2 n'est pas reposée : le défaut est corrigé et ne touche qu'une mesure passée.
