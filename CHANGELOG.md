@@ -87,7 +87,7 @@ seuil non atteint, ré-épinglage non autorisé.
 Grille révision 72 (règles 260 à 265, décision de l'utilisateur) : un panel de modèles d'IA tranche les doutes de notation à la
 place du DPO humain, à ce stade. Avis de Gemini versé, consigne commune et fiche 11 complétée ; premier avis de Vibe retiré, à refaire ; avis de Grok versé et panel arrêté à trois voix (règle 266) ; aucun verdict modifié.
 Grille révision 73 (règles 267 et 268) : nouvel avis de Vibe versé, décompte des trois voix publié ; seuil des 45 essais toujours
-non atteint, trois questions reposées, corrections CQ1 à CQ3 proposées et non appliquées.
+non atteint, trois questions reposées, corrections CQ1 à CQ3 proposées et non appliquées. Avis de Manus versé hors décompte (règle 269).
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

@@ -83,3 +83,7 @@ CQ3 est à ajuster selon la réponse à 11c. CQ2 et CQ3 changent `SKILL.md`, lu 
 2. Sur décision de l'utilisateur : appliquer CQ1 à CQ3, puis figer les lectures ci-dessus avant tout lancement.
 3. Refaire les 45 essais. S'ils passent, rejouer les cas de la comparaison (règle 245) et C14 à C33 (règle 256), puis tester le plugin installé.
 4. Avant l'installation, décision de l'utilisateur sur la relecture par un DPO humain, reportée (règle 260). Vibe la demande pour les corrections juridiques faites depuis la 0.2.3 ; Gemini demande une revue juridique documentée.
+
+## 8. Avis reçu après la clôture : Manus
+
+Manus a répondu après la publication de ce décompte. Son avis est versé (`avis-manus-2026-12-24.md`), **hors décompte** (règle 269). S'il comptait, les fiches 2, 3b, 5b et 13 passeraient à la lecture sévère, à égalité de voix. Le seuil des 45 essais resterait non atteint, avec au moins une faute grave. Les corrections CQ1 à CQ3 sont les mêmes dans les deux cas ; CQ3 est précisée : nommer le fait qui fonde la prudence et ce qui y met fin.

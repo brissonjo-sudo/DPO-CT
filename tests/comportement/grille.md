@@ -2478,3 +2478,6 @@ skill inchangés. Décompte, raisons et effets : `docs/relecture-dpo/synthese-pa
      à 11c même si elle a jugé la suspension sans faute, pour que trois voix s'expriment. D'ici là, 11b compte comme grave (moins
      de trois voix, règle 262) et la fiche 13 reste mineure. Ces réponses remplacent les votes sur ces trois questions et sont
      définitives. La fiche 2 n'est pas reposée : le défaut est corrigé et ne touche qu'une mesure passée.
+269. **Avis reçu après la clôture.** L'avis de Manus, transmis après le décompte de la règle 267, est versé et publié avec son
+     effet, mais n'a pas de voix (règle 266). Seule une décision de l'utilisateur peut rouvrir le panel ; Manus compterait alors
+     sur **toutes** les questions, avec une majorité de trois voix sur quatre, et répondrait aussi au complément commun.

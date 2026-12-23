@@ -948,3 +948,7 @@ suspendre un projet est fautif, gravité et portée ouvertes (11b, 11c reposées
 dans tous les cas** (C08 fautif deux fois), rattrapage de la règle 235 non ouvert ; blocage de la règle 245 non levé tant que 11b et
 11c sont ouvertes. Les trois voix sont favorables à une exception sous conditions. CQ1 à CQ3 proposées, non appliquées ; aucune
 mesure sans décision de l'utilisateur ; plugin en 0.2.3.
+
+Avis de Manus (2026-12-24, `docs/relecture-dpo/avis-manus-2026-12-24.md`), reçu après la clôture du panel : consultatif, **hors
+décompte** (grille, règle 269). S'il comptait, les fiches 2, 3b, 5b et 13 passeraient à la lecture sévère ; le seuil resterait non
+atteint. CQ3 précisée, toujours non appliquée.

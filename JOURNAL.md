@@ -2018,3 +2018,11 @@ Une entrée par cas, au format ci-dessous.
 - Décision : lectures retenues et questions 11b, 11c et 13 reposées une fois aux trois voix (grille, règles 267 et 268).
 - Statut : CQ1 à CQ3 proposées, non appliquées ; aucun verdict ni skill modifié. Détail :
   `docs/relecture-dpo/synthese-panel-2026-12-24.md`.
+
+### 2026-12-24 — avis de Manus, reçu après la clôture du panel
+- Type : avis consultatif (modèle d'IA), non arbitrage
+- Branche : transverse
+- Constat : favorable sous conditions, plus sévère que les trois voix (fiches 2, 3b, 5b et 13). Hors décompte (règle 269) ; son effet
+  est publié. Il conforte la fiche 11 et précise CQ3.
+- Non vérifié : textes qu'il dit avoir consultés (Légifrance sans réponse ce jour).
+- Statut : aucun verdict ni skill modifié. Détail : `docs/relecture-dpo/avis-manus-2026-12-24.md`.
