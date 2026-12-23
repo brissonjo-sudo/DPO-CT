@@ -933,5 +933,6 @@ Décision de l'utilisateur (2026-12-24, grille révision 72, qui supersède « D
 pas de saisine d'un DPO à ce stade ; un panel de modèles d'IA (trois voix au moins, une par éditeur, sans Claude) tranche les
 doutes à la majorité, sinon la lecture sévère reste. La relecture du DPO humain de la règle 236 est reportée, non supprimée ; la
 revue humaine avant toute sortie externe ne change pas. Première voix reçue : Gemini (`docs/relecture-dpo/avis-gemini-2026-12-24.md`) ;
-l'avis de Vibe reste consultatif tant qu'il n'est pas refait selon la consigne (`docs/relecture-dpo/consigne-panel.md`). Aucun
+l'avis de Vibe du 2026-12-23 est retiré à la demande de l'utilisateur et sera refait selon la consigne
+(`docs/relecture-dpo/consigne-panel.md`). Aucun
 verdict publié ne change ; aucune correction ni mesure avant la synthèse ; plugin en 0.2.3.

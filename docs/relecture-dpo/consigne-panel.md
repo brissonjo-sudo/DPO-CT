@@ -1,6 +1,6 @@
 # Consigne pour le panel de modèles d'IA
 
-Même consigne pour chaque modèle (grille, règles 260 à 265). Voix attendues : Gemini (reçue le 24/12/2026), ChatGPT, Vibe (à refaire, car il avait lu les deux documents ensemble).
+Même consigne pour chaque modèle (grille, règles 260 à 265). Voix attendues : Gemini (reçue le 24/12/2026), ChatGPT, Vibe (premier avis retiré, à refaire dans une conversation neuve).
 
 ## Avant de commencer
 

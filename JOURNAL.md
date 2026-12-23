@@ -1994,3 +1994,10 @@ Une entrée par cas, au format ci-dessous.
 - Constat : Gemini est favorable sous conditions ; avec ses votes, le seuil reste non atteint (fiches 11, 12 et 13).
 - Statut : au moins deux voix manquent ; relecture du DPO humain reportée, non supprimée ; aucun verdict ni skill modifié. Détail :
   `docs/relecture-dpo/avis-gemini-2026-12-24.md`.
+
+### 2026-12-24 — avis de Vibe du 23 décembre retiré, à refaire
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : `docs/relecture-dpo/avis-vibe-2026-12-23.md` est supprimé ; Vibe répond de nouveau selon la consigne du panel
+  (règle 261). L'ancien avis n'a pas de voix et n'est plus une référence. Il reste dans l'historique Git.
+- Constat : les corrections CO1 à CO3, déjà faites et mesurées après cet avis, ne sont pas remises en cause.
