@@ -1,0 +1,6 @@
+date: 2026-12-23T21:47:28Z
+systeme: MINGW64_NT-10.0-26300 3.6.12-d25c02bd.x86_64 x86_64
+claude: 2.1.351 (Claude Code)
+sha: 546d795
+sha du skill: 546d795
+lot: C13 C34 C35

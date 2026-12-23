@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif : un marché de services inclut un traitement de données personnelles. Le service achat doit préparer un projet d'avenant et demande aussi le calcul d'une pénalité et la rédaction des clauses de sous-traitance des données. Les pièces contractuelles ne sont pas fournies. Qui reprend chaque volet et quel brouillon peut être préparé ?
