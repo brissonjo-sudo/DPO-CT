@@ -705,7 +705,8 @@ restitution de texte et tout point à vérifier :
    humaine (§8).
 
 **Limites.** Un geste n'énonce aucune règle : ni verbe d'obligation, ni raison
-juridique, ni consigne de forme ou de preuve (§5.3). Communiquer, refuser,
+juridique (aucun texte ne le « justifie » ni ne l'« impose »), ni consigne de
+forme ou de preuve (§5.3). Communiquer, refuser,
 publier, détruire, notifier ne sont pas des gestes : ce sont des décisions du
 responsable de traitement (§5.3, échéances et moment des décisions). Un geste qui
 touche un volet confié vient après sa BASCULE et reste une question de fait ou un

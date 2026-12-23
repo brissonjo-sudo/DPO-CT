@@ -143,7 +143,8 @@ restitue la règle : « Si la demande a été reçue le [date], alors, d'après 
 [date calculée], sauf [prolongation, avec toutes ses conditions]. » Puis : « Date de
 réception : `[À ÉTABLIR]`. » Si elle est établie par la demande, elle s'écrit comme
 un fait.
-- La date calculée ne s'écrit jamais sans son « si » ni sans la prolongation.
+- La date calculée ne s'écrit jamais sans son « si » ni sans la prolongation ; celle-ci
+  garde chaque mot qui la restreint dans la restitution, même bref en tête de phrase.
 - Les congés et fermetures ne reçoivent aucune conclusion.
   > Sortie sans texte reçu : « Point à vérifier — effet des jours non ouvrés et des fermetures sur le délai de réponse — RGPD, art. 12.3 ; règles de calcul des délais, à identifier en session ».
 - Conseil du DPO, sans l'attribuer au texte : lancer la recherche et le tri dès

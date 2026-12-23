@@ -2393,7 +2393,9 @@ verdict publié, ni les conditions des règles 233 et 245. Banque v25.
      sont reçus. Elles viennent de la lecture de C36 et de C43, et du constat d'utilité de `d19583c`.
 251. **Cas consommés (règle 241).** C36 et C43 sont remplacés par C46 et C47 (R1 et R2) ; restent R3 à R6. C40 et C42, où
      le commit corrigé avait commis des fautes graves, **restent** dans la comparaison : les retirer l'avantagerait. Des
-     essais de mise au point sont permis sur C36 et C43 seulement, avant le gel du commit ; ils sont signalés.
+     essais de mise au point sont permis sur C36 et C43 seulement, avant le gel du commit ; ils sont signalés : deux par
+     cas à `f2ea9cc`, suivis de deux précisions (mots qui restreignent une prolongation ; geste sans justification
+     juridique).
 252. **Comparaison.** Dix cas (C37 à C42, C44 à C47), deux versions (commit corrigé et plugin installé 1.5.4, figé comme à
      la règle 246), trois essais chacune, sessions neuves pour les deux : 60 sessions. La 0.2.3 seule n'est pas rejouée. En
      plus, C36 et C43 sont joués trois fois sur le commit corrigé et notés à côté de leurs réponses du plugin à
