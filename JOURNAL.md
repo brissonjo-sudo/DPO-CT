@@ -1898,3 +1898,16 @@ Une entrée par cas, au format ci-dessous.
   imparfait.
 - Statut : la 0.2.9 reste non qualifiée ; ré-épinglage réservé à l'auteur. Doutes G794 à G800 pour le DPO humain.
   Détail : `tests/comportement/resultats-5b33862-reference.md`.
+
+### 2026-12-23 — dossier de relecture du DPO humain préparé
+- Type : préparation, sans décision
+- Branche : transverse
+- Contexte (anonymisé) : demande de l'utilisateur ; trois fautes graves de la 0.2.9 (`3cfe4ca`) et doutes G794 à G800.
+- Constat : `docs/relecture-dpo/` contient deux documents. Le premier pose huit fiches (G797 et G798 sont traités avec
+  les passages de C06 et de C02) sans version, total ni lecture retenue : la règle 234 veut que le DPO tranche sans
+  connaître le total. Le second, à ouvrir ensuite, donne les résultats, l'effet des réponses et recueille son avis.
+- Non vérifié : loi 78-17, art. 87, non relu ce jour (Légifrance indisponible) ; règlement n° 1182/71 non lu. RGPD, art.
+  33 et 34 : lus sur cnil.fr, EUR-Lex indisponible.
+- Non inclus : les désaccords entre correcteurs sur la 0.2.3, qui ne changent aucun verdict, et la relecture des
+  corrections juridiques faites depuis la 0.2.3, toujours exigée avant tout ré-épinglage.
+- Statut : en attente des réponses ; aucun verdict, règle ou skill modifié.
