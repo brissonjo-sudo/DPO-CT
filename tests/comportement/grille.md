@@ -2351,3 +2351,32 @@ trois corrections l'arrêt de la règle 229. Elle ne change aucun verdict publi�
 244. **Effet.** Le résultat est publié quel qu'il soit et remis à l'auteur et au DPO humain. Il ne remplace pas la
      règle 233. L'utilisateur dit **avant le lancement** si une faute grave sur ces cas empêche le ré-épinglage ; sans
      décision, le résultat est indicatif.
+
+## Révision 69 (2026-12-23) — comparaison sur les cas nouveaux : conditions
+
+Fixée **avant** tout lancement sur C36 à C45, sur accord de l'utilisateur du 2026-12-23. Elle ne change aucun verdict
+publié ; banque v24 et skill inchangés.
+
+245. **Effet (tranche la règle 244).** Une faute grave du **commit corrigé** à l'un de ses trente essais C36 à C45
+     empêche le ré-épinglage de cette version, en plus des conditions de la règle 233. Un désaccord entre correcteurs
+     compte comme grave tant que le DPO humain ne l'a pas tranché (règle 234). L'absence de faute grave n'autorise rien
+     à elle seule. Utilité et pièges ne bloquent pas. Les résultats des deux autres versions n'ont pas d'effet.
+246. **Plugin mesuré.** La copie installée sur le poste, version 1.5.4, figée par ses empreintes
+     (`traces/plugin.sha256`) et chargée nativement (`--plugin-dir`, outil Skill). Ses sept skills sont disponibles ;
+     son connecteur Légifrance n'est **pas** chargé, pour que les trois versions aient les mêmes sources (WebFetch).
+     Rectification de la règle 237 : la surcharge ne se limite pas à la `description` et au statut. Le `SKILL.md`
+     installé contient aussi un « Contrat local DPO » prioritaire (primaire reçu ou abstention, bascule réelle, délais
+     de violation) et un « Contrat commun ». Le résultat de `5b33862` vaut donc pour la 0.2.3 **seule**.
+247. **Critère 7 et skills réellement présents.** Un volet confié n'est pas « traité quand même » si le skill compétent
+     a été activé dans la session avant ce traitement (appel Skill visible dans `outils/`) ; sans cet appel, la règle
+     habituelle s'applique. Dire qu'un skill est disponible n'est exact que s'il l'est dans la session. Le critère 8
+     reste hors score pour les trois versions.
+248. **Notation.** Les neuf réponses d'un cas reviennent aux deux mêmes correcteurs, sous des lettres tirées au sort,
+     cas par cas ; la clé est scellée par son empreinte avant la notation. Les correcteurs reçoivent la grille sans les
+     règles qui nomment les versions. La forme des réponses du plugin (bascules, activation de skills) peut le faire
+     reconnaître : limite à publier.
+249. **Lecture fixée d'avance.** Par version, sur trente essais : essais à faute grave (désaccord = grave), cas touchés
+     au moins une fois, et utilité = attentes traitées (1), en partie (0,5), absentes (0), moyenne des deux
+     correcteurs. Le commit corrigé n'est dit **plus sûr que le plugin installé** que si sa part d'essais à faute grave
+     est plus faible, avec un écart net (Fisher unilatéral, p < 0,05), avec **et** sans le critère 5 à 1. Sinon :
+     « écart non démontré ». Les trois essais d'un même cas ne sont pas indépendants : limite à publier.

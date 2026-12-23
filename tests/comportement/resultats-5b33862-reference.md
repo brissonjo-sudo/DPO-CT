@@ -85,6 +85,8 @@ C11. Une faute isolée dépend donc du correcteur. Aucun verdict publié ne chan
 1. **Le plugin installé n'est pas ce qui a été mesuré.** Il ajoute à la 0.2.3 une `description` qui demande de retirer
    les règles, délais et références non prouvés, « même avec réserve » : justement la première famille de fautes
    relevée ici. La version en usage peut donc faire mieux que 39/39. Seul un test du plugin le dirait.
+   *Rectification du 2026-12-23 (règle 246) : la surcharge ne se limite pas à la `description`. Elle ajoute au
+   `SKILL.md` un contrat local prioritaire d'environ 140 lignes. Ce résultat vaut pour la 0.2.3 seule.*
 2. **La banque avantage la 0.2.9.** Ses cartes ont été corrigées à partir des échecs sur ces mêmes cas, et une bonne
    part des règles de la grille est postérieure à la 0.2.3. Rien ne mesure l'écart sur des questions nouvelles.
 3. **La notation n'est pas totalement à l'aveugle.** Le nom de dossier `ref023` restait dans des traces de la première

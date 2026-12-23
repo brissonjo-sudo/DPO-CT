@@ -147,6 +147,56 @@ class RunMesureTests(unittest.TestCase):
         self.assertIn("absent au SHA", result.stderr)
         self.assertFalse(journal.exists())
 
+    def plugin_factice(self) -> Path:
+        plugin = self.tmp / "plugin-installe"
+        (plugin / ".claude-plugin").mkdir(parents=True)
+        (plugin / ".claude-plugin" / "plugin.json").write_text('{"name": "essai", "version": "9.9.9"}', encoding="utf-8")
+        (plugin / "skills" / "dpo-ct" / "references").mkdir(parents=True)
+        (plugin / "skills" / "dpo-ct" / "SKILL.md").write_text("surcharge fictive\n", encoding="utf-8")
+        (plugin / "skills" / "dpo-ct" / "references" / "a.md").write_text("carte\n", encoding="utf-8")
+        (plugin / ".mcp.json").write_text("{}", encoding="utf-8")
+        return plugin
+
+    def lancer_plugin(self, plugin: Path, out: Path, **env: str) -> subprocess.CompletedProcess[str]:
+        base = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}", CAS="C01", PLUGIN_DIR=str(plugin))
+        return subprocess.run(
+            ["bash", str(SCRIPT), self.sha, str(out), str(REPO)],
+            capture_output=True, text=True, env=dict(base, **env), timeout=300,
+        )
+
+    def test_plugin_installe(self) -> None:
+        """PLUGIN_DIR : plugin copié et chargé nativement, connecteurs non copiés, empreintes écrites."""
+        out = self.tmp / "essai"
+        result = self.lancer_plugin(self.plugin_factice(), out)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        copie = out / "runs" / "C01"
+        self.assertEqual((copie / "plugin/skills/dpo-ct/SKILL.md").read_text(encoding="utf-8"), "surcharge fictive\n")
+        self.assertFalse((copie / "plugin" / ".mcp.json").exists())
+        self.assertFalse((copie / "skill").exists())
+        self.assertIn("skills/dpo-ct/SKILL.md", (out / "traces" / "plugin.sha256").read_text(encoding="utf-8"))
+        self.assertIn("--plugin-dir ./plugin", (out / "traces" / "C01-commande.txt").read_text(encoding="utf-8"))
+        prompt = (out / "traces" / "C01-prompt.txt").read_text(encoding="utf-8")
+        self.assertIn("collectivite-territoriale:dpo-ct", prompt)
+        self.assertNotIn("Aucun autre skill", prompt)
+        plateforme = (out / "plateforme.txt").read_text(encoding="utf-8")
+        self.assertIn("plugin: essai 9.9.9", plateforme)
+        self.assertNotIn(str(self.tmp), plateforme)
+        self.assertNotIn("sha du skill", plateforme)
+
+    def test_plugin_incomplet_refuse_avant_appel(self) -> None:
+        plugin = self.plugin_factice()
+        (plugin / "skills" / "dpo-ct" / "SKILL.md").unlink()
+        journal = self.tmp / "appels.log"
+        result = self.lancer_plugin(plugin, self.tmp / "essai", CLAUDE_LOG=str(journal))
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("absent de PLUGIN_DIR", result.stderr)
+        self.assertFalse(journal.exists())
+
+    def test_plugin_et_skill_sha_s_excluent(self) -> None:
+        result = self.lancer_plugin(self.plugin_factice(), self.tmp / "essai", SKILL_SHA=self.sha)
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("s'excluent", result.stderr)
+
     def lancer_depot(self, depot: Path, sha: str, out: Path) -> tuple[subprocess.CompletedProcess[str], Path]:
         journal = self.tmp / "appels.log"
         env = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}", CAS="C99", CLAUDE_LOG=str(journal))

@@ -1933,3 +1933,14 @@ Une entrée par cas, au format ci-dessous.
 - Cas nouveaux C36 à C45 : écrits par une session qui ne connaît pas le skill, tirés au sort, six en réserve. Un
   indicateur d'utilité, hors score, complète les critères de prudence.
 - Statut : non mesuré ; grille révision 68 ; aucun verdict publié modifié. Relecture du DPO humain toujours requise.
+
+### 2026-12-23 — comparaison sur les cas nouveaux : conditions fixées avant le lancement
+- Type : décision de l'utilisateur et préparation de mesure
+- Branche : transverse
+- Contexte (anonymisé) : l'utilisateur accepte de lancer 90 essais (C36 à C45, trois versions, trois essais) et qu'une
+  faute grave de la version corrigée empêche son installation.
+- Constat : le lanceur charge le plugin installé (copie figée par empreintes). Erreur rectifiée : la surcharge du plugin
+  n'est pas qu'une `description` ; elle ajoute un contrat local prioritaire d'environ 140 lignes. Le 39/39 de `5b33862`
+  vaut donc pour la 0.2.3 seule, pas pour le plugin en service.
+- Choix de la session : connecteur Légifrance du plugin non chargé, pour donner les mêmes sources aux trois versions.
+- Statut : grille révision 69 ; aucun verdict publié modifié ; banque et skill inchangés.

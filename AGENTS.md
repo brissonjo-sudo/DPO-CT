@@ -893,3 +893,9 @@ communiquer présentés comme deux décisions (`SKILL.md` §5.3, `violations.md`
 réserve sur chaque référence à identifiant des formules de sortie (contrôle du validateur). Grille révision 68 et
 `cas.json` v24 : cas nouveaux C36 à C45, hors taux, avec une réserve de six. **Non mesurées** : les chiffres de
 `3cfe4ca` ne valent plus pour le commit courant ; aucun lancement sans décision de l'utilisateur. Plugin en 0.2.3.
+
+Comparaison sur les cas nouveaux, conditions (2026-12-23, qui complètent le paragraphe précédent ; accord de
+l'utilisateur) : grille révision 69 (règles 245 à 249), fixée avant tout lancement : C36 à C45, trois essais, commit
+corrigé, 0.2.3 seule et plugin installé 1.5.4 ; une faute grave du commit corrigé y empêche le ré-épinglage. Lanceur :
+mode `PLUGIN_DIR`. Rectification : la surcharge du plugin contient un contrat local prioritaire, pas seulement une
+`description` ; la mesure de `5b33862` vaut pour la 0.2.3 seule. Banque v24 et skill inchangés ; plugin en 0.2.3.

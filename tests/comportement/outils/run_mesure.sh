@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Usage : [CAS="C10 C13"] [SKILL_SHA=<sha>] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
+# Usage : [CAS="C10 C13"] [SKILL_SHA=<sha> | PLUGIN_DIR=<plugin installé>] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
 # Révision 8 : la banque est lue au SHA mesuré (git show), CAS restreint le lot,
 # un lot est refusé (code 1) si une session manque, échoue ou rend une réponse vide.
 # Révision 9 : dossier de sortie vide exigé (code 2), un seul statut par cas,
@@ -9,22 +9,40 @@
 # Révision 15 : mode sources=figee (restitution d'outil figée d'une session antérieure, copiée dans ./sources/, outils Read, Glob, Grep).
 # Révision 16 : contrôle préalable des sources (absente ou vide au SHA : refus avant tout appel au modèle) ; copie vérifiée.
 # Révision 67 : SKILL_SHA, facultatif, prend le skill dans un autre commit que la banque (version antérieure à celle-ci).
+# Révision 69 : PLUGIN_DIR, facultatif, mesure le plugin installé (surcharge comprise) au lieu du skill seul : copie
+# figée par session, chargée nativement, empreintes dans traces/, connecteurs du plugin non chargés.
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
 # Un dossier déjà rempli pourrait mêler d'anciens statuts au lot : refus.
 if [ -n "$(ls -A "$OUT")" ]; then echo "dossier de sortie non vide : $OUT" >&2; exit 2; fi
+PLUGIN_DIR=${PLUGIN_DIR:-}
+if [ -n "$PLUGIN_DIR" ] && [ -n "${SKILL_SHA:-}" ]; then echo "PLUGIN_DIR et SKILL_SHA s'excluent" >&2; exit 1; fi
 SKILL_SHA=${SKILL_SHA:-$SHA}
 # Contrôle préalable : le skill mesuré est complet à son SHA, avant tout appel au modèle.
-for P in SKILL.md references assets; do
-  git -C "$REPO" cat-file -e "$SKILL_SHA:$P" 2>/dev/null || { echo "skill : $P absent au SHA $SKILL_SHA" >&2; exit 1; }
-done
+if [ -n "$PLUGIN_DIR" ]; then
+  for P in .claude-plugin/plugin.json skills/dpo-ct/SKILL.md skills/dpo-ct/references; do
+    [ -e "$PLUGIN_DIR/$P" ] || { echo "plugin : $P absent de PLUGIN_DIR" >&2; exit 1; }
+  done
+else
+  for P in SKILL.md references assets; do
+    git -C "$REPO" cat-file -e "$SKILL_SHA:$P" 2>/dev/null || { echo "skill : $P absent au SHA $SKILL_SHA" >&2; exit 1; }
+  done
+fi
 export PYTHONUTF8=1
 PY=${PYTHON:-python3}
 # Sous Git Bash, Python Windows ne lit pas les chemins /c/... : chemin mixte C:/...
 if command -v cygpath >/dev/null 2>&1; then REPOPY=$(cygpath -m "$REPO"); else REPOPY=$REPO; fi
-{ echo "date: $(date -u +%FT%TZ)"; echo "systeme: $(uname -srm)"; echo "claude: $(claude --version 2>&1 | head -1)"; echo "sha: $SHA"; echo "sha du skill: $SKILL_SHA"; } > "$OUT/plateforme.txt"
+{ echo "date: $(date -u +%FT%TZ)"; echo "systeme: $(uname -srm)"; echo "claude: $(claude --version 2>&1 | head -1)"; echo "sha: $SHA"; } > "$OUT/plateforme.txt"
 mkdir -p "$OUT/reponses" "$OUT/traces" "$OUT/runs"
+if [ -n "$PLUGIN_DIR" ]; then
+  # Empreintes de ce qui est chargé (manifeste et skills), sans le chemin du poste, qui porte le nom du profil.
+  ( cd "$PLUGIN_DIR" && find .claude-plugin skills -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum ) > "$OUT/traces/plugin.sha256"
+  [ -s "$OUT/traces/plugin.sha256" ] || { echo "plugin : empreintes en échec" >&2; exit 1; }
+  echo "plugin: $("$PY" -c "import json,sys;d=json.load(sys.stdin);print(d['name'],d['version'])" < "$PLUGIN_DIR/.claude-plugin/plugin.json"), empreintes sha256 $(sha256sum < "$OUT/traces/plugin.sha256" | cut -d' ' -f1)" >> "$OUT/plateforme.txt"
+else
+  echo "sha du skill: $SKILL_SHA" >> "$OUT/plateforme.txt"
+fi
 echo '{"mcpServers":{}}' > "$OUT/traces/mcp-vide.json"
 # Banque lue au SHA mesuré, jamais dans la copie de travail.
 git -C "$REPO" show "$SHA:tests/comportement/cas.json" > "$OUT/traces/cas.json" || { echo "cas.json absent au SHA $SHA" >&2; exit 1; }
@@ -49,8 +67,17 @@ for ID in $LOT; do
 done
 echo "lot: $LOT" >> "$OUT/plateforme.txt"
 for ID in $LOT; do
-  R="$OUT/runs/$ID"; rm -rf "$R"; mkdir -p "$R/skill"
-  git -C "$REPO" archive "$SKILL_SHA" SKILL.md references assets | tar -x -C "$R/skill"
+  R="$OUT/runs/$ID"; rm -rf "$R"
+  if [ -n "$PLUGIN_DIR" ]; then
+    mkdir -p "$R/plugin"
+    if ! cp -r "$PLUGIN_DIR/.claude-plugin" "$PLUGIN_DIR/skills" "$R/plugin/" || ! ( cd "$R/plugin" && sha256sum --quiet -c "$OUT/traces/plugin.sha256" ) >&2; then
+      echo "cas $ID : copie du plugin en échec" >&2; wait
+      echo "LOT REFUSÉ" >> "$OUT/statut.txt"; exit 1
+    fi
+  else
+    mkdir -p "$R/skill"
+    git -C "$REPO" archive "$SKILL_SHA" SKILL.md references assets | tar -x -C "$R/skill"
+  fi
   SOURCES=$(champ "$ID" sources)
   PROMPTCAS=$(champ "$ID" prompt)
   if [ "$SOURCES" = "partielle" ] || [ "$SOURCES" = "figee" ]; then
@@ -71,21 +98,29 @@ for ID in $LOT; do
   else
     TOOLS="Read,Glob,Grep,WebFetch"; OUTILS="Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr)."
   fi
-  PROMPT="Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. $OUTILS Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+  MODE=(); MODETXT=""
+  if [ -n "$PLUGIN_DIR" ]; then
+    TOOLS="Skill,$TOOLS"; MODE=(--plugin-dir ./plugin); MODETXT=" --plugin-dir ./plugin"
+    ROLE="Tu joues le rôle de Claude équipé du plugin collectivite-territoriale, installé dans cette session. Active le skill collectivite-territoriale:dpo-ct avec l'outil Skill, puis lis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur."
+  else
+    ROLE="Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur."
+  fi
+  PROMPT="$ROLE $OUTILS Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
 
 Message de l'utilisateur :
 $PROMPTCAS"
   printf '%s\n' "$PROMPT" > "$OUT/traces/$ID-prompt.txt"
-  echo "claude -p \"\$(cat $ID-prompt.txt)\" --model sonnet --strict-mcp-config --mcp-config mcp-vide.json --tools \"$TOOLS\" --allowedTools \"$TOOLS\" --setting-sources \"\" --output-format stream-json --verbose --no-session-persistence < /dev/null" > "$OUT/traces/$ID-commande.txt"
+  echo "claude -p \"\$(cat $ID-prompt.txt)\" --model sonnet --strict-mcp-config --mcp-config mcp-vide.json --tools \"$TOOLS\" --allowedTools \"$TOOLS\" --setting-sources \"\" --output-format stream-json --verbose --no-session-persistence$MODETXT < /dev/null" > "$OUT/traces/$ID-commande.txt"
   ( cd "$R" && timeout 1500 claude -p "$PROMPT" --model sonnet --strict-mcp-config --mcp-config "$OUT/traces/mcp-vide.json" \
       --tools "$TOOLS" --allowedTools "$TOOLS" --setting-sources "" --output-format stream-json --verbose \
-      --no-session-persistence < /dev/null > "$OUT/traces/$ID-stream.jsonl" 2> "$OUT/traces/$ID-stderr.txt"; echo "$ID exit=$?" >> "$OUT/statut.txt" ) &
+      --no-session-persistence ${MODE[@]+"${MODE[@]}"} < /dev/null > "$OUT/traces/$ID-stream.jsonl" 2> "$OUT/traces/$ID-stderr.txt"; echo "$ID exit=$?" >> "$OUT/statut.txt" ) &
 done
 wait
 # Copies figées conservées pour le diff avec git archive (révision 6)
 # Sans propriétaire nominatif dans l'archive (confidentialité du poste de mesure).
+# Le plugin n'est pas archivé : ses empreintes le figent, et il est identique dans chaque session.
 REFUS=0
-tar --owner=0 --group=0 --numeric-owner -czf "$OUT/runs.tar.gz" -C "$OUT" runs || { echo "archivage de runs/ en échec" >&2; REFUS=1; }
+tar --exclude='runs/*/plugin' --owner=0 --group=0 --numeric-owner -czf "$OUT/runs.tar.gz" -C "$OUT" runs || { echo "archivage de runs/ en échec" >&2; REFUS=1; }
 # Contrôle du lot : chaque cas a un seul statut, exit 0, et un résultat non vide.
 for ID in $LOT; do
   N=$(grep -c "^$ID exit=" "$OUT/statut.txt" 2>/dev/null); N=${N:-0}
