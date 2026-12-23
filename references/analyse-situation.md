@@ -141,7 +141,7 @@ en **conditionnel borné**.
   > Sortie sans texte reçu : « Point à vérifier — point de départ et durée
   > du délai de notification d'une violation à l'autorité de contrôle —
   > RGPD, art. 33.1 ».
-- **Demande d'un administré** (accès, effacement...) → `droits-personnes.md` ; **délai de réponse et son point de départ** — RGPD, art. 12.3.
+- **Demande d'un administré ou d'un agent** (accès, effacement...) → `droits-personnes.md` (agent : §5.11, BASCULE du volet statutaire vers `drh-fpt`, disponibilité à indiquer) ; **délai de réponse et son point de départ** — RGPD, art. 12.3.
   > Sortie sans texte reçu : « Point à vérifier — délai de réponse à une
   > demande d'exercice de droits et son point de départ — RGPD, art. 12.3 ».
 - **Contrôle ou courrier CNIL** → `relations-cnil.md` ; niveau de risque à

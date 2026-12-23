@@ -1956,3 +1956,11 @@ Une entrée par cas, au format ci-dessous.
 - Limites : connecteur Légifrance du plugin non chargé ; 0.2.9 non mesurée avec la surcharge ; aucun juriste.
 - Statut : ré-épinglage empêché (règle 245). CP1 à CP3 proposées, non appliquées. Détail :
   `tests/comportement/resultats-d19583c-nouveaux.md`.
+
+### 2026-12-23 — réponse utile au service : quatre corrections
+- Type : correction du skill et de la mesure
+- Branche : transverse ; droits des personnes
+- Contexte (anonymisé) : comparaison de `d19583c` sur des cas fictifs ; la version corrigée s'abstenait sans aider.
+- Décision de l'utilisateur : corriger, puis refaire la comparaison avec le plugin installé (seuil inchangé).
+- Corrections : CP1 à CP4 (`CHANGELOG.md` [0.2.9]). C36 et C43 consommés, C46 et C47 les remplacent.
+- Statut : à mesurer, règles 250 à 255 de la grille.

@@ -906,3 +906,10 @@ pour C36 à C45 seulement) : essais à faute grave 5/30 à la 0.2.9 corrigée, 2
 attentes contre 82 %) ; ses fautes graves (C40 e3, C42 e1, C43 aux trois essais) **empêchent le ré-épinglage** (règle
 245). Règle 233 non mesurée sur ce commit : non qualifiée. CP1 à CP3 et doutes G801 à G806 soumis ; aucune correction ni
 mesure sans décision de l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-d19583c-nouveaux.md`).
+
+CP1 à CP4 et grille révision 70 (2026-12-23, qui complètent le paragraphe précédent ; accord de l'utilisateur) : réponse
+utile au service même en cas d'abstention (`SKILL.md` §5.6), paragraphes reçus restitués seulement s'ils servent, demande
+d'un agent confiée pour partie à `drh-fpt`, échéance sous condition de la date de réception (`droits-personnes.md` §5.3 et
+§5.11). `cas.json` v25 : C36 et C43 consommés, remplacés par C46 et C47. Règles 250 à 255 fixées avant le lancement : dix
+cas, trois essais, commit corrigé contre plugin installé 1.5.4. Les chiffres de `d19583c` ne valent plus pour le commit
+courant ; seuil inchangé ; plugin en 0.2.3.

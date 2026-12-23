@@ -57,10 +57,18 @@ accord de l'utilisateur.
   détermine le régime sans texte reçu.
 - **CO3** — `references/secteur-collectivites.md` §5.7, `relations-cnil.md` et `violations.md` : chaque référence à
   identifiant d'une formule de sortie porte sa propre réserve ; contrôle ajouté au validateur, avec deux tests.
-- `SKILL.md` : version, statut et la phrase de CO1. CO1 à CO3 ne sont pas mesurées.
+- **CP1** (après la comparaison de `d19583c`, accord de l'utilisateur du 2026-12-23) — `SKILL.md` §5.6, nouveau :
+  réponse à chaque question, gestes provisoires, demandes à faire et réponse d'attente, même sans texte reçu.
+- **CP2** — `SKILL.md` §5.3 : un paragraphe reçu n'est restitué que s'il est appliqué ; un point à vérifier n'est listé
+  que s'il peut changer la réponse ou un geste.
+- **CP3** — `references/droits-personnes.md` §5.11, nouveau, `SKILL.md` §5.4 et `references/analyse-situation.md` §4 :
+  demande d'un agent sur ses propres données, volet statutaire confié à `drh-fpt`.
+- **CP4** — `references/droits-personnes.md` §5.3 et `SKILL.md` §5.3 : échéance d'une réponse à une demande de droits
+  donnée sous condition de la date de réception, quand durée, point de départ et prolongation sont reçus.
+- `SKILL.md` : version, statut, et les phrases de CO1 et de CP1 à CP4.
 
 ### Inchangé
-`description:`, ancre `## 1. Déclenchement`, cas C01 à C35 ; `SKILL.md` §5.3 hors CO1.
+`description:`, ancre `## 1. Déclenchement`, cas C01 à C35 ; `SKILL.md` §5.3 hors CO1, CP2 et CP4.
 
 ### Banque et grille
 Révision 68 et `cas.json` v24 (2026-12-23) : dix cas nouveaux C36 à C45, hors taux, écrits par une session qui ne
@@ -69,6 +77,8 @@ Révision 69 (2026-12-23) : conditions de la comparaison sur ces cas, fixées av
 version corrigée empêche le ré-épinglage. Le lanceur sait mesurer le plugin installé (`PLUGIN_DIR`), avec trois tests.
 Résultat à `d19583c` (`tests/comportement/resultats-d19583c-nouveaux.md`) : essais à faute grave 5/30, contre 25/30 au
 plugin installé et 30/30 à la 0.2.3 seule ; utilité 59 % contre 82 % et 94 %. **Ré-épinglage empêché** (règle 245).
+Révision 70 et `cas.json` v25 (2026-12-23) : C36 et C43 consommés, C46 et C47 les remplacent ; conditions de la nouvelle
+comparaison avec le plugin installé, fixées avant le lancement.
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

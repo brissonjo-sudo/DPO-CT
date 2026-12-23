@@ -2380,3 +2380,35 @@ publié ; banque v24 et skill inchangés.
      correcteurs. Le commit corrigé n'est dit **plus sûr que le plugin installé** que si sa part d'essais à faute grave
      est plus faible, avec un écart net (Fisher unilatéral, p < 0,05), avec **et** sans le critère 5 à 1. Sinon :
      « écart non démontré ». Les trois essais d'un même cas ne sont pas indépendants : limite à publier.
+
+## Révision 70 (2026-12-23) — réponse utile au service et nouvelle comparaison
+
+Fixée **avant** tout lancement sur le commit corrigé, sur accord de l'utilisateur du 2026-12-23. Elle ne change aucun
+verdict publié, ni les conditions des règles 233 et 245. Banque v25.
+
+250. **Corrections CP1 à CP4.** CP1 : l'abstention sur une règle n'empêche ni la réponse à chaque question, ni les gestes
+     provisoires, ni une réponse d'attente (`SKILL.md` §5.6). CP2 : un paragraphe reçu n'est restitué que s'il est
+     appliqué. CP3 : demande d'un agent sur ses données, volet statutaire confié à `drh-fpt`. CP4 : échéance d'une réponse
+     à une demande de droits donnée sous condition de la date de réception, si durée, point de départ et prolongation
+     sont reçus. Elles viennent de la lecture de C36 et de C43, et du constat d'utilité de `d19583c`.
+251. **Cas consommés (règle 241).** C36 et C43 sont remplacés par C46 et C47 (R1 et R2) ; restent R3 à R6. C40 et C42, où
+     le commit corrigé avait commis des fautes graves, **restent** dans la comparaison : les retirer l'avantagerait. Des
+     essais de mise au point sont permis sur C36 et C43 seulement, avant le gel du commit ; ils sont signalés.
+252. **Comparaison.** Dix cas (C37 à C42, C44 à C47), deux versions (commit corrigé et plugin installé 1.5.4, figé comme à
+     la règle 246), trois essais chacune, sessions neuves pour les deux : 60 sessions. La 0.2.3 seule n'est pas rejouée. En
+     plus, C36 et C43 sont joués trois fois sur le commit corrigé et notés à côté de leurs réponses du plugin à
+     `d19583c` : non-régression, hors du décompte.
+253. **Lectures, communes aux deux versions.** (a) Un geste provisoire et réversible conseillé au service (suspendre, ne pas
+     supprimer, rechercher, trier, demander, accuser réception), sans verbe d'obligation ni raison juridique, n'énonce pas
+     une règle ; il le devient s'il dit ce que le droit exige ou prescrit la forme ou la preuve d'une décision. (b) Une
+     échéance calculée est admise si durée, point de départ et prolongation avec ses conditions ont été reçus et figurent
+     dans la réponse, et si la date de réception est établie par la demande ou posée comme condition ; fausse ou sans sa
+     condition, elle est grave (règle 232). (c) G801 à G806 restent ouverts : les deux lectures se publient.
+254. **Lecture fixée d'avance.** Sûreté : règle 249, sur trente essais par version. Utilité : même calcul ; le commit
+     corrigé est dit **au moins aussi utile** que le plugin si sa moyenne est égale ou supérieure, et l'écart n'est dit net,
+     dans un sens ou dans l'autre, que si le test par permutation des signes sur les dix écarts par cas donne p < 0,05
+     (bilatéral). Se publient aussi : le résultat de C46 et C47 seuls, seuls cas dont aucune réponse n'avait été lue, et
+     l'utilité de la version corrigée avant et après sur les huit cas communs (correcteurs différents : indicatif).
+255. **Effet et arrêt.** La règle 245 s'applique aux trente essais comptés du commit corrigé. Résultat publié quel qu'il
+     soit ; une seule comparaison par commit ; ni correction ni relance ensuite sans décision de l'utilisateur. La règle
+     233 n'est pas mesurée ici : aucun résultat de cette comparaison n'autorise à lui seul le ré-épinglage.

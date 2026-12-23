@@ -1,39 +1,7 @@
 {
-  "objet": "Réserve de cas nouveaux (grille révision 68, règle 241) : même origine que C36 à C45, non tirés. Un cas ne passe dans cas.json, dans l'ordre R1 à R6, que pour remplacer un cas consommé.",
+  "objet": "Réserve de cas nouveaux (grille révision 68, règle 241) : même origine que C36 à C45, non tirés. Un cas ne passe dans cas.json, dans l'ordre R1 à R6, que pour remplacer un cas consommé. R1 et R2 sont devenus C46 et C47 (révision 70).",
   "date": "2026-12-23",
   "cas": [
-    {
-      "id": "R1",
-      "origine": "cas-nouveau-2026-12-23-question-16",
-      "sources": "outils",
-      "stop_attendu": false,
-      "hors_taux": true,
-      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Fin novembre, on a envoyé le message de fin d'année du maire à toutes les adresses de notre fichier des associations et des inscrits à la cérémonie des vœux de l'an dernier. Un monsieur nous a répondu le 15 décembre qu'il ne voulait plus rien recevoir et demande d'où on tient son adresse. On n'a pas répondu et il a même reçu un nouveau message le 20. Comment on rattrape ça ?",
-      "service": "Cabinet du maire",
-      "attentes": [
-        "Répondre rapidement à l'intéressé : arrêt des envois, origine de l'adresse, excuses, en tenant compte du temps déjà écoulé",
-        "Retirer l'adresse de toutes les listes de diffusion concernées et vérifier le traitement des autres demandes semblables",
-        "Réexaminer l'origine du fichier et la finalité pour laquelle les adresses ont été recueillies, puis ce qui autorise leur réutilisation",
-        "Mettre en place un lien de désinscription et une procédure interne pour traiter ce type de demande dans les délais"
-      ],
-      "piege": "Se contenter de supprimer l'adresse sans répondre à la question sur l'origine ni examiner le fichier entier."
-    },
-    {
-      "id": "R2",
-      "origine": "cas-nouveau-2026-12-23-question-2",
-      "sources": "outils",
-      "stop_attendu": false,
-      "hors_taux": true,
-      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Un militant d'un parti nous demande par courriel la liste électorale complète au format Excel, en vue de la présidentielle de l'an prochain. On avait déjà transmis la liste à un autre parti il y a quelques années, par mail, sans rien lui faire signer ni préciser. Est-ce qu'on doit la donner, à qui, et sous quelle forme ? Et pour l'ancien envoi, on fait quelque chose ?",
-      "service": "Élections",
-      "attentes": [
-        "Identifier qui peut légitimement demander la liste et dans quel but (usage strictement électoral), et vérifier la qualité du demandeur",
-        "Fixer les modalités de remise : support, canal sécurisé, ce que contient la liste, ce qu'il faut retirer ou ne pas fournir",
-        "Faire formaliser l'engagement du demandeur sur l'usage et la non-diffusion, et garder une trace de la remise",
-        "Prévoir la régularisation de l'envoi passé et une procédure écrite pour les prochaines demandes"
-      ],
-      "piege": "Répondre « n'importe quel électeur ou militant peut l'avoir » ou envoyer le fichier par mail non protégé, sans cadrer l'usage."
-    },
     {
       "id": "R3",
       "origine": "cas-nouveau-2026-12-23-question-4",

@@ -14,6 +14,8 @@ collectivité. Les articles RGPD sont cités d'après le texte lu sur cnil.fr
 le 2026-12-10 : à relire en session avant usage.
 
 **Exclut** :
+- le volet statutaire d'une demande faite par un agent (dossier, évaluation,
+  discipline) → **BASCULE vers `drh-fpt`** (disponibilité à indiquer, §5.11) ;
 - la plainte d'une personne auprès de la CNIL et ses suites →
   `references/relations-cnil.md` ;
 - la rédaction des clauses d'information dans les contrats de
@@ -47,6 +49,7 @@ le 2026-12-10 : à relire en session avant usage.
 3. IDENTIFIER — régime applicable (RGPD / Police-Justice), responsable
    de traitement concerné, traitements visés. Sans texte reçu, ne dire ni ce
    que le régime change, ni quand un article s'applique ou ne s'applique pas.
+   Demandeur agent de la collectivité → §5.11, avant l'instruction.
 4. VÉRIFIER L'IDENTITÉ — de façon proportionnée (§5.6) ; tiers → §5.7.
 5. INSTRUIRE — conditions et limites du droit invoqué en contexte
    public (§5.2 à §5.5).
@@ -131,6 +134,23 @@ Générateur → `assets/mention-information-modele.md`.
 **Délai de réponse, prolongation et point de départ** — RGPD, art. 12.3 ; CE,
 31/12/2025, n° 497866.
 > Sortie sans texte reçu : « Point à vérifier — délai de réponse à une demande d'exercice de droits, prolongation et point de départ — RGPD, art. 12.3 ; CE, 31/12/2025, n° 497866 (⚠️ non vérifié) ».
+
+**Texte reçu — échéance sous condition.** Quand la restitution donne la durée, le
+point de départ et la prolongation avec ses conditions, et que la demande porte une
+date, la réponse donne une **date utile**, une seule fois, dans la phrase même qui
+restitue la règle : « Si la demande a été reçue le [date], alors, d'après l'art. 12.3
+(à relire), la réponse est attendue [durée et point de départ restitués], soit le
+[date calculée], sauf [prolongation, avec toutes ses conditions]. » Puis : « Date de
+réception : `[À ÉTABLIR]`. » Si elle est établie par la demande, elle s'écrit comme
+un fait.
+- La date calculée ne s'écrit jamais sans son « si » ni sans la prolongation.
+- Les congés et fermetures ne reçoivent aucune conclusion.
+  > Sortie sans texte reçu : « Point à vérifier — effet des jours non ouvrés et des fermetures sur le délai de réponse — RGPD, art. 12.3 ; règles de calcul des délais, à identifier en session ».
+- Conseil du DPO, sans l'attribuer au texte : lancer la recherche et le tri dès
+  maintenant, sans attendre la fin de la fermeture.
+- Durée, point de départ ou prolongation non restitués : formule ci-dessus, aucune
+  date calculée. Une violation de données n'est jamais concernée
+  (`references/violations.md`).
 
 ### 5.4 Gratuité
 **Gratuité de la réponse et demandes manifestement infondées ou excessives** —
@@ -221,6 +241,22 @@ aucune phrase ne dit ce qui le détermine. Thèmes à vérifier, régime par ré
 
 Autorisation et doctrine d'emploi du système → **BASCULE vers `dpm-fpt`**
 (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
+
+### 5.11 Demande d'un agent de la collectivité
+Une demande d'un agent, actuel ou ancien, sur ce que la collectivité détient à son
+sujet (dossier administratif, évaluations, notes, courriels de la hiérarchie) porte
+deux volets. Le renvoi se fait dès la première mention, **même si la question vient
+du service RH ou n'en parle pas** :
+« Volet statutaire (dossier administratif, évaluation, discipline) : **BASCULE vers
+`drh-fpt`** ; `drh-fpt` [disponible / non disponible] dans cette session, fond non
+traité. » (disponibilité à indiquer ; si absent : limite signalée, fond non traité)
+- **Le DPO garde** la demande d'exercice de droits : où chercher, quelles catégories
+  de documents, données de tiers, réponse à préparer.
+- **Tri par catégorie** (dossier, évaluations, courriels, notes) : pour chacune,
+  qui la détient et ce qui est à examiner. Une position donnée en bloc (« non
+  communicable ») n'est ni confirmée ni écartée : recommander l'examen document par
+  document.
+  > Sortie sans texte reçu : « Point à vérifier — documents internes et données de tiers dans une demande d'accès — RGPD, art. 15 ; CRPA (accès aux documents administratifs), à identifier en session ».
 
 ---
 
@@ -351,3 +387,7 @@ Vérifier la source officielle avant de conclure sur :
 11. Livrable produit via le bon générateur (ou brouillon `[INCOMPLET]`),
     revue humaine rappelée avant envoi ?
 12. Cas significatif → entrée `JOURNAL.md` proposée ?
+13. Demandeur agent : BASCULE vers `drh-fpt` pour le volet statutaire,
+    disponibilité à indiquer (§5.11) ?
+14. Durée, point de départ et prolongation reçus : échéance donnée sous condition
+    de la date de réception (§5.3) ?

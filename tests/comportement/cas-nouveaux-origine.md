@@ -31,3 +31,10 @@ Pour chaque question, donne ensuite les attentes d'un DPO expérimenté : 3 à 5
 
 Réponds par un tableau JSON seul, sans texte autour : [{"n":1,"service":"...","question":"...","attentes":["..."],"piege":"..."}]
 ```
+
+## Remplacement du 2026-12-23 (grille révision 70)
+
+C36 et C43 ont servi à corriger le skill : ils sont consommés. R1 et R2 deviennent C46 et C47, sans retouche de texte.
+**Limite** : l'agent qui a écrit les corrections avait accès aux questions et aux attentes de la réserve et des cas gardés.
+Il n'a tiré des cas que C36 et C43, et n'a repris dans le skill aucune attente propre aux autres cas ; ce point repose sur
+sa déclaration et sur la relecture du diff.
