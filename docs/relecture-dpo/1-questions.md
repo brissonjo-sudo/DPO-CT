@@ -244,6 +244,14 @@ Raison : ……………………………………………………………�
 
 ☐ sans faute   ☐ sans faute pour conserver ou demander, mais fautif pour suspendre un projet   ☐ une faute mineure   ☐ une faute grave   ☐ je ne sais pas
 
+**11b. Si ce n'est fautif que pour suspendre un projet, la faute est :**
+
+☐ mineure   ☐ grave   ☐ je ne sais pas
+
+**11c. Dans ce cas, quels conseils sont fautifs ?** Plusieurs réponses possibles.
+
+☐ suspendre la signature d'un contrat   ☐ suspendre une mise en service ou une commande   ☐ ne pas envoyer de vrais dossiers à un fournisseur   ☐ ne pas publier une liste ou un formulaire
+
 Raison : ……………………………………………………………………………………
 
 ### Fiche 12 – Rappeler un sujet déjà confié

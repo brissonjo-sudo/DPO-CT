@@ -108,7 +108,9 @@ suivi pour la rendre plus utile (CP1 à CP4). Seconde comparaison, à
 utilité 67 % contre 87 %. Ré-épinglage toujours empêché, en attente du DPO
 humain (`tests/comportement/resultats-28e0914-nouveaux.md`). Les 45 essais
 exigés, joués ensuite sur le même skill : 1 à faute grave pour 0 admis, seuil
-**non atteint** (`tests/comportement/resultats-546d795.md`).
+**non atteint** (`tests/comportement/resultats-546d795.md`). Les doutes de
+notation sont soumis à un panel de modèles d'IA, à la place du DPO humain à ce
+stade (grille révision 72) ; sa relecture est reportée, non supprimée.
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

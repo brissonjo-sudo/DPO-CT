@@ -1984,3 +1984,13 @@ Une entrée par cas, au format ci-dessous.
   et une citation plus précise, la réponse a suivi le résumé.
 - Statut : ré-épinglage non autorisé ; trois questions ajoutées au dossier du DPO humain. Détail :
   `tests/comportement/resultats-546d795.md`.
+
+### 2026-12-24 — panel de modèles d'IA à la place du DPO humain, à ce stade
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Contexte (anonymisé) : seuil des 45 essais non atteint, treize questions de notation ouvertes.
+- Décision : pas de DPO humain à ce stade ; les doutes sont tranchés par plusieurs modèles d'IA. Règles de vote fixées après la
+  lecture des avis de Vibe et de Gemini et avant les suivants (grille, règles 260 à 265).
+- Constat : Gemini est favorable sous conditions ; avec ses votes, le seuil reste non atteint (fiches 11, 12 et 13).
+- Statut : au moins deux voix manquent ; relecture du DPO humain reportée, non supprimée ; aucun verdict ni skill modifié. Détail :
+  `docs/relecture-dpo/avis-gemini-2026-12-24.md`.

@@ -84,6 +84,8 @@ au plugin installé ; utilité 67 % contre 87 %. Ré-épinglage empêché tant q
 Grille révision 71 (règles 256 à 259) : mesure des 45 essais exigés, skill inchangé, seuils inchangés, fixée avant le
 lancement. Résultat à `546d795` (`tests/comportement/resultats-546d795.md`) : un essai à faute grave sur 45, cinq à faute mineure ;
 seuil non atteint, ré-épinglage non autorisé.
+Grille révision 72 (règles 260 à 265, décision de l'utilisateur) : un panel de modèles d'IA tranche les doutes de notation à la
+place du DPO humain, à ce stade. Avis de Gemini versé, consigne commune et fiche 11 complétée ; aucun verdict modifié.
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

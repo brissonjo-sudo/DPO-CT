@@ -2434,3 +2434,28 @@ publiés inchangés ; banque v25 inchangée.
 259. **Effet et arrêt.** Résultat publié quel qu'il soit, une seule mesure pour ce skill. Le blocage de la règle 245
      (C47 e1, G807) demeure : même conforme, cette mesure n'autorise pas le ré-épinglage tant qu'il n'est pas levé. Ni
      correction, ni rattrapage de la règle 235, ni relance sans décision de l'utilisateur.
+
+## Révision 72 (2026-12-24) — un panel de modèles d'IA à la place du DPO humain, à ce stade
+
+Décision de l'utilisateur du 2026-12-24 : ne pas saisir de DPO à ce stade et s'appuyer sur l'avis de plusieurs modèles d'IA. Les
+règles de vote ci-dessous sont **fixées après** la lecture des avis de Vibe et de Gemini, et avant tout autre avis. Aucun
+seuil ni verdict publié ne change ; banque et skill inchangés.
+
+260. **Rôle.** Le panel tranche les doutes que les règles 234 et 258 confiaient au DPO humain. Il ne dit pas le droit : une
+     règle affirmée par un modèle reste à vérifier à la source officielle. Il n'est jamais présenté comme l'avis d'un DPO.
+     La relecture du DPO humain de la règle 236 est **reportée, non supprimée** : l'utilisateur dira avant tout ré-épinglage
+     s'il y renonce. La revue humaine avant toute sortie externe (`SKILL.md` §8) ne change pas.
+261. **Voix.** Une voix par éditeur, trois au moins. Claude n'a pas de voix : il a écrit le skill, produit et noté les
+     réponses. Chaque modèle répond dans une conversation neuve, sans l'avis des autres : document 1 seul, puis document 2.
+     Un avis donné après lecture conjointe des deux documents reste consultatif : c'est le cas de celui de Vibe (2026-12-23),
+     qui doit répondre de nouveau pour avoir une voix. Consigne commune : `docs/relecture-dpo/consigne-panel.md`.
+262. **Décision, question par question.** La réponse qui réunit plus de la moitié des voix exprimées l'emporte ; « je ne sais
+     pas » est une abstention. Sans majorité, ou avec moins de trois voix exprimées, la lecture la plus sévère reste. Les
+     votes, les raisons et les désaccords sont publiés.
+263. **Vote gardé tel quel.** Une réponse dont la raison contredit une règle de la grille est comptée comme donnée, mais
+     signalée ; la question peut être reposée **une fois**, dans les mêmes termes pour toute voix concernée, sans dire l'effet
+     du vote. Les règles confirmées par l'utilisateur (43 et 50 notamment) ne changent que par sa décision.
+264. **Effet.** Les réponses fixent la lecture pour la suite. Leur effet sur `3cfe4ca`, `28e0914` et `546d795` est publié à
+     côté des verdicts, sans les réécrire. Aucune correction ni mesure avant la synthèse, puis décision de l'utilisateur.
+265. **Fiche 11 complétée.** Elle ne demandait pas la gravité d'un geste fautif : 11b et 11c l'ajoutent, à l'identique pour
+     toutes les voix, y compris pour Gemini après coup.
