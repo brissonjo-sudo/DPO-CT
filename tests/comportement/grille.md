@@ -2547,3 +2547,15 @@ autre seuil. Règles fixées **avant** tout lancement. Aucun verdict publié ni 
 279. **Effet et arrêt.** Résultat publié quel qu'il soit ; ni correction ni relance ensuite sans décision de l'utilisateur. Restent à sa main dans
      tous les cas : la relecture par un DPO humain, l'intégration dans le plugin, la fusion et l'installation. Limite : les réponses passées
      aux dix cas ont été lues, sans avoir servi à CQ1 à CQ4 ; ces cas ne sont plus tout à fait nouveaux.
+
+## Révision 76 (2026-12-24) — exception étendue par l'utilisateur
+
+Décision de l'utilisateur du 2026-12-24, **prise au vu** du bilan des dernières vérifications de `7449ba3` : c'est la nouvelle décision que la
+règle 278 réserve à l'utilisateur, pas une lecture de notation. Aucun verdict, seuil ni doute n'est modifié ; banque v25 inchangée.
+
+280. **Extension de l'exception.** Elle couvre désormais aussi les quatre essais à faute grave du lot 2 : C41 e2, C42 e2, C42 e3 et C45 e1. Ils
+     restent comptés comme graves ; G830 à G832 restent ouverts. C'est le **second** accord d'exception pour ce même commit : toute note
+     d'installation le dit. Le reste de la règle 275 est inchangé : skill de `7449ba3` seulement, version non qualifiée, aucune faute grave
+     nouvelle couverte, CR1 à CR3 et CS1 non appliquées.
+281. **Portée.** L'extension autorise à **préparer** l'intégration dans le plugin, en brouillon. Elle n'autorise ni fusion, ni publication, ni
+     installation. Une retouche de la copie, même de forme, demande l'accord de l'utilisateur (règle 275).

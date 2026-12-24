@@ -982,3 +982,10 @@ dans la copie du plugin (un en décompte brut, étiquette inversée par un corre
 87 %. **Installation empêchée** par la règle 278 : l'exception garde son fondement mais ne couvre pas ces fautes. CS1 et doutes G830 à G837
 soumis. Arrêt de la règle 279 : aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` identique au commit mesuré ; plugin en
 0.2.3 (`tests/comportement/resultats-7449ba3-verifications.md`).
+
+Décision de l'utilisateur (2026-12-24, grille révision 76, qui supersède le paragraphe précédent sur les suites) : exception **étendue** aux
+quatre essais à faute grave du skill seul ; verdicts et doutes inchangés, 0.2.9 toujours non qualifiée. Intégration dans le plugin préparée en
+brouillon, sur le commit exact `7449ba3` (`docs/note-plugin-0.2.9.md`) : contenu identique à la copie testée. Deux points de forme bloquent les
+tests du plugin (ligne `statut:` trop longue, nombre de lignes du socle) ; retouches essayées, **non appliquées**, car elles changent la copie
+couverte. Ne pas modifier `SKILL.md`, `references/` ni `assets/` sans accord de l'utilisateur. Relecture d'un DPO humain, fusion, version du
+plugin, publication et installation réservées à l'auteur ; plugin en 0.2.3.

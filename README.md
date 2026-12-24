@@ -119,8 +119,10 @@ suivi (CQ1 à CQ4, grille révision 74), puis 45 nouveaux essais à `7449ba3` :
 par exception (grille révision 75), sous réserve de 86 dernières
 vérifications : aucune faute grave aux cas restants ni dans une copie du
 plugin, mais 4 essais sur 30 au skill seul, que l'exception ne couvre pas.
-Installation **empêchée** jusqu'à une nouvelle décision
-(`tests/comportement/resultats-7449ba3-verifications.md`).
+L'auteur a étendu l'exception à ces quatre essais (grille révision 76) ;
+l'intégration est préparée en brouillon, sans publication ni installation
+(`tests/comportement/resultats-7449ba3-verifications.md`,
+`docs/note-plugin-0.2.9.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

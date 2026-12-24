@@ -2071,3 +2071,12 @@ Une entrée par cas, au format ci-dessous.
 - Leçon : contrôler les étiquettes des correcteurs par leurs citations ; deux réponses avaient été interverties.
 - Statut : installation empêchée (grille, règle 278), nouvelle décision demandée à l'utilisateur. Détail :
   `tests/comportement/resultats-7449ba3-verifications.md`.
+
+### 2026-12-24 — exception étendue et intégration préparée
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : étendre l'exception aux quatre essais à faute grave relevés au skill seul. Raison (recommandation retenue) : la version placée dans le plugin est celle qui
+  servira ; aucun essai à faute grave sur trente, contre 28 pour le plugin installé, malgré une utilité moindre.
+- Constat : les tests du plugin refusent deux points de forme de la copie, jamais vus dans les essais du skill.
+- Leçon : jouer les tests du plugin sur la copie candidate avant les essais, pas après ; garder l'historique des mesures hors de l'en-tête.
+- Statut : intégration en brouillon (`docs/note-plugin-0.2.9.md`) ; deux retouches de forme soumises à l'utilisateur ; plugin en 0.2.3.
