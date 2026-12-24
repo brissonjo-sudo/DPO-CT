@@ -969,3 +969,9 @@ C07 fautif deux fois ; 41 essais sans faute ; C34 et C35 sans faute. **Condition
 autorisé**, rattrapage de la règle 235 fermé. G821 seul renverserait la conclusion ; G825 à G827 l'aggraveraient. CR1 à CR3 et doutes G821
 à G829 soumis. Arrêt de la règle 274 : aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` laissé identique au commit
 mesuré ; plugin en 0.2.3 (`tests/comportement/resultats-7449ba3.md`).
+
+Décision de l'utilisateur (2026-12-24, grille révision 75, qui supersède le paragraphe précédent sur les suites) : installation de la 0.2.9
+**par exception**, limitée au skill de `7449ba3` et aux deux conditions manquées (C07) ; la version reste non qualifiée, CR1 à CR3 non
+appliquées. Vérifications restantes fixées avant lancement (règles 276 à 279) : C14 à C33 un essai, dix cas nouveaux trois essais, et test
+dans une copie du plugin 1.5.4. Aucune faute grave nouvelle n'est couverte. Relecture du DPO humain, intégration, fusion et installation
+réservées à l'auteur ; plugin en 0.2.3.

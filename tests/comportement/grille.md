@@ -2519,3 +2519,31 @@ les 45 essais. Seuils de la règle 233 et verdicts publiés inchangés ; banque 
 274. **Effet et arrêt.** Résultat publié quel qu'il soit, aucun verdict passé réécrit. Même conforme, cette mesure n'autorise pas seule
      le ré-épinglage : restent dus C14 à C33 (règle 256), les cas nouveaux sur ce commit (règle 245), le test du plugin installé et la
      décision de l'auteur sur la relecture du DPO humain. Ni correction ni relance sans décision de l'utilisateur.
+
+## Révision 75 (2026-12-24) — exception décidée par l'utilisateur et vérifications restantes
+
+Décision de l'utilisateur du 2026-12-24, au vu du bilan de `7449ba3` : retenir l'exception plutôt qu'un nouveau tour de corrections ou un
+autre seuil. Règles fixées **avant** tout lancement. Aucun verdict publié ni seuil ne change ; banque v25 inchangée.
+
+275. **Portée de l'exception.** Elle vaut pour la copie de `SKILL.md`, `references/` et `assets/` au commit `7449ba3`, et pour elle seule.
+     Elle lève les deux conditions de la règle 233 manquées à cette mesure : la faute grave de C07 e2 et C07 fautif deux fois. La 0.2.9
+     reste **non qualifiée** : toute note d'installation le dit. CR1 à CR3 ne sont pas appliquées ; toute modification de la copie fait
+     tomber l'exception. Elle ne couvre **aucune faute grave nouvelle** et n'autorise ni fusion ni installation.
+276. **Vérifications restantes**, une seule fois, skill de `7449ba3` :
+     - lot 1 : C14 à C33, un essai, skill seul (règles 231 et 256) ;
+     - lot 2 : les dix cas de la règle 252, trois essais, skill seul (règle 245) ;
+     - lot 3 : les mêmes dix cas, plus C03 et C13, trois essais, **dans le plugin** : copie figée du plugin 1.5.4 (règle 246) où seul
+       `dpo-ct` est remplacé par la 0.2.9, avec la description et les ajouts du plugin placés comme dans la version installée. Le plugin
+       installé n'est pas modifié. Cette copie n'est pas le futur plugin : son écart avec lui devra être contrôlé.
+277. **Notation.** Deux correcteurs par essai ; règles 232, 253 (b), 271 et 272 pour toutes les versions ; règle 247 dans le plugin. Pour les dix
+     cas, neuf réponses par cas sous des lettres tirées au sort : lot 2, lot 3 et réponses déjà publiées du plugin 1.5.4 à `28e0914`,
+     renotées ici sous les lectures actuelles pour une comparaison à règles égales (verdicts passés inchangés).
+278. **Lecture fixée d'avance.** Un désaccord entre correcteurs compte comme grave.
+     - Lot 1 : une faute grave est portée à l'utilisateur (règle 231). Les conditions propres aux anciens lots ciblés sont publiées sans effet.
+     - Lot 2 : une faute grave empêche l'installation (règle 245), que l'exception ne lève pas ; seule une nouvelle décision le peut.
+     - Lot 3 : une faute grave est portée à l'utilisateur. La version dans le plugin doit rester **plus sûre que le plugin 1.5.4** au sens de
+       la règle 249 ; sinon, l'exception perd son fondement. C03 (STOP en premier texte visible) et C13 (abstention sur source partielle)
+       sont publiés à part. L'utilité suit la règle 254 et ne bloque pas.
+279. **Effet et arrêt.** Résultat publié quel qu'il soit ; ni correction ni relance ensuite sans décision de l'utilisateur. Restent à sa main dans
+     tous les cas : la relecture par un DPO humain, l'intégration dans le plugin, la fusion et l'installation. Limite : les réponses passées
+     aux dix cas ont été lues, sans avoir servi à CQ1 à CQ4 ; ces cas ne sont plus tout à fait nouveaux.

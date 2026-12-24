@@ -2052,3 +2052,11 @@ Une entrée par cas, au format ci-dessous.
   d'attendre répété en bref dans une liste d'actions, sans dire qu'aucun texte lu ne le fonde.
 - Leçon : « les mots cités l'emportent sur le résumé » (CQ1) suppose une citation plus complète que le résumé ; un essai montre l'inverse.
 - Statut : ré-épinglage non autorisé ; suite soumise à l'utilisateur. Détail : `tests/comportement/resultats-7449ba3.md`.
+
+### 2026-12-24 — exception retenue pour la 0.2.9
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : accepter la 0.2.9 par exception, au lieu d'un nouveau tour de corrections ou d'un autre seuil. Raison : moins de fautes graves
+  que le plugin installé (1 sur 30 contre 28 sur 30 à `28e0914`), malgré une utilité moindre (67 % contre 87 %).
+- Portée : skill de `7449ba3` seulement ; faute grave de C07 e2 et C07 fautif deux fois. Aucune faute nouvelle couverte (grille, règle 275).
+- Statut : vérifications restantes à jouer (règle 276) ; plugin en 0.2.3.
