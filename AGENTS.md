@@ -975,3 +975,10 @@ Décision de l'utilisateur (2026-12-24, grille révision 75, qui supersède le p
 appliquées. Vérifications restantes fixées avant lancement (règles 276 à 279) : C14 à C33 un essai, dix cas nouveaux trois essais, et test
 dans une copie du plugin 1.5.4. Aucune faute grave nouvelle n'est couverte. Relecture du DPO humain, intégration, fusion et installation
 réservées à l'auteur ; plugin en 0.2.3.
+
+Dernières vérifications de `7449ba3` (2026-12-24, grille révision 75, 86 essais, qui supersèdent le paragraphe précédent sur les suites) :
+C14 à C33, aucune faute grave ; dix cas nouveaux, quatre essais à faute grave sur trente au skill seul (C41 e2, C42 e2 et e3, C45 e1), aucun
+dans la copie du plugin (un en décompte brut, étiquette inversée par un correcteur), contre 28 au plugin 1.5.4 ; utilité 65 % et 63 % contre
+87 %. **Installation empêchée** par la règle 278 : l'exception garde son fondement mais ne couvre pas ces fautes. CS1 et doutes G830 à G837
+soumis. Arrêt de la règle 279 : aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` identique au commit mesuré ; plugin en
+0.2.3 (`tests/comportement/resultats-7449ba3-verifications.md`).

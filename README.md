@@ -115,7 +115,12 @@ les cinq voix retenues, le seuil reste non atteint
 (`docs/relecture-dpo/synthese-panel-2026-12-24.md`). Quatre corrections ont
 suivi (CQ1 à CQ4, grille révision 74), puis 45 nouveaux essais à `7449ba3` :
 1 à faute grave pour 0 admis, 41 sans faute, seuil **non atteint**
-(`tests/comportement/resultats-7449ba3.md`).
+(`tests/comportement/resultats-7449ba3.md`). L'auteur a accepté cette version
+par exception (grille révision 75), sous réserve de 86 dernières
+vérifications : aucune faute grave aux cas restants ni dans une copie du
+plugin, mais 4 essais sur 30 au skill seul, que l'exception ne couvre pas.
+Installation **empêchée** jusqu'à une nouvelle décision
+(`tests/comportement/resultats-7449ba3-verifications.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

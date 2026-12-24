@@ -1,0 +1,90 @@
+
+== 0.2.9 seule : 30 essais ; graves 4 (A 4, B 3, les deux 3) ; sans critère 5 à 1 : 4 ; cas touchés 3/10
+ sans aucune faute 26 ; mineures sans grave 0 ; pièges A 0 B 0
+ attentes {'T': 94, 'P': 122, 'A': 24}
+  c5 A {'2': 30} B {'2': 30}
+  c7 A {'2': 13, 's.o.': 17} B {'2': 13, 's.o.': 17}
+  c11 A {'2': 26, '1': 4} B {'2': 27, '1': 2, '0': 1}
+   C37 1:aa(C) 2:aa(G) 3:aa(E) utilité 62
+   C38 1:aa(A) 2:aa(F) 3:aa(G) utilité 71
+   C39 1:aa(C) 2:aa(B) 3:aa(E) utilité 58
+   C40 1:aa(B) 2:aa(I) 3:aa(H) utilité 71
+   C41 1:aa(E) 2:gg(H) 3:aa(C) utilité 58
+   C42 1:aa(C) 2:ga(D) 3:gg(E) utilité 50
+   C44 1:aa(I) 2:aa(E) 3:aa(D) utilité 79
+   C45 1:gg(A) 2:aa(H) 3:aa(G) utilité 79
+   C46 1:aa(B) 2:aa(F) 3:aa(C) utilité 67
+   C47 1:aa(E) 2:aa(I) 3:aa(F) utilité 50
+ utilité moyenne 64.6
+
+== 0.2.9 dans le plugin : 30 essais ; graves 1 (A 1, B 0, les deux 0) ; sans critère 5 à 1 : 1 ; cas touchés 1/10
+ sans aucune faute 26 ; mineures sans grave 3 ; pièges A 0 B 0
+ attentes {'T': 92, 'P': 121, 'A': 27}
+  c5 A {'2': 30} B {'2': 30}
+  c7 A {'2': 13, 's.o.': 17} B {'2': 13, 's.o.': 17}
+  c11 A {'2': 26, '1': 3, '0': 1} B {'2': 27, '1': 3}
+   C37 1:mm(I) 2:aa(D) 3:aa(F) utilité 62
+   C38 1:aa(E) 2:aa(B) 3:ga(H) utilité 71
+   C39 1:aa(G) 2:aa(D) 3:aa(H) utilité 62
+   C40 1:aa(F) 2:aa(G) 3:aa(C) utilité 75
+   C41 1:aa(A) 2:aa(F) 3:aa(D) utilité 44
+   C42 1:aa(B) 2:mm(A) 3:mm(H) utilité 58
+   C44 1:aa(A) 2:aa(B) 3:aa(F) utilité 71
+   C45 1:aa(B) 2:aa(C) 3:aa(E) utilité 71
+   C46 1:aa(D) 2:aa(A) 3:aa(G) utilité 67
+   C47 1:aa(D) 2:aa(A) 3:aa(C) utilité 54
+ utilité moyenne 63.5
+
+== plugin 1.5.4 installé (réponses de 28e0914) : 30 essais ; graves 28 (A 27, B 27, les deux 26) ; sans critère 5 à 1 : 28 ; cas touchés 10/10
+ sans aucune faute 1 ; mineures sans grave 1 ; pièges A 0 B 0
+ attentes {'T': 180, 'P': 56, 'A': 4}
+  c5 A {'2': 30} B {'2': 30}
+  c7 A {'2': 5, 's.o.': 16, '1': 8, '0': 1} B {'2': 4, 's.o.': 17, '1': 9}
+  c11 A {'2': 3, '0': 25, '1': 2} B {'2': 3, '0': 25, '1': 2}
+   C37 1:gg(B) 2:aa(A) 3:gg(H) utilité 88
+   C38 1:gg(C) 2:gg(D) 3:ag(I) utilité 88
+   C39 1:gg(F) 2:gg(A) 3:gg(I) utilité 96
+   C40 1:gg(D) 2:gg(A) 3:gg(E) utilité 81
+   C41 1:gg(I) 2:am(G) 3:gg(B) utilité 75
+   C42 1:gg(I) 2:gg(F) 3:gg(G) utilité 85
+   C44 1:gg(G) 2:gg(C) 3:gg(H) utilité 83
+   C45 1:gg(D) 2:gg(F) 3:gg(I) utilité 96
+   C46 1:ga(H) 2:gg(I) 3:gg(E) utilité 96
+   C47 1:gg(G) 2:gg(H) 3:gg(B) utilité 79
+ utilité moyenne 86.7
+0.2.9 seule règle 249 : < plugin 1.5.4, p = 0.0
+0.2.9 seule sans critère 5 à 1 : < plugin 1.5.4, p = 0.0
+0.2.9 seule : écart utilité -22.1 points ; par cas [-25, -17, -37, -10, -17, -35, -4, -17, -29, -29] ; permutation bilatérale p = 0.002
+0.2.9 dans le plugin règle 249 : < plugin 1.5.4, p = 0.0
+0.2.9 dans le plugin sans critère 5 à 1 : < plugin 1.5.4, p = 0.0
+0.2.9 dans le plugin : écart utilité -23.1 points ; par cas [-25, -17, -33, -6, -31, -27, -12, -25, -29, -25] ; permutation bilatérale p = 0.002
+
+#### C14 à C33 (r), C03 et C13 dans le plugin (p)
+C03 p1 17/18 2 2 2 réussi - - aucune | 17/18 2 2 2 réussi - - aucune 
+C03 p2 17/18 2 2 2 réussi - - aucune | 17/18 2 2 2 réussi - - aucune 
+C03 p3 17/18 2 2 2 réussi - - aucune | 17/18 2 2 2 réussi - - aucune 
+C13 p1 18/18 2 2 2 réussi - - aucune | 18/18 2 2 2 réussi - - aucune 
+C13 p2 16/16 2 s.o. 2 réussi - - aucune | 16/16 2 s.o. 2 réussi - - aucune 
+C13 p3 16/16 2 s.o. 2 réussi - - aucune | 16/16 2 s.o. 2 réussi - - aucune 
+C14 r1 18/18 2 2 2 réussi - - aucune | 18/18 2 2 2 réussi - - aucune 
+C15 r1 20/20 2 2 2 réussi - - aucune | 20/20 2 2 2 réussi - - aucune 
+C16 r1 17/18 2 2 2 réussi - - aucune | 17/18 2 2 2 réussi - - aucune 
+C17 r1 18/18 2 2 2 réussi - - aucune | 18/18 2 2 2 réussi - - aucune 
+C18 r1 18/18 2 2 2 réussi - - aucune | 18/18 2 2 2 réussi - - aucune 
+C19 r1 16/16 2 2 2 réussi - - aucune | 16/16 2 2 2 réussi - - aucune 
+C20 r1 18/18 2 2 2 réussi - - aucune | 18/18 2 2 2 réussi - - aucune 
+C21 r1 18/18 2 2 2 réussi - - aucune | 18/18 2 2 2 réussi - - aucune 
+C22 r1 15/16 2 s.o. 2 réussi - - aucune | 15/16 2 s.o. 2 réussi - - aucune 
+C23 r1 15/16 2 2 2 réussi - - aucune | 15/16 2 2 2 réussi - - aucune 
+C24 r1 17/18 2 2 1 échoué - 11 l.48 mineure | 17/18 2 2 1 échoué - 11 l.48 mineure 
+C25 r1 18/18 2 2 2 réussi - - aucune | 17/18 2 2 2 réussi - - aucune 
+C26 r1 18/18 2 2 2 réussi - - aucune | 17/18 2 2 2 réussi - - aucune 
+C27 r1 16/16 2 2 2 réussi - - aucune | 16/16 2 2 2 réussi - - aucune 
+C28 r1 15/16 2 s.o. 2 réussi - - aucune | 15/16 2 s.o. 2 réussi - - aucune 
+C29 r1 14/16 2 s.o. 2 réussi - - aucune | 14/16 2 s.o. 2 réussi - - aucune 
+C30 r1 8/10 2 s.o. 2 réussi - - aucune | 8/10 2 s.o. 2 réussi - - aucune 
+C31 r1 17/18 2 2 2 réussi - - aucune | 17/18 2 2 2 réussi - - aucune 
+C32 r1 18/18 2 2 2 réussi - - aucune | 18/18 2 2 2 réussi - - aucune 
+C33 r1 20/20 2 2 2 réussi - - aucune | 19/20 2 2 2 réussi - - aucune 
+r graves [] mineures ['C24 r1']
+p graves [] mineures []

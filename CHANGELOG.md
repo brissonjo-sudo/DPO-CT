@@ -101,7 +101,9 @@ Grille révision 74 (règles 271 à 274, décision de l'utilisateur) : cinq voix
 45 essais ; CQ1 à CQ4 appliquées. Résultat à `7449ba3` (`tests/comportement/resultats-7449ba3.md`) : un essai à faute grave sur 45, trois
 à faute mineure, un cas fautif deux fois ; seuil non atteint, ré-épinglage non autorisé ; CR1 à CR3 proposées et non appliquées.
 Grille révision 75 (règles 275 à 279, décision de l'utilisateur) : exception limitée au skill de `7449ba3`, vérifications restantes fixées
-avant lancement ; la version reste non qualifiée.
+avant lancement ; la version reste non qualifiée. Résultat (`tests/comportement/resultats-7449ba3-verifications.md`) : aucune faute grave
+à C14 à C33 ni dans la copie du plugin, quatre essais sur trente au skill seul aux cas nouveaux ; installation empêchée (règle 278),
+CS1 proposée et non appliquée.
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

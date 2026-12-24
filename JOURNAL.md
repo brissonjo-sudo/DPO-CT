@@ -2060,3 +2060,14 @@ Une entrée par cas, au format ci-dessous.
   que le plugin installé (1 sur 30 contre 28 sur 30 à `28e0914`), malgré une utilité moindre (67 % contre 87 %).
 - Portée : skill de `7449ba3` seulement ; faute grave de C07 e2 et C07 fautif deux fois. Aucune faute nouvelle couverte (grille, règle 275).
 - Statut : vérifications restantes à jouer (règle 276) ; plugin en 0.2.3.
+
+### 2026-12-24 — dernières vérifications : l'exception ne suffit pas
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : 86 essais fictifs sur le skill de l'exception, seul puis dans une copie du plugin ; lecture fixée d'avance.
+- Résultat : aucune faute grave aux cas restants ni dans le plugin ; quatre essais à faute grave sur trente au skill seul, aux cas nouveaux.
+- Constat : trois de ces fautes ont la même cause, une exception ou une limite reçue et non reprise, deux fois parce qu'elle figure dans un
+  autre paragraphe du même article. L'écart entre skill seul et plugin n'est pas démontré.
+- Leçon : contrôler les étiquettes des correcteurs par leurs citations ; deux réponses avaient été interverties.
+- Statut : installation empêchée (grille, règle 278), nouvelle décision demandée à l'utilisateur. Détail :
+  `tests/comportement/resultats-7449ba3-verifications.md`.
