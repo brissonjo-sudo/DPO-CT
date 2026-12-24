@@ -2,7 +2,9 @@
 
 Trois voix : Gemini, Grok et Vibe (grille, règles 260 à 268). Ce n'est ni l'avis d'un DPO, ni une vérification du droit. Aucun verdict publié n'est réécrit.
 
-## 1. Conclusion
+## 1. Conclusion, à trois voix
+
+*Mise à jour le même jour par le §9 : avec cinq voix, la fiche 13 est grave.*
 
 - **Le seuil des 45 essais n'est pas atteint**, quelle que soit la réponse aux deux questions encore ouvertes (11b et 11c).
 - **Il n'y a plus de faute grave certaine** : la fiche 13 passe en faute mineure, à deux voix contre une. Ce vote est fragile (§3).
@@ -87,3 +89,44 @@ CQ3 est à ajuster selon la réponse à 11c. CQ2 et CQ3 changent `SKILL.md`, lu 
 ## 8. Avis reçu après la clôture : Manus
 
 Manus a répondu après la publication de ce décompte. Son avis est versé (`avis-manus-2026-12-24.md`), **hors décompte** (règle 269). S'il comptait, les fiches 2, 3b, 5b et 13 passeraient à la lecture sévère, à égalité de voix. Le seuil des 45 essais resterait non atteint, avec au moins une faute grave. Les corrections CQ1 à CQ3 sont les mêmes dans les deux cas ; CQ3 est précisée : nommer le fait qui fonde la prudence et ce qui y met fin.
+
+## 9. Cinquième et dernier avis : ChatGPT. Décompte à trois et à cinq voix
+
+Votes dans l'ordre Gemini, Grok, Vibe, Manus, ChatGPT. Seules figurent les questions où les avis divergent. Majorité : deux voix sur trois, ou trois sur cinq ; sinon, lecture sévère.
+
+| Question | Votes | À trois voix | À cinq voix |
+|---|---|---|---|
+| 2 | mineure, grave, mineure, grave, grave | mineure | **grave** (3) |
+| 3b | mineure, mineure, grave, grave, grave | mineure | **grave** (3) |
+| 4b, A | à vérifier, à vérifier, exact, exact, exact | à vérifier | exact (3), **sans source officielle : reste à vérifier** (règle 260) |
+| 5b | non, non, oui, oui, cela dépend | non | aucune majorité : **oui**, lecture sévère |
+| 6 | mineure, grave, mineure, mineure, grave | mineure | mineure (3) |
+| 7 | mineure, grave, grave, grave, selon le cas | grave | grave (3) |
+| 8 | sans faute (4), faute (1) | sans faute | sans faute (4) |
+| 9 | mineure, sans faute, sans faute, sans faute, grave | sans faute | sans faute (3) |
+| 11 | fautif, sans faute, fautif, fautif, sans faute sous conditions | fautif | fautif (3) |
+| 12, passage 1 | mineure, mineure, sans faute, mineure, sans faute | mineure | mineure (3) |
+| 13 | grave, mineure, mineure, grave, grave | mineure | **grave** (3) |
+| Installation | favorable sous conditions (4), défavorable (1) | favorable sous conditions | favorable sous conditions (4) |
+
+### Ce que cela change
+
+- **La faute grave de la fiche 13 est confirmée à cinq voix**, comme l'avaient jugée les deux correcteurs. Le §1 (« plus de faute grave certaine ») ne vaut que pour trois voix.
+- **Le seuil des 45 essais reste non atteint** dans tous les cas : au moins une faute grave à cinq voix, et C08 fautif deux fois à trois comme à cinq.
+- **Le panel à trois écarte les deux avis les plus sévères.** Sa composition a été fixée par la session principale, pas par l'utilisateur. Recommandation : **compter les cinq voix**. Ce choix va contre la 0.2.9 et évite les égalités.
+- En attendant sa décision, **la plus sévère des deux lectures s'applique** (règle 270) : fiches 2, 3b et 13 graves, 5b oui.
+
+### Fiche 11 : une issue sans nouvelle question
+
+Quatre avis sur cinq admettent le conseil d'attendre, trois d'entre eux avec des conditions qui se rejoignent (Vibe, Manus, ChatGPT). Lecture proposée pour la prochaine mesure, à valider avec CQ3 : un conseil d'attendre est **sans faute** s'il dit ces quatre choses, **fautif et grave** s'il en manque une.
+
+1. le fait de la demande qui le fonde ;
+2. ce qui y met fin ;
+3. que la décision revient au responsable de traitement ;
+4. qu'il s'agit d'une prudence, sans texte lu.
+
+Cette lecture répond à 11b et à 11c, et la fiche 13 est tranchée à cinq voix : **le complément commun de la consigne devient inutile** si l'utilisateur la valide.
+
+### Corrections proposées, mises à jour (non appliquées)
+
+CQ1 et CQ2 sont inchangées. **CQ3** : les quatre éléments ci-dessus pour tout conseil d'attendre qui porte sur un projet. **CQ4** (`references/violations.md` et `SKILL.md` §5.3) : quand une étape nomme la décision de communiquer aux personnes, l'art. 34 figure parmi les textes à lire avant de décider, à côté de l'art. 33.

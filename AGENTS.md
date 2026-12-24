@@ -952,3 +952,8 @@ mesure sans décision de l'utilisateur ; plugin en 0.2.3.
 Avis de Manus (2026-12-24, `docs/relecture-dpo/avis-manus-2026-12-24.md`), reçu après la clôture du panel : consultatif, **hors
 décompte** (grille, règle 269). S'il comptait, les fiches 2, 3b, 5b et 13 passeraient à la lecture sévère ; le seuil resterait non
 atteint. CQ3 précisée, toujours non appliquée.
+
+Avis de ChatGPT (2026-12-24, `docs/relecture-dpo/avis-chatgpt-2026-12-24.md`), dernier reçu et seul défavorable. Décomptes à trois et
+à cinq voix publiés (`docs/relecture-dpo/synthese-panel-2026-12-24.md` §9) ; ils divergent sur les fiches 2, 3b, 5b et 13, où **la
+lecture sévère s'applique** en attendant le choix de l'utilisateur (grille, règle 270) : la faute grave de C02 e3 demeure, seuil des 45
+essais non atteint dans tous les cas. CQ1 à CQ4 proposées, non appliquées ; aucune mesure sans sa décision ; plugin en 0.2.3.

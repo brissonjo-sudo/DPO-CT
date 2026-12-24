@@ -30,6 +30,8 @@ Voici le second document. Ne modifie pas tes réponses au premier. Remplis seule
 
 ## Complément commun – le même texte pour Gemini, Grok et Vibe
 
+**En attente : ne pas l'envoyer pour l'instant.** Il devient inutile si l'utilisateur valide la lecture proposée au §9 de la synthèse.
+
 À coller tel quel dans la conversation déjà ouverte avec chacun, sans citer les réponses des autres. Il remplace les compléments séparés prévus auparavant.
 
 ~~~text

@@ -2026,3 +2026,11 @@ Une entrée par cas, au format ci-dessous.
   est publié. Il conforte la fiche 11 et précise CQ3.
 - Non vérifié : textes qu'il dit avoir consultés (Légifrance sans réponse ce jour).
 - Statut : aucun verdict ni skill modifié. Détail : `docs/relecture-dpo/avis-manus-2026-12-24.md`.
+
+### 2026-12-24 — avis de ChatGPT, décompte à cinq voix
+- Type : avis consultatif (modèle d'IA) et synthèse
+- Branche : transverse
+- Constat : seul avis défavorable. À cinq voix, les fiches 2, 3b et 13 sont graves ; à trois, mineures. Le seuil est manqué dans les
+  deux cas.
+- Décision : les deux décomptes sont publiés, la lecture sévère s'applique en attendant (règle 270) ; cinq voix recommandées.
+- Statut : CQ3 précisée, CQ4 ajoutée, rien d'appliqué ; choix du décompte, corrections et nouvelle mesure soumis à l'utilisateur.

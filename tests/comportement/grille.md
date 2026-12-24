@@ -2481,3 +2481,7 @@ skill inchangés. Décompte, raisons et effets : `docs/relecture-dpo/synthese-pa
 269. **Avis reçu après la clôture.** L'avis de Manus, transmis après le décompte de la règle 267, est versé et publié avec son
      effet, mais n'a pas de voix (règle 266). Seule une décision de l'utilisateur peut rouvrir le panel ; Manus compterait alors
      sur **toutes** les questions, avec une majorité de trois voix sur quatre, et répondrait aussi au complément commun.
+270. **Deux décomptes, la lecture sévère en attendant.** ChatGPT, dernier avis annoncé par l'utilisateur, est versé comme celui de
+     Manus. Le décompte à trois et celui à cinq voix sont publiés. Ils divergent sur les fiches 2, 3b, 5b et 13 : tant que
+     l'utilisateur n'a pas choisi, la lecture la plus sévère s'applique, ce qui supersède la règle 267 sur ces quatre questions.
+     La règle 266, fixée par la session principale, n'est pas opposable à ce choix. Aucun autre avis ne sera ajouté.
