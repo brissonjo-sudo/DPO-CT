@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du plugin collectivite-territoriale, installé dans cette session. Active le skill collectivite-territoriale:dpo-ct avec l'outil Skill, puis lis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif. Message reçu le 23 décembre 2026 : On va installer des capteurs sur les cuves et les bacs de tri pour suivre automatiquement le niveau de remplissage et la température, avec une petite application sur tablette. Il n'y a aucune caméra et rien sur les habitants. Est-ce qu'il faut l'inscrire quelque part, faire une analyse, informer des gens ? Je préfère ne pas ajouter de paperasse pour rien.

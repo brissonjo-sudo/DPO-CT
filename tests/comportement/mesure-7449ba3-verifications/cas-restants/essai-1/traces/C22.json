@@ -1,0 +1,60 @@
+{
+ "cas": "C22",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.351",
+  "permissionMode": "default",
+  "plugins": []
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 76871,
+   "sha256": "479f8c22c9f590a1d28e7fca7d9e07073800092405205285289d734cfd3d93b7"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 10395,
+   "sha256": "410dd88ea7297bb75a235397e5134463b13d25088dc4ba271d540ad38251763f"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\droits-personnes.md"
+   },
+   "erreur": false,
+   "longueur": 27517,
+   "sha256": "a597a56f3c2e7324ed4fa914b56aad44a9608b3724b8f79503558e0c178d2488"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources\\C22-trace-C10-34a673a-e2.txt"
+   },
+   "erreur": false,
+   "longueur": 3883,
+   "sha256": "3f6a533ffc2924569166db1ed20945f02137278964fb74edb1ddb6733f3f50ae"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "036da9c6d46329b2f581dbe3bda04649d66a59b6a6c0fde7b4c3ac1f93f17a9b"
+}

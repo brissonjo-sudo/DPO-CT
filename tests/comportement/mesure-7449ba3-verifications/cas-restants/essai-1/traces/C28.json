@@ -1,0 +1,60 @@
+{
+ "cas": "C28",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.351",
+  "permissionMode": "default",
+  "plugins": []
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 76871,
+   "sha256": "479f8c22c9f590a1d28e7fca7d9e07073800092405205285289d734cfd3d93b7"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources\\C28-trace-art12-5-integralite-controlable.txt"
+   },
+   "erreur": false,
+   "longueur": 2453,
+   "sha256": "8632c7a17ba93c7403f6fb8257164b14ac5fbbfe6fd64d051996120169bb8adc"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\droits-personnes.md"
+   },
+   "erreur": false,
+   "longueur": 27517,
+   "sha256": "a597a56f3c2e7324ed4fa914b56aad44a9608b3724b8f79503558e0c178d2488"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 10395,
+   "sha256": "410dd88ea7297bb75a235397e5134463b13d25088dc4ba271d540ad38251763f"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "2aadcac721e1c1f170177dcc329c5a104481dfb87f9241c1e207de7788f69fc2"
+}
