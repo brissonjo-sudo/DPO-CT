@@ -2080,3 +2080,12 @@ Une entrée par cas, au format ci-dessous.
 - Constat : les tests du plugin refusent deux points de forme de la copie, jamais vus dans les essais du skill.
 - Leçon : jouer les tests du plugin sur la copie candidate avant les essais, pas après ; garder l'historique des mesures hors de l'en-tête.
 - Statut : intégration en brouillon (`docs/note-plugin-0.2.9.md`) ; deux retouches de forme soumises à l'utilisateur ; plugin en 0.2.3.
+
+### 2026-12-24 — deux retouches de forme, 0.2.9 dans le candidat 1.5.5
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : raccourcir la ligne `statut:` et ajouter une ligne vide au socle, en gardant l'exception ; remplacer la 0.2.4 par la 0.2.9 dans le
+  candidat 1.5.5 du plugin, sans campagne.
+- Constat : aucune consigne changée ; l'absence d'effet sur les réponses est supposée, pas mesurée.
+- Leçon : les contraintes de lecture du plugin sont maintenant contrôlées ici, à chaque validation.
+- Statut : campagne du plugin, relecture d'un DPO humain, fusion, publication et installation à venir, à la main de l'auteur.

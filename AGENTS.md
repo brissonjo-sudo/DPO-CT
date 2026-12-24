@@ -989,3 +989,9 @@ brouillon, sur le commit exact `7449ba3` (`docs/note-plugin-0.2.9.md`) : contenu
 tests du plugin (ligne `statut:` trop longue, nombre de lignes du socle) ; retouches essayées, **non appliquées**, car elles changent la copie
 couverte. Ne pas modifier `SKILL.md`, `references/` ni `assets/` sans accord de l'utilisateur. Relecture d'un DPO humain, fusion, version du
 plugin, publication et installation réservées à l'auteur ; plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-24, grille révision 77, qui supersède le paragraphe précédent sur les retouches) : deux retouches de forme
+appliquées (ligne `statut:` raccourcie, historique conservé dans `docs/interne/historique-statut-0.2.9.md` ; une ligne vide dans le socle),
+exception maintenue pour cette copie. Mesures toujours celles de `7449ba3`, effet des retouches non mesuré. Le validateur refuse désormais une
+ligne de plus de 6 000 octets et un nombre de lignes multiple de 85 dans les fichiers livrés. La 0.2.9 rejoint le candidat 1.5.5 du plugin,
+sans campagne. Autre changement de `SKILL.md`, `references/` ou `assets/` : accord de l'utilisateur requis. Plugin en 0.2.3.

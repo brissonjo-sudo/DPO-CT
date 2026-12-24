@@ -315,6 +315,16 @@ class ValidateRepoTests(unittest.TestCase):
         )
         self.assertTrue(any("AGENTS.md" in e for e in self.errors()))
 
+    def test_ligne_trop_longue_pour_le_plugin(self) -> None:
+        self.edit("SKILL.md", "  statut: >-\n", "  statut: >-\n    " + "é" * 3000 + "\n")
+        self.assertTrue(any("SKILL.md" in e and "octets" in e for e in self.errors()))
+
+    def test_nombre_de_lignes_refuse_par_le_plugin(self) -> None:
+        path = self.root / "references" / "socle-sources-verification.md"
+        lines = path.read_text(encoding="utf-8").splitlines()
+        path.write_text("\n".join(lines + [""] * (-len(lines) % 85)) + "\n", encoding="utf-8")
+        self.assertTrue(any("multiple de 85" in e for e in self.errors()))
+
 
 if __name__ == "__main__":
     unittest.main()

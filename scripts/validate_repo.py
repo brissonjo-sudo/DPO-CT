@@ -12,6 +12,9 @@ RUNTIME_DIRS = ("references", "assets")
 EXPECTED_REFERENCE_FILES = 11  # dont _gabarit-branche.md
 EXPECTED_ASSET_FILES = 6
 DESCRIPTION_MAX = 1024
+# Contraintes de lecture du plugin : une ligne tient dans un segment, et le dernier segment est incomplet.
+PLUGIN_LINE_MAX_BYTES = 6000
+PLUGIN_SEGMENT_LINES = 85
 CASE_SOURCES = ("outils", "aucune", "partielle", "figee")
 CASE_FILE_SOURCES = ("partielle", "figee")
 FRONTMATTER_KEYS = ("name", "description", "metadata")
@@ -202,6 +205,22 @@ def runtime_markdown_files(root: Path) -> list[Path]:
     for name in RUNTIME_DIRS:
         files.extend(sorted((root / name).glob("*.md")))
     return [path for path in files if path.is_file()]
+
+
+def validate_plugin_reading(validation: Validation, root: Path) -> None:
+    """Fichiers livrés lisibles par le lanceur et le contrôle de lecture du plugin."""
+    for path in runtime_markdown_files(root):
+        lines = read_text(path).splitlines(keepends=True)
+        name = path.relative_to(root).as_posix()
+        longest = max((len(line.encode("utf-8")) for line in lines), default=0)
+        validation.require(
+            longest <= PLUGIN_LINE_MAX_BYTES,
+            f"{name} : ligne de {longest} octets, le plugin en lit {PLUGIN_LINE_MAX_BYTES} au plus",
+        )
+        validation.require(
+            len(lines) % PLUGIN_SEGMENT_LINES != 0,
+            f"{name} : {len(lines)} lignes, multiple de {PLUGIN_SEGMENT_LINES} refusé par le plugin",
+        )
 
 
 def validate_frontmatter(validation: Validation, root: Path) -> str | None:
@@ -669,6 +688,7 @@ def validate(root: Path = ROOT) -> Validation:
     validation = Validation()
     version = validate_frontmatter(validation, root)
     validate_versions(validation, root, version)
+    validate_plugin_reading(validation, root)
     validate_inventory(validation, root)
     validate_boundaries(validation, root)
     validate_links(validation, root)

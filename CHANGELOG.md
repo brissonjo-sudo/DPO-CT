@@ -104,7 +104,9 @@ Grille révision 75 (règles 275 à 279, décision de l'utilisateur) : exception
 avant lancement ; la version reste non qualifiée. Résultat (`tests/comportement/resultats-7449ba3-verifications.md`) : aucune faute grave
 à C14 à C33 ni dans la copie du plugin, quatre essais sur trente au skill seul aux cas nouveaux ; installation empêchée (règle 278),
 CS1 proposée et non appliquée. Exception étendue ensuite à ces quatre essais par l'utilisateur (grille révision 76) ; intégration dans le
-plugin préparée en brouillon (`docs/note-plugin-0.2.9.md`), version toujours non qualifiée.
+plugin préparée en brouillon (`docs/note-plugin-0.2.9.md`), version toujours non qualifiée. Deux retouches de forme acceptées ensuite (grille révision 77) : ligne
+`statut:` raccourcie (historique : `docs/interne/historique-statut-0.2.9.md`) et une ligne vide dans le socle ; contrôle ajouté au
+validateur (ligne de 6 000 octets au plus, nombre de lignes non multiple de 85).
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

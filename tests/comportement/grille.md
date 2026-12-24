@@ -2559,3 +2559,15 @@ règle 278 réserve à l'utilisateur, pas une lecture de notation. Aucun verdict
      nouvelle couverte, CR1 à CR3 et CS1 non appliquées.
 281. **Portée.** L'extension autorise à **préparer** l'intégration dans le plugin, en brouillon. Elle n'autorise ni fusion, ni publication, ni
      installation. Une retouche de la copie, même de forme, demande l'accord de l'utilisateur (règle 275).
+
+## Révision 77 (2026-12-24) — exception maintenue pour la copie retouchée
+
+Décision de l'utilisateur du 2026-12-24 : « fais les deux retouches et mets la 0.2.9 dans la 1.5.5 ». Aucun verdict, seuil ni doute modifié ;
+banque v25 inchangée.
+
+282. **Copie couverte.** L'exception des règles 275 et 280 suit la copie retouchée, à la place de celle de `7449ba3`. Deux écarts seulement sont
+     admis : texte de la ligne `statut:` de `SKILL.md`, et une ligne vide de plus dans `references/socle-sources-verification.md`. Tout autre
+     écart fait tomber l'exception. Contrôle : `git diff 7449ba3 <commit> -- SKILL.md references assets`.
+283. **Portée des mesures.** Les résultats publiés restent ceux de `7449ba3`. Aucune consigne ne change, mais le modèle lit la ligne `statut:` :
+     l'absence d'effet est supposée, **non mesurée**, et se dit dans toute note de publication. Place dans le plugin : candidat 1.5.5, dont la
+     campagne reste due. Ni campagne, ni fusion, ni publication, ni installation ne sont autorisées par cette décision.

@@ -120,7 +120,8 @@ par exception (grille révision 75), sous réserve de 86 dernières
 vérifications : aucune faute grave aux cas restants ni dans une copie du
 plugin, mais 4 essais sur 30 au skill seul, que l'exception ne couvre pas.
 L'auteur a étendu l'exception à ces quatre essais (grille révision 76) ;
-l'intégration est préparée en brouillon, sans publication ni installation
+l'intégration est préparée dans le candidat 1.5.5 du plugin, après deux
+retouches de forme non mesurées, sans publication ni installation
 (`tests/comportement/resultats-7449ba3-verifications.md`,
 `docs/note-plugin-0.2.9.md`).
 
