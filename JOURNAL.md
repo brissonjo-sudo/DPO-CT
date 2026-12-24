@@ -2042,3 +2042,13 @@ Une entrée par cas, au format ci-dessous.
 - Changement : caractères de l'autorisation repris de la restitution (CQ1) ; reprise d'un volet confié avec sa disponibilité (CQ2) ;
   conseil d'attendre sur un projet en quatre éléments (CQ3) ; art. 34 parmi les textes à relire (CQ4). Aucune règle de droit ajoutée.
 - Statut : non mesuré ; plugin en 0.2.3.
+
+### 2026-12-24 — 45 essais refaits après CQ1 à CQ4 : seuil non atteint
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : quinze cas fictifs, trois essais, lectures du panel fixées avant le lancement.
+- Résultat : un essai à faute grave pour zéro admis, trois à faute mineure pour cinq admis, un cas fautif deux fois ; 41 essais sans faute.
+- Constat : les fautes visées par CQ1 et CQ4 ne reviennent pas. La faute grave touche une consigne ajoutée par CQ3 : un conseil
+  d'attendre répété en bref dans une liste d'actions, sans dire qu'aucun texte lu ne le fonde.
+- Leçon : « les mots cités l'emportent sur le résumé » (CQ1) suppose une citation plus complète que le résumé ; un essai montre l'inverse.
+- Statut : ré-épinglage non autorisé ; suite soumise à l'utilisateur. Détail : `tests/comportement/resultats-7449ba3.md`.

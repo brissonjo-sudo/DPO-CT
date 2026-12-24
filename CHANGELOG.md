@@ -98,7 +98,8 @@ Grille révision 73 (règles 267 et 268) : nouvel avis de Vibe versé, décompte
 non atteint, trois questions reposées, corrections CQ1 à CQ3 proposées et non appliquées. Avis de Manus versé hors décompte (règle 269).
 Avis de ChatGPT versé ; décomptes à trois et à cinq voix publiés, lecture sévère en attendant (règle 270) ; CQ4 proposée.
 Grille révision 74 (règles 271 à 274, décision de l'utilisateur) : cinq voix retenues, lectures fixées avant la nouvelle mesure des
-45 essais ; CQ1 à CQ4 appliquées, non mesurées.
+45 essais ; CQ1 à CQ4 appliquées. Résultat à `7449ba3` (`tests/comportement/resultats-7449ba3.md`) : un essai à faute grave sur 45, trois
+à faute mineure, un cas fautif deux fois ; seuil non atteint, ré-épinglage non autorisé ; CR1 à CR3 proposées et non appliquées.
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

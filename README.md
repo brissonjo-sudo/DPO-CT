@@ -113,7 +113,9 @@ notation sont soumis à un panel de modèles d'IA, à la place du DPO humain à 
 stade (grille révision 72) ; sa relecture est reportée, non supprimée. Avec
 les cinq voix retenues, le seuil reste non atteint
 (`docs/relecture-dpo/synthese-panel-2026-12-24.md`). Quatre corrections ont
-suivi (CQ1 à CQ4), à mesurer par 45 nouveaux essais (grille révision 74).
+suivi (CQ1 à CQ4, grille révision 74), puis 45 nouveaux essais à `7449ba3` :
+1 à faute grave pour 0 admis, 41 sans faute, seuil **non atteint**
+(`tests/comportement/resultats-7449ba3.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

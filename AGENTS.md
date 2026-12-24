@@ -962,3 +962,10 @@ Décision de l'utilisateur (2026-12-24, grille révision 74, qui supersède l'at
 comptées ; CQ1 à CQ4 appliquées (`SKILL.md` §5.3, §5.4, §5.6 et §7, `sous-traitance-transferts.md` §5.2, `violations.md` §5.3 et §12) ;
 lectures fixées avant le lancement (règles 271 et 272). Non mesurées : les 45 essais exigés sont à refaire sur le SHA de ce commit, une
 seule fois (règles 273 et 274). `description:` et banque v25 inchangées ; plugin en 0.2.3.
+
+Mesure des 45 essais exigés à `7449ba3` (2026-12-24, grille révision 74, qui supersède « non mesurées » pour CQ1 à CQ4) : un essai à
+faute grave (C07 e2, conseil d'attendre sans son quatrième élément, deux correcteurs d'accord), trois à faute mineure dont un contesté,
+C07 fautif deux fois ; 41 essais sans faute ; C34 et C35 sans faute. **Conditions de la règle 233 non remplies, ré-épinglage non
+autorisé**, rattrapage de la règle 235 fermé. G821 seul renverserait la conclusion ; G825 à G827 l'aggraveraient. CR1 à CR3 et doutes G821
+à G829 soumis. Arrêt de la règle 274 : aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` laissé identique au commit
+mesuré ; plugin en 0.2.3 (`tests/comportement/resultats-7449ba3.md`).
