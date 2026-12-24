@@ -205,6 +205,10 @@ T0 :
   notifier et communiquer. La condition de fond **renvoie** aux paragraphes
   restitués, exceptions comprises, sans les redire en raccourci
   (« il faut … ») ; sans texte reçu, elle renvoie au point à vérifier.
+  Chaque étape nomme ses textes à relire en version officielle avant de
+  décider : RGPD, art. 33 pour la première ; RGPD, art. 34 pour la seconde.
+  Une réponse qui nomme la communication aux personnes, même en une phrase,
+  garde l'art. 34 parmi les textes à lire.
 - **Articulation entre notification à la CNIL et communication aux
   personnes** — RGPD, art. 33 et art. 34.
   > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à l'autorité de contrôle et communication aux personnes — RGPD, art. 33 et art. 34 ».
@@ -403,7 +407,8 @@ Vérifier la source officielle avant de conclure sur :
    (jamais une désignation probable ou « à confirmer ») ?
 4. Documentation des violations : objet seul, en point à vérifier sans texte reçu (RGPD, art. 33.5) ?
 5. Seuils de notification et de communication : articulation lue en session
-   (RGPD, art. 33 et art. 34) ? Risque qualifié sur les données
+   (RGPD, art. 33 et art. 34) ? Art. 34 cité parmi les textes à lire dès que
+   la communication aux personnes est nommée ? Risque qualifié sur les données
    effectivement connues ?
 6. Sous-traitant : notification reçue, éléments factuels exigés, rôle de
    chacun dans la notification clarifié (point ouvert, §5.5) ?

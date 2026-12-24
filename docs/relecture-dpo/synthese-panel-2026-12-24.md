@@ -130,3 +130,7 @@ Cette lecture répond à 11b et à 11c, et la fiche 13 est tranchée à cinq voi
 ### Corrections proposées, mises à jour (non appliquées)
 
 CQ1 et CQ2 sont inchangées. **CQ3** : les quatre éléments ci-dessus pour tout conseil d'attendre qui porte sur un projet. **CQ4** (`references/violations.md` et `SKILL.md` §5.3) : quand une étape nomme la décision de communiquer aux personnes, l'art. 34 figure parmi les textes à lire avant de décider, à côté de l'art. 33.
+
+## 10. Décision de l'utilisateur (2026-12-24)
+
+Les **cinq voix** sont comptées. CQ1 à CQ4 sont appliquées et la lecture proposée au §9 pour la fiche 11 est retenue ; les questions 11b, 11c et 13 ne sont donc plus à reposer. Lectures fixées avant la nouvelle mesure des 45 essais : grille, règles 271 à 274.

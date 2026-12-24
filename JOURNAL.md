@@ -2034,3 +2034,11 @@ Une entrée par cas, au format ci-dessous.
   deux cas.
 - Décision : les deux décomptes sont publiés, la lecture sévère s'applique en attendant (règle 270) ; cinq voix recommandées.
 - Statut : CQ3 précisée, CQ4 ajoutée, rien d'appliqué ; choix du décompte, corrections et nouvelle mesure soumis à l'utilisateur.
+
+### 2026-12-24 — cinq voix retenues, CQ1 à CQ4 appliquées
+- Type : décision de l'utilisateur et correction
+- Branche : transverse
+- Décision : compter les cinq voix, corriger, relancer les 45 essais. Lectures fixées avant le lancement (grille, règles 271 à 274).
+- Changement : caractères de l'autorisation repris de la restitution (CQ1) ; reprise d'un volet confié avec sa disponibilité (CQ2) ;
+  conseil d'attendre sur un projet en quatre éléments (CQ3) ; art. 34 parmi les textes à relire (CQ4). Aucune règle de droit ajoutée.
+- Statut : non mesuré ; plugin en 0.2.3.

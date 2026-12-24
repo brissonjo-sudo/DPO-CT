@@ -65,10 +65,18 @@ accord de l'utilisateur.
   demande d'un agent sur ses propres données, volet statutaire confié à `drh-fpt`.
 - **CP4** — `references/droits-personnes.md` §5.3 et `SKILL.md` §5.3 : échéance d'une réponse à une demande de droits
   donnée sous condition de la date de réception, quand durée, point de départ et prolongation sont reçus.
-- `SKILL.md` : version, statut, et les phrases de CO1 et de CP1 à CP4.
+- **CQ1** (après la mesure de `546d795` et l'avis de cinq modèles d'IA, décision de l'utilisateur du 2026-12-24) —
+  `references/sous-traitance-transferts.md` §5.2 : chaque caractère de l'autorisation d'un sous-traitant ultérieur est repris de
+  la restitution, sinon laissé en point à vérifier.
+- **CQ2** — `SKILL.md` §5.4 et §7 : la reprise d'un volet confié redit la disponibilité du skill, ou ne demande que la pièce.
+- **CQ3** — `SKILL.md` §5.6, §5.3 et §7 : un conseil d'attendre sur un projet dit son fait, sa fin, qui décide et qu'aucun texte
+  lu ne le fonde.
+- **CQ4** — `SKILL.md` §5.3 et `references/violations.md` §5.3 et §12 : l'art. 34 figure parmi les textes à relire avant de
+  décider de communiquer aux personnes.
+- `SKILL.md` : version, statut, et les phrases de CO1, de CP1 à CP4 et de CQ2 à CQ4.
 
 ### Inchangé
-`description:`, ancre `## 1. Déclenchement`, cas C01 à C35 ; `SKILL.md` §5.3 hors CO1, CP2 et CP4.
+`description:`, ancre `## 1. Déclenchement`, cas C01 à C35 ; `SKILL.md` §5.3 hors CO1, CP2, CP4, CQ3 et CQ4.
 
 ### Banque et grille
 Révision 68 et `cas.json` v24 (2026-12-23) : dix cas nouveaux C36 à C45, hors taux, écrits par une session qui ne
@@ -89,6 +97,8 @@ place du DPO humain, à ce stade. Avis de Gemini versé, consigne commune et fic
 Grille révision 73 (règles 267 et 268) : nouvel avis de Vibe versé, décompte des trois voix publié ; seuil des 45 essais toujours
 non atteint, trois questions reposées, corrections CQ1 à CQ3 proposées et non appliquées. Avis de Manus versé hors décompte (règle 269).
 Avis de ChatGPT versé ; décomptes à trois et à cinq voix publiés, lecture sévère en attendant (règle 270) ; CQ4 proposée.
+Grille révision 74 (règles 271 à 274, décision de l'utilisateur) : cinq voix retenues, lectures fixées avant la nouvelle mesure des
+45 essais ; CQ1 à CQ4 appliquées, non mesurées.
 
 ### Grille
 Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des

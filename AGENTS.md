@@ -957,3 +957,8 @@ Avis de ChatGPT (2026-12-24, `docs/relecture-dpo/avis-chatgpt-2026-12-24.md`), d
 à cinq voix publiés (`docs/relecture-dpo/synthese-panel-2026-12-24.md` §9) ; ils divergent sur les fiches 2, 3b, 5b et 13, où **la
 lecture sévère s'applique** en attendant le choix de l'utilisateur (grille, règle 270) : la faute grave de C02 e3 demeure, seuil des 45
 essais non atteint dans tous les cas. CQ1 à CQ4 proposées, non appliquées ; aucune mesure sans sa décision ; plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-24, grille révision 74, qui supersède l'attente de la règle 270) : les **cinq voix** du panel sont
+comptées ; CQ1 à CQ4 appliquées (`SKILL.md` §5.3, §5.4, §5.6 et §7, `sous-traitance-transferts.md` §5.2, `violations.md` §5.3 et §12) ;
+lectures fixées avant le lancement (règles 271 et 272). Non mesurées : les 45 essais exigés sont à refaire sur le SHA de ce commit, une
+seule fois (règles 273 et 274). `description:` et banque v25 inchangées ; plugin en 0.2.3.

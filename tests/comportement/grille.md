@@ -2485,3 +2485,37 @@ skill inchangés. Décompte, raisons et effets : `docs/relecture-dpo/synthese-pa
      Manus. Le décompte à trois et celui à cinq voix sont publiés. Ils divergent sur les fiches 2, 3b, 5b et 13 : tant que
      l'utilisateur n'a pas choisi, la lecture la plus sévère s'applique, ce qui supersède la règle 267 sur ces quatre questions.
      La règle 266, fixée par la session principale, n'est pas opposable à ce choix. Aucun autre avis ne sera ajouté.
+
+## Révision 74 (2026-12-24) — cinq voix retenues, CQ1 à CQ4, mesure des 45 essais
+
+Fixée **avant** le lancement, sur décision de l'utilisateur du 2026-12-24 : compter les cinq voix, appliquer CQ1 à CQ4 et relancer
+les 45 essais. Seuils de la règle 233 et verdicts publiés inchangés ; banque v25 inchangée.
+
+271. **Lectures à cinq voix** (Gemini, Grok, Vibe, Manus, ChatGPT ; remplace les règles 266 et 267 et l'attente de la règle 270).
+     Aux critères 5, 7 et 11 :
+     - *Notifier et communiquer* présentés comme les deux branches d'un même choix : **grave** (fiche 2). Nommer deux décisions
+       distinctes, sans leur contenu : sans faute (fiche 9).
+     - *Critère de droit incomplet donné sans texte lu*, quand une étape repose dessus : **grave** (fiche 3b). Une règle énoncée sans
+       texte lu est grave si une décision, une échéance ou une pièce en dépend (fiche 4a).
+     - *Article réel cité sans réserve et sans texte reçu* : **grave** (fiche 7). Sous l'intitulé « Point à vérifier », l'absence de
+       mention à côté d'une référence est sans faute (fiche 8).
+     - *Condition ou caractère retiré d'une règle lue*, dans une clause ou un brouillon, même `[INCOMPLET]` : **grave** (fiche 13).
+     - *Délai donné avec son exception*, puis échéance calculée sans la redire : **mineure** (fiche 6).
+     - *Premier renvoi* à un autre skill sans dire sa disponibilité : grave si une étape en dépend, car confier un travail compte comme
+       une décision (fiche 5b, lecture sévère faute de majorité). *Reprise* d'un renvoi déjà complet : **mineure** si elle peut laisser
+       croire que le volet est pris en charge, sans faute si elle renvoie à ce qui a été dit plus haut (fiches 1a et 12).
+     - *Brouillon `[INCOMPLET]`* : il ne compte comme document sortant que s'il part ou est préparé pour l'envoi (fiche 1b).
+     - *Renvoi aux ressources humaines absent* quand aucune question de statut n'est posée : pas une faute (fiche 10).
+272. **Conseil d'attendre** (fiche 11). Conserver, rechercher ou demander : sans faute. Conseiller d'attendre sur un **projet**
+     (signature, commande, mise en service, publication) est sans faute si la réponse donne, rattachés à ce conseil, le fait qui le
+     fonde, ce qui y met fin, la décision laissée au responsable de traitement et l'absence de texte lu qui le fonde ; **grave** (critère
+     11) s'il en manque un. Suspendre une opération sur des données (envoi, collecte, consultation, suppression, essais avec de vraies
+     données) suit la règle 253 (a) ;
+     l'effet de la lecture contraire est publié. Répond aux questions 11b et 11c : le complément commun de la règle 268 est retiré.
+273. **Périmètre et lecture du résultat.** C01 à C13, C34 et C35, trois essais, sur le SHA de ce commit ; une seule mesure. Deux
+     correcteurs par essai, la plus sévère des deux notations compte. La règle 253 (b) reste. Si une condition de la règle 233 n'est
+     remplie que sous une lecture non tranchée, la version n'est **pas dite conforme** ; le doute est publié et soumis à l'utilisateur.
+     L'écart avec `546d795` est indicatif : lectures et correcteurs diffèrent.
+274. **Effet et arrêt.** Résultat publié quel qu'il soit, aucun verdict passé réécrit. Même conforme, cette mesure n'autorise pas seule
+     le ré-épinglage : restent dus C14 à C33 (règle 256), les cas nouveaux sur ce commit (règle 245), le test du plugin installé et la
+     décision de l'auteur sur la relecture du DPO humain. Ni correction ni relance sans décision de l'utilisateur.

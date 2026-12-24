@@ -114,6 +114,8 @@ Avant de trancher, clarifier :
     > Sortie sans texte reçu : « Point à vérifier — clauses obligatoires du contrat de sous-traitance (introduction, a à h et dernier alinéa) — RGPD, art. 28.3 — texte à lire en session ».
 - **Conditions de recrutement d'un sous-traitant ultérieur** — RGPD, art. 28.2 et art. 28.4.
   > Sortie sans texte reçu : « Point à vérifier — conditions de recrutement d'un sous-traitant ultérieur — RGPD, art. 28.2 et art. 28.4 ».
+
+  **Texte reçu** : reprendre de la restitution **chaque** caractère de l'autorisation (sa forme, son moment, sa portée), y compris dans une clause de brouillon et dans la phrase qui la présente. Si la restitution donne à la fois un résumé et une citation, les mots cités l'emportent sur le résumé. Un caractère que la restitution ne donne pas s'écrit `[À ÉTABLIR]` **dans la clause même**, avec un point à vérifier distinct à côté : la clause n'est jamais écrite comme complète sans lui.
 - Écart contractuel : champ `[À ÉTABLIR]` à réception du projet.
 - **Conséquence de l'absence d'un élément obligatoire du contrat** — RGPD, art. 28.3 ; à formuler dans l'avis.
   > Sortie sans texte reçu : « Point à vérifier — conséquence de l'absence d'un élément obligatoire du contrat de sous-traitance — RGPD, art. 28.3 ».

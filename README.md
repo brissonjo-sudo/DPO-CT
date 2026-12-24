@@ -111,8 +111,9 @@ exigés, joués ensuite sur le même skill : 1 à faute grave pour 0 admis, seui
 **non atteint** (`tests/comportement/resultats-546d795.md`). Les doutes de
 notation sont soumis à un panel de modèles d'IA, à la place du DPO humain à ce
 stade (grille révision 72) ; sa relecture est reportée, non supprimée. Avec
-trois ou cinq voix comptées, le seuil reste non atteint
-(`docs/relecture-dpo/synthese-panel-2026-12-24.md`).
+les cinq voix retenues, le seuil reste non atteint
+(`docs/relecture-dpo/synthese-panel-2026-12-24.md`). Quatre corrections ont
+suivi (CQ1 à CQ4), à mesurer par 45 nouveaux essais (grille révision 74).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais
