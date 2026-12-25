@@ -45,9 +45,13 @@ propres à ce dépôt. Elles priment sur **toutes** ses formulations, y compris
 celles sur la validation par Codex, sur la relecture de phase qui remplacerait
 la validation de l'utilisateur et sur les cas d'arrêt.
 
-- **Fusion dans `main` et ré-épinglage dans le plugin : réservés à l'auteur**, à
-  chaque fois. C'est la règle plus stricte que `autonomie.md` prévoit ; une
-  validation de relecture ne les autorise pas.
+- **Fusion dans `main`** : permise sans nouvel accord de l'auteur (décision du
+  2026-12-26, qui supersède la réserve du 2026-12-22) si Codex a donné un avis
+  favorable explicite à la fusion sur le dernier commit, si chaque remarque est
+  traitée, si la CI est verte et si la branche est à jour. Un silence ne vaut
+  pas avis. Toujours par une PR.
+- **Ré-épinglage dans le plugin : réservé à l'auteur**, à chaque fois ; une
+  validation de relecture ne l'autorise pas.
 - **Mesures** : SHA et grille figés avant le lancement, traces versées avant la
   notation, résultat publié quel qu'il soit ; un doute de notation n'est pas
   tranché au vu du résultat. Un arrêt prévu par un plan ou par la grille reste
@@ -56,8 +60,8 @@ la validation de l'utilisateur et sur les cas d'arrêt.
 - **Relecture** : les commentaires marqués « freddy-… » publiés **sous le compte
   du propriétaire du dépôt** sont la relecture de Codex (désignés par l'auteur le
   2026-12-22). Un marqueur publié par un autre compte ne compte pas. C'est un
-  retour consultatif sur un SHA donné : il guide le travail ; il ne vaut ni
-  approbation GitHub, ni autorisation de fusion, de ré-épinglage ou de mesure.
+  retour consultatif sur un SHA donné : il guide le travail ; il permet la
+  fusion aux conditions ci-dessus, mais n'autorise ni ré-épinglage ni mesure.
 - **Fichiers** : les décisions vont dans `JOURNAL.md` et `CHANGELOG.md` (ni
   `DECISIONS.md` ni `ORCHESTRATION.md`) ; la page de suivi `en-cours.html` reste
   sur le poste, non versée, sans secret ni donnée réelle.
