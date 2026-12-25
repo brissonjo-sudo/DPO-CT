@@ -144,6 +144,10 @@ retenues, la conclusion dépendant du doute G638
 (`tests/comportement/resultats-b8ae22e-ia.md`). Plugin en 0.2.3 ; fusion et
 ré-épinglage réservés à l'auteur.
 
+### Gouvernance
+- Fusion dans `main` permise après avis favorable explicite de Codex sur le dernier commit (décision du 2026-12-26,
+  `AGENTS.md`). Ré-épinglage, mesure, publication et installation restent réservés à l'auteur.
+
 ## [0.2.8] — 2026-12-22
 
 ### Contexte

@@ -2089,3 +2089,12 @@ Une entrée par cas, au format ci-dessous.
 - Constat : aucune consigne changée ; l'absence d'effet sur les réponses est supposée, pas mesurée.
 - Leçon : les contraintes de lecture du plugin sont maintenant contrôlées ici, à chaque validation.
 - Statut : campagne du plugin, relecture d'un DPO humain, fusion, publication et installation à venir, à la main de l'auteur.
+
+### 2026-12-26 — fusion dans `main` permise après avis favorable de Codex
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : une PR peut être fusionnée sans nouvel accord si Codex a donné un avis favorable explicite sur le dernier commit, si chaque remarque
+  est traitée, si la CI est verte et si la branche est à jour (`AGENTS.md`). Supersède la réserve du 2026-12-22 sur la fusion.
+- Inchangé : ré-épinglage dans le plugin, mesure, publication et installation restent réservés à l'auteur ; relecture d'un DPO humain attendue ;
+  0.2.9 non qualifiée.
+- Statut : la PR 12 se fusionne par un commit de fusion, pour garder le commit `261d6ac` épinglé par le candidat 1.5.5 du plugin.
