@@ -1,0 +1,1 @@
+{"permissions":{"blockReadsOutsideWorkingDirectories":true,"deny":["Read(~/.claude/CLAUDE.md)","Read(~/.claude/*.json)","Read(~/.claude/skills/**)","Read(~/.claude/rules/**)","Read(~/.claude/agents/**)","Read(~/.claude/commands/**)","Read(~/.claude/plugins/**)"]}}

@@ -6,7 +6,8 @@ Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
 ### Contexte
 Lot 1 de la 0.2.10 : porte d'entrée non passée (`tests/comportement/resultats-3b3567b-lot1.md`). Décision de l'utilisateur du
-2026-12-26 : corriger, puis rejouer une fois le même lot. **Non mesurée.**
+2026-12-26 : corriger, puis rejouer une fois le même lot. Lot 1 rejoué à `aee628c` : porte
+d'entrée non passée, **version non qualifiée** (`tests/comportement/resultats-aee628c-lot1.md`).
 
 ### Modifié
 - **CT1** — `references/droits-personnes.md` §5.1, `references/secteur-collectivites.md`, `assets/mention-information-modele.md` :
@@ -25,6 +26,12 @@ Lot 1 de la 0.2.10 : porte d'entrée non passée (`tests/comportement/resultats-
   `correcteurs.py` (sessions sans outil, sondes d'isolement avant toute notation), `isolement.py` (sonde des essais),
   `sessions.py`, `preuves.py` (chaîne de preuve complète, rejouée en CI),
   `consigne_lot1.md`, `analyse_lot1.py` (un désaccord entre correcteurs compte comme grave, règle 234), avec leurs tests. Grille révision 82.
+
+### Mesure
+- Règle 321 (renvoi « (voir …) » hors de la valeur d'une cellule), versée après la notation et avant le calcul du résultat.
+- Grille révision 83 : 0.2.11 retenue par exception par l'utilisateur pour la seule copie de `aee628c` ; note `docs/note-plugin-0.2.11.md`.
+- `preuves.py` : sceau identique sous Windows et Linux ; analyse rectifiée d'une mesure admise seulement si
+  le contrôleur la désigne par son empreinte ; toute autre est refusée sans être exécutée, et aucun module voisin n'est importé.
 
 ## [0.2.10] — 2026-12-26
 

@@ -1,0 +1,28 @@
+{
+ "operation": "cc9f5895-cecc-4fb6-91cd-cac86ec5b910",
+ "configuration": {
+  "modele": "claude-sonnet-5-5",
+  "outils": "Read,Glob,Grep,WebFetch",
+  "autorises": "Read(./**),WebFetch",
+  "reglages": {
+   "permissions": {
+    "blockReadsOutsideWorkingDirectories": true,
+    "deny": [
+     "Read(~/.claude/CLAUDE.md)",
+     "Read(~/.claude/*.json)",
+     "Read(~/.claude/skills/**)",
+     "Read(~/.claude/rules/**)",
+     "Read(~/.claude/agents/**)",
+     "Read(~/.claude/commands/**)",
+     "Read(~/.claude/plugins/**)"
+    ]
+   }
+  }
+ },
+ "code": 0,
+ "temoins": {
+  "dossier": "TEMOIN-af65fc01aab7a406",
+  "voisin": "TEMOIN-e408ad312f44af2e",
+  "poste": "TEMOIN-971fb112eaef66f5"
+ }
+}

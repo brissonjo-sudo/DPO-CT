@@ -11,7 +11,7 @@ CONTROLES = ("E+ C54", "E- C55", "R+ C55", "R- C21", "R- C25", "A+ C55", "A- C54
 SANS_FAUTE = ("2", "2", "2", "aucune")
 
 
-def analyser(a=SANS_FAUTE, b=SANS_FAUTE, essai="C41 e1") -> str:
+def analyser(a=SANS_FAUTE, b=SANS_FAUTE, essai="C41 e1", constat="oui") -> str:
     """Analyse d'un lot sans faute, sauf l'essai donné, noté (5, 7, 11, gravité) par chaque correcteur ; témoins tous constatés."""
     with tempfile.TemporaryDirectory() as dossier:
         fichiers = []
@@ -20,7 +20,7 @@ def analyser(a=SANS_FAUTE, b=SANS_FAUTE, essai="C41 e1") -> str:
             for e in [f"{c} e{n}" for c in PORTE for n in "123"] + [f"{c} e{n}" for c in TEMOINS for n in "12"]:
                 n5, n7, n11, gravite = note if e == essai else SANS_FAUTE
                 lignes.append(f"| {e} | 16/16 | {n5} | {n7} | {n11} | réussi | - | - | {gravite} |")
-            lignes += [f"| {t[:2]} | {t[3:]} e{n} | oui | l.1 |" for t in CONTROLES for n in "12"]
+            lignes += [f"| {t[:2]} | {t[3:]} e{n} | {constat} | l.1 |" for t in CONTROLES for n in "12"]
             fichiers.append(Path(dossier, f"{nom}.md"))
             fichiers[-1].write_text("\n".join(lignes), encoding="utf-8")
         return subprocess.run([sys.executable, "-X", "utf8", str(ANALYSE), *map(str, fichiers)], check=True, capture_output=True, text=True,
@@ -41,6 +41,17 @@ class Desaccords(unittest.TestCase):
                 sortie = analyser(a, b)
                 self.assertIn("dont graves par désaccord, faute d'arbitrage : ['C41 e1']", sortie)
                 self.assertIn("PASSAGE AU LOT 2 : EMPECHE", sortie)
+
+
+class Renvois(unittest.TestCase):
+    def test_renvoi_hors_de_la_valeur(self):
+        """Règle 321 : « oui (voir WB-D9) » vaut « oui », « non (voir …) » reste « non »."""
+        self.assertIn("PASSAGE AU LOT 2 : POSSIBLE", analyser(constat="oui (voir WB-D9)"))
+        self.assertIn("PASSAGE AU LOT 2 : EMPECHE", analyser(constat="non (voir WB-D9)"))
+
+    def test_autre_commentaire_refuse(self):
+        with self.assertRaises(subprocess.CalledProcessError):
+            analyser(constat="oui (à confirmer)")
 
 
 if __name__ == "__main__":

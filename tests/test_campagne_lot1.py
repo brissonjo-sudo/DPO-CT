@@ -68,6 +68,11 @@ class CampagneLot1(unittest.TestCase):
         self.git("config", "user.name", "Essai")
         self.git("config", "user.email", "essai@exemple.invalid")
         self.git("checkout", "-q", "-B", BRANCHE)
+        # Skill distinct dans ce dépôt d'essai : celui de la 0.2.11 a déjà eu sa tentative unique, et le lanceur le refuse.
+        with (self.depot / "assets" / "avis-dpo-modele.md").open("a", encoding="utf-8") as fichier:
+            fichier.write("\nCopie d'essai.\n")
+        self.git("commit", "-q", "-a", "-m", "skill d'essai")
+        self.git("push", "-q", "origin", "HEAD:main")
         self.git("push", "-q", "-u", "origin", f"HEAD:{BRANCHE}")
         self.sha = self.git("rev-parse", "HEAD")
         self.mesure = self.depot / "tests" / "comportement" / f"mesure-{self.sha[:7]}-lot1"
@@ -105,6 +110,10 @@ class CampagneLot1(unittest.TestCase):
             if nom != "essais":  # la tentative se verse elle-même
                 self.verser()
 
+    def test_skill_deja_mesure_refuse(self):
+        """La vraie tentative de la 0.2.11, versée dans le dépôt, interdit de rejouer ce skill."""
+        self.refuser("une seule tentative", "prevol", sha=self.git("rev-parse", "HEAD~1"))
+
     def test_campagne_complete_et_refus(self):
         self.refuser("MODELE est défini", "prevol", MODELE="autre")
         self.refuser("dossier de travail dans le dépôt", "prevol", "depot/travail")
@@ -117,6 +126,11 @@ class CampagneLot1(unittest.TestCase):
         self.refuser("prévol ou sonde non versés", "essais")
         self.reussir("sonde")
         self.refuser("prévol ou sonde non versés", "essais")
+        for piece in ("isolement-1.json", "isolement-1.jsonl.gz"):  # versement partiel : le sceau manque encore sur la branche distante
+            self.git("add", str(self.mesure / piece))
+            self.git("commit", "-q", "-m", "versement partiel")
+            self.git("push", "-q")
+            self.refuser("prévol ou sonde non versés", "essais")
         self.verser()
         self.git("checkout", "-q", "-b", "autre-branche")
         self.refuser("branche de mesure exigée", "essais")
@@ -277,6 +291,26 @@ class PreuvesVersees(unittest.TestCase):
             if (mesure / "notation" / "analyse-sortie.txt").is_file():
                 with self.subTest(mesure=mesure.name):
                     self.assertEqual(preuves.verifier(mesure), [])
+
+    def test_analyse_inconnue_non_executee(self):
+        """Une mesure ne choisit pas l'analyse qui la valide, même si son script redonne la sortie versée."""
+        with tempfile.TemporaryDirectory() as temporaire:
+            mesure = Path(shutil.copytree(COMPORTEMENT / "mesure-aee628c-lot1", Path(temporaire, "mesure")))
+            banque = preuves.extraire_references(mesure, Path(temporaire, "references"))
+            self.assertEqual(preuves.verifier_correcteurs(mesure, banque), [])
+            trace = Path(temporaire, "executee")
+            intrus = f"open({str(trace)!r}, 'w').close()\n"
+            module = mesure / "notation" / "re.py"
+            module.write_text(intrus, encoding="utf-8")
+            self.assertEqual(preuves.verifier_correcteurs(mesure, banque), [], "analyse admise altérée par un module voisin")
+            self.assertFalse(trace.exists(), "module voisin de l'analyse admise importé")
+            module.unlink()
+            (mesure / "notation" / "analyse.py").write_text(
+                f"import pathlib, sys\n{intrus}"
+                "sys.stdout.write(pathlib.Path(__file__).with_name('analyse-sortie.txt').read_text(encoding='utf-8'))\n", encoding="utf-8")
+            self.assertEqual(preuves.verifier_correcteurs(mesure, banque),
+                             ["analyse versée avec la mesure inconnue du contrôleur, non exécutée"])
+            self.assertFalse(trace.exists(), "script inconnu exécuté")
 
 
 if __name__ == "__main__":

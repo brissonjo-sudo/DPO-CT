@@ -80,7 +80,7 @@ case "$ETAPE" in
   essais)
     deja_tente && refus "ce skill a déjà été mesuré : une seule tentative"
     meme_travail || refus "ce dossier de travail n'a pas fait le prévol"
-    verse manifeste.txt operation.txt notation/references.tar.gz isolement-1.json || refus "prévol ou sonde non versés"
+    verse manifeste.txt operation.txt notation/references.tar.gz isolement-1.json isolement-1.jsonl.gz empreintes-isolement.sha256 || refus "prévol ou sonde non versés"
     outils
     "$PY" "$(chemin "$W/outils/isolement.py")" controler "$(chemin "$MESURE")" || refus "isolement non conforme : aucun essai"
     # La tentative est versée avant le premier appel : interrompue ou non, elle compte.
