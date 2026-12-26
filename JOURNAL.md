@@ -2171,3 +2171,10 @@ Une entrée par cas, au format ci-dessous.
 - Action : `verifier.py` et empreintes du lot des correcteurs, établies après la notation ; bilan précisé (porte d'entrée sur 15 essais, CT2).
   Verdicts, skill, banque et grille inchangés.
 - Statut : chaîne conforme ; version toujours non qualifiée. Pour un prochain cycle : correcteurs sans historique, cas neufs, DPO humain.
+
+### 2026-12-26 — contre-relecture de `23cc83e` : contrôle de preuve durable
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : avis favorable au versement ; `verifier.py` dépendait de la banque et de la grille courantes et n'était pas joué en CI.
+- Action : références figées au commit mesuré, contrôle et témoin négatif dans `tests/`. Verdicts, skill, banque et grille inchangés.
+- Statut : version toujours non qualifiée.

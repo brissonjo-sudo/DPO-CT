@@ -30,9 +30,12 @@ sur le poste ; celles des 29 flux se vérifient après décompression.
 ## Vérification de la chaîne de preuve (après la notation)
 
 Ajoutée à la demande de la contre-relecture de `3849c32`. `python notation/verifier.py`, hors réseau, contrôle : les empreintes scellées, dont
-celles des 29 flux décompressés ; les 85 textes, extraits de nouveau depuis ces flux ; le lot remis aux correcteurs, reconstruit depuis le dépôt ;
+celles des 29 flux décompressés ; les 85 textes, extraits de nouveau depuis ces flux ; le lot remis aux correcteurs, reconstruit ;
 les notations et les pièces fixées avant le lancement ; l'absence de profil d'utilisateur, d'adresse de messagerie courante et de jeton dans les
 fichiers, flux et archives. Cette dernière recherche se fait par motifs : elle n'exclut pas toute donnée personnelle.
 
 `notation/empreintes-lot-correcteurs.sha256` a été **établi après la notation**, depuis le dossier en lecture seule remis aux correcteurs ; il ne
 vaut donc pas scellement préalable. Au prochain lot, il est à sceller avant la notation.
+
+Banque, grille et extracteur viennent de `notation/references-3b3567b.tar.gz` (`git archive` du commit mesuré) : le contrôle reste valable
+quand le dépôt évolue. `tests/test_preuves_lot1.py` le joue en CI, avec un témoin négatif (réponse et notation altérées).

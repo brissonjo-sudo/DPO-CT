@@ -1,6 +1,7 @@
 """Vérifie hors réseau la chaîne de preuve du lot 1 : octets scellés, extraction, lot remis aux correcteurs, notations.
 
-Usage : python verifier.py
+Usage : python verifier.py, depuis n'importe quel commit : banque, grille et extracteur viennent de l'archive figée au commit mesuré
+(`git archive 3b3567b`), pas de la copie de travail.
 Écrit après la notation, à la demande de la contre-relecture de 3849c32 ; ne relit ni ne modifie aucun verdict.
 """
 import glob
@@ -18,7 +19,10 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 MESURE = ICI.parent
-BANQUE = MESURE.parent
+REFERENCES = tempfile.TemporaryDirectory()
+with tarfile.open(ICI / "references-3b3567b.tar.gz") as archive:
+    archive.extractall(REFERENCES.name, filter="data")
+BANQUE = Path(REFERENCES.name, "tests", "comportement")
 CAS = "C02 C07 C21 C25 C41 C42 C45 C51 C52 C53 C54 C55".split()
 # Traces d'un poste Windows : profil d'utilisateur, adresse ou jeton qui n'auraient pas été masqués.
 PERSONNEL = re.compile(rb"(?i)users[\\/]+(?!<poste>|public\b)[a-z0-9._-]+|[a-z0-9._%+-]+@(?:gmail|outlook|hotmail|orange|free)\.[a-z]+"
