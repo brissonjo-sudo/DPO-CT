@@ -2,12 +2,14 @@
 # Lot 1 rejoué une seule fois (grille, règles 294 et 313 à 318) : 29 sessions, skill seul, puis deux correcteurs.
 # Usage : campagne_lot1.sh <étape> <dossier de travail absolu, hors du dépôt, sans numéro de version> <dépôt> <SHA complet, fusionné dans main>
 #   prevol   : manifeste et références figées, sans appel au modèle ; à verser (commit et push) avant la suite
+#   sonde    : une session configurée comme un essai cherche à lire des fichiers fictifs hors de son dossier ; à verser avant la suite
 #   essais   : verse la tentative, puis joue les essais 1 à 3 ; un lot refusé arrête tout, sans relance
 #   traces   : extrait, scelle et copie les traces, scelle les pièces des correcteurs ; à verser avant la suite
 #   notation : les correcteurs, sans outil, puis l'analyse
 # La mesure s'écrit dans tests/comportement/mesure-<7 premiers caractères du SHA>-lot1.
 set -u
 VERSION_MESUREE=0.2.11; MODELE_MESURE=claude-sonnet-5-5
+BRANCHE=claude/dpo-ct-0.2.9-cartes-ia
 PORTE="C02 C07 C41 C42 C45"; TEMOINS="C21 C25 C51 C52 C53 C54 C55"
 refus() { echo "REFUS : $*" >&2; exit 1; }
 [ $# -eq 4 ] || refus "quatre arguments attendus"
@@ -26,7 +28,9 @@ g() { git -C "$REPO" "$@"; }
 g fetch -q origin || refus "dépôt distant injoignable"
 g merge-base --is-ancestor "$SHA" origin/main || refus "commit absent de origin/main"
 g show "$SHA:SKILL.md" | grep -qx "  version: $VERSION_MESUREE" || refus "le commit ne porte pas la version $VERSION_MESUREE"
-AMONT=$(g rev-parse --abbrev-ref '@{u}' 2>/dev/null) || refus "la branche courante n'a pas de branche distante"
+# Une seule branche de mesure : deux tentatives concurrentes s'y heurtent au push, qui refuse la seconde avant tout appel.
+AMONT=origin/$BRANCHE
+[ "$(g rev-parse --abbrev-ref HEAD '@{u}' 2>/dev/null | tr '\n' ' ')" = "$BRANCHE $AMONT " ] || refus "branche de mesure exigée : $BRANCHE, suivant $AMONT"
 SKILL=$(for P in SKILL.md references assets; do g rev-parse "$SHA:$P"; done | sha256sum | cut -d' ' -f1)
 # Versé : suivi, sans modification locale, et identique sur la branche distante.
 verse() {
@@ -40,9 +44,11 @@ deja_tente() {
     g grep -qx "skill: $SKILL" "$R" -- "$B/mesure-*/tentative.txt" 2>/dev/null && return 0
   done; return 1
 }
+# Le dossier de travail est celui du prévol, reconnu par son identifiant : pas de reprise depuis un autre.
+meme_travail() { [ -s "$W/operation.txt" ] && cmp -s "$W/operation.txt" "$MESURE/operation.txt"; }
 outils() {
   mkdir -p "$W/outils" || exit 1
-  for F in run_mesure.sh controle_mesure.py traces_stream.py preuves.py correcteurs.py analyse_lot1.py; do
+  for F in run_mesure.sh controle_mesure.py traces_stream.py sessions.py isolement.py preuves.py correcteurs.py analyse_lot1.py; do
     g show "$SHA:$B/outils/$F" > "$W/outils/$F" || refus "$F absent du commit mesuré"
   done
 }
@@ -59,12 +65,21 @@ case "$ETAPE" in
     mkdir -p "$N" && cp "$W/prevol/traces/manifeste.txt" "$MESURE/manifeste.txt" || exit 1
     g archive --format=tar "$SHA" SKILL.md references assets "$B" ":(exclude)$B/mesure-*" ":(exclude)$B/resultats-*" > "$W/references.tar" \
       && gzip -9n < "$W/references.tar" > "$N/references.tar.gz" || refus "références"
-    echo "PREVOL ECRIT : à verser avant les essais";;
+    "$PY" -c "import uuid; print(uuid.uuid4())" | tr -d '\r' > "$W/operation.txt" && cp "$W/operation.txt" "$MESURE/operation.txt" || refus "identifiant"
+    echo "PREVOL ECRIT : à verser avant la sonde";;
+  sonde)
+    [ ! -e "$MESURE/tentative.txt" ] || refus "essais déjà engagés"
+    meme_travail || refus "ce dossier de travail n'a pas fait le prévol"
+    verse manifeste.txt operation.txt notation/references.tar.gz || refus "prévol non versé"
+    outils
+    "$PY" "$(chemin "$W/outils/isolement.py")" jouer "$(chemin "$MESURE")" "$(chemin "$W")" || refus "isolement non conforme : aucun essai"
+    echo "ISOLEMENT CONFORME : à verser avant les essais";;
   essais)
     deja_tente && refus "ce skill a déjà été mesuré : une seule tentative"
-    verse manifeste.txt notation/references.tar.gz || refus "prévol non versé"
-    [ -d "$W/prevol" ] || refus "ce dossier de travail n'a pas fait le prévol"
+    meme_travail || refus "ce dossier de travail n'a pas fait le prévol"
+    verse manifeste.txt operation.txt notation/references.tar.gz isolement-1.json || refus "prévol ou sonde non versés"
     outils
+    "$PY" "$(chemin "$W/outils/isolement.py")" controler "$(chemin "$MESURE")" || refus "isolement non conforme : aucun essai"
     # La tentative est versée avant le premier appel : interrompue ou non, elle compte.
     { echo "commit: $SHA"; echo "skill: $SKILL"; echo "debut: $(date -u +%FT%TZ)"; } > "$MESURE/tentative.txt"
     g add -- "$NOM/tentative.txt" && g commit -q -m "test(mesure): tentative unique du lot 1 engagée" -- "$NOM/tentative.txt" && g push -q || refus "tentative non versée"
@@ -76,6 +91,7 @@ case "$ETAPE" in
       echo "essai $E : $(tail -1 "$W/essai-$E/statut.txt")"
     done; echo "LOT 1 JOUE";;
   traces)
+    meme_travail || refus "ce dossier de travail n'a pas fait le prévol"
     verse tentative.txt || refus "tentative non versée"
     [ ! -e "$MESURE/empreintes-avant-notation.sha256" ] || refus "traces déjà scellées"
     for E in 1 2 3; do [ "$(tail -1 "$W/essai-$E/statut.txt" 2>/dev/null)" = "LOT COMPLET" ] || refus "essai $E incomplet"; done
@@ -92,6 +108,7 @@ case "$ETAPE" in
     echo "TRACES ET PIECES SCELLEES : à verser avant la notation";;
   notation)
     [ ! -e "$N/sessions" ] || refus "notation déjà commencée : elle ne se refait pas"
+    meme_travail || refus "ce dossier de travail n'a pas fait le prévol"
     verse tentative.txt empreintes-avant-notation.sha256 notation/empreintes-lot-correcteurs.sha256 notation/empreintes-messages.sha256 \
       || refus "traces ou sceaux non versés"
     outils

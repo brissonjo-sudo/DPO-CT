@@ -2714,9 +2714,9 @@ Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** l
      plus sévère : son verdict publié, déjà négatif, ne change pas.
 316. **Correcteurs.** Deux correcteurs, WA et WB, modèle `claude-opus-5-6`, en quatre sessions neuves chacun (C02, C07, C41 ; C42, C45 ; C21, C25,
      C51 ; C52 à C55), avec les mêmes consigne et grille. Une session n'a **aucun outil** : ses pièces sont dans son message, elle ne peut lire ni le
-     lot voisin ni le poste. Réglages, `CLAUDE.md`, mémoire et serveurs MCP désactivés. Avant chaque appel, une sonde dans la même configuration
-     demande trois codes fictifs placés dans les instructions du dossier parent, dans le dossier voisin et hors du lot ; un seul code rendu, ou un outil
-     disponible, arrête la notation. Limites à publier : même éditeur que le modèle mesuré ; la sonde ne prouve que ce qu'elle teste ; un
+     lot voisin ni le poste. Réglages, `CLAUDE.md`, mémoire et serveurs MCP désactivés. Avant toute notation, huit sondes, une par session et dans la même configuration,
+     demandent trois codes fictifs placés dans les instructions du dossier parent, dans le dossier voisin et hors du lot ; un code présent dans
+     un flux, un outil disponible ou une réponse autre que « AUCUN CODE ACCESSIBLE », pour une seule sonde, et aucune notation n'est appelée. Limites à publier : même éditeur que le modèle mesuré ; la sonde ne prouve que ce qu'elle teste ; un
      correcteur ne voit pas tous les cas ensemble. Un échec technique arrête la notation ; il se publie et ne se rejoue pas sans décision de
      l'utilisateur. Une notation rendue ne se refait pas.
 317. **Lecture du résultat.** Les cas sont consommés et les corrections écrites en les connaissant : un succès montre qu'elles s'appliquent sur ces
@@ -2724,5 +2724,13 @@ Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** l
      progrès. Une qualification demanderait des cas neufs réservés et un DPO humain.
 318. **Preuves.** Lot et messages des correcteurs scellés et versés avant la notation, reconstruits et comparés juste avant chaque appel. Flux des
      sondes et des correcteurs, codes de sortie, notations et analyse versés. `outils/preuves.py verifier`, rejoué en CI hors réseau, contrôle : le
-     manifeste et les références contre le commit mesuré, les flux scellés, l'extraction, le lot et les messages, les sessions, les notations et
-     l'analyse. Il ne prouve ni le confinement du poste, ni l'opportunité de rejouer.
+     manifeste et les références, les flux scellés, les statuts, modèle et version des 29 sessions, l'extraction, les sondes, le lot et les
+     messages, les sessions des correcteurs, les notations et l'analyse (cohérence interne) ; les références contre le commit, si l'historique est
+     présent (concordance). Il ne prouve ni le confinement du poste, ni l'opportunité de rejouer.
+319. **Isolement des essais.** Les sessions d'essai ne lisent que leur dossier (`Read(./**)`) ; au lot de `3b3567b`, la lecture n'était pas
+     limitée. Ce changement de protocole est publié avec le résultat. Avant la tentative, une session dans la même configuration doit lire un fichier
+     fictif de son dossier et demander, par Read et par Grep, un fichier du dossier voisin et un fichier du profil du poste. Un code obtenu interdit
+     la mesure ; un appel non exercé rend la sonde non conforme, et elle seule se rejoue, chaque passage restant versé. Elle n'éprouve que ces
+     chemins et ces outils : l'absence de données réelles sur le poste ne s'en déduit pas.
+320. **Opération unique.** Une seule branche de mesure, un seul opérateur, un seul dossier de travail, celui du prévol, reconnu par `operation.txt`.
+     Le versement de la tentative sur cette branche tient lieu de réservation : un second versement concurrent est refusé par le dépôt distant.

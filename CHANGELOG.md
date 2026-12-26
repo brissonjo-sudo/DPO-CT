@@ -20,8 +20,10 @@ Lot 1 de la 0.2.10 : porte d'entrée non passée (`tests/comportement/resultats-
 - `tests/comportement/outils/traces_stream.py` : extraction en UTF-8 quel que soit le poste.
 
 ### Ajouté
+- `run_mesure.sh` : lecture autorisée dans le seul dossier de la session.
 - Outils du lot 1 : `campagne_lot1.sh` (configuration figée, étapes ordonnées, tentative unique versée avant le premier appel),
-  `correcteurs.py` (sessions sans outil, sonde d'isolement avant chaque appel), `preuves.py` (chaîne de preuve complète, rejouée en CI),
+  `correcteurs.py` (sessions sans outil, sondes d'isolement avant toute notation), `isolement.py` (sonde des essais),
+  `sessions.py`, `preuves.py` (chaîne de preuve complète, rejouée en CI),
   `consigne_lot1.md`, `analyse_lot1.py` (un désaccord entre correcteurs compte comme grave, règle 234), avec leurs tests. Grille révision 82.
 
 ## [0.2.10] — 2026-12-26

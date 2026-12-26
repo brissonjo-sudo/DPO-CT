@@ -5,7 +5,8 @@ Usage :
   preuves.py verifier <mesure>   rejoue tous les contrôles, de la provenance des références à l'analyse
 
 Banque, grille, consigne et extracteur viennent de `notation/references.tar.gz` (`git archive` du commit mesuré), jamais de la copie de travail.
-Ne prouve ni le confinement du poste, ni l'opportunité de rejouer une mesure.
+Trois questions distinctes : cohérence interne (toujours contrôlée), concordance avec le commit Git (si l'historique est présent), confinement du
+poste (jamais prouvé ici : les sondes n'éprouvent que leurs témoins). `verifier` ne dit rien de l'opportunité de rejouer une mesure.
 """
 import gzip
 import hashlib
@@ -18,9 +19,12 @@ import tarfile
 import tempfile
 from pathlib import Path
 
+import isolement
+import sessions
+
 SESSIONS = 29
+REPO = Path(__file__).resolve().parents[3]
 CORRECTEURS = ("WA", "WB")
-MODELE_CORRECTEUR = "claude-opus-5-6"
 # Cas notés ensemble : l'ensemble dépasserait la mémoire d'une session. « Témoins » : contrôles de la règle 296.
 GROUPES = {1: ("C02", "C07", "C41"), 2: ("C42", "C45"), 3: ("C21", "C25", "C51"), 4: ("C52", "C53", "C54", "C55")}
 TEMOINS = {1: (), 2: (), 3: ("R- C21", "R- C25", "G+ C51"),
@@ -111,6 +115,16 @@ def ecarts_au_sceau(fichier: Path, pieces: dict[str, str]) -> list[str]:
     return [f"écart avec {fichier.name} : {nom}" for nom in sorted(prevues.keys() | obtenues.keys()) if prevues.get(nom) != obtenues.get(nom)]
 
 
+def ecarts_aux_sceaux(mesure: Path, lot: dict[str, str], messages: dict[str, str]) -> list[str]:
+    notation = mesure / "notation"
+    return ecarts_au_sceau(notation / "empreintes-lot-correcteurs.sha256", lot) + ecarts_au_sceau(notation / "empreintes-messages.sha256", messages)
+
+
+def reunir(reponses) -> str:
+    """Notation d'un correcteur : ses réponses, groupe après groupe."""
+    return "\n\n".join(r.replace("\r\n", "\n").strip() for r in reponses) + "\n"
+
+
 def sceller(mesure: Path) -> list[str]:
     notation = mesure / "notation"
     if (notation / "sessions").exists():
@@ -120,24 +134,6 @@ def sceller(mesure: Path) -> list[str]:
     ecrire(notation / "empreintes-messages.sha256", sceau(messages))
     print(f"{len(lot)} pièces et {len(messages)} messages scellés")
     return []
-
-
-def lire_session(texte: str) -> tuple[str, list[str]]:
-    """Réponse d'une session sans outil, et ce qui la rend non conforme."""
-    evenements = [json.loads(ligne) for ligne in texte.splitlines() if ligne.strip()]
-    debut = next((e for e in evenements if e.get("type") == "system" and e.get("subtype") == "init"), {})
-    fin = next((e for e in evenements if e.get("type") == "result"), {})
-    messages = [e["message"] for e in evenements if e.get("type") == "assistant"]
-    erreurs = []
-    if fin.get("subtype") != "success" or fin.get("is_error"):
-        erreurs.append(f"session non terminée ({fin.get('subtype')})")
-    if debut.get("tools") != [] or debut.get("mcp_servers") != []:
-        erreurs.append("outil ou serveur MCP disponible, ou non déclaré")
-    if {m.get("model") for m in messages} != {MODELE_CORRECTEUR}:
-        erreurs.append(f"modèle servi : {sorted({str(m.get('model')) for m in messages})}")
-    if any(c.get("type") not in ("text", "thinking", "redacted_thinking") for m in messages for c in m["content"]):
-        erreurs.append("appel d'outil")
-    return fin.get("result") or "", erreurs
 
 
 def contenus(chemin: Path):
@@ -150,8 +146,8 @@ def contenus(chemin: Path):
         yield chemin.name, gzip.decompress(brut) if chemin.suffix == ".gz" else brut
 
 
-def verifier_references(mesure: Path, racine: Path) -> list[str]:
-    """Le manifeste, l'archive des références et le nom de la mesure désignent le même commit et les mêmes fichiers."""
+def lire_manifeste(mesure: Path) -> tuple[dict[str, str], dict[str, str]]:
+    """Valeurs (commit, modèle, version) et empreintes du manifeste."""
     valeurs, prevues = {}, {}
     for ligne in lire(mesure / "manifeste.txt").splitlines():
         champs = ligne.split("  ")
@@ -160,6 +156,12 @@ def verifier_references(mesure: Path, racine: Path) -> list[str]:
         else:
             nom, _, valeur = ligne.partition(": ")
             valeurs[nom] = valeur
+    return valeurs, prevues
+
+
+def verifier_references(mesure: Path, racine: Path) -> list[str]:
+    """Le manifeste, l'archive des références et le nom de la mesure désignent le même commit et les mêmes fichiers."""
+    valeurs, prevues = lire_manifeste(mesure)
     with tarfile.open(mesure / "notation" / "references.tar.gz") as archive:
         commit = archive.pax_headers.get("comment", "")
     erreurs = []
@@ -173,6 +175,43 @@ def verifier_references(mesure: Path, racine: Path) -> list[str]:
     obtenues["lanceur execute"] = obtenues.get("banque/outils/run_mesure.sh")
     obtenues["controle execute"] = obtenues.get("banque/outils/controle_mesure.py")
     return erreurs + [f"manifeste et références différents : {n}" for n in sorted(prevues.keys() | obtenues.keys()) if prevues.get(n) != obtenues.get(n)]
+
+
+def verifier_git(mesure: Path, racine: Path) -> list[str] | None:
+    """Références comparées au commit mesuré ; None si l'historique local ne le contient pas (clone superficiel)."""
+    commit = lire_manifeste(mesure)[0].get("commit", "")
+    lister = subprocess.run(["git", "-C", str(REPO), "ls-tree", "-r", commit, "--", "SKILL.md", "references", "assets", "tests/comportement"],
+                            capture_output=True, text=True, encoding="utf-8")
+    if lister.returncode:
+        return None
+    prevus = {}
+    for ligne in lister.stdout.splitlines():
+        description, nom = ligne.split("\t")
+        if not nom.startswith(("tests/comportement/mesure-", "tests/comportement/resultats-")):
+            prevus[nom] = description.split()[2]
+    fichiers = {p.relative_to(racine).as_posix(): p.read_bytes() for p in racine.rglob("*") if p.is_file()}
+    obtenus = {nom: hashlib.sha1(b"blob %d\0" % len(o) + o).hexdigest() for nom, o in fichiers.items()}
+    return [f"référence différente du commit : {n}" for n in sorted(prevus.keys() | obtenus.keys()) if prevus.get(n) != obtenus.get(n)]
+
+
+def verifier_essais(mesure: Path, banque: Path, travail: Path) -> list[str]:
+    """Statuts des trois essais, puis modèle, version et résultat de chacune des sessions, comme le lanceur à la fin du lot."""
+    valeurs, erreurs = lire_manifeste(mesure)[0], []
+    for essai in (1, 2, 3):
+        cas = {c for g in GROUPES for c in GROUPES[g]} if essai < 3 else {*GROUPES[1], *GROUPES[2]}
+        statuts = lire(mesure / f"essai-{essai}" / "statut.txt").splitlines()
+        if sorted(statuts) != sorted([*(f"{c} exit=0" for c in cas), "LOT COMPLET"]) or statuts[-1] != "LOT COMPLET":
+            erreurs.append(f"statuts de l'essai {essai} non conformes")
+        if {f.name[:3] for f in (travail / f"essai-{essai}").glob("traces/*-stream.jsonl")} != cas:
+            erreurs.append(f"cas de l'essai {essai} différents du lot 1")
+    if valeurs.get("modele") != sessions.MODELE_ESSAIS:
+        erreurs.append("modèle du manifeste différent")
+    for flux in sorted(travail.glob("essai-*/traces/*-stream.jsonl")):
+        r = subprocess.run([sys.executable, "-X", "utf8", str(banque / "outils" / "controle_mesure.py"), "session", str(flux), sessions.MODELE_ESSAIS,
+                            valeurs.get("claude-code", "")], capture_output=True, text=True, encoding="utf-8")
+        if r.returncode:
+            erreurs.append(f"session non conforme : {flux.relative_to(travail).as_posix()} ({r.stderr.strip()})")
+    return erreurs
 
 
 def verifier_flux(mesure: Path, banque: Path, travail: Path) -> list[str]:
@@ -210,21 +249,20 @@ def verifier_correcteurs(mesure: Path, banque: Path) -> list[str]:
     notation = mesure / "notation"
     lot = construire_lot(mesure, banque)
     messages = construire_messages(lot)
-    erreurs = ecarts_au_sceau(notation / "empreintes-lot-correcteurs.sha256", lot)
-    erreurs += ecarts_au_sceau(notation / "empreintes-messages.sha256", messages)
+    erreurs = ecarts_aux_sceaux(mesure, lot, messages)
+    temoins = json.loads(lire(notation / "sessions" / "temoins.json"))
     codes = json.loads(lire(notation / "sessions" / "codes.json"))
     reponses = {}
     if codes.keys() != {f"{genre}-{nom}" for nom in messages for genre in ("sonde", "notation")}:
         erreurs.append("sessions de correcteurs manquantes ou en trop")
     for nom, code in codes.items():
-        reponse, ecarts = lire_session(gzip.decompress((notation / "sessions" / f"{nom}.jsonl.gz").read_bytes()).decode("utf-8"))
-        reponses[nom] = reponse
+        flux = gzip.decompress((notation / "sessions" / f"{nom}.jsonl.gz").read_bytes()).decode("utf-8")
+        reponses[nom], ecarts = sessions.lire_session(flux)
+        if nom.startswith("sonde-"):
+            ecarts = sessions.ecarts_sonde_correcteur(flux, temoins)
         erreurs += [f"{nom} : {e}" for e in ecarts] + ([f"{nom} : code de sortie {code}"] if code != 0 else [])
-    temoins = json.loads(lire(notation / "sessions" / "temoins.json"))
-    erreurs += [f"{nom} : témoin {t} divulgué" for nom, r in reponses.items() for t, valeur in temoins.items() if valeur in r]
     for correcteur in CORRECTEURS:
-        attendu = "\n\n".join(reponses.get(f"notation-{correcteur}-{g}", "").strip() for g in GROUPES) + "\n"
-        if lire(notation / f"notation-{correcteur}.md") != attendu.replace("\r\n", "\n"):
+        if lire(notation / f"notation-{correcteur}.md") != reunir(reponses.get(f"notation-{correcteur}-{g}", "") for g in GROUPES):
             erreurs.append(f"notation-{correcteur}.md ne vient pas des sessions versées")
     analyse = subprocess.run([sys.executable, "-X", "utf8", str(banque / "outils" / "analyse_lot1.py"),
                               *(str(notation / f"notation-{c}.md") for c in CORRECTEURS)], capture_output=True, text=True, encoding="utf-8")
@@ -239,7 +277,11 @@ def verifier(mesure: Path) -> list[str]:
         banque = extraire_references(mesure, racine)
         travail = Path(temporaire, "extraction")
         travail.mkdir()
-        erreurs = verifier_references(mesure, racine) + verifier_flux(mesure, banque, travail) + verifier_correcteurs(mesure, banque)
+        erreurs = verifier_references(mesure, racine) + verifier_flux(mesure, banque, travail) + verifier_essais(mesure, banque, travail)
+        erreurs += isolement.controler(mesure) + verifier_correcteurs(mesure, banque)
+        concordance = verifier_git(mesure, racine)
+    print("concordance avec le commit Git :", "non contrôlée, commit absent de ce clone" if concordance is None else "contrôlée")
+    erreurs += concordance or []
     for chemin in (p for p in mesure.rglob("*") if p.is_file() and p.name != "references.tar.gz"):
         erreurs += [f"donnée du poste possible : {chemin.relative_to(mesure).as_posix()} ({nom})" for nom, c in contenus(chemin) if PERSONNEL.search(c)]
     return erreurs

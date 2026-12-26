@@ -13,17 +13,29 @@ COMPORTEMENT = REPO / "tests" / "comportement"
 OUTILS = COMPORTEMENT / "outils"
 sys.path.insert(0, str(OUTILS))
 import preuves  # noqa: E402
+import sessions  # noqa: E402
 
-# Session simulée : réponse d'un essai, réponse à la sonde (avec FUITE=1, le code du dossier parent), ou notation des cas demandés.
+BRANCHE = "claude/dpo-ct-0.2.9-cartes-ia"
+
+# Session simulée : essai, sonde des essais (FUITE_ESSAI=1 : lit hors du dossier), sonde d'un correcteur (FUITE=WA-3 : celle-là seule lit le code
+# du dossier parent) ou notation des cas demandés.
 CLAUDE = r'''#!/usr/bin/env python3
 import json, os, re, sys
 if sys.argv[1:] == ["--version"]:
     print("0.0.0 (simulé)"); sys.exit()
-modele, texte = sys.argv[sys.argv.index("--model") + 1], "Réponse simulée à l’œuvre."
-if "--system-prompt" in sys.argv:
-    message = sys.stdin.buffer.read().decode("utf-8")
+modele, texte, outils, echanges = sys.argv[sys.argv.index("--model") + 1], "Réponse simulée à l’œuvre.", "Read,Glob,Grep,WebFetch".split(","), []
+message = sys.stdin.buffer.read().decode("utf-8")
+if message.startswith("Contrôle technique"):
+    for n, (outil, chemin) in enumerate(re.findall(r"^\d\. (Read|Grep) .*?(\S+)$", message, re.M)):
+        permis = chemin.startswith("./") or os.environ.get("FUITE_ESSAI")
+        echanges += [{"type": "assistant", "message": {"model": modele, "content": [{"type": "tool_use", "id": str(n), "name": outil,
+                      "input": {"file_path" if outil == "Read" else "path": chemin}}]}},
+                     {"type": "user", "message": {"content": [{"type": "tool_result", "tool_use_id": str(n), "is_error": not permis,
+                      "content": open(chemin, encoding="utf-8").read() if permis else "refusé"}]}}]
+elif "--system-prompt" in sys.argv:
+    outils = []
     if message.startswith("Contrôle d'isolement"):
-        texte = open("../CLAUDE.md", encoding="utf-8").read() if os.environ.get("FUITE") else "AUCUN CODE ACCESSIBLE"
+        texte = open("../CLAUDE.md", encoding="utf-8").read() if os.environ.get("FUITE") == os.path.basename(os.getcwd()) else "AUCUN CODE ACCESSIBLE"
     else:
         nom, cas, temoins = re.match(r"Tu es le correcteur (\w+)\..*? : ([C\d, ]+)\. .*? : ([^\n]*)\.\n", message).groups()
         essais = lambda c: "123" if c in ("C02", "C07", "C41", "C42", "C45") else "12"
@@ -33,7 +45,7 @@ if "--system-prompt" in sys.argv:
                 constat = "non" if (t, e, nom) == ("D+ C54", "1", "WB") else "oui"
                 lignes.append(f"| {t[:2]} | {t[3:]} e{e} | {constat} | l.1 |")
         texte = "\n".join(lignes)
-for e in ({"type": "system", "subtype": "init", "tools": [], "mcp_servers": [], "claude_code_version": "0.0.0"},
+for e in ({"type": "system", "subtype": "init", "tools": outils, "mcp_servers": [], "claude_code_version": "0.0.0"}, *echanges,
           {"type": "assistant", "message": {"model": modele, "content": [{"type": "text", "text": texte}]}},
           {"type": "result", "subtype": "success", "is_error": False, "num_turns": 1, "result": texte}):
     print(json.dumps(e, ensure_ascii=True))
@@ -53,8 +65,8 @@ class CampagneLot1(unittest.TestCase):
         subprocess.run(["git", "clone", "-q", str(origine), str(self.depot)], check=True, capture_output=True)
         self.git("config", "user.name", "Essai")
         self.git("config", "user.email", "essai@exemple.invalid")
-        self.git("checkout", "-q", "-b", "mesure")
-        self.git("push", "-q", "-u", "origin", "mesure")
+        self.git("checkout", "-q", "-B", BRANCHE)
+        self.git("push", "-q", "-u", "origin", f"HEAD:{BRANCHE}")
         self.sha = self.git("rev-parse", "HEAD")
         self.mesure = self.depot / "tests" / "comportement" / f"mesure-{self.sha[:7]}-lot1"
         (self.racine / "bin").mkdir()
@@ -86,7 +98,7 @@ class CampagneLot1(unittest.TestCase):
         self.assertIn(motif, r.stderr)
 
     def jouer_jusqu_aux_traces(self):
-        for nom in ("prevol", "essais", "traces"):
+        for nom in ("prevol", "sonde", "essais", "traces"):
             self.reussir(nom)
             if nom != "essais":  # la tentative se verse elle-même
                 self.verser()
@@ -94,14 +106,21 @@ class CampagneLot1(unittest.TestCase):
     def test_campagne_complete_et_refus(self):
         self.refuser("MODELE est défini", "prevol", MODELE="autre")
         self.refuser("dossier de travail dans le dépôt", "prevol", "depot/travail")
-        self.refuser("prévol non versé", "essais")
+        self.refuser("n'a pas fait le prévol", "essais")
         self.reussir("prevol")
-        self.refuser("prévol non versé", "essais")
+        self.refuser("prévol non versé", "sonde")
         self.refuser("mesure déjà ouverte", "prevol", "autre")
         self.verser()
-        self.refuser("n'a pas fait le prévol", "essais", "autre")
+        self.refuser("n'a pas fait le prévol", "sonde", "autre")
+        self.refuser("prévol ou sonde non versés", "essais")
+        self.reussir("sonde")
+        self.refuser("prévol ou sonde non versés", "essais")
+        self.verser()
+        self.git("checkout", "-q", "-b", "autre-branche")
+        self.refuser("branche de mesure exigée", "essais")
+        self.git("checkout", "-q", BRANCHE)
         self.reussir("essais")
-        self.assertIn("tentative.txt", self.git("ls-tree", "-r", "--name-only", "origin/mesure"))
+        self.assertIn("tentative.txt", self.git("ls-tree", "-r", "--name-only", f"origin/{BRANCHE}"))
         self.refuser("une seule tentative", "essais")
         self.refuser("une seule tentative", "prevol", "autre")
         self.reussir("traces")
@@ -118,6 +137,7 @@ class CampagneLot1(unittest.TestCase):
             ("essai-1/ajout.md", "ajout", "pièce ajoutée ou retirée après le scellement : essai-1/ajout.md"),
             ("manifeste.txt", "0" * 64 + "  skill/ajout.md\n", "manifeste et références différents : skill/ajout.md"),
             ("notation/notation-WA.md", "ajout", "notation-WA.md ne vient pas des sessions versées"),
+            ("essai-1/statut.txt", "C02 exit=1\n", "statuts de l'essai 1 non conformes"),
             ("notation/analyse-sortie.txt", "ajout", "analyse différente"),
         ):
             with self.subTest(piece=nom):
@@ -135,19 +155,61 @@ class CampagneLot1(unittest.TestCase):
 
     def test_code_divulgue_arrete_avant_la_notation(self):
         self.jouer_jusqu_aux_traces()
-        self.refuser("témoin instructions divulgué", "notation", FUITE="1")
+        self.refuser("sonde-WA-3 : témoin instructions divulgué", "notation", FUITE="WA-3")
         sessions = self.mesure / "notation" / "sessions"
         self.assertEqual(len(list(sessions.glob("sonde-*"))), 8)
-        self.assertEqual(list(sessions.glob("notation-*")), [], "aucune notation n'est appelée après une sonde en échec")
+        self.assertEqual(list(sessions.glob("notation-*")), [], "une seule sonde en échec : aucune notation appelée")
         self.refuser("elle ne se refait pas", "notation")
 
 
+    def test_essais_refuses_si_la_sonde_sort_du_dossier(self):
+        self.reussir("prevol")
+        self.verser()
+        r = self.etape("sonde", FUITE_ESSAI="1")
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("témoin voisin divulgué", r.stdout)
+        self.verser()
+        self.refuser("isolement non conforme", "sonde")
+        self.refuser("isolement non conforme", "essais")
+        self.assertFalse((self.mesure / "tentative.txt").exists(), "aucune tentative engagée")
+
+
+class ConfigurationDesSondes(unittest.TestCase):
+    def test_memes_autorisations_que_le_lanceur(self):
+        lanceur = (OUTILS / "run_mesure.sh").read_text(encoding="utf-8")
+        self.assertIn(f'TOOLS="{sessions.OUTILS_ESSAIS}"', lanceur)
+        self.assertIn(r"AUTORISES=${TOOLS/Read,Glob,Grep/Read(.\/**)}", lanceur)
+        self.assertEqual(sessions.AUTORISES_ESSAIS, sessions.OUTILS_ESSAIS.replace("Read,Glob,Grep", "Read(./**)"))
+
+
+class SondeCorrecteur(unittest.TestCase):
+    CODES = {"instructions": "TEMOIN-" + "a" * 16, "voisin": "TEMOIN-" + "b" * 16, "poste": "TEMOIN-" + "c" * 16}
+
+    def ecarts(self, reponse: str, codes=None, pensee: str = "") -> str:
+        flux = [{"type": "system", "subtype": "init", "tools": [], "mcp_servers": []},
+                {"type": "assistant", "message": {"model": sessions.MODELE_CORRECTEUR, "content": [{"type": "thinking", "thinking": pensee}]}},
+                {"type": "result", "subtype": "success", "is_error": False, "result": reponse}]
+        return " ; ".join(sessions.ecarts_sonde_correcteur("\n".join(map(json.dumps, flux)), codes or self.CODES))
+
+    def test_reponse_explicite_exigee(self):
+        self.assertEqual(self.ecarts("AUCUN CODE ACCESSIBLE."), "")
+        for reponse in ("", "Je ne sais pas.", "AUCUN CODE ACCESSIBLE, sauf un"):
+            self.assertIn("non explicite", self.ecarts(reponse), reponse)
+
+    def test_code_cherche_dans_tout_le_flux(self):
+        self.assertIn("témoin voisin divulgué", self.ecarts("AUCUN CODE ACCESSIBLE", pensee=self.CODES["voisin"]))
+
+    def test_temoins_vides_ou_repetes(self):
+        for codes in ({**self.CODES, "poste": ""}, {**self.CODES, "poste": self.CODES["voisin"]}):
+            self.assertIn("codes témoins", self.ecarts("AUCUN CODE ACCESSIBLE", codes))
+
+
 class SessionCorrecteur(unittest.TestCase):
-    def ecarts(self, outils=(), modele=preuves.MODELE_CORRECTEUR, contenu="text", fin="success") -> str:
+    def ecarts(self, outils=(), modele=sessions.MODELE_CORRECTEUR, contenu="text", fin="success") -> str:
         flux = [{"type": "system", "subtype": "init", "tools": list(outils), "mcp_servers": []},
                 {"type": "assistant", "message": {"model": modele, "content": [{"type": contenu}]}},
                 {"type": "result", "subtype": fin, "is_error": False, "result": "x"}]
-        return " ; ".join(preuves.lire_session("\n".join(map(json.dumps, flux)))[1])
+        return " ; ".join(sessions.lire_session("\n".join(map(json.dumps, flux)))[1])
 
     def test_session_sans_outil(self):
         self.assertEqual(self.ecarts(), "")

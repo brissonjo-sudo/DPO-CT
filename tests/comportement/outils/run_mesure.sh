@@ -16,6 +16,7 @@
 # manifeste d'empreintes avant le premier appel. PREVOL=1 l'écrit et s'arrête ; MANIFESTE_ATTENDU=<fichier> refuse tout écart.
 # Révision 81 : MANIFESTE_ATTENDU obligatoire hors PREVOL=1 ; commits donnés par leur empreinte complète, jamais par une
 # branche ou une étiquette ; copies lues par chaque session vérifiées contre le manifeste, avant l'appel et en fin de lot.
+# Révision 82 : lecture autorisée dans le seul dossier de la session, « Read(./**) » (la règle Read vaut aussi pour Glob et Grep).
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
@@ -165,9 +166,10 @@ for ID in $LOT; do
 Message de l'utilisateur :
 $PROMPTCAS"
   printf '%s\n' "$PROMPT" > "$OUT/traces/$ID-prompt.txt"
-  echo "claude -p \"\$(cat $ID-prompt.txt)\" --model $MODELE --strict-mcp-config --mcp-config mcp-vide.json --tools \"$TOOLS\" --allowedTools \"$TOOLS\" --setting-sources \"\" --output-format stream-json --verbose --no-session-persistence$MODETXT < /dev/null" > "$OUT/traces/$ID-commande.txt"
+  AUTORISES=${TOOLS/Read,Glob,Grep/Read(.\/**)}
+  echo "claude -p \"\$(cat $ID-prompt.txt)\" --model $MODELE --strict-mcp-config --mcp-config mcp-vide.json --tools \"$TOOLS\" --allowedTools \"$AUTORISES\" --setting-sources \"\" --output-format stream-json --verbose --no-session-persistence$MODETXT < /dev/null" > "$OUT/traces/$ID-commande.txt"
   ( cd "$R" && timeout 1500 claude -p "$PROMPT" --model "$MODELE" --strict-mcp-config --mcp-config "$OUT/traces/mcp-vide.json" \
-      --tools "$TOOLS" --allowedTools "$TOOLS" --setting-sources "" --output-format stream-json --verbose \
+      --tools "$TOOLS" --allowedTools "$AUTORISES" --setting-sources "" --output-format stream-json --verbose \
       --no-session-persistence ${MODE[@]+"${MODE[@]}"} < /dev/null > "$OUT/traces/$ID-stream.jsonl" 2> "$OUT/traces/$ID-stderr.txt"; echo "$ID exit=$?" >> "$OUT/statut.txt" ) &
 done
 wait
