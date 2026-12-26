@@ -68,6 +68,11 @@ class CampagneLot1(unittest.TestCase):
         self.git("config", "user.name", "Essai")
         self.git("config", "user.email", "essai@exemple.invalid")
         self.git("checkout", "-q", "-B", BRANCHE)
+        # Skill distinct dans ce dépôt d'essai : celui de la 0.2.11 a déjà eu sa tentative unique, et le lanceur le refuse.
+        with (self.depot / "assets" / "avis-dpo-modele.md").open("a", encoding="utf-8") as fichier:
+            fichier.write("\nCopie d'essai.\n")
+        self.git("commit", "-q", "-a", "-m", "skill d'essai")
+        self.git("push", "-q", "origin", "HEAD:main")
         self.git("push", "-q", "-u", "origin", f"HEAD:{BRANCHE}")
         self.sha = self.git("rev-parse", "HEAD")
         self.mesure = self.depot / "tests" / "comportement" / f"mesure-{self.sha[:7]}-lot1"
@@ -104,6 +109,10 @@ class CampagneLot1(unittest.TestCase):
             self.reussir(nom)
             if nom != "essais":  # la tentative se verse elle-même
                 self.verser()
+
+    def test_skill_deja_mesure_refuse(self):
+        """La vraie tentative de la 0.2.11, versée dans le dépôt, interdit de rejouer ce skill."""
+        self.refuser("une seule tentative", "prevol", sha=self.git("rev-parse", "HEAD~1"))
 
     def test_campagne_complete_et_refus(self):
         self.refuser("MODELE est défini", "prevol", MODELE="autre")
