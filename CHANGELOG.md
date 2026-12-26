@@ -10,7 +10,8 @@ Lot 1 de la 0.2.10 : porte d'entrée non passée (`tests/comportement/resultats-
 
 ### Modifié
 - **CT1** — `references/droits-personnes.md` §5.1, `references/secteur-collectivites.md`, `assets/mention-information-modele.md` :
-  l'obligation d'informer et son exception (RGPD, art. 13.4 ou 14.5) tiennent dans une seule phrase, y compris pour relire une mention.
+  l'obligation d'informer et son exception (RGPD, art. 13.4 ou 14.5) tiennent dans une seule phrase, y compris pour relire une mention ;
+  chaque cas de l'art. 14.5 garde ses conditions et ses garanties.
 - **CT2** — `SKILL.md` §5.3 et §7, quatre cartes : quand la demande rapporte quelle entité a décidé du fichier, cette entité est nommée
   d'après ce fait ; sa qualification en droit reste un point à vérifier. « À désigner » reste la règle quand le fait manque.
 - **CT3** — `SKILL.md` §5.3, `references/violations.md` §5.3 : un cas d'exception et toute sa condition tiennent dans une seule phrase,
@@ -19,7 +20,8 @@ Lot 1 de la 0.2.10 : porte d'entrée non passée (`tests/comportement/resultats-
 - `tests/comportement/outils/traces_stream.py` : extraction en UTF-8 quel que soit le poste.
 
 ### Ajouté
-- Outils du lot 1 : `campagne_lot1.sh`, `preuves.py` (lot des correcteurs scellé avant la notation, contrôle de la chaîne de preuve),
+- Outils du lot 1 : `campagne_lot1.sh` (configuration figée, étapes ordonnées, tentative unique versée avant le premier appel),
+  `correcteurs.py` (sessions sans outil, sonde d'isolement avant chaque appel), `preuves.py` (chaîne de preuve complète, rejouée en CI),
   `consigne_lot1.md`, `analyse_lot1.py`, avec leurs tests. Grille révision 82.
 
 ## [0.2.10] — 2026-12-26

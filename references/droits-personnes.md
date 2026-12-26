@@ -97,7 +97,9 @@ le 2026-12-10 : à relire en session avant usage.
 
 **Texte reçu** : toute phrase qui énonce une obligation des art. 13.1, 13.2 ou
 13.3 porte elle-même l'exception de l'art. 13.4 ; pour l'art. 14, celle de
-l'art. 14.5. Plusieurs contenus à citer (destinataires, durée) : une seule
+l'art. 14.5. L'art. 14.5 énumère des cas distincts : pour chaque cas invoqué,
+la phrase garde ses propres conditions et les garanties que le texte reçu y
+attache, sans les fondre en une exception générale. Plusieurs contenus à citer (destinataires, durée) : une seule
 phrase donne l'obligation et son exception, puis la liste nomme les contenus,
 sans répéter « doit ». Paragraphe d'exception non reçu : lecture ciblée ; à
 défaut, l'obligation reste un point à vérifier.

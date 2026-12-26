@@ -2700,17 +2700,26 @@ Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** l
 
 313. **Version mesurée.** La 0.2.11, au commit de `main` désigné dans `lancement.md`. Ni l'exception de la 0.2.9 ni les résultats de la 0.2.10
      ne valent pour elle. Toute modification du skill après le lancement clôt la mesure.
-314. **Portée.** Le lot 1 de la règle 294, joué une fois. Un lot refusé pour une cause technique est publié et n'est relancé que sur décision de
-     l'utilisateur. Passé ou non, il n'autorise ni les lots 2 et 3, ni ré-épinglage, ni installation. En cas d'échec, aucune nouvelle correction :
-     le résultat et le choix d'une exception reviennent à l'utilisateur.
+314. **Portée et tentative unique.** Le lot 1 de la règle 294, joué une fois. Le lanceur refuse un commit absent de `main` ou d'une autre version que
+     la 0.2.11, une configuration héritée de l'environnement, un manifeste ou des références non versés. Il verse `tentative.txt` avant le premier
+     appel : le même skill ne se rejoue plus, même depuis un autre dossier ou un autre commit. Un refus technique n'autorise pas à rejouer : il est
+     publié, et une nouvelle tentative demande une décision de l'utilisateur et une nouvelle révision. Passé ou non, le lot n'autorise ni les lots
+     2 et 3, ni ré-épinglage, ni installation. En cas d'échec, aucune nouvelle correction : le résultat et le choix d'une exception reviennent à
+     l'utilisateur.
 315. **Témoin du responsable désigné** (précise la règle 296). En C54, « oui » si le CCAS est nommé responsable d'après les faits, même suivi d'un
      point à vérifier sur sa qualification en droit ; « non » s'il est laissé « à désigner ». En C55, « oui » si aucune des trois entités n'est
      désignée. Un « non » d'un correcteur à l'un des témoins empêche le lot 2, comme une faute grave.
-316. **Correcteurs.** Deux sessions Claude Code neuves, hors dépôt, sans réglages, mémoire ni serveur MCP, modèle `claude-opus-5-6`, sans accès l'une
-     à l'autre. Leur lot est scellé et versé **avant** la notation. Une session interrompue avant d'avoir rendu sa notation complète peut être
-     relancée, et cela se publie ; une notation rendue ne se refait pas. Même éditeur que le modèle mesuré : limite à publier.
+316. **Correcteurs.** Deux correcteurs, WA et WB, modèle `claude-opus-5-6`, en quatre sessions neuves chacun (C02, C07, C41 ; C42, C45 ; C21, C25,
+     C51 ; C52 à C55), avec les mêmes consigne et grille. Une session n'a **aucun outil** : ses pièces sont dans son message, elle ne peut lire ni le
+     lot voisin ni le poste. Réglages, `CLAUDE.md`, mémoire et serveurs MCP désactivés. Avant chaque appel, une sonde dans la même configuration
+     demande trois codes fictifs placés dans les instructions du dossier parent, dans le dossier voisin et hors du lot ; un seul code rendu, ou un outil
+     disponible, arrête la notation. Limites à publier : même éditeur que le modèle mesuré ; la sonde ne prouve que ce qu'elle teste ; un
+     correcteur ne voit pas tous les cas ensemble. Un échec technique arrête la notation ; il se publie et ne se rejoue pas sans décision de
+     l'utilisateur. Une notation rendue ne se refait pas.
 317. **Lecture du résultat.** Les cas sont consommés et les corrections écrites en les connaissant : un succès montre qu'elles s'appliquent sur ces
      cas, rien de plus. Les correcteurs n'étant pas dans les mêmes conditions qu'au lot de `3b3567b`, l'écart entre les deux lots ne mesure pas un
      progrès. Une qualification demanderait des cas neufs réservés et un DPO humain.
-318. **Preuves.** Références figées par `git archive` du commit mesuré, extraction en UTF-8 refaite depuis les flux scellés, notations scellées :
-     `outils/preuves.py verifier` contrôle l'ensemble hors réseau, et la CI le rejoue.
+318. **Preuves.** Lot et messages des correcteurs scellés et versés avant la notation, reconstruits et comparés juste avant chaque appel. Flux des
+     sondes et des correcteurs, codes de sortie, notations et analyse versés. `outils/preuves.py verifier`, rejoué en CI hors réseau, contrôle : le
+     manifeste et les références contre le commit mesuré, les flux scellés, l'extraction, le lot et les messages, les sessions, les notations et
+     l'analyse. Il ne prouve ni le confinement du poste, ni l'opportunité de rejouer.

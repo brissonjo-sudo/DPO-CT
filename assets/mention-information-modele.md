@@ -20,7 +20,7 @@
 >
 > **Relire une mention existante** : une seule phrase énonce l'obligation
 > d'informer et son exception (art. 13.4 en collecte directe, art. 14.5 en
-> collecte indirecte), puis la liste nomme ce qui manque à la mention, sans
+> collecte indirecte, chaque cas avec ses conditions et ses garanties), puis la liste nomme ce qui manque à la mention, sans
 > répéter l'obligation. Exception non reçue : point à vérifier.
 
 ## 1. Objet et cas d'usage

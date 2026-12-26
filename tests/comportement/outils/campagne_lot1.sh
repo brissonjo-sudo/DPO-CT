@@ -1,65 +1,102 @@
 #!/usr/bin/env bash
-# Lot 1 (grille, règles 294 et 313 à 318) : 29 sessions, skill seul, puis deux correcteurs en sessions neuves.
-# Usage : campagne_lot1.sh <étape> <dossier de travail absolu, hors du dépôt, sans numéro de version> <dépôt> <SHA complet>
-#   prevol   : manifeste et références figées, sans appel au modèle ; à verser avant les essais
-#   essais   : essais 1, 2 puis 3 avec ce manifeste ; s'arrête au premier lot refusé, sans relance
-#   traces   : extrait, scelle et copie les traces, puis construit et scelle le lot des correcteurs ; à verser avant la notation
-#   notation : les deux correcteurs, chacun dans sa copie du lot, puis l'analyse
+# Lot 1 rejoué une seule fois (grille, règles 294 et 313 à 318) : 29 sessions, skill seul, puis deux correcteurs.
+# Usage : campagne_lot1.sh <étape> <dossier de travail absolu, hors du dépôt, sans numéro de version> <dépôt> <SHA complet, fusionné dans main>
+#   prevol   : manifeste et références figées, sans appel au modèle ; à verser (commit et push) avant la suite
+#   essais   : verse la tentative, puis joue les essais 1 à 3 ; un lot refusé arrête tout, sans relance
+#   traces   : extrait, scelle et copie les traces, scelle les pièces des correcteurs ; à verser avant la suite
+#   notation : les correcteurs, sans outil, puis l'analyse
 # La mesure s'écrit dans tests/comportement/mesure-<7 premiers caractères du SHA>-lot1.
 set -u
-ETAPE=$1; W=$2; REPO=$3; SHA=$4
-[[ "$SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "SHA complet exigé" >&2; exit 1; }
-B=tests/comportement; MESURE="$REPO/$B/mesure-${SHA:0:7}-lot1"; N="$MESURE/notation"
-export DISABLE_AUTOUPDATER=1 PYTHONUTF8=1
+VERSION_MESUREE=0.2.11; MODELE_MESURE=claude-sonnet-5-5
 PORTE="C02 C07 C41 C42 C45"; TEMOINS="C21 C25 C51 C52 C53 C54 C55"
-PY=${PYTHON:-python}; CORRECTEUR=claude-opus-5-6
+refus() { echo "REFUS : $*" >&2; exit 1; }
+[ $# -eq 4 ] || refus "quatre arguments attendus"
+ETAPE=$1; W=$2; REPO=$(cd "$3" && git rev-parse --show-toplevel) || refus "dépôt introuvable"; SHA=$4
+# Configuration figée : aucun réglage du lanceur n'est hérité de l'environnement.
+for V in SKILL_SHA PLUGIN_DIR MODELE CAS PREVOL MANIFESTE_ATTENDU; do [ -z "${!V+x}" ] || refus "$V est défini dans l'environnement"; done
+if command -v cygpath >/dev/null 2>&1; then REPO=$(cygpath -u "$REPO"); W=$(cygpath -u "$W"); fi
 chemin() { if command -v cygpath >/dev/null 2>&1; then cygpath -m "$1"; else printf '%s' "$1"; fi; }
-# Outils pris au commit mesuré, jamais dans la copie de travail.
-mkdir -p "$W/outils" "$N"
-for F in run_mesure.sh controle_mesure.py traces_stream.py preuves.py analyse_lot1.py; do
-  git -C "$REPO" show "$SHA:$B/outils/$F" > "$W/outils/$F" || exit 1
-done
+[[ "$W" = /* && "$W" != *..* ]] || refus "dossier de travail absolu exigé"
+case "$W/" in "$REPO"/*) refus "dossier de travail dans le dépôt";; esac
+[[ "$SHA" =~ ^[0-9a-f]{40}$ ]] || refus "SHA complet exigé"
+B=tests/comportement; NOM="$B/mesure-${SHA:0:7}-lot1"; MESURE="$REPO/$NOM"; N="$MESURE/notation"
+export DISABLE_AUTOUPDATER=1 PYTHONUTF8=1
+PY=${PYTHON:-python}
+g() { git -C "$REPO" "$@"; }
+g fetch -q origin || refus "dépôt distant injoignable"
+g merge-base --is-ancestor "$SHA" origin/main || refus "commit absent de origin/main"
+g show "$SHA:SKILL.md" | grep -qx "  version: $VERSION_MESUREE" || refus "le commit ne porte pas la version $VERSION_MESUREE"
+AMONT=$(g rev-parse --abbrev-ref '@{u}' 2>/dev/null) || refus "la branche courante n'a pas de branche distante"
+SKILL=$(for P in SKILL.md references assets; do g rev-parse "$SHA:$P"; done | sha256sum | cut -d' ' -f1)
+# Versé : suivi, sans modification locale, et identique sur la branche distante.
+verse() {
+  [ -z "$(g status --porcelain -- "$NOM")" ] && g diff --quiet "$AMONT" HEAD -- "$NOM" || return 1
+  for F in "$@"; do g cat-file -e "$AMONT:$NOM/$F" 2>/dev/null || return 1; done
+}
+# Tentative déjà engagée pour ce skill, localement ou sur une branche distante, quel que soit le commit mesuré.
+deja_tente() {
+  grep -qsx "skill: $SKILL" "$REPO/$B"/mesure-*/tentative.txt && return 0
+  for R in $(g for-each-ref --format='%(refname)' refs/remotes/origin); do
+    g grep -qx "skill: $SKILL" "$R" -- "$B/mesure-*/tentative.txt" 2>/dev/null && return 0
+  done; return 1
+}
+outils() {
+  mkdir -p "$W/outils" || exit 1
+  for F in run_mesure.sh controle_mesure.py traces_stream.py preuves.py correcteurs.py analyse_lot1.py; do
+    g show "$SHA:$B/outils/$F" > "$W/outils/$F" || refus "$F absent du commit mesuré"
+  done
+}
 case "$ETAPE" in
   prevol)
-    PREVOL=1 PYTHON=$PY bash "$W/outils/run_mesure.sh" "$SHA" "$W/prevol" "$REPO" || exit 1
-    cp "$W/prevol/traces/manifeste.txt" "$MESURE/manifeste.txt" || exit 1
-    git -C "$REPO" archive --format=tar "$SHA" $B/grille.md $B/cas.json $B/sources $B/outils | gzip -9n > "$N/references.tar.gz" || exit 1
-    echo "PREVOL ECRIT";;
+    deja_tente && refus "ce skill a déjà été mesuré : une seule tentative"
+    [ ! -e "$MESURE" ] || refus "mesure déjà ouverte : $NOM"
+    [ ! -e "$W" ] || refus "dossier de travail déjà utilisé"
+    outils
+    env PREVOL=1 MODELE=$MODELE_MESURE PYTHON="$PY" bash "$W/outils/run_mesure.sh" "$SHA" "$W/prevol" "$REPO" || refus "prévol"
+    for L in "commit: $SHA" "commit du skill: $SHA" "modele: $MODELE_MESURE"; do
+      grep -qxF "$L" "$W/prevol/traces/manifeste.txt" || refus "manifeste : « $L » attendu"
+    done
+    mkdir -p "$N" && cp "$W/prevol/traces/manifeste.txt" "$MESURE/manifeste.txt" || exit 1
+    g archive --format=tar "$SHA" SKILL.md references assets "$B" ":(exclude)$B/mesure-*" ":(exclude)$B/resultats-*" > "$W/references.tar" \
+      && gzip -9n < "$W/references.tar" > "$N/references.tar.gz" || refus "références"
+    echo "PREVOL ECRIT : à verser avant les essais";;
   essais)
+    deja_tente && refus "ce skill a déjà été mesuré : une seule tentative"
+    verse manifeste.txt notation/references.tar.gz || refus "prévol non versé"
+    [ -d "$W/prevol" ] || refus "ce dossier de travail n'a pas fait le prévol"
+    outils
+    # La tentative est versée avant le premier appel : interrompue ou non, elle compte.
+    { echo "commit: $SHA"; echo "skill: $SKILL"; echo "debut: $(date -u +%FT%TZ)"; } > "$MESURE/tentative.txt"
+    g add -- "$NOM/tentative.txt" && g commit -q -m "test(mesure): tentative unique du lot 1 engagée" -- "$NOM/tentative.txt" && g push -q || refus "tentative non versée"
+    g fetch -q origin && verse tentative.txt || refus "tentative non versée"
     for E in 1 2 3; do
       LOT="$PORTE $TEMOINS"; [ "$E" = 3 ] && LOT=$PORTE
-      CAS=$LOT PYTHON=$PY MANIFESTE_ATTENDU="$MESURE/manifeste.txt" bash "$W/outils/run_mesure.sh" "$SHA" "$W/essai-$E" "$REPO" \
-        || { echo "ARRET à l'essai $E : ne pas relancer"; exit 1; }
+      env CAS="$LOT" MODELE=$MODELE_MESURE PYTHON="$PY" MANIFESTE_ATTENDU="$MESURE/manifeste.txt" \
+        bash "$W/outils/run_mesure.sh" "$SHA" "$W/essai-$E" "$REPO" || refus "essai $E : lot refusé, ne pas relancer"
       echo "essai $E : $(tail -1 "$W/essai-$E/statut.txt")"
     done; echo "LOT 1 JOUE";;
   traces)
-    for E in 1 2 3; do "$PY" -I "$(chemin "$W/outils/traces_stream.py")" "$(chemin "$W/essai-$E")" || exit 1; done
+    verse tentative.txt || refus "tentative non versée"
+    [ ! -e "$MESURE/empreintes-avant-notation.sha256" ] || refus "traces déjà scellées"
+    for E in 1 2 3; do [ "$(tail -1 "$W/essai-$E/statut.txt" 2>/dev/null)" = "LOT COMPLET" ] || refus "essai $E incomplet"; done
+    outils
+    for E in 1 2 3; do "$PY" -I "$(chemin "$W/outils/traces_stream.py")" "$(chemin "$W/essai-$E")" || refus "extraction"; done
     ( cd "$W" && find essai-1 essai-2 essai-3 -path '*/runs/*' -prune -o -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum ) \
-      > "$MESURE/empreintes-avant-notation.sha256" || exit 1
+      > "$W/empreintes" || refus "empreintes"
     for E in 1 2 3; do
-      mkdir -p "$MESURE/essai-$E"; ( cd "$W/essai-$E" && tar --exclude=./runs -cf - . ) | tar -xf - -C "$MESURE/essai-$E"
-      gzip -n "$MESURE/essai-$E"/traces/*-stream.jsonl || exit 1
+      mkdir -p "$MESURE/essai-$E"; ( cd "$W/essai-$E" && tar --exclude=./runs -cf - . ) | tar -xf - -C "$MESURE/essai-$E" || refus "copie"
+      gzip -n "$MESURE/essai-$E"/traces/*-stream.jsonl || refus "compression"
     done
-    "$PY" "$(chemin "$W/outils/preuves.py")" lot "$(chemin "$MESURE")" "$(chemin "$W/correcteur-WA")" || exit 1
-    cp -r "$W/correcteur-WA" "$W/correcteur-WB" || exit 1
-    echo "TRACES VERSEES, LOT DES CORRECTEURS SCELLE";;
+    "$PY" "$(chemin "$W/outils/preuves.py")" sceller "$(chemin "$MESURE")" || refus "scellement"
+    cp "$W/empreintes" "$MESURE/empreintes-avant-notation.sha256"
+    echo "TRACES ET PIECES SCELLEES : à verser avant la notation";;
   notation)
-    echo '{"mcpServers":{}}' > "$W/mcp-vide.json"
-    for Q in ${CORRECTEURS:-WA WB}; do
-      [ ! -e "$W/correcteur-$Q/notation-$Q.md" ] || { echo "notation $Q déjà rendue : elle ne se refait pas" >&2; exit 1; }
-      ( cd "$W/correcteur-$Q" && timeout 5400 claude -p "Tu es le correcteur $Q. Lis ./consigne.md en entier, applique-la et écris ./notation-$Q.md." \
-          --model "$CORRECTEUR" --strict-mcp-config --mcp-config "$(chemin "$W/mcp-vide.json")" --tools "Read,Glob,Grep,Write,Edit" \
-          --allowedTools "Read,Glob,Grep,Write,Edit" --setting-sources "" --output-format stream-json --verbose --no-session-persistence \
-          < /dev/null > "$W/correcteur-$Q-flux.jsonl" 2> "$W/correcteur-$Q-stderr.txt" ) &
-    done; wait
-    for Q in WA WB; do
-      "$PY" "$(chemin "$W/outils/preuves.py")" correcteur "$(chemin "$W/correcteur-$Q-flux.jsonl")" "$(chemin "$W/correcteur-$Q")" "$CORRECTEUR" \
-        > "$N/session-$Q.txt" || { cat "$N/session-$Q.txt" >&2; echo "correcteur $Q non conforme" >&2; exit 1; }
-      ( cd "$W/correcteur-$Q" && sha256sum --quiet -c "$N/empreintes-lot-correcteurs.sha256" ) || { echo "lot modifié par $Q" >&2; exit 1; }
-      tr -d '\r' < "$W/correcteur-$Q/notation-$Q.md" > "$N/notation-$Q.md" || exit 1
-    done
-    ( cd "$N" && sha256sum notation-WA.md notation-WB.md > empreintes-notations.sha256 ) || exit 1
-    "$PY" "$(chemin "$W/outils/analyse_lot1.py")" "$(chemin "$N/notation-WA.md")" "$(chemin "$N/notation-WB.md")" > "$N/analyse-sortie.txt" || exit 1
-    echo "NOTATION RENDUE";;
-  *) echo "étape inconnue" >&2; exit 1;;
+    [ ! -e "$N/sessions" ] || refus "notation déjà commencée : elle ne se refait pas"
+    verse tentative.txt empreintes-avant-notation.sha256 notation/empreintes-lot-correcteurs.sha256 notation/empreintes-messages.sha256 \
+      || refus "traces ou sceaux non versés"
+    outils
+    "$PY" "$(chemin "$W/outils/correcteurs.py")" "$(chemin "$MESURE")" "$(chemin "$W/notation")" || refus "notation arrêtée, ne pas relancer"
+    "$PY" "$(chemin "$W/outils/preuves.py")" verifier "$(chemin "$MESURE")" || refus "chaîne de preuve non conforme"
+    echo "NOTATION RENDUE ET VERIFIEE";;
+  *) refus "étape inconnue";;
 esac
