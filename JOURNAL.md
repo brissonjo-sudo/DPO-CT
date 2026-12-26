@@ -2098,3 +2098,61 @@ Une entrée par cas, au format ci-dessous.
 - Inchangé : ré-épinglage dans le plugin, mesure, publication et installation restent réservés à l'auteur ; relecture d'un DPO humain attendue ;
   0.2.9 non qualifiée.
 - Statut : la PR 12 se fusionne par un commit de fusion, pour garder le commit `261d6ac` épinglé par le candidat 1.5.5 du plugin.
+
+### 2026-12-26 — second avis des cinq IA sur la version finale de la 0.2.9
+- Type : relecture consultative
+- Branche : transverse
+- Contexte (anonymisé) : dossier de douze questions soumis à cinq modèles d'IA, à la demande de l'utilisateur, sur la copie `261d6ac`.
+- Résultat : quatre avis défavorables à l'installation en l'état, un favorable sous conditions ; les cinq demandent CS1 et la révision de la
+  priorité citation / résumé avant l'installation, puis de nouveaux essais.
+- Constat : trois défauts signalés se retrouvent dans la copie (modèle de registre, tableau des violations, STOP RÉGIME) ; le fond de droit
+  des deux derniers reste à vérifier à la source officielle.
+- Leçon : dater l'état des décisions dans un dossier de relecture ; celui-ci présentait comme envisagée une exception déjà accordée.
+- Statut : skill inchangé, exception en vigueur ; corriger ou maintenir l'exception est une décision de l'auteur. Détail :
+  `docs/relecture-dpo/synthese-version-finale-2026-12-26.md`.
+
+### 2026-12-26 — corriger avant d'installer : version 0.2.10
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : corriger le skill avant de l'installer dans le plugin, plutôt que garder la 0.2.9 par exception. Supersède, pour les suites,
+  l'exception des 24 décembre et l'entrée précédente.
+- Choix : corrections CS1, CR3 et CR1, plus trois défauts de cohérence (registre, violations, STOP RÉGIME) ; le STOP est gardé et rendu plus
+  exigeant ; la carte ne donne toujours pas le contenu des critères de l'art. 87.
+- Risque : plus de prudence peut encore réduire l'utilité, déjà en recul ; à surveiller dans la prochaine mesure.
+- Statut : non mesurée ; mesure, relecture d'un DPO humain et ré-épinglage à la main de l'auteur.
+
+### 2026-12-26 — conditions de mesure de la 0.2.10 fixées
+- Type : préparation de mesure
+- Branche : transverse
+- Décision : trois lots successifs avec arrêt à la première faute grave, au lieu d'une campagne d'un bloc (grille révision 78). Le premier lot
+  rejoue les cas des fautes déjà vues : s'il échoue, le reste n'est pas dépensé.
+- Choix : les doutes G830 à G832 sont tranchés dans le sens sévère, selon la majorité des cinq avis, pour cette mesure seulement.
+- Statut : aucun essai lancé ; lancement à la décision de l'utilisateur.
+
+### 2026-12-26 — contre-relecture de `e6821f4` : STOP RÉGIME et témoins
+- Type : contre-relecture, corrections
+- Branche : analyse-situation, sous-traitance-transferts, transverse
+- Constat : le STOP RÉGIME disait encore « PAS le RGPD seul » avant d'interdire de conclure ; la règle sur le résumé et la citation déduisait
+  l'appartenance d'une borne de sa seule compatibilité ; plusieurs corrections n'avaient pas de témoin négatif.
+- Action : régime « à établir », rattachement et licéité séparés ; borne gardée seulement si elle est rattachée à la même disposition ;
+  témoins C51 à C55 (grille révision 79, banque v27) ; base d'utilité recalculée sur les sept cas communs (65,5 %).
+- Précision : l'arrêt se fait **entre** les lots, jamais en cours de lot. Supersède la formule « arrêt à la première faute grave » de l'entrée
+  précédente. Le total passe de 104 à 116 sessions.
+- Statut : non mesuré ; aucun essai lancé.
+
+### 2026-12-26 — contre-relecture de `f7ae606` : prévol et état des sources
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : la grille exigeait des empreintes et le modèle effectivement servi, mais le lanceur demandait un alias et ne contrôlait ni l'un ni
+  l'autre ; le prompt présentait comme intactes des restitutions extraites ou modifiées pour le test.
+- Action : manifeste et contrôle de fin dans le lanceur, testés avec un modèle absent, un modèle différent et une empreinte divergente ; état de
+  chaque source déclaré (grille révision 80). Skill inchangé.
+- Statut : non mesuré ; aucun essai lancé.
+
+### 2026-12-26 — contre-relecture de `e426791` : prévol obligatoire
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : le manifeste attendu restait facultatif, une branche pouvait servir de commit, et seule une archive préparatoire était contrôlée,
+  pas la copie lue par la session.
+- Action : les trois points sont refusés par le lanceur, avec leurs tests négatifs ; un flux mal formé aussi (grille révision 81). Skill inchangé.
+- Statut : non mesuré ; aucun essai lancé.

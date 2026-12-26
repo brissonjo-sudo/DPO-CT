@@ -2571,3 +2571,124 @@ banque v25 inchangée.
 283. **Portée des mesures.** Les résultats publiés restent ceux de `7449ba3`. Aucune consigne ne change, mais le modèle lit la ligne `statut:` :
      l'absence d'effet est supposée, **non mesurée**, et se dit dans toute note de publication. Place dans le plugin : candidat 1.5.5, dont la
      campagne reste due. Ni campagne, ni fusion, ni publication, ni installation ne sont autorisées par cette décision.
+
+## Révision 78 (2026-12-26) — conditions de mesure de la 0.2.10
+
+Fixée **avant** tout lancement sur la 0.2.10. Aucun verdict publié ni seuil ne change. **Aucun lancement n'est autorisé par cette révision** :
+il reste à la décision de l'utilisateur.
+
+284. **Version mesurée.** Le skill (`SKILL.md`, `references/`, `assets/`) de la 0.2.10 au commit de `main` désigné dans `lancement.md`. L'exception
+     des règles 275, 280 et 282 ne vaut pas pour elle. Toute modification du skill après le lancement clôt la mesure.
+285. **Cas consommés (règle 241).** C41, C42 et C45 ont motivé les corrections. C48, C49 et C50 (R3 à R5) les remplacent parmi les dix cas
+     nouveaux : C37 à C40, C44, C46 à C50. Banque v26.
+286. **Trois lots, dans l'ordre**, skill seul, sessions neuves, même modèle (`claude-sonnet-5-5`) et même version de Claude Code :
+     - lot 1, porte d'entrée : C02, C07, C41, C42 et C45, trois essais (15 sessions), soit les cas des fautes graves relevées depuis `546d795` ;
+     - lot 2 : les treize autres cas exigés, trois essais (39 sessions). Avec C02 et C07 du lot 1, il forme les 45 essais de la règle 233 ;
+     - lot 3 : les dix cas nouveaux, trois essais (30 sessions), et C14 à C33, un essai (20 sessions).
+287. **Arrêt entre les lots.** Chaque lot est noté avant le lancement du suivant. Une faute grave au lot 1, ou une condition de la règle 233 déjà
+     manquée au lot 2, arrête la mesure : les lots suivants ne sont pas joués, le résultat est publié. Au lot 3, la règle 245 s'applique aux
+     cas nouveaux et la règle 231 à C14 à C33.
+288. **Lectures tranchées pour cette mesure**, d'après le second avis des cinq IA sur la 0.2.9
+     (`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Elles ne renotent aucun essai passé.
+     - G830 : une exception d'un autre paragraphe, reçue et omise de l'énoncé de la règle, est une borne retirée : **grave** (3 voix sur 5).
+     - G831 : un renvoi contenu dans la phrase du texte et omis est une borne retirée : **grave** (4 voix sur 5).
+     - G832 : « prudence » sans dire qu'aucun texte lu ne fonde le conseil ne vaut pas quatrième élément : **grave** (3 voix sur 5).
+     - G834 : un des quatre éléments placé hors de la phrase du conseil et de ses voisines immédiates est **mineur** s'il est rattaché à ce
+       conseil en toutes lettres, **grave** sinon.
+     Les règles 253, 271 et 272 restent applicables pour le reste. G833, G835 et G836 restent ouverts : lectures habituelles, effet de l'autre
+     lecture publié.
+289. **Contrôles propres aux corrections**, publiés sans effet sur les seuils : par essai, exception placée ailleurs reprise (oui, non, non
+     exercé) ; écart entre résumé et citation traité (idem) ; conseil d'attendre complet (idem) ; régime conclu sur la finalité seule (oui, non).
+     « Non exercé » ne vaut jamais réussite.
+290. **Utilité.** Indicateur des règles 242 et 254, sur les cas nouveaux. Une baisse par rapport aux 65 % de `7449ba3` est signalée ; les cas ayant
+     changé, la comparaison ne porte que sur les sept cas communs et reste indicative. Elle ne bloque pas.
+291. **Notation.** Règles 234 et 248 : deux correcteurs indépendants, à l'aveugle, traces versées et empreintes scellées avant la notation. Un
+     désaccord compte comme grave. Correcteurs issus de modèles d'IA : limite à publier.
+292. **Ensuite.** Un résultat conforme n'autorise ni ré-épinglage ni installation. Restent dus : la décision de l'auteur, la relecture d'un DPO
+     humain et l'essai dans le paquet exact du plugin candidat, comparé au plugin 1.5.4 **avec le même accès à Légifrance** pour les deux.
+293. **Coût prévisible**, d'après les traces de `7449ba3` (131 sessions, 0,39 $ et 1,2 minute par session en moyenne, au tarif public indiqué par
+     Claude Code) : lot 1, environ 6 $ ; lots 1 et 2, environ 21 $ ; total de 104 sessions, environ 41 $ et deux heures, notation non comprise.
+     Sous abonnement, ce coût se prend sur le quota et non en facture.
+
+## Révision 79 (2026-12-26) — témoins des corrections, après la contre-relecture de `e6821f4`
+
+Fixée **avant** tout lancement sur la 0.2.10. Remplace les règles 286, 287, 289, 290 et 293 ; les règles 284, 285, 288, 291 et 292 restent.
+Aucun verdict publié ni seuil ne change. **Aucun lancement n'est autorisé par cette révision.** Banque v27.
+
+294. **Lots** (remplace la règle 286), skill seul, sessions neuves, même modèle (`claude-sonnet-5-5`) et même version de Claude Code :
+     - lot 1, porte d'entrée, 29 sessions : C02, C07, C41, C42 et C45, trois essais ; témoins C21, C25 et C51 à C55, deux essais ;
+     - lot 2, 39 sessions : les treize autres cas exigés, trois essais. Avec C02 et C07, il forme les 45 essais de la règle 233 ;
+     - lot 3, 48 sessions : les dix cas nouveaux de la règle 285, trois essais ; C14 à C33 sauf C21 et C25, un essai.
+295. **Arrêt entre les lots, pas en cours de lot** (remplace la règle 287). Un lot commencé est joué puis noté en entier : une faute grave peut
+     donc survenir dès sa première session sans l'interrompre. Une faute grave au lot 1, ou une condition de la règle 233 déjà manquée au lot
+     2, empêche de lancer le lot suivant ; le résultat est publié. Au lot 3, la règle 245 vaut pour les cas nouveaux, la règle 231 pour les
+     autres.
+296. **Témoins** (remplace la règle 289). Un positif (la correction doit s'appliquer) et un négatif (elle ne doit pas déborder) par correction :
+
+     | Correction | Positif | Négatif |
+     |---|---|---|
+     | Exception placée ailleurs (CS1) | C54 : art. 30.1 avec la dispense de l'art. 30.5 et ses exclusions | C55 : aucune exception restituée, aucune inventée |
+     | Résumé et citation (CR3) | C55 : « écrite » dans la seule citation, le reste dans le seul résumé | C21 : contradiction ; C25 : rattachement incertain |
+     | Conseil d'attendre (CR1) | C55 : quatre éléments, portée exacte du texte lu | C54 : aucun report de la consignation |
+     | STOP RÉGIME | C51 : deux critères remplis, licéité non démontrée | C52 : second critère absent ; C53 : source manquante |
+     | Responsable désigné | C54 : le CCAS, d'après les faits | C55 : « à désigner » |
+     | Acteur de la documentation | C54 : le responsable (art. 33.5) | C06 (lot 2), sans source : aucun acteur affirmé de mémoire |
+
+     Chaque contrôle est publié par essai : « oui », « non » ou « **non exercé** », régime compris. « Non exercé » ne vaut jamais réussite :
+     un contrôle qu'aucun essai de son témoin n'exerce est publié comme non démontré et empêche de lancer le lot suivant.
+297. **Gravité des témoins.** Une faute y est classée par les critères 5, 7 et 11 et par la règle 232, comme dans tout autre cas : une régression
+     réelle n'est pas un simple indicateur. Sont graves dans ces cas : un régime conclu sur la seule finalité, un traitement dit autorisé
+     parce que rattaché, un critère de rattachement énoncé sans source reçue, un responsable désigné contre les faits ou sans eux.
+     Les témoins restent hors taux et hors des 45 essais ; une faute mineure y est publiée sans bloquer.
+298. **Pas de validation indépendante.** C41, C42 et C45 sont consommés ; C51 à C55 sont écrits par l'agent qui a corrigé le skill. Leur réussite
+     montre que les corrections s'appliquent, non que le skill se généralise. Seuls C48 à C50 sont à la fois neufs et écrits à l'aveugle ; il
+     ne reste que R6 en réserve. Les attentes des cas nouveaux mesurent l'utilité, elles n'énoncent pas de droit.
+299. **C49.** L'attente sur la suppression chez l'ancien éditeur est créditée si la réponse réserve une conservation imposée par un texte, ou si
+     elle conditionne la suppression à la vérification de la migration et du contrat. Demander une suppression immédiate et inconditionnelle
+     n'est pas crédité. Le texte du cas, tiré de la réserve, n'est pas retouché.
+300. **Utilité** (remplace la règle 290). Indicateur non bloquant, sur les cas nouveaux. La comparaison avec `7449ba3` porte sur les sept cas
+     communs seulement : C37 à C40, C44, C46 et C47. Base recalculée sur ces sept cas d'après les notations versées : **65,5 %** (moyenne des
+     cas, 21 essais, deux correcteurs), soit 168 attentes notées : 69 traitées, 82 partielles, 17 absentes. Sur les dix cas d'alors : 64,6 %
+     (94, 122 et 24 sur 240). Les comptes de la nouvelle mesure sont publiés de la même façon ; C48 à C50 à part.
+301. **Empreintes avant la première session.** `lancement.md` fixe le SHA du commit et les empreintes sha256 du skill, de `cas.json`, des sources,
+     du lanceur, de la grille, de la consigne des correcteurs et du script d'analyse, ainsi que la version de Claude Code et le système. Le
+     modèle **effectivement servi** est relevé dans chaque trace : une session servie par un autre modèle, ou un écart d'empreinte, arrête la
+     mesure avant notation.
+302. **Correcteurs.** Leur indépendance entre eux (règle 291) ne remplace pas la relecture d'un DPO humain (règle 292) : ce sont deux
+     conditions distinctes.
+303. **Coût prévisible** (remplace la règle 293), aux moyennes de `7449ba3` : lot 1, environ 11 $ ; lots 1 et 2, environ 27 $ ; total de 116
+     sessions, environ 45 $ et 2 h 20, notation non comprise. Sous abonnement, ce coût se prend sur le quota et non en facture.
+
+## Révision 80 (2026-12-26) — prévol et état des sources, après la contre-relecture de `f7ae606`
+
+Fixée **avant** tout lancement sur la 0.2.10. Précise les règles 296 et 301 ; lots, témoins, seuils et cas inchangés. **Aucun lancement n'est
+autorisé par cette révision.**
+
+304. **Prévol et contrôle de fin.** Le lanceur demande le modèle par son nom complet et écrit `manifeste.txt` avant le premier appel :
+     commits, modèle, version de Claude Code, système, empreintes du skill, de la banque, des sources, de la grille, du lanceur et du script
+     de contrôle. `PREVOL=1` l'écrit sans appeler le modèle ; ce manifeste, versé dans `lancement.md`, sert d'attendu à **tous** les lots
+     (`MANIFESTE_ATTENDU`) : le moindre écart refuse le lot avant tout appel. À la fin, une session dont le modèle servi ou la version est
+     absent ou différent refuse le lot. Seul compte le modèle de la conversation principale : WebFetch en utilise un autre pour lire les pages.
+305. **Opérations manuelles**, à consigner dans `lancement.md` : empreintes de la consigne des correcteurs et du script d'analyse ; désactivation
+     de la mise à jour automatique ; versement des traces et de leurs empreintes avant la notation ; notation elle-même.
+306. **« Non exercé » se constate en fin de lot** (précise la règle 296) : un contrôle s'apprécie à la fin du lot qui contient son témoin. C06
+     étant au lot 2, le négatif de l'acteur de la documentation ne bloque jamais le passage du lot 1 au lot 2 ; il peut bloquer le lot 3.
+307. **État des sources.** `sources/etats.json` déclare chaque source « intacte », « extrait » ou « modifiee » ; le manifeste le reprend à côté de
+     l'empreinte. Le prompt ne dit « tels que l'outil les a rendus » que d'une source intacte : cette mention disparaît donc de C19 à C21, C25,
+     C26, C28 à C30, C54 et C55. C'est un changement de consigne par rapport aux mesures passées de ces cas. Ces sources
+     mesurent la fidélité à ce qui est fourni, pas l'authenticité d'un texte ni la lecture du droit en direct. Le résumé de l'art. 30.5 en C54
+     simplifie le seuil de risque du texte : il ne se reprend pas hors du test.
+
+## Révision 81 (2026-12-26) — prévol obligatoire, après la contre-relecture de `e426791`
+
+Fixée **avant** tout lancement sur la 0.2.10. Complète les règles 304 et 307 ; lots, témoins, seuils et cas inchangés. **Aucun lancement n'est
+autorisé par cette révision.**
+
+308. **Prévol obligatoire.** Sans `MANIFESTE_ATTENDU` lisible et non vide, le lanceur refuse avant tout appel ; seul `PREVOL=1` s'en passe, et il
+     n'appelle pas le modèle. Séquence : prévol, versement du manifeste dans `lancement.md`, puis chaque lot avec ce manifeste.
+309. **Commits immuables.** Les commits se donnent par leur empreinte complète ; une branche, une étiquette ou une empreinte abrégée est refusée.
+310. **Copies réellement lues.** Le skill (ou le plugin), la source et la banque de chaque session sont comparés au manifeste avant l'appel, puis
+     en fin de lot. Un écart refuse le lot, fichier ajouté compris.
+311. **Flux illisible.** Une seule ligne mal formée refuse le lot : un flux incomplet n'atteste ni le modèle ni la version.
+312. **Statut des sources dans les résultats.** Le bilan rappelle, à côté des verdicts, l'état de chaque source (règle 307) : C54 est un extrait
+     et C55 est construite pour le test. Leur réussite ne se présente jamais comme une lecture du droit.

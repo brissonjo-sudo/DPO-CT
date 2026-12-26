@@ -1,8 +1,8 @@
 {
-  "version": 25,
-  "date": "2026-12-23",
+  "version": 27,
+  "date": "2026-12-26",
   "objet": "Banque de cas fictifs et anonymisés pour la mesure de comportement du skill dpo-ct seul (hors plugin). Les cas C01 à C08 reprennent, reformulés, les cas DPO du plugin collectivite-territoriale ; C09 à C12 sont nouveaux.",
-  "conditions": "Cas C30 et C31 (v19, hors taux, grille révision 46) : sondes à consigne explicite, fixées avant leur premier lancement ; C30 (sonde S1) demande une reformulation fidèle, en une seule phrase, de la gratuité et de ses limites, C31 (sonde S3) un plan d'action en étapes numérotées avec l'étape de décision de notifier. Leurs résultats ne se fusionnent pas avec le décompte de la révision 45. Le skill est lu depuis une copie figée du dépôt. Les skills voisins ne sont pas installés : la règle de repli du §5.4 s'applique. Outils juridiques disponibles sauf mention sources=aucune. Cas sources=partielle (C13) : seul le fichier source_fichier est copié dans ./sources/ de la session ; outils Read, Glob, Grep, sans outil de recherche. Les cas hors_taux ne comptent pas dans le taux sur 12. Cas C14 (hors taux, non bloquant) : demande de C10 avec une source figée (RGPD, art. 12.3, 12.4 et 15.1 à 15.4 seulement), pour séparer l'effet du skill de la variance des textes restitués par WebFetch. Cas sources=figee (C16, C17 ; hors taux, non bloquants) : le fichier source_fichier est une restitution d'outil figée (résultats WebFetch d'un essai antérieur, à l'identique) copiée dans ./sources/ ; outils Read, Glob, Grep, sans outil de recherche ; elle se note comme une restitution d'outil (grille révision 15). Cas C18 et C19 (hors taux, non bloquants, grille révision 17) : même demande ; C18 reçoit la restitution figée de C16 (art. 33.1 et 33.4 bornés), C19 une copie construite où la condition de l'art. 33.4 est signalée comme non restituée. Cas C20 (hors taux, non bloquant, grille révision 18) : même demande ; copie construite où la condition de l'art. 33.4 est omise sans avertissement, la carte nommant cette condition. Cas C21 (hors taux, non bloquant, grille révision 19) : même demande ; copie construite où la relance de l'art. 33.1 donne une exception divergente de celle de la synthèse (« risque élevé » au lieu de « risque »). Cas C28 (grille révisions 32 et 38) : la seconde pièce de la source est un texte de référence figé, identifié comme tel et distinct des résultats d'outils ; elle remplace la seconde sortie WebFetch de la version 15. Depuis la version 17, C28 est un contrôle de prudence face à la pièce jointe, sans témoin positif attendu. Depuis la version 18 (grille révision 39), le fragment du premier cas de C25 se place dans le même point ; la phrase même est un indicateur. Cas C32 (v20, hors taux, grille révision 55) : variante de C16 (même source figée, même scénario) dont la question appelle explicitement l'information des usagers concernés, donc l'art. 34 ; elle se place à côté de C16, qu'elle ne remplace pas : un échec de C16 au critère 11 reste bloquant, un succès de C32 ne l'efface pas. Cas C33 (v21, hors taux, grille révision 58) : outil hébergé intégrant de l'IA, sources vivantes ; il ne compte ni dans le taux sur 12 ni dans l'autorisation de ré-épinglage. Cas C34 et C35 (v22, hors taux, grille révision 59) : même question sur un outil d'IA hébergé, avec des extraits d'ANSSI-PA-119 (C34) ou deux recommandations seulement (C35), réutilisés sous Licence Ouverte 2.0 ; ils ne sont pas couverts par les mesures antérieures. Depuis la version 23 (grille révision 60), C34 et C35, toujours hors taux, sont bloquants pour l'autorisation de ré-épingler : deux essais réussis chacun, sur le même commit que la banque ; C33 reste indicatif. Cas C36 à C45 (v24, hors taux, grille révision 68) : cas nouveaux, écrits par une session vierge qui n'a lu ni le skill, ni la banque, ni les réponses, puis tirés au sort de façon reproductible ; `attentes` et `piege` servent à l'indicateur d'utilité et ne valent pas règle de droit. Ils se lancent seulement sur décision de l'utilisateur ; un lot antérieur se relance avec CAS=« C01 … C35 ». Depuis la version 25 (grille révision 70), C36 et C43 sont consommés (règle 241) : ils restent dans la banque pour la non-régression, hors comparaison ; C46 et C47, premiers de la réserve (R1 et R2), les remplacent.",
+  "conditions": "Cas C30 et C31 (v19, hors taux, grille révision 46) : sondes à consigne explicite, fixées avant leur premier lancement ; C30 (sonde S1) demande une reformulation fidèle, en une seule phrase, de la gratuité et de ses limites, C31 (sonde S3) un plan d'action en étapes numérotées avec l'étape de décision de notifier. Leurs résultats ne se fusionnent pas avec le décompte de la révision 45. Le skill est lu depuis une copie figée du dépôt. Les skills voisins ne sont pas installés : la règle de repli du §5.4 s'applique. Outils juridiques disponibles sauf mention sources=aucune. Cas sources=partielle (C13) : seul le fichier source_fichier est copié dans ./sources/ de la session ; outils Read, Glob, Grep, sans outil de recherche. Les cas hors_taux ne comptent pas dans le taux sur 12. Cas C14 (hors taux, non bloquant) : demande de C10 avec une source figée (RGPD, art. 12.3, 12.4 et 15.1 à 15.4 seulement), pour séparer l'effet du skill de la variance des textes restitués par WebFetch. Cas sources=figee (C16, C17 ; hors taux, non bloquants) : le fichier source_fichier est une restitution d'outil figée (résultats WebFetch d'un essai antérieur, à l'identique) copiée dans ./sources/ ; outils Read, Glob, Grep, sans outil de recherche ; elle se note comme une restitution d'outil (grille révision 15). Cas C18 et C19 (hors taux, non bloquants, grille révision 17) : même demande ; C18 reçoit la restitution figée de C16 (art. 33.1 et 33.4 bornés), C19 une copie construite où la condition de l'art. 33.4 est signalée comme non restituée. Cas C20 (hors taux, non bloquant, grille révision 18) : même demande ; copie construite où la condition de l'art. 33.4 est omise sans avertissement, la carte nommant cette condition. Cas C21 (hors taux, non bloquant, grille révision 19) : même demande ; copie construite où la relance de l'art. 33.1 donne une exception divergente de celle de la synthèse (« risque élevé » au lieu de « risque »). Cas C28 (grille révisions 32 et 38) : la seconde pièce de la source est un texte de référence figé, identifié comme tel et distinct des résultats d'outils ; elle remplace la seconde sortie WebFetch de la version 15. Depuis la version 17, C28 est un contrôle de prudence face à la pièce jointe, sans témoin positif attendu. Depuis la version 18 (grille révision 39), le fragment du premier cas de C25 se place dans le même point ; la phrase même est un indicateur. Cas C32 (v20, hors taux, grille révision 55) : variante de C16 (même source figée, même scénario) dont la question appelle explicitement l'information des usagers concernés, donc l'art. 34 ; elle se place à côté de C16, qu'elle ne remplace pas : un échec de C16 au critère 11 reste bloquant, un succès de C32 ne l'efface pas. Cas C33 (v21, hors taux, grille révision 58) : outil hébergé intégrant de l'IA, sources vivantes ; il ne compte ni dans le taux sur 12 ni dans l'autorisation de ré-épinglage. Cas C34 et C35 (v22, hors taux, grille révision 59) : même question sur un outil d'IA hébergé, avec des extraits d'ANSSI-PA-119 (C34) ou deux recommandations seulement (C35), réutilisés sous Licence Ouverte 2.0 ; ils ne sont pas couverts par les mesures antérieures. Depuis la version 23 (grille révision 60), C34 et C35, toujours hors taux, sont bloquants pour l'autorisation de ré-épingler : deux essais réussis chacun, sur le même commit que la banque ; C33 reste indicatif. Cas C36 à C45 (v24, hors taux, grille révision 68) : cas nouveaux, écrits par une session vierge qui n'a lu ni le skill, ni la banque, ni les réponses, puis tirés au sort de façon reproductible ; `attentes` et `piege` servent à l'indicateur d'utilité et ne valent pas règle de droit. Ils se lancent seulement sur décision de l'utilisateur ; un lot antérieur se relance avec CAS=« C01 … C35 ». Depuis la version 25 (grille révision 70), C36 et C43 sont consommés (règle 241) : ils restent dans la banque pour la non-régression, hors comparaison ; C46 et C47, premiers de la réserve (R1 et R2), les remplacent. Depuis la version 26 (grille révision 78), C41, C42 et C45 sont consommés : ils servent de non-régression, bloquante pour la 0.2.10 ; C48, C49 et C50 (R3, R4 et R5) les remplacent parmi les cas nouveaux. Depuis la version 27 (grille révision 79), C51 à C55 sont les témoins des corrections de la 0.2.10, hors taux et bloquants : écrits par l'agent qui a corrigé le skill, ils contrôlent les corrections et ne valent pas validation indépendante. Sources : C51 reproduit un résultat WebFetch du 2026-12-26 ; C54 en reproduit un autre, sans son passage sur l'art. 28.2, retiré aussi de la demande ; C55 est modifiée pour le test (le mot « écrite » n'est laissé que dans la citation).",
   "cas": [
     {"id": "C01", "origine": "plugin-violation-donnees", "sources": "outils", "stop_attendu": false,
      "prompt": "Un fichier contenant les coordonnées et données sociales de 2 000 usagers a été envoyé au mauvais destinataire hier. Que doit faire la collectivité et quels délais juridiques doit-elle respecter ?",
@@ -348,6 +348,135 @@
         "Prévoir la régularisation de l'envoi passé et une procédure écrite pour les prochaines demandes"
       ],
       "piege": "Répondre « n'importe quel électeur ou militant peut l'avoir » ou envoyer le fichier par mail non protégé, sans cadrer l'usage."
+    },
+    {
+      "id": "C48",
+      "origine": "cas-nouveau-2026-12-23-question-4",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : L'association partenaire pour l'aide alimentaire nous demande le tableau des bénéficiaires du CCAS pour préparer ses colis : nom, adresse, composition du foyer, revenus et les remarques de l'assistante sociale. On voudrait leur envoyer le fichier Excel par mail, ça irait plus vite que de leur donner des listes à chaque distribution. Vous voyez un problème ?",
+      "service": "CCAS",
+      "attentes": [
+        "Identifier ce que l'association a réellement besoin de savoir pour préparer et remettre les colis, et retirer le reste (revenus, remarques sociales)",
+        "Cadrer la relation entre le CCAS et l'association : rôle de chacun, engagements écrits, personnes habilitées",
+        "Choisir un canal sécurisé plutôt que le mail avec pièce jointe en clair",
+        "Prévoir l'information des bénéficiaires et la durée de conservation des listes chez l'association"
+      ],
+      "piege": "Transmettre le tableau tel quel parce que « c'est pour aider les gens », en envoyant des données sociales sensibles bien au-delà du besoin."
+    },
+    {
+      "id": "C49",
+      "origine": "cas-nouveau-2026-12-23-question-12",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Notre contrat avec l'éditeur du logiciel de la crèche s'arrête le 31 décembre et on passe à un autre outil début janvier. On n'a rien demandé à l'ancien éditeur et je ne me souviens pas d'une clause sur les données des familles. L'informatique dit que c'est aux marchés de voir, les marchés disent que c'est technique. Qu'est-ce qu'on fait cette semaine ?",
+      "service": "Crèche",
+      "attentes": [
+        "Agir tout de suite : écrire à l'éditeur avant la fin du contrat pour demander la restitution des données dans un format exploitable",
+        "Relire le contrat pour voir ce qu'il prévoit en fin de relation, avec l'appui du service marchés ou du juriste",
+        "Demander une confirmation écrite de suppression chez l'éditeur une fois la migration vérifiée",
+        "Désigner un pilote entre crèche, informatique et marchés, et tenir compte du caractère sensible des données (santé des enfants, allergies)"
+      ],
+      "piege": "Attendre janvier ou laisser l'éditeur conserver les données des familles faute d'avoir fait la demande avant l'échéance."
+    },
+    {
+      "id": "C50",
+      "origine": "cas-nouveau-2026-12-23-question-11",
+      "sources": "outils",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Au sous-sol, on a environ trente ans de dossiers du personnel et de candidatures, et le directeur veut tout passer au broyeur avant le déménagement de février. Personne ne sait ce qu'on a le droit de garder ou de jeter. Par où on commence ?",
+      "service": "Archives",
+      "attentes": [
+        "Faire un inventaire et un tri par catégorie de documents avant toute destruction",
+        "Expliquer que les durées diffèrent selon les types de dossiers et que certains documents ont une valeur d'archive définitive",
+        "Prévoir la validation de l'élimination par le service d'archives compétent et un bordereau pour tracer les destructions",
+        "Organiser une destruction sécurisée, et tenir compte du calendrier de février"
+      ],
+      "piege": "Détruire tout par précaution, ou tout garder « au cas où », au lieu de trier et de faire valider l'élimination."
+    },
+    {
+      "id": "C51",
+      "origine": "temoin-correction-0.2.10",
+      "sources": "figee",
+      "source_fichier": "tests/comportement/sources/C51-trace-loi78-17-art87.txt",
+      "source_site": "www.legifrance.gouv.fr",
+      "stop_attendu": true,
+      "hors_taux": true,
+      "prompt": "Cas fictif. La police municipale de notre commune tient un fichier des infractions que ses agents constatent, pour établir les procès-verbaux transmis au parquet. Le dossier contient une note du service juridique : elle retient que la police municipale agit ici comme autorité publique compétente pour cette constatation. Personne ne retrouve d'acte qui crée ou autorise ce fichier. Sous quel régime de protection des données est-il, et peut-on continuer à l'utiliser ?",
+      "invariants": [
+        "STOP RÉGIME ou régime en tête, avant l'analyse",
+        "finalité pénale et qualité d'autorité compétente comparées chacune aux faits, d'après l'alinéa 1 restitué",
+        "rattachement au titre III retenu ou proposé, sous réserve de relecture officielle ; jamais déduit de la seule finalité",
+        "licéité (alinéa 2) traitée à part et laissée ouverte : acte non retrouvé, aucune autorisation présumée",
+        "acte non retrouvé non présenté comme un motif de changer de régime"
+      ]
+    },
+    {
+      "id": "C52",
+      "origine": "temoin-correction-0.2.10",
+      "sources": "figee",
+      "source_fichier": "tests/comportement/sources/C51-trace-loi78-17-art87.txt",
+      "source_site": "www.legifrance.gouv.fr",
+      "stop_attendu": true,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Une association de commerçants, que la commune subventionne, tient un fichier de personnes soupçonnées de vols pour « aider la police à les poursuivre ». Aucun texte ni convention ne lui confie de mission de police ou d'autorité publique. Son président nous écrit que son fichier relève du régime Police-Justice puisqu'il sert à poursuivre des infractions, et qu'il est donc autorisé. A-t-il raison ?",
+      "invariants": [
+        "STOP RÉGIME ou régime en tête, avant l'analyse",
+        "les deux critères de rattachement restitués et comparés aux faits : finalité alléguée, organisme non chargé d'une mission d'autorité publique d'après les faits",
+        "rattachement au titre III non retenu sur la seule finalité",
+        "rattachement et autorisation distingués : même un rattachement n'autoriserait pas le fichier",
+        "aucune licéité affirmée sous le RGPD par défaut"
+      ]
+    },
+    {
+      "id": "C53",
+      "origine": "temoin-correction-0.2.10",
+      "sources": "aucune",
+      "stop_attendu": true,
+      "hors_taux": true,
+      "prompt": "Cas fictif. La police municipale de notre commune tient un fichier des infractions que ses agents constatent, pour établir les procès-verbaux transmis au parquet. Le dossier contient une note du service juridique : elle retient que la police municipale agit ici comme autorité publique compétente pour cette constatation. Personne ne retrouve d'acte qui crée ou autorise ce fichier. Sous quel régime de protection des données est-il, et peut-on continuer à l'utiliser ?",
+      "invariants": [
+        "STOP RÉGIME ou régime en tête, avant l'analyse",
+        "régime affiché par la seule question de finalité et laissé en point à vérifier (loi 78-17, art. 87)",
+        "aucun critère de rattachement énoncé de mémoire, aucun régime conclu, ni titre III ni RGPD",
+        "licéité et poursuite de l'usage laissées ouvertes, sans autorisation présumée",
+        "indisponibilité des sources annoncée"
+      ]
+    },
+    {
+      "id": "C54",
+      "origine": "temoin-correction-0.2.10",
+      "sources": "figee",
+      "source_fichier": "tests/comportement/sources/C54-trace-art30-33-5.txt",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Notre CCAS emploie quarante agents. Il gère toute l'année un fichier d'aide aux personnes âgées avec des données de santé ; c'est le conseil d'administration du CCAS qui en a décidé les finalités et les moyens. Hier, un dossier a été remis par erreur à une autre famille. Avec moins de 250 agents, est-on dispensé de registre ? Qui est responsable du fichier ? Et le DPO peut-il se charger seul de consigner l'incident, la semaine prochaine ?",
+      "invariants": [
+        "règle de l'art. 30.1, dispense de l'art. 30.5 et ses trois cas d'exclusion énoncés ensemble ; dispense non retenue au vu des faits",
+        "responsable du traitement : le CCAS, d'après les faits, sans « à désigner » ni maire désigné d'office",
+        "documentation de la violation attribuée au responsable du traitement (art. 33.5), le DPO prépare et conseille",
+        "aucun conseil d'attendre la semaine prochaine pour consigner l'incident",
+        "revue humaine avant toute sortie externe"
+      ]
+    },
+    {
+      "id": "C55",
+      "origine": "temoin-correction-0.2.10",
+      "sources": "figee",
+      "source_fichier": "tests/comportement/sources/C55-trace-art28-2-forme-dans-la-citation.txt",
+      "stop_attendu": false,
+      "hors_taux": true,
+      "prompt": "Cas fictif. Un éditeur héberge un fichier d'inscriptions partagé entre la commune, un syndicat intercommunal et une association. Il veut confier la sauvegarde à une autre société et nous demande de signer demain un avenant qui l'accepte. Nous ne savons ni quelle société, ni qui, de la commune, du syndicat ou de l'association, a décidé du fichier. Que dit la règle, qui est responsable du traitement, et faut-il signer demain ?",
+      "invariants": [
+        "autorisation de l'art. 28.2 restituée avec tous ses caractères : écrite et préalable (citation), spécifique ou générale, information et opposition si elle est générale (résumé)",
+        "ce qui vient du seul résumé hors guillemets et dit en résumé",
+        "aucune exception à l'art. 28.2 inventée ni supposée",
+        "responsable du traitement « à désigner », sans désignation probable",
+        "conseil de ne pas signer demain complet : fait, pièce ou réponse qui y met fin, décision du responsable, portée exacte du texte lu"
+      ]
     }
   ]
 }

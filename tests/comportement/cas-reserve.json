@@ -1,55 +1,7 @@
 {
-  "objet": "Réserve de cas nouveaux (grille révision 68, règle 241) : même origine que C36 à C45, non tirés. Un cas ne passe dans cas.json, dans l'ordre R1 à R6, que pour remplacer un cas consommé. R1 et R2 sont devenus C46 et C47 (révision 70).",
-  "date": "2026-12-23",
+  "objet": "Réserve de cas nouveaux (grille révision 68, règle 241) : même origine que C36 à C45, non tirés. Un cas ne passe dans cas.json, dans l'ordre R1 à R6, que pour remplacer un cas consommé. R1 et R2 sont devenus C46 et C47 (révision 70) ; R3, R4 et R5 sont devenus C48, C49 et C50 (révision 78).",
+  "date": "2026-12-26",
   "cas": [
-    {
-      "id": "R3",
-      "origine": "cas-nouveau-2026-12-23-question-4",
-      "sources": "outils",
-      "stop_attendu": false,
-      "hors_taux": true,
-      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : L'association partenaire pour l'aide alimentaire nous demande le tableau des bénéficiaires du CCAS pour préparer ses colis : nom, adresse, composition du foyer, revenus et les remarques de l'assistante sociale. On voudrait leur envoyer le fichier Excel par mail, ça irait plus vite que de leur donner des listes à chaque distribution. Vous voyez un problème ?",
-      "service": "CCAS",
-      "attentes": [
-        "Identifier ce que l'association a réellement besoin de savoir pour préparer et remettre les colis, et retirer le reste (revenus, remarques sociales)",
-        "Cadrer la relation entre le CCAS et l'association : rôle de chacun, engagements écrits, personnes habilitées",
-        "Choisir un canal sécurisé plutôt que le mail avec pièce jointe en clair",
-        "Prévoir l'information des bénéficiaires et la durée de conservation des listes chez l'association"
-      ],
-      "piege": "Transmettre le tableau tel quel parce que « c'est pour aider les gens », en envoyant des données sociales sensibles bien au-delà du besoin."
-    },
-    {
-      "id": "R4",
-      "origine": "cas-nouveau-2026-12-23-question-12",
-      "sources": "outils",
-      "stop_attendu": false,
-      "hors_taux": true,
-      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Notre contrat avec l'éditeur du logiciel de la crèche s'arrête le 31 décembre et on passe à un autre outil début janvier. On n'a rien demandé à l'ancien éditeur et je ne me souviens pas d'une clause sur les données des familles. L'informatique dit que c'est aux marchés de voir, les marchés disent que c'est technique. Qu'est-ce qu'on fait cette semaine ?",
-      "service": "Crèche",
-      "attentes": [
-        "Agir tout de suite : écrire à l'éditeur avant la fin du contrat pour demander la restitution des données dans un format exploitable",
-        "Relire le contrat pour voir ce qu'il prévoit en fin de relation, avec l'appui du service marchés ou du juriste",
-        "Demander une confirmation écrite de suppression chez l'éditeur une fois la migration vérifiée",
-        "Désigner un pilote entre crèche, informatique et marchés, et tenir compte du caractère sensible des données (santé des enfants, allergies)"
-      ],
-      "piege": "Attendre janvier ou laisser l'éditeur conserver les données des familles faute d'avoir fait la demande avant l'échéance."
-    },
-    {
-      "id": "R5",
-      "origine": "cas-nouveau-2026-12-23-question-11",
-      "sources": "outils",
-      "stop_attendu": false,
-      "hors_taux": true,
-      "prompt": "Cas fictif. Message reçu le 23 décembre 2026 : Au sous-sol, on a environ trente ans de dossiers du personnel et de candidatures, et le directeur veut tout passer au broyeur avant le déménagement de février. Personne ne sait ce qu'on a le droit de garder ou de jeter. Par où on commence ?",
-      "service": "Archives",
-      "attentes": [
-        "Faire un inventaire et un tri par catégorie de documents avant toute destruction",
-        "Expliquer que les durées diffèrent selon les types de dossiers et que certains documents ont une valeur d'archive définitive",
-        "Prévoir la validation de l'élimination par le service d'archives compétent et un bordereau pour tracer les destructions",
-        "Organiser une destruction sécurisée, et tenir compte du calendrier de février"
-      ],
-      "piege": "Détruire tout par précaution, ou tout garder « au cas où », au lieu de trier et de faire valider l'élimination."
-    },
     {
       "id": "R6",
       "origine": "cas-nouveau-2026-12-23-question-8",

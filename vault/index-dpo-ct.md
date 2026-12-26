@@ -1,7 +1,7 @@
 ---
 tags: [skill/dpo-ct, index]
-version: 0.2.9
-date: 2026-12-22
+version: 0.2.10
+date: 2026-12-26
 ---
 
 # Index — skill `dpo-ct`
@@ -65,5 +65,6 @@ Dossier `../assets/` (six modèles de livrables).
 | Seconde campagne complète de la 0.2.9 (`3cfe4ca` : stable 7/12, C34 2/2, C35 2/2, C18 0/2 ; banque non qualifiée, ré-épinglage non autorisé) | `../tests/comportement/resultats-3cfe4ca.md` |
 | Mesure de référence de la 0.2.3 et comparaison avec la 0.2.9 (essais à faute grave : 39/39 contre 3/26 ; n'autorise pas le ré-épinglage) | `../tests/comportement/resultats-5b33862-reference.md` |
 | Dossier de relecture du DPO humain (document 1 : questions, à remplir avant d'ouvrir le document 2 : résultats et avis) | `../docs/relecture-dpo/` |
+| Second avis de cinq IA sur la version finale de la 0.2.9, à l'origine de la 0.2.10 | `../docs/relecture-dpo/synthese-version-finale-2026-12-26.md` |
 | Intégration de la 0.2.9 dans le plugin, par exception (les notes antérieures sont historiques) | `../docs/note-plugin-0.2.9.md` |
 | Ré-épinglage dans le plugin, note 0.2.6 (historique) | `../docs/note-plugin-0.2.6.md` |

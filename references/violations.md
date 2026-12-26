@@ -282,7 +282,7 @@ question de fait de la finalité, sans dire ce qui détermine le régime.
 | Connaissance datée | Acteur : art. 33.1 | Point de départ du délai (art. 33.1) | Trace de la connaissance (§5.2) |
 | Incident cyber : confinement, remédiation | **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Le DPO ne remédie pas |
 | Qualification + évaluation | DPO ; volet technique : **BASCULE vers `dsi-fpt`** (disponibilité à indiquer ; si absent : limite signalée) | Immédiat | Grille §5.4 appliquée aux données connues ; documentation : point à vérifier (RGPD, art. 33.5) |
-| Documentation | DPO | Point à vérifier (art. 33.5) | Objet seul ; brouillon de fiche (a) sur demande |
+| Documentation | Acteur : art. 33.5 ; le DPO prépare et conseille | Point à vérifier (art. 33.5) | Objet seul ; brouillon de fiche (a) sur demande |
 | Notification CNIL | Acteur : art. 33.1 | Délai de notification (art. 33.1) | Canal et modalités (art. 33.1 et 33.4) |
 | Informations après la notification initiale | Acteur : art. 33.4 | Échéance : art. 33.4 | Modalités : art. 33.4 |
 | Communication aux personnes | Acteur : art. 34 | Délai de la communication (art. 34.1) | Condition et articulation avec la notification CNIL (art. 34.1) |
