@@ -2163,3 +2163,11 @@ Une entrée par cas, au format ci-dessous.
 - Constat : sept essais sur 29 à faute grave, dont deux relevés par les deux correcteurs ; le CCAS reste « à désigner » malgré les faits.
 - Action : traces, notations et bilan versés ; CT1 à CT3 proposées, non appliquées.
 - Statut : non qualifiée ; lots 2 et 3 non joués, décision de l'utilisateur attendue.
+
+### 2026-12-26 — contre-relecture de `3849c32` : chaîne de preuve du lot 1
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : aucun contrôle ne reliait les flux scellés aux textes notés ; le lot remis aux correcteurs n'avait pas d'empreintes.
+- Action : `verifier.py` et empreintes du lot des correcteurs, établies après la notation ; bilan précisé (porte d'entrée sur 15 essais, CT2).
+  Verdicts, skill, banque et grille inchangés.
+- Statut : chaîne conforme ; version toujours non qualifiée. Pour un prochain cycle : correcteurs sans historique, cas neufs, DPO humain.

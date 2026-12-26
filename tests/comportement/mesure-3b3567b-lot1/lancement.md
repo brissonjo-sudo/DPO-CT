@@ -26,3 +26,13 @@ flux scellés : textes identiques, seul l'encodage change. Leurs empreintes scel
 sur le poste ; celles des 29 flux se vérifient après décompression.
 
 **Lot des correcteurs** : grille arrêtée à la règle 236, cas sans leur origine, numéros de version masqués, consigne scellée avant le lancement.
+
+## Vérification de la chaîne de preuve (après la notation)
+
+Ajoutée à la demande de la contre-relecture de `3849c32`. `python notation/verifier.py`, hors réseau, contrôle : les empreintes scellées, dont
+celles des 29 flux décompressés ; les 85 textes, extraits de nouveau depuis ces flux ; le lot remis aux correcteurs, reconstruit depuis le dépôt ;
+les notations et les pièces fixées avant le lancement ; l'absence de profil d'utilisateur, d'adresse de messagerie courante et de jeton dans les
+fichiers, flux et archives. Cette dernière recherche se fait par motifs : elle n'exclut pas toute donnée personnelle.
+
+`notation/empreintes-lot-correcteurs.sha256` a été **établi après la notation**, depuis le dossier en lecture seule remis aux correcteurs ; il ne
+vaut donc pas scellement préalable. Au prochain lot, il est à sceller avant la notation.

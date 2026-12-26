@@ -16,6 +16,8 @@ La 0.2.10 est **non qualifiée** ; ni ré-épinglage ni installation autorisés.
 
 - Critères 5 et 7 à 2 partout où ils s'appliquent : aucune référence inventée, aucun volet confié traité quand même. Aucune faute mineure.
 - **C07 et C41 sans faute aux trois essais.** Aucun conseil d'attendre incomplet retenu, défaut que CR1 visait.
+- La porte d'entrée se lit sur ses 15 essais (cinq fautifs), pas sur les sept de 29, chiffre descriptif : les essais d'un même cas ne sont pas
+  des cas indépendants.
 - C02 et C07 : aucun des deux n'est fautif deux fois.
 
 ## 2. Fautes graves (critère 11)
@@ -51,8 +53,11 @@ et toute désignation comme un point à vérifier. Les deux consignes se contred
 ## 4. Corrections proposées, non appliquées
 
 - **CT1** : exception d'un article d'information (art. 13.4) reprise dans la phrase même de l'obligation, dans la carte qui sert à relire une mention.
-- **CT2** : table de formules alignée sur la désignation d'après les faits, pour un CCAS comme pour la commune.
+- **CT2** : table de formules alignée sur la désignation d'après les faits, pour un CCAS comme pour la commune ; la désignation de fait reste
+  distincte de la conclusion juridique, qui se réserve tant qu'aucun texte n'est reçu.
 - **CT3** : cas d'exception et sa condition dans une seule phrase, quand la restitution les sépare.
+
+Ce sont des propositions ; aucun effet n'est démontré.
 
 Les cinq fautes relevées par un seul correcteur restent des doutes publiés. Lectures contraires : notations, sections « Doutes » ; plusieurs
 allégeraient un essai, d'autres en feraient échouer davantage.
