@@ -16,20 +16,32 @@ l'utilisateur du 2026-12-26.
   prévaut d'office ; la borne donnée par un seul des deux est gardée, une contradiction appelle une nouvelle lecture.
 - **CR1** — `SKILL.md` §5.6 et §7 : les quatre éléments sont contrôlés dans la phrase qui conseille effectivement
   d'attendre, liste d'actions comprise ; le mot « prudence » ne suffit pas.
+- **CR3, précision** (relecture de `e6821f4`) — la borne n'est gardée que si la restitution la rattache à la même disposition ;
+  venue du résumé, elle est dite « en résumé » ; un rattachement incertain se réserve.
 - **Police-Justice** — `SKILL.md` §5.2.b et §7, `references/analyse-situation.md` §1, `assets/fiche-registre-modele.md` :
   la finalité pénale déclenche toujours le STOP mais ne suffit pas à conclure ; chaque critère de l'art. 87 est contrôlé.
+  Le STOP ne dit plus « PAS le RGPD seul » : le régime est à établir ; rattachement et licéité sont séparés.
 - **Responsable de traitement** — `assets/fiche-registre-modele.md` et `assets/avis-dpo-modele.md` : plus de désignation
   probable (« commune → maire »), conformément à `SKILL.md` §5.3.
 - **Violations** — `references/violations.md` §6 : l'acteur de la documentation se lit à l'art. 33.5 ; le DPO prépare et
   conseille.
 
 ### Ajouté
-- Validateur : refus d'une désignation automatique du responsable de traitement dans les fichiers livrés, avec son test.
-- Conditions de mesure fixées avant tout lancement : grille révision 78 et `cas.json` v26 (C48 à C50, tirés de la réserve).
+- Validateur : refus de deux formes de désignation automatique du responsable de traitement dans les fichiers livrés, avec son test.
+  Il ne détecte pas les autres tournures et ne dit rien du comportement du modèle.
+- Conditions de mesure fixées avant tout lancement : grille révision 78 et `cas.json` v26 (C48 à C50, tirés de la réserve),
+  puis révision 79 et `cas.json` v27 : témoins positifs et négatifs des corrections (C51 à C55), hors taux et bloquants.
+- Lanceur : champ facultatif `source_site`, pour nommer le site d'une restitution figée.
 
 ### Sources
-Art. 87 de la loi 78-17 (Légifrance, LEGIARTI000037817622) et art. 33.5 du RGPD (cnil.fr) lus le 2026-12-26 par WebFetch,
-qui résume : à relire en version officielle. `description:` inchangée.
+- Art. 87 de la loi 78-17 (LEGIARTI000037817622, en vigueur depuis le 01/06/2019) : lu en résumé par WebFetch, copie du 16/11/2026. Le
+  premier alinéa fixe le champ (finalité **et** autorité compétente ou organisme chargé), le second la licéité. La CNIL présente ces deux
+  conditions de champ comme cumulatives (« Directive Police-Justice : de quoi parle-t-on ? »).
+- Art. 33.5 du RGPD : publié par la CNIL (chapitre 4) ; la documentation incombe au responsable du traitement.
+- La relecture de `e6821f4` déclare avoir lu les deux textes intégraux sur cnil.fr. L'accès direct à Légifrance reste indisponible : la
+  relecture en version officielle reste due avant l'installation.
+
+`description:` inchangée.
 
 ### Mesure
 **Non mesurée.** Les résultats de la 0.2.9 et l'exception du 2026-12-24 (grille, règle 275) ne valent pas pour cette

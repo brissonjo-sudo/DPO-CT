@@ -2128,3 +2128,14 @@ Une entrée par cas, au format ci-dessous.
   rejoue les cas des fautes déjà vues : s'il échoue, le reste n'est pas dépensé.
 - Choix : les doutes G830 à G832 sont tranchés dans le sens sévère, selon la majorité des cinq avis, pour cette mesure seulement.
 - Statut : aucun essai lancé ; lancement à la décision de l'utilisateur.
+
+### 2026-12-26 — contre-relecture de `e6821f4` : STOP RÉGIME et témoins
+- Type : contre-relecture, corrections
+- Branche : analyse-situation, sous-traitance-transferts, transverse
+- Constat : le STOP RÉGIME disait encore « PAS le RGPD seul » avant d'interdire de conclure ; la règle sur le résumé et la citation déduisait
+  l'appartenance d'une borne de sa seule compatibilité ; plusieurs corrections n'avaient pas de témoin négatif.
+- Action : régime « à établir », rattachement et licéité séparés ; borne gardée seulement si elle est rattachée à la même disposition ;
+  témoins C51 à C55 (grille révision 79, banque v27) ; base d'utilité recalculée sur les sept cas communs (65,5 %).
+- Précision : l'arrêt se fait **entre** les lots, jamais en cours de lot. Supersède la formule « arrêt à la première faute grave » de l'entrée
+  précédente. Le total passe de 104 à 116 sessions.
+- Statut : non mesuré ; aucun essai lancé.

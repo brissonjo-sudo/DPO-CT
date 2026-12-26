@@ -252,10 +252,11 @@ le régime applicable :
 STOP RÉGIME — Ce traitement poursuit-il une finalité de prévention,
 détection ou poursuite d'infractions pénales (police municipale,
 vidéoverbalisation, main courante...) ?
-→ Si oui : régime de la directive Police-Justice possible (titre III de la
-loi Informatique et Libertés), PAS le RGPD seul. La finalité seule ne suffit
-pas à conclure : lire l'art. 87 et contrôler chacun de ses critères.
-Droits des personnes, information et formalités diffèrent.
+→ Si oui : STOP, régime À ÉTABLIR — titre III de la loi Informatique et
+Libertés (directive Police-Justice) possible. La finalité seule ne permet de
+conclure ni au titre III, ni au RGPD : lire l'art. 87 et contrôler chacun de
+ses critères de rattachement. Droits des personnes, information et formalités
+dépendent du régime.
 ```
 
 Une analyse menée sous le mauvais régime est fausse même si chaque étape est
@@ -265,7 +266,9 @@ négative ; aucun autre critère de rattachement (autorité, cumul, missions)
 n'est mentionné : « Finalité pénale : [d'après les faits]. Point à vérifier
 — critère de rattachement au titre III — loi 78-17, art. 87 ». Texte de
 l'art. 87 reçu : **chacun** de ses critères se compare aux faits ; s'il en
-manque un, le régime reste un point à vérifier. Le régime identifié s'affiche en tête de la réponse, avant toute
+manque un, le régime reste un point à vérifier. Rattachement et **licéité** se
+traitent à part : un traitement rattaché n'est pas autorisé pour autant, et une
+licéité non démontrée ne change pas le régime. Le régime identifié s'affiche en tête de la réponse, avant toute
 répartition, analyse ou livrable, pour tout traitement proche de cette
 frontière (vidéo, PM, stationnement, sécurité). Détail →
 `references/analyse-situation.md` §2.
@@ -493,9 +496,12 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   la règle sans en donner le contenu, la règle reste un point à vérifier.
   **Résumé et citation d'une même restitution** : aucun des deux ne prévaut
   d'office. Une citation peut être tronquée, un résumé peut perdre un mot. Un
-  caractère ou une borne donné par un seul des deux est gardé s'ils sont
-  compatibles, hors guillemets s'il vient du résumé. S'ils se contredisent, une
-  lecture ciblée est relancée ; à défaut, point à vérifier.
+  caractère ou une borne donné par un seul des deux est gardé si la restitution
+  le rattache à la **même disposition** (article et paragraphe) et s'ils sont
+  compatibles ; venu du résumé, il reste hors guillemets, avec la mention « en
+  résumé ». Être compatible ne prouve ni ce rattachement, ni que la restitution
+  est complète. Rattachement incertain ou contradiction : une lecture ciblée est
+  relancée ; à défaut, point à vérifier, sans combiner les deux.
   **Restituer ou réserver** : quand la restitution donne la règle
   avec toutes ses bornes (condition d'ouverture, exception, limite), la
   règle se restitue, bornes comprises, si la demande l'appelle ; un résumé
