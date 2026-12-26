@@ -30,6 +30,8 @@ CORRECTEURS = ("WA", "WB")
 GROUPES = {1: ("C02", "C07", "C41"), 2: ("C42", "C45"), 3: ("C21", "C25", "C51"), 4: ("C52", "C53", "C54", "C55")}
 TEMOINS = {1: (), 2: (), 3: ("R- C21", "R- C25", "G+ C51"),
            4: ("G- C52", "G- C53", "E+ C54", "A- C54", "D+ C54", "O+ C54", "E- C55", "R+ C55", "A+ C55", "D- C55")}
+# Analyses rectifiées admises, par commit mesuré : le contrôleur les désigne, jamais le dossier de la mesure (règle 321 pour `aee628c`).
+RECTIFICATIFS = {"aee628c75ab325c2ca01240551d414f44c2bf73d": "884f7faebf4ed6e255c1ebc6a331dc97edefe0191ef9271356d67396b8ae07e2"}
 CAS = {c for groupe in GROUPES.values() for c in groupe}
 # Profil d'utilisateur, adresse de messagerie courante ou jeton qui n'auraient pas été masqués.
 PERSONNEL = re.compile(rb"(?i)[a-z]:[\\/]+users[\\/]+(?!<poste>|public\b)[a-z0-9._-]+|[a-z0-9._%+-]+@(?:gmail|outlook|hotmail|orange|free)\.[a-z]+"
@@ -246,6 +248,17 @@ def verifier_flux(mesure: Path, banque: Path, travail: Path) -> list[str]:
     return erreurs
 
 
+def analyse_admise(mesure: Path, banque: Path) -> Path | None:
+    """Analyse du commit mesuré, ou rectificatif désigné par son empreinte ; None si la mesure en apporte une autre."""
+    script = mesure / "notation" / "analyse.py"
+    if not script.is_file():
+        return banque / "outils" / "analyse_lot1.py"
+    if empreinte(lire(script).encode("utf-8")) != RECTIFICATIFS.get(lire_manifeste(mesure)[0].get("commit", "")):
+        return None
+    print("analyse : rectificatif identifié, différent de l'analyse du commit mesuré")
+    return script
+
+
 def verifier_correcteurs(mesure: Path, banque: Path) -> list[str]:
     """Lot, messages, sondes, sessions, notations et analyse, tous recalculés."""
     notation = mesure / "notation"
@@ -265,12 +278,9 @@ def verifier_correcteurs(mesure: Path, banque: Path) -> list[str]:
     for correcteur in CORRECTEURS:
         if lire(notation / f"notation-{correcteur}.md") != reunir(reponses.get(f"notation-{correcteur}-{g}", "") for g in GROUPES):
             erreurs.append(f"notation-{correcteur}.md ne vient pas des sessions versées")
-    # Une analyse propre à la mesure (rectificatif publié avant le calcul, règle 321) prévaut sur celle du commit mesuré.
-    script = notation / "analyse.py"
-    if script.is_file():
-        print("analyse : version rectifiée de la mesure, différente de celle du commit mesuré")
-    else:
-        script = banque / "outils" / "analyse_lot1.py"
+    script = analyse_admise(mesure, banque)
+    if script is None:
+        return erreurs + ["analyse versée avec la mesure inconnue du contrôleur, non exécutée"]
     analyse = subprocess.run([sys.executable, "-X", "utf8", str(script),
                               *(str(notation / f"notation-{c}.md") for c in CORRECTEURS)], capture_output=True, text=True, encoding="utf-8")
     if analyse.returncode or analyse.stdout != lire(notation / "analyse-sortie.txt"):

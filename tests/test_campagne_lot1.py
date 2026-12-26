@@ -292,6 +292,20 @@ class PreuvesVersees(unittest.TestCase):
                 with self.subTest(mesure=mesure.name):
                     self.assertEqual(preuves.verifier(mesure), [])
 
+    def test_analyse_inconnue_non_executee(self):
+        """Une mesure ne choisit pas l'analyse qui la valide, même si son script redonne la sortie versée."""
+        with tempfile.TemporaryDirectory() as temporaire:
+            mesure = Path(shutil.copytree(COMPORTEMENT / "mesure-aee628c-lot1", Path(temporaire, "mesure")))
+            banque = preuves.extraire_references(mesure, Path(temporaire, "references"))
+            self.assertEqual(preuves.verifier_correcteurs(mesure, banque), [])
+            trace = Path(temporaire, "executee")
+            (mesure / "notation" / "analyse.py").write_text(
+                f"import pathlib, sys\npathlib.Path({str(trace)!r}).touch()\n"
+                "sys.stdout.write(pathlib.Path(__file__).with_name('analyse-sortie.txt').read_text(encoding='utf-8'))\n", encoding="utf-8")
+            self.assertEqual(preuves.verifier_correcteurs(mesure, banque),
+                             ["analyse versée avec la mesure inconnue du contrôleur, non exécutée"])
+            self.assertFalse(trace.exists(), "script inconnu exécuté")
+
 
 if __name__ == "__main__":
     unittest.main()
