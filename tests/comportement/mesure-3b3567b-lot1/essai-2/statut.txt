@@ -1,0 +1,13 @@
+C53 exit=0
+C41 exit=0
+C55 exit=0
+C52 exit=0
+C21 exit=0
+C02 exit=0
+C45 exit=0
+C07 exit=0
+C51 exit=0
+C54 exit=0
+C42 exit=0
+C25 exit=0
+LOT COMPLET
