@@ -2110,3 +2110,13 @@ Une entrée par cas, au format ci-dessous.
 - Leçon : dater l'état des décisions dans un dossier de relecture ; celui-ci présentait comme envisagée une exception déjà accordée.
 - Statut : skill inchangé, exception en vigueur ; corriger ou maintenir l'exception est une décision de l'auteur. Détail :
   `docs/relecture-dpo/synthese-version-finale-2026-12-26.md`.
+
+### 2026-12-26 — corriger avant d'installer : version 0.2.10
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : corriger le skill avant de l'installer dans le plugin, plutôt que garder la 0.2.9 par exception. Supersède, pour les suites,
+  l'exception des 24 décembre et l'entrée précédente.
+- Choix : corrections CS1, CR3 et CR1, plus trois défauts de cohérence (registre, violations, STOP RÉGIME) ; le STOP est gardé et rendu plus
+  exigeant ; la carte ne donne toujours pas le contenu des critères de l'art. 87.
+- Risque : plus de prudence peut encore réduire l'utilité, déjà en recul ; à surveiller dans la prochaine mesure.
+- Statut : non mesurée ; mesure, relecture d'un DPO humain et ré-épinglage à la main de l'auteur.

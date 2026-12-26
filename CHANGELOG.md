@@ -2,6 +2,38 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.10] — 2026-12-26
+
+### Contexte
+Second avis de cinq modèles d'IA sur la copie `261d6ac` : quatre défavorables à l'installation en l'état, un favorable
+sous conditions (`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Corrections appliquées sur décision de
+l'utilisateur du 2026-12-26.
+
+### Modifié
+- **CS1** — `SKILL.md` §5.3 et §7 : l'exception reçue dans un autre paragraphe ou dans un article de renvoi entre dans la
+  phrase de la règle ; une exception signalée sans son contenu laisse la règle en point à vérifier.
+- **CR3** — `SKILL.md` §5.3 et `references/sous-traitance-transferts.md` §5.2 : entre un résumé et une citation, aucun ne
+  prévaut d'office ; la borne donnée par un seul des deux est gardée, une contradiction appelle une nouvelle lecture.
+- **CR1** — `SKILL.md` §5.6 et §7 : les quatre éléments sont contrôlés dans la phrase qui conseille effectivement
+  d'attendre, liste d'actions comprise ; le mot « prudence » ne suffit pas.
+- **Police-Justice** — `SKILL.md` §5.2.b et §7, `references/analyse-situation.md` §1, `assets/fiche-registre-modele.md` :
+  la finalité pénale déclenche toujours le STOP mais ne suffit pas à conclure ; chaque critère de l'art. 87 est contrôlé.
+- **Responsable de traitement** — `assets/fiche-registre-modele.md` et `assets/avis-dpo-modele.md` : plus de désignation
+  probable (« commune → maire »), conformément à `SKILL.md` §5.3.
+- **Violations** — `references/violations.md` §6 : l'acteur de la documentation se lit à l'art. 33.5 ; le DPO prépare et
+  conseille.
+
+### Ajouté
+- Validateur : refus d'une désignation automatique du responsable de traitement dans les fichiers livrés, avec son test.
+
+### Sources
+Art. 87 de la loi 78-17 (Légifrance, LEGIARTI000037817622) et art. 33.5 du RGPD (cnil.fr) lus le 2026-12-26 par WebFetch,
+qui résume : à relire en version officielle. `description:` inchangée.
+
+### Mesure
+**Non mesurée.** Les résultats de la 0.2.9 et l'exception du 2026-12-24 (grille, règle 275) ne valent pas pour cette
+version. Le candidat 1.5.5 du plugin reste épinglé sur `261d6ac`. Mesure et ré-épinglage réservés à l'auteur.
+
 ## [0.2.9] — 2026-12-22
 
 ### Contexte
@@ -149,10 +181,6 @@ ré-épinglage réservés à l'auteur.
   `AGENTS.md`). Ré-épinglage, mesure, publication et installation restent réservés à l'auteur.
 - Les mentions « fusion réservée à l'auteur » écrites avant cette date, ici et dans les entrées antérieures, sont
   historiques.
-
-### Relecture
-- Second avis de cinq modèles d'IA sur la copie `261d6ac` : quatre défavorables à l'installation en l'état, un
-  favorable sous conditions (`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Skill inchangé.
 
 ## [0.2.8] — 2026-12-22
 

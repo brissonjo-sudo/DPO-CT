@@ -45,7 +45,9 @@ Les réponses complètes ont été collées par l'utilisateur dans le fil du pro
 | `SKILL.md` §5.2.b : la seule finalité pénale mène au titre III (ChatGPT) | **confirmé** : le bloc STOP conclut sur la finalité seule ; le texte qui suit écarte volontairement les autres critères faute de texte reçu | critères à vérifier (loi 78-17, art. 87) |
 | `SKILL.md` §5.3 : une citation tronquée peut évincer une borne présente dans le résumé (les cinq) | **déjà connu** : correction CR3, proposée et non appliquée | sans objet |
 
-## 5. Corrections proposées, non appliquées
+## 5. Corrections proposées
+
+*Mise à jour le même jour : l'utilisateur a choisi de corriger avant d'installer. Ces six points sont appliqués dans la 0.2.10, non mesurée. L'art. 33.5 et l'art. 87 ont été lus en résumé sur cnil.fr et Légifrance ; ils restent à relire en version officielle.*
 
 1. **CS1** : avant de restituer une règle, relire tout ce qui a été reçu et la borne, y compris dans un autre paragraphe ou un article visé par un renvoi. À défaut, point à vérifier.
 2. **CR3** : si le résumé et la citation diffèrent, relire la disposition ; si la lecture échoue, point à vérifier.
@@ -54,7 +56,7 @@ Les réponses complètes ont été collées par l'utilisateur dans le fil du pro
 5. **Violations** : acteur de la documentation, après lecture de l'art. 33.5.
 6. **Police-Justice** : signaler qu'un autre critère que la finalité est à vérifier, après lecture de l'art. 87, sans affaiblir le STOP.
 
-Les points 5 et 6 attendent le retour de l'accès aux textes officiels.
+Les points 5 et 6 demandent une lecture préalable des textes officiels.
 
 ## 6. Essais demandés ensuite
 

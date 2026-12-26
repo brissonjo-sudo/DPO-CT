@@ -999,3 +999,8 @@ appliquées (ligne `statut:` raccourcie, historique conservé dans `docs/interne
 exception maintenue pour cette copie. Mesures toujours celles de `7449ba3`, effet des retouches non mesuré. Le validateur refuse désormais une
 ligne de plus de 6 000 octets et un nombre de lignes multiple de 85 dans les fichiers livrés. La 0.2.9 rejoint le candidat 1.5.5 du plugin,
 sans campagne. Autre changement de `SKILL.md`, `references/` ou `assets/` : accord de l'utilisateur requis. Plugin en 0.2.3.
+
+v0.2.10 (2026-12-26, qui supersède pour la version courante) : corrections demandées par le second avis de cinq modèles d'IA
+(`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`), appliquées sur décision de l'utilisateur : CS1, CR3, CR1, STOP RÉGIME, modèle de
+registre, acteur de la documentation d'une violation. **Non mesurée** : l'exception et les résultats de la 0.2.9 ne valent pas pour elle. Le
+candidat 1.5.5 du plugin reste épinglé sur `261d6ac` ; mesure, relecture d'un DPO humain et ré-épinglage réservés à l'auteur. Plugin en 0.2.3.

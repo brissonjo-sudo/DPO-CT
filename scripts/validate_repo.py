@@ -126,6 +126,10 @@ FORBIDDEN_PATTERNS = {
     "renvoi vers un skill encore « futur »": re.compile(
         r"futurs? skills?", re.IGNORECASE
     ),
+    # SKILL.md §5.3 : le responsable se désigne d'après les faits, sinon « à désigner ».
+    "responsable de traitement désigné d'office": re.compile(
+        r"\b(?:commune|EPCI)\s*→\s*(?:maire|président)|—\s*maire\s*/\s*président", re.IGNORECASE
+    ),
 }
 
 

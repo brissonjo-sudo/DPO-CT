@@ -104,6 +104,10 @@ class ValidateRepoTests(unittest.TestCase):
         self.edit("references/securite-traitements.md", "skill `dsi-fpt`", "futur skill DSI")
         self.assertTrue(any("futur" in e for e in self.errors()))
 
+    def test_responsable_designe_d_office(self) -> None:
+        self.edit("assets/fiche-registre-modele.md", "entité qui décide des", "commune → maire ; EPCI →\n   président ; entité qui décide des")
+        self.assertTrue(any("désigné d'office" in e for e in self.errors()))
+
     def test_pointeur_depot_frere(self) -> None:
         self.edit(
             "references/aipd.md",

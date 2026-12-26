@@ -125,6 +125,10 @@ retouches de forme non mesurées, sans publication ni installation
 (`tests/comportement/resultats-7449ba3-verifications.md`,
 `docs/note-plugin-0.2.9.md`).
 
+La **0.2.10** corrige les défauts relevés par un second avis de cinq modèles d'IA
+(`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Elle n'est **pas
+mesurée** : ni les résultats de la 0.2.9, ni l'exception ne valent pour elle.
+
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais
 par cas, révision 21 : taux stable 9/12, banque qualifiée, trois échecs au
