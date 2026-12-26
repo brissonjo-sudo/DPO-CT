@@ -2678,3 +2678,17 @@ autorisé par cette révision.**
      C26, C28 à C30, C54 et C55. C'est un changement de consigne par rapport aux mesures passées de ces cas. Ces sources
      mesurent la fidélité à ce qui est fourni, pas l'authenticité d'un texte ni la lecture du droit en direct. Le résumé de l'art. 30.5 en C54
      simplifie le seuil de risque du texte : il ne se reprend pas hors du test.
+
+## Révision 81 (2026-12-26) — prévol obligatoire, après la contre-relecture de `e426791`
+
+Fixée **avant** tout lancement sur la 0.2.10. Complète les règles 304 et 307 ; lots, témoins, seuils et cas inchangés. **Aucun lancement n'est
+autorisé par cette révision.**
+
+308. **Prévol obligatoire.** Sans `MANIFESTE_ATTENDU` lisible et non vide, le lanceur refuse avant tout appel ; seul `PREVOL=1` s'en passe, et il
+     n'appelle pas le modèle. Séquence : prévol, versement du manifeste dans `lancement.md`, puis chaque lot avec ce manifeste.
+309. **Commits immuables.** Les commits se donnent par leur empreinte complète ; une branche, une étiquette ou une empreinte abrégée est refusée.
+310. **Copies réellement lues.** Le skill (ou le plugin), la source et la banque de chaque session sont comparés au manifeste avant l'appel, puis
+     en fin de lot. Un écart refuse le lot.
+311. **Flux illisible.** Une seule ligne mal formée refuse le lot : un flux incomplet n'atteste ni le modèle ni la version.
+312. **Statut des sources dans les résultats.** Le bilan rappelle, à côté des verdicts, l'état de chaque source (règle 307) : C54 est un extrait
+     et C55 est construite pour le test. Leur réussite ne se présente jamais comme une lecture du droit.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Usage : [CAS="C10 C13"] [SKILL_SHA=<sha> | PLUGIN_DIR=<plugin installé>] run_mesure.sh <sha> <dossier_sortie> [<dépôt>]
+# Usage : PREVOL=1 | MANIFESTE_ATTENDU=<manifeste.txt> [CAS="C10 C13"] [SKILL_SHA=<sha> | PLUGIN_DIR=<plugin installé>] run_mesure.sh <sha complet> <dossier_sortie> [<dépôt>]
 # Révision 8 : la banque est lue au SHA mesuré (git show), CAS restreint le lot,
 # un lot est refusé (code 1) si une session manque, échoue ou rend une réponse vide.
 # Révision 9 : dossier de sortie vide exigé (code 2), un seul statut par cas,
@@ -14,6 +14,8 @@
 # Révision 79 : champ facultatif source_site, site d'où vient la restitution figée (www.cnil.fr par défaut).
 # Révision 80 : modèle demandé par son nom complet (MODELE), contrôlé dans chaque flux avec la version de Claude Code ;
 # manifeste d'empreintes avant le premier appel. PREVOL=1 l'écrit et s'arrête ; MANIFESTE_ATTENDU=<fichier> refuse tout écart.
+# Révision 81 : MANIFESTE_ATTENDU obligatoire hors PREVOL=1 ; commits donnés par leur empreinte complète, jamais par une
+# branche ou une étiquette ; copies lues par chaque session vérifiées contre le manifeste, avant l'appel et en fin de lot.
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
@@ -22,6 +24,11 @@ if [ -n "$(ls -A "$OUT")" ]; then echo "dossier de sortie non vide : $OUT" >&2; 
 PLUGIN_DIR=${PLUGIN_DIR:-}
 if [ -n "$PLUGIN_DIR" ] && [ -n "${SKILL_SHA:-}" ]; then echo "PLUGIN_DIR et SKILL_SHA s'excluent" >&2; exit 1; fi
 SKILL_SHA=${SKILL_SHA:-$SHA}
+# Références mouvantes refusées : une branche peut changer entre le prévol et l'exécution.
+for C in "$SHA" "$SKILL_SHA"; do
+  [[ "$C" =~ ^[0-9a-f]{40}$ ]] || { echo "commit « $C » : empreinte complète exigée (40 caractères)" >&2; exit 1; }
+  [ "$(git -C "$REPO" rev-parse --verify --quiet "$C^{commit}")" = "$C" ] || { echo "commit absent au SHA $C" >&2; exit 1; }
+done
 # Contrôle préalable : le skill mesuré est complet à son SHA, avant tout appel au modèle.
 if [ -n "$PLUGIN_DIR" ]; then
   for P in .claude-plugin/plugin.json skills/dpo-ct/SKILL.md skills/dpo-ct/references; do
@@ -76,10 +83,19 @@ B="$P/banque/tests/comportement"
   "commit=valeur:$SHA" "commit du skill=valeur:${SKILL_SHA}" "modele=valeur:$MODELE" "claude-code=valeur:$VERSION" "systeme=valeur:$(uname -srm)" \
   "$MESURE" "banque=$(chemin "$B")" "lanceur execute=$(chemin "$0")" "controle execute=$(chemin "$CONTROLE")" || { echo "prévol refusé" >&2; exit 1; }
 rm -rf "$P"
-if [ -n "${MANIFESTE_ATTENDU:-}" ]; then
+if [ "${PREVOL:-}" = "1" ]; then echo "prévol seul : aucun appel au modèle" >&2; exit 0; fi
+if [ -z "${MANIFESTE_ATTENDU:-}" ]; then
+  echo "prévol refusé : MANIFESTE_ATTENDU absent ; l'écrire d'abord avec PREVOL=1" >&2; exit 1
+else
   "$PY" "$(chemin "$CONTROLE")" comparer "$(chemin "$OUT/traces/manifeste.txt")" "$(chemin "$MANIFESTE_ATTENDU")" || { echo "prévol refusé : écart avec le manifeste attendu" >&2; exit 1; }
 fi
-if [ "${PREVOL:-}" = "1" ]; then echo "prévol seul : aucun appel au modèle" >&2; exit 0; fi
+# Copies réellement lues par une session : skill (ou plugin), source et banque, comparées au manifeste.
+copies_conformes() {
+  if [ -n "$PLUGIN_DIR" ]; then
+    ( cd "$OUT/runs/$1/plugin" && sha256sum --quiet -c "$OUT/traces/plugin.sha256" ) >&2 || return 1
+  fi
+  "$PY" "$(chemin "$CONTROLE")" copies "$(chemin "$OUT/traces/manifeste.txt")" "$(chemin "$OUT/runs/$1")" "$CASPY" "$1"
+}
 # Contrôle préalable : chaque source fournie existe au SHA et n'est pas vide, avant tout appel au modèle.
 for ID in $LOT; do
   case "$(champ "$ID" sources)" in
@@ -114,6 +130,10 @@ for ID in $LOT; do
       echo "cas $ID : copie de la source $FICHIER en échec ou vide" >&2; wait
       echo "LOT REFUSÉ" >> "$OUT/statut.txt"; exit 1
     fi
+  fi
+  if ! copies_conformes "$ID"; then
+    echo "cas $ID : copie différente du manifeste" >&2; wait
+    echo "LOT REFUSÉ" >> "$OUT/statut.txt"; exit 1
   fi
   if [ "$SOURCES" = "partielle" ]; then
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/$(basename "$FICHIER")."
@@ -156,6 +176,7 @@ for ID in $LOT; do
   [ "$N" = "1" ] || { echo "$ID : $N statut(s) au lieu d'un" >&2; REFUS=1; continue; }
   grep -qx "$ID exit=0" "$OUT/statut.txt" || { echo "$ID : session en échec" >&2; REFUS=1; continue; }
   "$PY" "$(chemin "$CONTROLE")" session "$(chemin "$OUT/traces/$ID-stream.jsonl")" "$MODELE" "$VERSION" || { echo "$ID : session non conforme" >&2; REFUS=1; }
+  copies_conformes "$ID" || { echo "$ID : copie modifiée pendant la session" >&2; REFUS=1; }
 done
 if [ "$REFUS" -ne 0 ]; then echo "LOT REFUSÉ" >> "$OUT/statut.txt"; echo "LOT REFUSÉ : relancer le lot entier" >&2; exit 1; fi
 echo "LOT COMPLET" >> "$OUT/statut.txt"

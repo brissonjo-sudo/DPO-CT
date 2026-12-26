@@ -2148,3 +2148,11 @@ Une entrée par cas, au format ci-dessous.
 - Action : manifeste et contrôle de fin dans le lanceur, testés avec un modèle absent, un modèle différent et une empreinte divergente ; état de
   chaque source déclaré (grille révision 80). Skill inchangé.
 - Statut : non mesuré ; aucun essai lancé.
+
+### 2026-12-26 — contre-relecture de `e426791` : prévol obligatoire
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : le manifeste attendu restait facultatif, une branche pouvait servir de commit, et seule une archive préparatoire était contrôlée,
+  pas la copie lue par la session.
+- Action : les trois points sont refusés par le lanceur, avec leurs tests négatifs ; un flux mal formé aussi (grille révision 81). Skill inchangé.
+- Statut : non mesuré ; aucun essai lancé.

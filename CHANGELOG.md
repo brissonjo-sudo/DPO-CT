@@ -34,6 +34,7 @@ l'utilisateur du 2026-12-26.
 - Lanceur : champ facultatif `source_site`, pour nommer le site d'une restitution figée.
 - Prévol et contrôle de fin (grille révision 80, `outils/controle_mesure.py`) : manifeste d'empreintes comparé avant tout appel, modèle servi
   et version de Claude Code contrôlés dans chaque session ; `sources/etats.json` dit si une source est intacte, extraite ou modifiée.
+  Révision 81 : manifeste obligatoire, commits immuables, copies lues par chaque session vérifiées, flux mal formé refusé.
 
 ### Sources
 - Art. 87 de la loi 78-17 (LEGIARTI000037817622, en vigueur depuis le 01/06/2019) : lu en résumé par WebFetch, copie du 16/11/2026. Le

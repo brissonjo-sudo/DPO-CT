@@ -1003,4 +1003,4 @@ sans campagne. Autre changement de `SKILL.md`, `references/` ou `assets/` : acco
 v0.2.10 (2026-12-26, qui supersède pour la version courante) : corrections demandées par le second avis de cinq modèles d'IA
 (`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`), appliquées sur décision de l'utilisateur : CS1, CR3, CR1, STOP RÉGIME, modèle de
 registre, acteur de la documentation d'une violation. **Non mesurée** : l'exception et les résultats de la 0.2.9 ne valent pas pour elle. Le
-candidat 1.5.5 du plugin reste épinglé sur `261d6ac` ; conditions de mesure fixées avant lancement (grille révisions 78 à 80, banque v27 avec les témoins C51 à C55) ; mesure, relecture d'un DPO humain et ré-épinglage réservés à l'auteur. Plugin en 0.2.3.
+candidat 1.5.5 du plugin reste épinglé sur `261d6ac` ; conditions de mesure fixées avant lancement (grille révisions 78 à 81, banque v27 avec les témoins C51 à C55) ; mesure, relecture d'un DPO humain et ré-épinglage réservés à l'auteur. Plugin en 0.2.3.
