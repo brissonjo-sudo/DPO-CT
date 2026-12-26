@@ -67,7 +67,8 @@ def extraire_references(mesure: Path, dossier: Path) -> Path:
 def construire_lot(mesure: Path, banque: Path) -> dict[str, str]:
     """Pièces des correcteurs : réponses, textes reçus, cas sans origine, grille jusqu'à la règle 236, versions masquées."""
     lot = {"consigne.md": lire(banque / "outils" / "consigne_lot1.md"), "ref/etats.json": lire(banque / "sources" / "etats.json")}
-    for motif in ("essai-?/outils/*", "essai-?/reponses/*", "essai-?/traces/C??.json"):
+    # Sous Windows, « C??.json » désigne aussi cas.json : il est nommé pour que le sceau soit le même partout. Scellé, jamais transmis.
+    for motif in ("essai-?/outils/*", "essai-?/reponses/*", "essai-?/traces/C??.json", "essai-?/traces/cas.json"):
         for chemin in mesure.glob(motif):
             lot[chemin.relative_to(mesure).as_posix()] = re.sub(r"\bv?0\.2\.\d+\b|\b1\.5\.\d+\b", "[version]", lire(chemin))
     grille = lire(banque / "grille.md")

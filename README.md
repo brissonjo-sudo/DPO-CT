@@ -130,9 +130,10 @@ La **0.2.10** corrige les défauts relevés par un second avis de cinq modèles 
 d'essais a échoué : elle n'est **pas qualifiée**
 (`tests/comportement/resultats-3b3567b-lot1.md`).
 
-La **0.2.11** corrige les trois défauts de ce lot. Elle n'est **pas mesurée** :
-ni les résultats des versions précédentes, ni l'exception de la 0.2.9 ne valent
-pour elle. Le même lot sera rejoué une seule fois (grille révision 82).
+La **0.2.11** corrige les trois défauts de ce lot. Le même lot, rejoué une seule
+fois, a échoué aussi : elle n'est **pas qualifiée**
+(`tests/comportement/resultats-aee628c-lot1.md`). L'exception de la 0.2.9 ne vaut
+pas pour elle.
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

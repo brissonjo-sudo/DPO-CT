@@ -2189,3 +2189,11 @@ Une entrée par cas, au format ci-dessous.
   correcteurs sans aucun outil et sondés avant chaque notation, chaîne de preuve recalculée en entier ; cas de l'art. 14.5 gardés un à un.
 - Existence des art. 13.4 et 14.5 contrôlée sur cnil.fr le 2026-12-26 (page résumée par l'outil), non relue sur Légifrance ou EUR-Lex.
 - Statut : non mesuré.
+
+### 2026-12-26 — Lot 1 de la 0.2.11 : porte d'entrée non passée
+- Type : mesure
+- Branche : (posture), droits-personnes, analyse-situation
+- Constat : sept essais sur 29 à faute grave, dont six pour les deux correcteurs (`tests/comportement/resultats-aee628c-lot1.md`). Quatrième
+  élément du conseil d'attendre, borne reçue hors de la phrase, énoncé sans texte reçu. CT1 à CT3 s'appliquent sur leurs cas.
+- Action : arrêt prévu, aucune correction. Règle 321 (renvoi dans une cellule) versée avant le calcul.
+- Statut : non qualifiée ; exception ou non, décision de l'utilisateur.

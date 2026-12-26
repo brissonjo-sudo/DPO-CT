@@ -1013,3 +1013,8 @@ CT1 à CT3 proposées, non appliquées ; aucune correction ni mesure sans décis
 v0.2.11 (2026-12-26, qui supersède pour la version courante) : CT1 à CT3 appliquées sur décision de l'utilisateur (« Corriger et rejouer une
 fois »). **Non mesurée.** Le même lot de 29 essais est rejoué une seule fois (grille révision 82) ; en cas d'échec, arrêt et décision de
 l'utilisateur. Lots 2 et 3, ré-épinglage et installation non autorisés. Plugin en 0.2.3.
+
+Lot 1 de la 0.2.11 à `aee628c` (2026-12-26, qui supersède « Non mesurée » pour ce seul lot) : 29 essais, sept à faute grave, dont six relevés par les
+deux correcteurs ; les trois corrections s'appliquent sur leurs cas, C42 échoue aux trois essais. **Porte d'entrée non passée, version non qualifiée.**
+Arrêt prévu : aucune nouvelle correction ni mesure ; le choix d'une exception revient à l'utilisateur. Plugin en 0.2.3
+(`tests/comportement/resultats-aee628c-lot1.md`).
