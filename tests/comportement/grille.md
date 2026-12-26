@@ -2737,3 +2737,12 @@ Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** l
      chemins et ces outils : l'absence de données réelles sur le poste ne s'en déduit pas.
 320. **Opération unique.** Une seule branche de mesure, un seul opérateur, un seul dossier de travail, celui du prévol, reconnu par `operation.txt`.
      Le versement de la tentative sur cette branche tient lieu de réservation : un second versement concurrent est refusé par le dépôt distant.
+
+### Rectificatif (2026-12-26), après la notation du lot de `aee628c` et avant tout calcul du résultat
+
+L'analyse a refusé la notation rendue : une cellule de témoin de WB porte « oui (voir WB-D9) » là où elle attend « oui », « non » ou « non exercé ».
+Les huit sessions sont complètes. Rien n'est rejoué ni corrigé dans les notations.
+
+321. **Renvoi dans une cellule.** Un renvoi « (voir …) » en fin de cellule n'est pas une partie de sa valeur ; la règle vaut pour toutes les cellules
+     des deux correcteurs. L'analyse ainsi rectifiée est versée dans la mesure (`notation/analyse.py`). Cette règle est écrite et versée sans avoir
+     calculé de résultat ni lu les notations, hors cette cellule. Le bilan publie aussi l'effet de la lecture contraire : la cellule comptée « non ».

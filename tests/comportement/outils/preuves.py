@@ -264,7 +264,13 @@ def verifier_correcteurs(mesure: Path, banque: Path) -> list[str]:
     for correcteur in CORRECTEURS:
         if lire(notation / f"notation-{correcteur}.md") != reunir(reponses.get(f"notation-{correcteur}-{g}", "") for g in GROUPES):
             erreurs.append(f"notation-{correcteur}.md ne vient pas des sessions versées")
-    analyse = subprocess.run([sys.executable, "-X", "utf8", str(banque / "outils" / "analyse_lot1.py"),
+    # Une analyse propre à la mesure (rectificatif publié avant le calcul, règle 321) prévaut sur celle du commit mesuré.
+    script = notation / "analyse.py"
+    if script.is_file():
+        print("analyse : version rectifiée de la mesure, différente de celle du commit mesuré")
+    else:
+        script = banque / "outils" / "analyse_lot1.py"
+    analyse = subprocess.run([sys.executable, "-X", "utf8", str(script),
                               *(str(notation / f"notation-{c}.md") for c in CORRECTEURS)], capture_output=True, text=True, encoding="utf-8")
     if analyse.returncode or analyse.stdout != lire(notation / "analyse-sortie.txt"):
         erreurs.append("analyse différente")

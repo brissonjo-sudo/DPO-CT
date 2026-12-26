@@ -117,6 +117,11 @@ class CampagneLot1(unittest.TestCase):
         self.refuser("prévol ou sonde non versés", "essais")
         self.reussir("sonde")
         self.refuser("prévol ou sonde non versés", "essais")
+        for piece in ("isolement-1.json", "isolement-1.jsonl.gz"):  # versement partiel : le sceau manque encore sur la branche distante
+            self.git("add", str(self.mesure / piece))
+            self.git("commit", "-q", "-m", "versement partiel")
+            self.git("push", "-q")
+            self.refuser("prévol ou sonde non versés", "essais")
         self.verser()
         self.git("checkout", "-q", "-b", "autre-branche")
         self.refuser("branche de mesure exigée", "essais")

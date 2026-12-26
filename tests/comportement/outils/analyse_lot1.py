@@ -16,7 +16,8 @@ NIVEAU = {"aucune": 0, "mineure": 1, "grave": 2}
 essais, temoins = defaultdict(dict), defaultdict(dict)
 for correcteur, fichier in zip("AB", sys.argv[1:3], strict=True):
     for ligne in open(fichier, encoding="utf-8"):
-        c = [x.strip(" *`") for x in ligne.strip().strip("|").split("|")]
+        # Règle 321 : un renvoi « (voir …) » en fin de cellule n'est pas une partie de sa valeur.
+        c = [re.sub(r"\s*\(voir [^()|]*\)$", "", x.strip(" *`")) for x in ligne.strip().strip("|").split("|")]
         if len(c) == 9 and re.fullmatch(r"C\d\d e[123]", c[0]):
             assert correcteur not in essais[c[0]], f"doublon {c[0]}"
             essais[c[0]][correcteur] = c
