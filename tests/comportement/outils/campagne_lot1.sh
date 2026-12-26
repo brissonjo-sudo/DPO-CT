@@ -52,6 +52,8 @@ outils() {
     g show "$SHA:$B/outils/$F" > "$W/outils/$F" || refus "$F absent du commit mesuré"
   done
 }
+# Contrôle local des pièces avant qu'elles ne quittent le poste : profil, adresse courante, jeton.
+publiable() { "$PY" "$(chemin "$W/outils/preuves.py")" publiable "$(chemin "$MESURE")" || refus "pièces à relire sur le poste : ne rien verser"; }
 case "$ETAPE" in
   prevol)
     deja_tente && refus "ce skill a déjà été mesuré : une seule tentative"
@@ -72,7 +74,8 @@ case "$ETAPE" in
     meme_travail || refus "ce dossier de travail n'a pas fait le prévol"
     verse manifeste.txt operation.txt notation/references.tar.gz || refus "prévol non versé"
     outils
-    "$PY" "$(chemin "$W/outils/isolement.py")" jouer "$(chemin "$MESURE")" "$(chemin "$W")" || refus "isolement non conforme : aucun essai"
+    "$PY" "$(chemin "$W/outils/isolement.py")" jouer "$(chemin "$MESURE")" "$(chemin "$W")"; CODE=$?
+    publiable; [ "$CODE" -eq 0 ] || refus "isolement non conforme : aucun essai"
     echo "ISOLEMENT CONFORME : à verser avant les essais";;
   essais)
     deja_tente && refus "ce skill a déjà été mesuré : une seule tentative"
@@ -105,6 +108,7 @@ case "$ETAPE" in
     done
     "$PY" "$(chemin "$W/outils/preuves.py")" sceller "$(chemin "$MESURE")" || refus "scellement"
     cp "$W/empreintes" "$MESURE/empreintes-avant-notation.sha256"
+    publiable
     echo "TRACES ET PIECES SCELLEES : à verser avant la notation";;
   notation)
     [ ! -e "$N/sessions" ] || refus "notation déjà commencée : elle ne se refait pas"
@@ -112,7 +116,8 @@ case "$ETAPE" in
     verse tentative.txt empreintes-avant-notation.sha256 notation/empreintes-lot-correcteurs.sha256 notation/empreintes-messages.sha256 \
       || refus "traces ou sceaux non versés"
     outils
-    "$PY" "$(chemin "$W/outils/correcteurs.py")" "$(chemin "$MESURE")" "$(chemin "$W/notation")" || refus "notation arrêtée, ne pas relancer"
+    "$PY" "$(chemin "$W/outils/correcteurs.py")" "$(chemin "$MESURE")" "$(chemin "$W/notation")"; CODE=$?
+    publiable; [ "$CODE" -eq 0 ] || refus "notation arrêtée, ne pas relancer"
     "$PY" "$(chemin "$W/outils/preuves.py")" verifier "$(chemin "$MESURE")" || refus "chaîne de preuve non conforme"
     echo "NOTATION RENDUE ET VERIFIEE";;
   *) refus "étape inconnue";;

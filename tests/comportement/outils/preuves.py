@@ -2,6 +2,7 @@
 
 Usage :
   preuves.py sceller <mesure>    construit le lot et les messages des correcteurs, scelle leurs empreintes
+  preuves.py publiable <mesure>  cherche un profil, une adresse ou un jeton dans les pièces, avant tout versement
   preuves.py verifier <mesure>   rejoue tous les contrôles, de la provenance des références à l'analyse
 
 Banque, grille, consigne et extracteur viennent de `notation/references.tar.gz` (`git archive` du commit mesuré), jamais de la copie de travail.
@@ -257,9 +258,8 @@ def verifier_correcteurs(mesure: Path, banque: Path) -> list[str]:
         erreurs.append("sessions de correcteurs manquantes ou en trop")
     for nom, code in codes.items():
         flux = gzip.decompress((notation / "sessions" / f"{nom}.jsonl.gz").read_bytes()).decode("utf-8")
-        reponses[nom], ecarts = sessions.lire_session(flux)
-        if nom.startswith("sonde-"):
-            ecarts = sessions.ecarts_sonde_correcteur(flux, temoins)
+        reponses[nom] = sessions.lire_session(flux)[0]
+        ecarts = (sessions.ecarts_sonde_correcteur if nom.startswith("sonde-") else sessions.ecarts_correcteur)(flux, temoins)
         erreurs += [f"{nom} : {e}" for e in ecarts] + ([f"{nom} : code de sortie {code}"] if code != 0 else [])
     for correcteur in CORRECTEURS:
         if lire(notation / f"notation-{correcteur}.md") != reunir(reponses.get(f"notation-{correcteur}-{g}", "") for g in GROUPES):
@@ -269,6 +269,13 @@ def verifier_correcteurs(mesure: Path, banque: Path) -> list[str]:
     if analyse.returncode or analyse.stdout != lire(notation / "analyse-sortie.txt"):
         erreurs.append("analyse différente")
     return erreurs
+
+
+def donnees_du_poste(mesure: Path) -> list[str]:
+    """Profil, adresse courante ou jeton restés dans une pièce ; à passer sur le poste, avant tout versement."""
+    return [f"donnée du poste possible : {chemin.relative_to(mesure).as_posix()} ({nom})"
+            for chemin in sorted(mesure.rglob("*")) if chemin.is_file() and chemin.name != "references.tar.gz"
+            for nom, contenu in contenus(chemin) if PERSONNEL.search(contenu)]
 
 
 def verifier(mesure: Path) -> list[str]:
@@ -281,16 +288,15 @@ def verifier(mesure: Path) -> list[str]:
         erreurs += isolement.controler(mesure) + verifier_correcteurs(mesure, banque)
         concordance = verifier_git(mesure, racine)
     print("concordance avec le commit Git :", "non contrôlée, commit absent de ce clone" if concordance is None else "contrôlée")
-    erreurs += concordance or []
-    for chemin in (p for p in mesure.rglob("*") if p.is_file() and p.name != "references.tar.gz"):
-        erreurs += [f"donnée du poste possible : {chemin.relative_to(mesure).as_posix()} ({nom})" for nom, c in contenus(chemin) if PERSONNEL.search(c)]
-    return erreurs
+    return erreurs + (concordance or []) + donnees_du_poste(mesure)
 
 
 def main() -> int:
     match sys.argv[1:]:
         case ["sceller", mesure]:
             erreurs = sceller(Path(mesure))
+        case ["publiable", mesure]:
+            erreurs = donnees_du_poste(Path(mesure))
         case ["verifier", mesure]:
             erreurs = verifier(Path(mesure))
         case _:

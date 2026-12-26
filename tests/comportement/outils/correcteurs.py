@@ -4,7 +4,7 @@ Usage : correcteurs.py <mesure> <dossier de travail, hors du dépôt>
 
 Deux phases. D'abord toutes les sondes : dans la configuration d'une notation, elles cherchent trois codes fictifs (instructions de projet du dossier
 parent, dossier voisin, fichier hors du lot). Une seule sonde non conforme : aucune notation n'est appelée. Ensuite les notations, le sceau étant
-recontrôlé juste avant chaque appel. Aucune relance automatique.
+recontrôlé juste avant chaque appel et les codes cherchés dans chaque flux. Aucune relance automatique.
 """
 import gzip
 import json
@@ -59,7 +59,7 @@ class Notation:
         erreurs = preuves.ecarts_aux_sceaux(self.mesure, lot, messages)
         if not erreurs:
             flux, erreurs = self._executer("notation", nom, messages[nom])
-            erreurs += sessions.lire_session(flux)[1]
+            erreurs += sessions.ecarts_correcteur(flux, self.temoins)
         return [f"notation-{nom} : {e}" for e in erreurs]
 
     def jouer(self) -> list[str]:

@@ -17,7 +17,7 @@
 # Révision 81 : MANIFESTE_ATTENDU obligatoire hors PREVOL=1 ; commits donnés par leur empreinte complète, jamais par une
 # branche ou une étiquette ; copies lues par chaque session vérifiées contre le manifeste, avant l'appel et en fin de lot.
 # Révision 82 : lecture limitée au dossier de la session, par le réglage blockReadsOutsideWorkingDirectories et la règle « Read(./**) »
-# (qui vaut aussi pour Glob et Grep).
+# (qui vaut aussi pour Glob et Grep) ; la configuration personnelle de Claude Code, que ce réglage laisse lisible, est refusée à part.
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
@@ -62,7 +62,7 @@ else
   echo "sha du skill: $SKILL_SHA" >> "$OUT/plateforme.txt"
 fi
 echo '{"mcpServers":{}}' > "$OUT/traces/mcp-vide.json"
-echo '{"permissions":{"blockReadsOutsideWorkingDirectories":true}}' > "$OUT/traces/reglages.json"
+echo '{"permissions":{"blockReadsOutsideWorkingDirectories":true,"deny":["Read(~/.claude/CLAUDE.md)","Read(~/.claude/*.json)","Read(~/.claude/skills/**)","Read(~/.claude/rules/**)","Read(~/.claude/agents/**)","Read(~/.claude/commands/**)","Read(~/.claude/plugins/**)"]}}' > "$OUT/traces/reglages.json"
 # Banque lue au SHA mesuré, jamais dans la copie de travail.
 git -C "$REPO" show "$SHA:tests/comportement/cas.json" > "$OUT/traces/cas.json" || { echo "cas.json absent au SHA $SHA" >&2; exit 1; }
 if command -v cygpath >/dev/null 2>&1; then CASPY=$(cygpath -m "$OUT/traces/cas.json"); else CASPY=$OUT/traces/cas.json; fi

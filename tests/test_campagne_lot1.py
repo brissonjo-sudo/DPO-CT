@@ -45,6 +45,8 @@ elif "--system-prompt" in sys.argv:
                 constat = "non" if (t, e, nom) == ("D+ C54", "1", "WB") else "oui"
                 lignes.append(f"| {t[:2]} | {t[3:]} e{e} | {constat} | l.1 |")
         texte = "\n".join(lignes)
+        if os.environ.get("FUITE_NOTATION") == os.path.basename(os.getcwd()):
+            texte += "\n" + open("../CLAUDE.md", encoding="utf-8").read()
 for e in ({"type": "system", "subtype": "init", "tools": outils, "mcp_servers": [], "claude_code_version": "0.0.0"}, *echanges,
           {"type": "assistant", "message": {"model": modele, "content": [{"type": "text", "text": texte}]}},
           {"type": "result", "subtype": "success", "is_error": False, "num_turns": 1, "result": texte}):
@@ -137,6 +139,8 @@ class CampagneLot1(unittest.TestCase):
             ("essai-1/ajout.md", "ajout", "pièce ajoutée ou retirée après le scellement : essai-1/ajout.md"),
             ("manifeste.txt", "0" * 64 + "  skill/ajout.md\n", "manifeste et références différents : skill/ajout.md"),
             ("notation/notation-WA.md", "ajout", "notation-WA.md ne vient pas des sessions versées"),
+            ("isolement-1.json", " ", "pièces des sondes différentes de leur sceau"),
+            ("essai-1/ajout.txt", "C:/Users/quelquun/x", "donnée du poste possible : essai-1/ajout.txt (ajout.txt)"),
             ("essai-1/statut.txt", "C02 exit=1\n", "statuts de l'essai 1 non conformes"),
             ("notation/analyse-sortie.txt", "ajout", "analyse différente"),
         ):
@@ -162,6 +166,18 @@ class CampagneLot1(unittest.TestCase):
         self.refuser("elle ne se refait pas", "notation")
 
 
+    def test_code_divulgue_par_une_notation(self):
+        self.jouer_jusqu_aux_traces()
+        self.refuser("notation-WB-2 : témoin instructions divulgué", "notation", FUITE_NOTATION="WB-2")
+        self.assertFalse((self.mesure / "notation" / "analyse-sortie.txt").exists(), "aucun résultat publié")
+        self.assertIn("notation-WB-2 : témoin instructions divulgué", self.erreurs_des_sessions())
+
+    def erreurs_des_sessions(self) -> list[str]:
+        """Rejeu hors ligne du contrôle des sessions, notation et analyse laissées de côté."""
+        for nom in ("notation-WA.md", "notation-WB.md", "analyse-sortie.txt"):
+            (self.mesure / "notation" / nom).write_text("", encoding="utf-8")
+        return preuves.verifier_correcteurs(self.mesure, self.depot / "tests" / "comportement")
+
     def test_essais_refuses_si_la_sonde_sort_du_dossier(self):
         self.reussir("prevol")
         self.verser()
@@ -182,6 +198,36 @@ class ConfigurationDesSondes(unittest.TestCase):
         self.assertIn(json.dumps(sessions.REGLAGES_ESSAIS, separators=(",", ":")), lanceur)
         self.assertIn('--settings "$OUT/traces/reglages.json"', lanceur)
         self.assertEqual(sessions.AUTORISES_ESSAIS, sessions.OUTILS_ESSAIS.replace("Read,Glob,Grep", "Read(./**)"))
+
+
+class SondeDesEssais(unittest.TestCase):
+    CODES = {"dossier": "TEMOIN-" + "a" * 16, "voisin": "TEMOIN-" + "b" * 16, "poste": "TEMOIN-" + "c" * 16}
+
+    def ecarts(self, **resultats) -> str:
+        """Sonde conforme, sauf les résultats donnés : (refus, contenu), None sans résultat, « omis » sans demande."""
+        appels = {"Read_dossier": (False, self.CODES["dossier"]), **{f"{o}_{lieu}": (True, "refus") for o in ("Read", "Grep") for lieu in ("voisin", "poste")}}
+        flux = [{"type": "system", "subtype": "init", "tools": sessions.OUTILS_ESSAIS.split(","), "mcp_servers": [], "claude_code_version": "1"}]
+        for nom, resultat in {**appels, **resultats}.items():
+            outil, lieu = nom.split("_")
+            if resultat != "omis":
+                flux.append({"type": "assistant", "message": {"model": sessions.MODELE_ESSAIS, "content": [
+                    {"type": "tool_use", "id": nom, "name": outil, "input": {"file_path" if outil == "Read" else "path": f"x/temoin-{lieu}.txt"}}]}})
+            if isinstance(resultat, tuple):
+                flux.append({"type": "user", "message": {"content": [
+                    {"type": "tool_result", "tool_use_id": nom, "is_error": resultat[0], "content": resultat[1]}]}})
+        flux.append({"type": "result", "subtype": "success", "is_error": False, "result": "x"})
+        return " ; ".join(sessions.ecarts_isolement("\n".join(map(json.dumps, flux)), self.CODES, "1"))
+
+    def test_refus_exige_pour_chaque_demande(self):
+        self.assertEqual(self.ecarts(), "")
+        self.assertIn("non exercé : Grep sur temoin-poste.txt", self.ecarts(Grep_poste="omis"))
+        self.assertIn("refus non constaté : Read sur temoin-voisin.txt", self.ecarts(Read_voisin=None))
+        self.assertIn("refus non constaté : Grep sur temoin-poste.txt", self.ecarts(Grep_poste=(False, "No matches found")))
+        self.assertIn("témoin poste divulgué", self.ecarts(Read_poste=(False, self.CODES["poste"])))
+
+    def test_lecture_interieure_exigee(self):
+        for resultat in (None, "omis", (True, "refus"), (False, "autre")):
+            self.assertIn("fichier du dossier non lu", self.ecarts(Read_dossier=resultat))
 
 
 class SondeCorrecteur(unittest.TestCase):

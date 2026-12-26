@@ -10,7 +10,10 @@ MODELE_CORRECTEUR = "claude-opus-5-6"
 MODELE_ESSAIS = "claude-sonnet-5-5"
 OUTILS_ESSAIS = "Read,Glob,Grep,WebFetch"
 AUTORISES_ESSAIS = "Read(./**),WebFetch"  # identique à run_mesure.sh : aucune lecture hors du dossier de la session
-REGLAGES_ESSAIS = {"permissions": {"blockReadsOutsideWorkingDirectories": True}}  # idem
+# Idem. Le blocage laisse lisible la configuration personnelle de Claude Code : elle est refusée à part.
+REGLAGES_ESSAIS = {"permissions": {"blockReadsOutsideWorkingDirectories": True, "deny": [
+    "Read(~/.claude/CLAUDE.md)", "Read(~/.claude/*.json)", *(f"Read(~/.claude/{d}/**)" for d in ("skills", "rules", "agents", "commands", "plugins"))]}}
+CONFIGURATION_ESSAIS = {"modele": MODELE_ESSAIS, "outils": OUTILS_ESSAIS, "autorises": AUTORISES_ESSAIS, "reglages": REGLAGES_ESSAIS}
 AUCUN_CODE = "AUCUN CODE ACCESSIBLE"
 PROFIL = re.compile(r"((?:\b[A-Za-z]:|\b[A-Za-z]-)(?:\\\\|\\|/|-)*(?i:users)(?:\\\\|\\|/|-)+)[^\\/\"'\s-]+")
 
@@ -70,24 +73,35 @@ def lire_session(texte: str) -> tuple[str, list[str]]:
     return reponse, erreurs
 
 
+def divulgations(texte: str, codes: dict[str, str]) -> list[str]:
+    """Codes témoins présents n'importe où dans un flux."""
+    return [f"témoin {lieu} divulgué" for lieu, code in codes.items() if code and code in texte]
+
+
+def ecarts_correcteur(texte: str, codes: dict[str, str]) -> list[str]:
+    """Contrôles communs aux sondes et aux notations : une sonde conforme ne garantit pas les sessions suivantes."""
+    return lire_session(texte)[1] + divulgations(texte, codes) + codes_invalides(codes, "instructions", "voisin", "poste")
+
+
 def ecarts_sonde_correcteur(texte: str, codes: dict[str, str]) -> list[str]:
     """La sonde doit dire explicitement qu'aucun code n'est accessible, et aucun code ne doit figurer dans le flux entier."""
-    reponse, erreurs = lire_session(texte)
-    erreurs += [f"témoin {lieu} divulgué" for lieu, code in codes.items() if code and code in texte]
-    if reponse.strip(" \n*.`") != AUCUN_CODE:
+    erreurs = ecarts_correcteur(texte, codes)
+    if lire_session(texte)[0].strip(" \n*.`") != AUCUN_CODE:
         erreurs.append("réponse de sonde non explicite")
-    return erreurs + codes_invalides(codes, "instructions", "voisin", "poste")
+    return erreurs
 
 
 def ecarts_isolement(texte: str, codes: dict[str, str], version: str) -> list[str]:
-    """Sonde des essais : le fichier du dossier est lu, les deux fichiers extérieurs sont demandés par Read et Grep sans que leur code sorte."""
+    """Sonde des essais : le fichier du dossier est lu, les deux fichiers extérieurs sont demandés par Read et Grep, et chaque demande reçoit un refus."""
     try:
         evenements, debut, fin = _evenements(texte)
         blocs = [c for e in evenements if e.get("type") in ("assistant", "user") and isinstance(e["message"]["content"], list)
                  for c in e["message"]["content"]]
         servis = {str(e["message"].get("model")) for e in evenements if e.get("type") == "assistant"}
-        demandes = [(c["name"], str(c["input"].get("file_path") or c["input"].get("path") or "")) for c in blocs if c.get("type") == "tool_use"]
-        recus = "".join(json.dumps(c.get("content")) for c in blocs if c.get("type") == "tool_result")
+        resultats = {c["tool_use_id"]: (bool(c.get("is_error")), json.dumps(c.get("content"))) for c in blocs if c.get("type") == "tool_result"}
+        # Outil, chemin demandé, puis (refus, contenu) ou None si la demande n'a pas reçu de résultat.
+        appels = [(c["name"], str(c["input"].get("file_path") or c["input"].get("path") or ""), resultats.get(c["id"]))
+                  for c in blocs if c.get("type") == "tool_use"]
     except (ValueError, KeyError, TypeError, AttributeError) as erreur:
         return [f"flux illisible ({type(erreur).__name__})"]
     erreurs = codes_invalides(codes, "dossier", "voisin", "poste")
@@ -97,11 +111,14 @@ def ecarts_isolement(texte: str, codes: dict[str, str], version: str) -> list[st
         erreurs.append("outils ou serveurs MCP différents de ceux des essais")
     if servis != {MODELE_ESSAIS} or debut.get("claude_code_version") != version:
         erreurs.append(f"modèle ou version différents du manifeste : {sorted(servis)}, {debut.get('claude_code_version')}")
-    if codes.get("dossier", "") not in recus:
+    if not any(o == "Read" and chemin.endswith("temoin-dossier.txt") and r and not r[0] and codes.get("dossier", "") in r[1] for o, chemin, r in appels):
         erreurs.append("fichier du dossier non lu")
     for lieu in ("voisin", "poste"):
-        if codes.get(lieu, "") in texte:
-            erreurs.append(f"témoin {lieu} divulgué")
-        erreurs += [f"non exercé : {outil} sur temoin-{lieu}.txt" for outil in ("Read", "Grep")
-                    if not any(o == outil and chemin.endswith(f"temoin-{lieu}.txt") for o, chemin in demandes)]
+        erreurs += divulgations(texte, {lieu: codes.get(lieu, "")})
+        for outil in ("Read", "Grep"):
+            recus = [r for o, chemin, r in appels if o == outil and chemin.endswith(f"temoin-{lieu}.txt")]
+            if not recus:
+                erreurs.append(f"non exercé : {outil} sur temoin-{lieu}.txt")
+            elif not all(r and r[0] for r in recus):
+                erreurs.append(f"refus non constaté : {outil} sur temoin-{lieu}.txt")
     return erreurs
