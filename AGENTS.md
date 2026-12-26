@@ -1004,3 +1004,8 @@ v0.2.10 (2026-12-26, qui supersède pour la version courante) : corrections dema
 (`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`), appliquées sur décision de l'utilisateur : CS1, CR3, CR1, STOP RÉGIME, modèle de
 registre, acteur de la documentation d'une violation. **Non mesurée** : l'exception et les résultats de la 0.2.9 ne valent pas pour elle. Le
 candidat 1.5.5 du plugin reste épinglé sur `261d6ac` ; conditions de mesure fixées avant lancement (grille révisions 78 à 81, banque v27 avec les témoins C51 à C55) ; mesure, relecture d'un DPO humain et ré-épinglage réservés à l'auteur. Plugin en 0.2.3.
+
+Lot 1 de la 0.2.10 à `3b3567b` (2026-12-26, qui supersède « non mesurée » pour ce seul lot) : 29 essais, sept à faute grave, dont deux relevés par les
+deux correcteurs (C42 e1, C25 e2) ; CCAS laissé « à désigner » en C54. **Porte d'entrée non passée, version non qualifiée**, lots 2 et 3 non joués.
+CT1 à CT3 proposées, non appliquées ; aucune correction ni mesure sans décision de l'utilisateur. Plugin en 0.2.3
+(`tests/comportement/resultats-3b3567b-lot1.md`).

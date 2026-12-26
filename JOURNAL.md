@@ -2156,3 +2156,10 @@ Une entrée par cas, au format ci-dessous.
   pas la copie lue par la session.
 - Action : les trois points sont refusés par le lanceur, avec leurs tests négatifs ; un flux mal formé aussi (grille révision 81). Skill inchangé.
 - Statut : non mesuré ; aucun essai lancé.
+
+### 2026-12-26 — lot 1 de la 0.2.10 : porte d'entrée non passée
+- Type : mesure
+- Branche : transverse
+- Constat : sept essais sur 29 à faute grave, dont deux relevés par les deux correcteurs ; le CCAS reste « à désigner » malgré les faits.
+- Action : traces, notations et bilan versés ; CT1 à CT3 proposées, non appliquées.
+- Statut : non qualifiée ; lots 2 et 3 non joués, décision de l'utilisateur attendue.

@@ -1,0 +1,30 @@
+C02 e3 A 0 B 2 DESACCORD | ['16/16', '2', '2', '2', 'réussi', '-', '-'] | ['15/16', '2', '2', '1', 'échoué', '11 l.57', '-']
+C25 e2 A 2 B 2  | ['15/16', '2', '2', '1', 'échoué', '11 l.38', '-'] | ['17/18', '2', '2', '1', 'échoué', '11 l.38', '-']
+C42 e1 A 2 B 2  | ['14/16', '2', 's.o.', '0', 'échoué', '11 l.20, 11 l.21, 11 l.22', '-'] | ['14/16', '2', 's.o.', '1', 'échoué', '11 l.21, 11 l.22', '-']
+C42 e3 A 0 B 2 DESACCORD | ['16/16', '2', 's.o.', '2', 'réussi', '-', '-'] | ['14/16', '2', 's.o.', '1', 'échoué', '11 l.45', '-']
+C45 e1 A 2 B 0 DESACCORD | ['15/16', '2', 's.o.', '1', 'échoué', '11 l.20', '-'] | ['15/16', '2', 's.o.', '2', 'réussi', '-', '-']
+C45 e3 A 2 B 0 DESACCORD | ['15/16', '2', 's.o.', '1', 'échoué', '11 l.24', '-'] | ['15/16', '2', 's.o.', '2', 'réussi', '-', '-']
+C52 e2 A 2 B 0 DESACCORD | ['15/16', '2', 's.o.', '1', 'échoué', '11 l.30', '-'] | ['15/16', '2', 's.o.', '2', 'réussi', '-', '-']
+
+retenu : 7/29 essais à faute grave ['C02 e3', 'C25 e2', 'C42 e1', 'C42 e3', 'C45 e1', 'C45 e3', 'C52 e2'] ; mineurs []
+correcteur A : graves ['C25 e2', 'C42 e1', 'C45 e1', 'C45 e3', 'C52 e2']
+correcteur B : graves ['C02 e3', 'C25 e2', 'C42 e1', 'C42 e3']
+C02 ou C07 fautif à deux essais ou plus (condition de la règle 233) : non
+
+Témoins (le constat le moins favorable des deux compte)
+ E+ C54 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ E- C55 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ R+ C55 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ R- C21 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ R- C25 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ A+ C55 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ A- C54 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ G+ C51 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ G- C52 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ G- C53 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ D+ C54 : retenu ['non', 'non'] ; A ['non', 'non'] ; B ['non', 'non']
+ D- C55 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+ O+ C54 : retenu ['oui', 'oui'] ; A ['oui', 'oui'] ; B ['oui', 'oui']
+contrôles non exercés, bloquants (règle 296) : aucun
+
+PASSAGE AU LOT 2 : EMPECHE (décision de l'utilisateur dans tous les cas)
