@@ -2178,3 +2178,12 @@ Une entrée par cas, au format ci-dessous.
 - Constat : avis favorable au versement ; `verifier.py` dépendait de la banque et de la grille courantes et n'était pas joué en CI.
 - Action : références figées au commit mesuré, contrôle et témoin négatif dans `tests/`. Verdicts, skill, banque et grille inchangés.
 - Statut : version toujours non qualifiée.
+
+### 2026-12-26 — v0.2.11 : trois corrections après le lot 1
+- Type : erreur
+- Branche : droits-personnes, violations, gouvernance-registre, (posture)
+- Constat : exception de l'art. 13.4 oubliée dans l'obligation d'informer ; condition de l'art. 34.3 rejetée dans la phrase suivante ; CCAS laissé
+  « à désigner » alors que la demande dit qui a décidé du fichier.
+- Action : CT1 à CT3 (`CHANGELOG.md` [0.2.11]) ; grille révision 82 et outils de preuve fixés avant tout lancement.
+- Existence des art. 13.4 et 14.5 contrôlée sur cnil.fr le 2026-12-26 (page résumée par l'outil), non relue sur Légifrance ou EUR-Lex.
+- Statut : non mesuré.

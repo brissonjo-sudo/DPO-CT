@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -29,9 +30,11 @@ class MasquageCheminsSession(unittest.TestCase):
             traces = Path(d) / "traces"
             traces.mkdir()
             (traces / "C01-stream.jsonl").write_text("\n".join(json.dumps(e) for e in flux) + "\n")
-            subprocess.run([sys.executable, "-I", str(SCRIPT), d], check=True, capture_output=True)
-            outils = (Path(d) / "outils" / "C01-outils.md").read_text()
-            reponse = (Path(d) / "reponses" / "C01.md").read_text()
+            # Encodage du poste imposé en ASCII : l'extraction reste en UTF-8 (cp1252 constaté sous Windows).
+            subprocess.run([sys.executable, "-I", "-X", "utf8=0", str(SCRIPT), d], check=True, capture_output=True,
+                           env=dict(os.environ, LC_ALL="C", PYTHONCOERCECLOCALE="0"))
+            outils = (Path(d) / "outils" / "C01-outils.md").read_text(encoding="utf-8")
+            reponse = (Path(d) / "reponses" / "C01.md").read_text(encoding="utf-8")
         self.assertNotIn("/root/.claude", outils)
         self.assertIn("<chemin de session>", outils)
         self.assertNotIn("/tmp/claude", reponse)

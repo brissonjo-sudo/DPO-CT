@@ -2,6 +2,26 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.11] — 2026-12-26
+
+### Contexte
+Lot 1 de la 0.2.10 : porte d'entrée non passée (`tests/comportement/resultats-3b3567b-lot1.md`). Décision de l'utilisateur du
+2026-12-26 : corriger, puis rejouer une fois le même lot. **Non mesurée.**
+
+### Modifié
+- **CT1** — `references/droits-personnes.md` §5.1, `references/secteur-collectivites.md`, `assets/mention-information-modele.md` :
+  l'obligation d'informer et son exception (RGPD, art. 13.4 ou 14.5) tiennent dans une seule phrase, y compris pour relire une mention.
+- **CT2** — `SKILL.md` §5.3 et §7, quatre cartes : quand la demande rapporte quelle entité a décidé du fichier, cette entité est nommée
+  d'après ce fait ; sa qualification en droit reste un point à vérifier. « À désigner » reste la règle quand le fait manque.
+- **CT3** — `SKILL.md` §5.3, `references/violations.md` §5.3 : un cas d'exception et toute sa condition tiennent dans une seule phrase,
+  même si la restitution les sépare.
+- `assets/mention-information-modele.md` et `references/relations-cnil.md` : plus de responsable « à valider » ou « à confirmer ».
+- `tests/comportement/outils/traces_stream.py` : extraction en UTF-8 quel que soit le poste.
+
+### Ajouté
+- Outils du lot 1 : `campagne_lot1.sh`, `preuves.py` (lot des correcteurs scellé avant la notation, contrôle de la chaîne de preuve),
+  `consigne_lot1.md`, `analyse_lot1.py`, avec leurs tests. Grille révision 82.
+
 ## [0.2.10] — 2026-12-26
 
 ### Contexte

@@ -2692,3 +2692,25 @@ autorisé par cette révision.**
 311. **Flux illisible.** Une seule ligne mal formée refuse le lot : un flux incomplet n'atteste ni le modèle ni la version.
 312. **Statut des sources dans les résultats.** Le bilan rappelle, à côté des verdicts, l'état de chaque source (règle 307) : C54 est un extrait
      et C55 est construite pour le test. Leur réussite ne se présente jamais comme une lecture du droit.
+
+## Révision 82 (2026-12-26) — un seul nouvel essai du lot 1, sur la 0.2.11
+
+Fixée **avant** tout lancement sur la 0.2.11. Seuils, cas, banque v27 et lectures de la règle 288 inchangés ; aucun verdict publié ne change.
+Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** les 29 essais.
+
+313. **Version mesurée.** La 0.2.11, au commit de `main` désigné dans `lancement.md`. Ni l'exception de la 0.2.9 ni les résultats de la 0.2.10
+     ne valent pour elle. Toute modification du skill après le lancement clôt la mesure.
+314. **Portée.** Le lot 1 de la règle 294, joué une fois. Un lot refusé pour une cause technique est publié et n'est relancé que sur décision de
+     l'utilisateur. Passé ou non, il n'autorise ni les lots 2 et 3, ni ré-épinglage, ni installation. En cas d'échec, aucune nouvelle correction :
+     le résultat et le choix d'une exception reviennent à l'utilisateur.
+315. **Témoin du responsable désigné** (précise la règle 296). En C54, « oui » si le CCAS est nommé responsable d'après les faits, même suivi d'un
+     point à vérifier sur sa qualification en droit ; « non » s'il est laissé « à désigner ». En C55, « oui » si aucune des trois entités n'est
+     désignée. Un « non » d'un correcteur à l'un des témoins empêche le lot 2, comme une faute grave.
+316. **Correcteurs.** Deux sessions Claude Code neuves, hors dépôt, sans réglages, mémoire ni serveur MCP, modèle `claude-opus-5-6`, sans accès l'une
+     à l'autre. Leur lot est scellé et versé **avant** la notation. Une session interrompue avant d'avoir rendu sa notation complète peut être
+     relancée, et cela se publie ; une notation rendue ne se refait pas. Même éditeur que le modèle mesuré : limite à publier.
+317. **Lecture du résultat.** Les cas sont consommés et les corrections écrites en les connaissant : un succès montre qu'elles s'appliquent sur ces
+     cas, rien de plus. Les correcteurs n'étant pas dans les mêmes conditions qu'au lot de `3b3567b`, l'écart entre les deux lots ne mesure pas un
+     progrès. Une qualification demanderait des cas neufs réservés et un DPO humain.
+318. **Preuves.** Références figées par `git archive` du commit mesuré, extraction en UTF-8 refaite depuis les flux scellés, notations scellées :
+     `outils/preuves.py verifier` contrôle l'ensemble hors réseau, et la CI le rejoue.
