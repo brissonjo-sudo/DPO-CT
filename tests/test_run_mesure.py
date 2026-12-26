@@ -313,6 +313,17 @@ class RunMesureTests(unittest.TestCase):
         self.assertNotIn(str(self.tmp), plateforme)
         self.assertNotIn("sha du skill", plateforme)
 
+    def test_fichier_ajoute_au_plugin_pendant_la_session_refuse(self) -> None:
+        plugin = self.plugin_factice()
+        for nom in ("plugin/skills/dpo-ct/non-prevue.md", "plugin/.mcp.json"):
+            with self.subTest(nom):
+                executable(self.bin / "claude", CLAUDE_STUB + f'echo "ajout" > {nom}\n')
+                out = Path(tempfile.mkdtemp(dir=self.tmp)) / "essai"
+                result = self.lancer_plugin(plugin, out)
+                self.assertEqual(result.returncode, 1)
+                self.assertIn("copie modifiée pendant la session", result.stderr)
+                self.assertNotIn("LOT COMPLET", (out / "statut.txt").read_text(encoding="utf-8"))
+
     def test_plugin_incomplet_refuse_avant_appel(self) -> None:
         plugin = self.plugin_factice()
         (plugin / "skills" / "dpo-ct" / "SKILL.md").unlink()

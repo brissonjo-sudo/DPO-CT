@@ -2688,7 +2688,7 @@ autorisé par cette révision.**
      n'appelle pas le modèle. Séquence : prévol, versement du manifeste dans `lancement.md`, puis chaque lot avec ce manifeste.
 309. **Commits immuables.** Les commits se donnent par leur empreinte complète ; une branche, une étiquette ou une empreinte abrégée est refusée.
 310. **Copies réellement lues.** Le skill (ou le plugin), la source et la banque de chaque session sont comparés au manifeste avant l'appel, puis
-     en fin de lot. Un écart refuse le lot.
+     en fin de lot. Un écart refuse le lot, fichier ajouté compris.
 311. **Flux illisible.** Une seule ligne mal formée refuse le lot : un flux incomplet n'atteste ni le modèle ni la version.
 312. **Statut des sources dans les résultats.** Le bilan rappelle, à côté des verdicts, l'état de chaque source (règle 307) : C54 est un extrait
      et C55 est construite pour le test. Leur réussite ne se présente jamais comme une lecture du droit.

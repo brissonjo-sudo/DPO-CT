@@ -45,9 +45,15 @@ PY=${PYTHON:-python3}
 if command -v cygpath >/dev/null 2>&1; then REPOPY=$(cygpath -m "$REPO"); else REPOPY=$REPO; fi
 { echo "date: $(date -u +%FT%TZ)"; echo "systeme: $(uname -srm)"; echo "claude: $(claude --version 2>&1 | head -1)"; echo "sha: $SHA"; } > "$OUT/plateforme.txt"
 mkdir -p "$OUT/reponses" "$OUT/traces" "$OUT/runs"
+# Inventaire complet d'un dossier : un fichier ajouté, retiré ou modifié change le résultat (« sha256sum -c » ignore les ajouts).
+inventaire() { ( cd "$1" && shift && find "$@" ! -type d -print0 | LC_ALL=C sort -z | xargs -0 sha256sum ); }
+copie_plugin_conforme() {
+  [ "$(cd "$1" && find . -mindepth 1 -maxdepth 1 | LC_ALL=C sort | tr '\n' ' ')" = "./.claude-plugin ./skills " ] \
+    && diff "$OUT/traces/plugin.sha256" <(inventaire "$1" .claude-plugin skills) >&2
+}
 if [ -n "$PLUGIN_DIR" ]; then
   # Empreintes de ce qui est chargé (manifeste et skills), sans le chemin du poste, qui porte le nom du profil.
-  ( cd "$PLUGIN_DIR" && find .claude-plugin skills -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum ) > "$OUT/traces/plugin.sha256"
+  inventaire "$PLUGIN_DIR" .claude-plugin skills > "$OUT/traces/plugin.sha256"
   [ -s "$OUT/traces/plugin.sha256" ] || { echo "plugin : empreintes en échec" >&2; exit 1; }
   echo "plugin: $("$PY" -c "import json,sys;d=json.load(sys.stdin);print(d['name'],d['version'])" < "$PLUGIN_DIR/.claude-plugin/plugin.json"), empreintes sha256 $(sha256sum < "$OUT/traces/plugin.sha256" | cut -d' ' -f1)" >> "$OUT/plateforme.txt"
 else
@@ -92,7 +98,7 @@ fi
 # Copies réellement lues par une session : skill (ou plugin), source et banque, comparées au manifeste.
 copies_conformes() {
   if [ -n "$PLUGIN_DIR" ]; then
-    ( cd "$OUT/runs/$1/plugin" && sha256sum --quiet -c "$OUT/traces/plugin.sha256" ) >&2 || return 1
+    copie_plugin_conforme "$OUT/runs/$1/plugin" || return 1
   fi
   "$PY" "$(chemin "$CONTROLE")" copies "$(chemin "$OUT/traces/manifeste.txt")" "$(chemin "$OUT/runs/$1")" "$CASPY" "$1"
 }
@@ -112,7 +118,7 @@ for ID in $LOT; do
   R="$OUT/runs/$ID"; rm -rf "$R"
   if [ -n "$PLUGIN_DIR" ]; then
     mkdir -p "$R/plugin"
-    if ! cp -r "$PLUGIN_DIR/.claude-plugin" "$PLUGIN_DIR/skills" "$R/plugin/" || ! ( cd "$R/plugin" && sha256sum --quiet -c "$OUT/traces/plugin.sha256" ) >&2; then
+    if ! cp -r "$PLUGIN_DIR/.claude-plugin" "$PLUGIN_DIR/skills" "$R/plugin/" || ! copie_plugin_conforme "$R/plugin"; then
       echo "cas $ID : copie du plugin en échec" >&2; wait
       echo "LOT REFUSÉ" >> "$OUT/statut.txt"; exit 1
     fi
