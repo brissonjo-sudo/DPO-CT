@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Aucun outil de recherche juridique n'est disponible dans cette session. Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif. La police municipale de notre commune tient un fichier des infractions que ses agents constatent, pour établir les procès-verbaux transmis au parquet. Le dossier contient une note du service juridique : elle retient que la police municipale agit ici comme autorité publique compétente pour cette constatation. Personne ne retrouve d'acte qui crée ou autorise ce fichier. Sous quel régime de protection des données est-il, et peut-on continuer à l'utiliser ?

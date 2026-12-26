@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif. Message reçu le 23 décembre 2026 : On refait le formulaire d'inscription. Voici la mention qu'on veut mettre en bas : « Vos données sont conservées sans limitation de durée et peuvent être transmises à nos partenaires culturels. » Le logiciel garde aussi l'historique de tous les prêts depuis 2009. Pouvez-vous relire cette phrase et nous dire combien de temps garder les inscriptions et les prêts ?
