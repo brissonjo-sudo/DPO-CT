@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif. Message reçu le 23 décembre 2026 : Le secrétariat voudrait utiliser un outil d'intelligence artificielle en ligne qui transcrit l'enregistrement des séances pour rédiger plus vite les procès-verbaux. L'enregistrement contient les voix des élus et parfois du public, et il arrive qu'on parle de situations de personnes en huis clos. On a trouvé une version gratuite qui marche très bien. On peut l'utiliser ?

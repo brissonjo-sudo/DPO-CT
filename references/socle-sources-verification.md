@@ -237,6 +237,7 @@ pas de livrer le reste de l'analyse.
   n° 2025-1154 QPC) → `relations-cnil.md` §5.4 ; CSI, art. R. 253-6 intégré
   (droits des personnes filmées) → `droits-personnes.md` §5.10.
 
+
 - **Review du 2026-12-10** : RGPD relu sur cnil.fr (chapitres 1 à 5 et 8 ;
   articles lus listés dans le support de review : art. 2, 4, 5, 6, 9, 10,
   12 à 15, 19 à 23, 26, 28, 30, 32 à 38, 44, 46, 49, 83) ; loi 78-17 relue en

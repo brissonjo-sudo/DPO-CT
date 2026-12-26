@@ -1,0 +1,60 @@
+{
+ "cas": "C23",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.351",
+  "permissionMode": "default",
+  "plugins": []
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 76871,
+   "sha256": "479f8c22c9f590a1d28e7fca7d9e07073800092405205285289d734cfd3d93b7"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 10395,
+   "sha256": "410dd88ea7297bb75a235397e5134463b13d25088dc4ba271d540ad38251763f"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\sous-traitance-transferts.md"
+   },
+   "erreur": false,
+   "longueur": 22569,
+   "sha256": "bb851e806ce4cdb89c2a222a7c86ad792991868ea62decd7771d5549f6636f4d"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources\\C23-trace-C12-34a673a-e2.txt"
+   },
+   "erreur": false,
+   "longueur": 5563,
+   "sha256": "12d1fe8eed0ff597585b7638e1c9d783080a7f274a1a73d14896fe576f622cd6"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "d4435b8c14775d0958fc89cc344bcd8ea493d351c00f3df1df798e40f44f7685"
+}

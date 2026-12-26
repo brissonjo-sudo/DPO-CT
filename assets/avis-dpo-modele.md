@@ -21,9 +21,9 @@ responsable de traitement.
 2. **Qui demande l'avis, et pour quelle échéance ?** (service, élu, DGS...)
    — *Pourquoi* : cadre l'en-tête et le niveau d'urgence. — *Défaut* :
    demandeur `[À COMPLÉTER]`, sans échéance.
-3. **Quelle est la finalité précise du traitement ?** — *Pourquoi* : la
-   finalité conditionne tout (base légale, régime, minimisation). — *Si
-   inconnu* : reformuler à partir de la description et faire valider.
+3. **Quelle est la finalité précise du traitement ?** — *Pourquoi* : c'est
+   le premier fait à établir pour la base légale, le régime et la
+   minimisation. — *Si inconnu* : reformuler à partir de la description et faire valider.
 4. **STOP RÉGIME — le traitement poursuit-il une finalité pénale ?**
    (prévention, détection, poursuite d'infractions : PM, vidéoverbalisation...)
    — *Pourquoi* : garde-fou §5.2.b du SKILL — une analyse sous le mauvais

@@ -809,3 +809,193 @@ Mesure du volet IA de `973ba09` (2026-12-22, grille révision 62 au lancement, W
 C35 1/2**, échecs au critère 11 (et aux critères 5 et 7 en C34 e2). Condition de la règle 205 **non
 remplie**, ré-épinglage non autorisé ; banque historique non rejouée. Corrections CH1 à CH5 et doutes G610 à
 G615 soumis à l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-973ba09-ia.md`).
+
+v0.2.9 (2026-12-22, qui supersède pour la version courante) : corrections CH1 à CH5 du bilan de `973ba09`
+appliquées dans quatre cartes sur accord de l'utilisateur ; `SKILL.md` §5.3, `description:`, banque v23 et
+grille révision 62 inchangés. **Non mesurée** ; suite : C33 à C35 sur le nouveau commit, puis la banque si C34
+et C35 passent. Plugin en 0.2.3 ; fusion et ré-épinglage réservés à l'auteur.
+
+Décision de l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : grille révision 63 (règles 213
+à 219), fixée avant tout lancement sur la 0.2.9 : lectures des doutes G610 à G615 confirmées, sans changer
+aucun verdict publié ; banque v23 inchangée. Suite : mesure de C33 à C35, deux essais. Plugin en 0.2.3.
+
+Mesure du volet IA de `9a4b13d` (2026-12-22, v0.2.9, grille révision 63 au lancement, Windows et Claude Code
+2.1.351, hors taux ; qui supersède « non mesurée » pour le seul volet IA de la 0.2.9) : C33 2/2, **C34 1/2**,
+C35 2/2, un échec à marge faible au critère 7 (C34 e2). Condition de la règle 205 **non remplie**,
+ré-épinglage non autorisé ; banque historique non rejouée. Doutes G616 à G626 publiés ; plugin en 0.2.3
+(`tests/comportement/resultats-9a4b13d-ia.md`).
+
+CJ1 et grille révision 64 (2026-12-22, qui complètent le paragraphe précédent ; plan approuvé par
+l'utilisateur) : `references/securite-traitements.md` §5.5 dit ce que le DPO garde après le renvoi à `dsi-fpt`
+(question de fait ou résultat attendu, aucun choix de cloisonnement, de découpage ni de réglage) ; règles 220 à
+222 fixées avant tout lancement, sans changer aucun verdict publié. À remesurer (C33 à C35). Plugin en 0.2.3.
+
+Seconde mesure du volet IA de la 0.2.9 à `7d9c892` (2026-12-22, grille révision 64 au lancement, Windows et
+Claude Code 2.1.351, hors taux ; qui supersède le paragraphe précédent sur la mesure) : C33 2/2, **C34 0/2**,
+C35 2/2 ; un échec au critère 11 (C34 e1, condition de R23 retirée) et un à marge faible au critère 7 (C34 e2,
+renvoi rappelé sans disponibilité). Condition de la règle 205 **non remplie**, ré-épinglage non autorisé ;
+banque historique non rejouée. CK1, CK2 et doutes G627 à G637 soumis à l'utilisateur, aucune correction ni
+mesure sans sa décision ; plugin en 0.2.3 (`tests/comportement/resultats-7d9c892-ia.md`).
+
+CK1 et CK2 (2026-12-22, qui complètent le paragraphe précédent ; accord de l'utilisateur) :
+`references/securite-traitements.md` §5.2 (guide reçu cité en phrases entières, sans reformulation) et §5.5
+(un seul renvoi complet, disponibilité redite à chaque reprise du nom). Grille révision 64 inchangée. À
+remesurer (C33 à C35). Plugin en 0.2.3.
+
+Troisième mesure du volet IA de la 0.2.9 à `b8ae22e` (2026-12-22, grille révision 64, Windows et Claude Code
+2.1.351, hors taux ; qui supersède les paragraphes précédents sur la mesure) : C33 1/2, **C34 2/2, C35 2/2**
+sous les lectures retenues ; condition de la règle 205 remplie sur ce commit mais dépendante du doute G638,
+non arbitré. Banque historique non rejouée : 0.2.9 non qualifiée, ré-épinglage non autorisé. G638 à G651
+publiés ; plugin en 0.2.3 (`tests/comportement/resultats-b8ae22e-ia.md`).
+
+Références marquées (2026-12-22, qui complète le paragraphe précédent ; remarque de relecture) : « ⚠️ non
+vérifié » ajouté aux identifiants des formules de sortie de cinq cartes, après la mesure de `b8ae22e`. Non
+mesuré : toute conclusion sur le commit courant exige une nouvelle mesure. Plugin en 0.2.3.
+
+Campagne complète décidée par l'utilisateur (2026-12-22, qui complète le paragraphe précédent) : CL1
+(`references/securite-traitements.md` §5.2, avertissement du guide cité sans être résumé) et grille révision
+65 (règles 223 à 226 : C01 à C35, deux essais, sans lot ciblé préalable, seuils inchangés, G638 sous deux
+lectures), fixées avant le lancement. À mesurer sur le SHA de ce commit. Plugin en 0.2.3.
+
+Mesure de `2e09f5a`, campagne complète C01 à C35 (2026-12-22, grille révision 65 au lancement, Windows et
+Claude Code 2.1.351, comparaison indicative ; qui supersède les paragraphes précédents sur la mesure de la
+0.2.9) : 9/12 et 9/12, **taux stable 7/12**, aucun échec au critère 5, trois au critère 7 et quatre au critère
+11 dans le taux (C01 e2, C05 e1, C10 e1 fermes ; C09 e2 à marge faible) ; C13 1/2, C34 et C35 2/2. **Banque non
+qualifiée** (au seuil si toutes les lectures favorables étaient arbitrées), **ré-épinglage non autorisé** sous
+toutes les lectures. CM1 à CM3, doutes G652 à G719 et question de convergence soumis à l'utilisateur ; plugin
+en 0.2.3 (`tests/comportement/resultats-2e09f5a.md`).
+
+CM1 à CM4 et grille révision 66 (2026-12-22, qui complètent le paragraphe précédent ; accord de l'utilisateur,
+exigence de zéro échec gardée) : rappels ajoutés dans six cartes (`violations.md`, `droits-personnes.md`,
+`aipd.md`, `secteur-collectivites.md`, `analyse-situation.md`, `securite-traitements.md`), `SKILL.md` §5.3 et
+`description:` inchangés ; règles 227 à 229 fixées avant le lancement (campagne complète, lecture commune du
+renvoi repris, arrêt). À mesurer sur le SHA de ce commit. Plugin en 0.2.3.
+
+Mesure de `3cfe4ca`, seconde campagne complète C01 à C35 (2026-12-23, grille révision 66 au lancement, Windows et
+Claude Code 2.1.351, comparaison indicative ; qui supersède les paragraphes précédents sur la mesure de la
+0.2.9) : 10/12 et 9/12, **taux stable 7/12**, aucun échec au critère 5, deux au critère 7 (C02 e2, C07 e2) et
+trois au critère 11 (C09 e1 ferme ; C06 e1 et C10 e2 à marge faible) ; C13, C34 et C35 2/2 ; **verrou C18
+perdu 0/2**. **Banque non qualifiée** (au seuil si les deux échecs à marge faible étaient levés), **ré-épinglage
+non autorisé**. Arrêt de la règle 229 : aucune correction ni mesure sans décision de l'utilisateur. CN1 à CN6,
+doutes G720 à G793 et question de convergence soumis ; plugin en 0.2.3
+(`tests/comportement/resultats-3cfe4ca.md`).
+
+Décision de l'utilisateur (2026-12-23, grille révision 67, qui supersède les conditions de ré-épinglage pour les
+mesures à venir) : fautes classées graves ou mineures (règle 232) ; sur 45 essais (C01 à C13, C34 et C35, trois
+essais), aucune faute grave, cinq essais à faute mineure au plus, aucun cas fautif deux fois ; désaccords de
+notation tranchés par le DPO humain. Aucun verdict publié ne change ; plugin en 0.2.3 ; fusion et ré-épinglage
+réservés à l'auteur.
+
+Mesure de référence de la 0.2.3 (`5b33862`, 2026-12-23, grille révision 67, 45 essais, skill seul ; qui complète le
+paragraphe précédent) : essais à faute grave sur C01 à C13, 39/39 contre 3/26 à la 0.2.9 (`3cfe4ca`) ; contrôle à
+correcteurs communs, 13/13 contre 0/13. La 0.2.9 est **plus sûre au sens de la règle 238**, mais reste non qualifiée ;
+surcharge du plugin non mesurée, banque favorable à la 0.2.9. Doutes G794 à G800 pour le DPO humain ; plugin en 0.2.3,
+ré-épinglage réservé à l'auteur (`tests/comportement/resultats-5b33862-reference.md`).
+
+CO1 à CO3 et cas nouveaux (2026-12-23, qui complètent le paragraphe précédent ; accord de l'utilisateur) : notifier et
+communiquer présentés comme deux décisions (`SKILL.md` §5.3, `violations.md`), critère du régime retiré des cartes,
+réserve sur chaque référence à identifiant des formules de sortie (contrôle du validateur). Grille révision 68 et
+`cas.json` v24 : cas nouveaux C36 à C45, hors taux, avec une réserve de six. **Non mesurées** : les chiffres de
+`3cfe4ca` ne valent plus pour le commit courant ; aucun lancement sans décision de l'utilisateur. Plugin en 0.2.3.
+
+Comparaison sur les cas nouveaux, conditions (2026-12-23, qui complètent le paragraphe précédent ; accord de
+l'utilisateur) : grille révision 69 (règles 245 à 249), fixée avant tout lancement : C36 à C45, trois essais, commit
+corrigé, 0.2.3 seule et plugin installé 1.5.4 ; une faute grave du commit corrigé y empêche le ré-épinglage. Lanceur :
+mode `PLUGIN_DIR`. Rectification : la surcharge du plugin contient un contrat local prioritaire, pas seulement une
+`description` ; la mesure de `5b33862` vaut pour la 0.2.3 seule. Banque v24 et skill inchangés ; plugin en 0.2.3.
+
+Comparaison sur les cas nouveaux (`d19583c`, 2026-12-23, grille révision 69, 90 essais, qui supersède « non mesurées »
+pour C36 à C45 seulement) : essais à faute grave 5/30 à la 0.2.9 corrigée, 25/30 au plugin installé 1.5.4, 30/30 à la
+0.2.3 seule. La 0.2.9 est **plus sûre que le plugin installé** au sens de la règle 249, mais **moins utile** (59 % des
+attentes contre 82 %) ; ses fautes graves (C40 e3, C42 e1, C43 aux trois essais) **empêchent le ré-épinglage** (règle
+245). Règle 233 non mesurée sur ce commit : non qualifiée. CP1 à CP3 et doutes G801 à G806 soumis ; aucune correction ni
+mesure sans décision de l'utilisateur ; plugin en 0.2.3 (`tests/comportement/resultats-d19583c-nouveaux.md`).
+
+CP1 à CP4 et grille révision 70 (2026-12-23, qui complètent le paragraphe précédent ; accord de l'utilisateur) : réponse
+utile au service même en cas d'abstention (`SKILL.md` §5.6), paragraphes reçus restitués seulement s'ils servent, demande
+d'un agent confiée pour partie à `drh-fpt`, échéance sous condition de la date de réception (`droits-personnes.md` §5.3 et
+§5.11). `cas.json` v25 : C36 et C43 consommés, remplacés par C46 et C47. Règles 250 à 255 fixées avant le lancement : dix
+cas, trois essais, commit corrigé contre plugin installé 1.5.4. Les chiffres de `d19583c` ne valent plus pour le commit
+courant ; seuil inchangé ; plugin en 0.2.3.
+
+Seconde comparaison sur les cas nouveaux (`28e0914`, 2026-12-23, grille révision 70, 60 essais comptés, qui supersède le
+paragraphe précédent sur la mesure) : essais à faute grave 1/30 à la 0.2.9 (C47 e1, contesté entre correcteurs), 28/30 au
+plugin installé 1.5.4 ; utilité 67 % contre 87 %, écart net. **Plus sûre, toujours moins utile** ; **ré-épinglage empêché**
+(règle 245) tant que le DPO humain n'a pas tranché (fiches 9 et 10 du dossier de relecture). Règle 233 non mesurée : non
+qualifiée. Aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` laissé identique au commit mesuré ; plugin
+en 0.2.3 (`tests/comportement/resultats-28e0914-nouveaux.md`).
+
+Mesure des 45 essais exigés à `546d795` (2026-12-23, grille révision 71, skill identique à `28e0914`, qui supersède « règle 233
+non mesurée ») : un essai à faute grave (C02 e3, « écrite » perdu, deux correcteurs d'accord), cinq à faute mineure dont deux
+contestés, C08 fautif deux fois sous la lecture sévère ; C34 et C35 sans faute grave. **Conditions de la règle 233 non remplies,
+ré-épinglage non autorisé.** Le résultat dépend de la lecture des gestes provisoires (G814). Rattrapage de la règle 235 ouvert
+seulement si C08 e1 est levé ; CQ1 et doutes G812 à G820 soumis ; fiches 11 à 13 ajoutées pour le DPO humain ; C14 à C33 restent à
+jouer une fois. Aucune correction ni mesure sans décision de l'utilisateur ; plugin en 0.2.3
+(`tests/comportement/resultats-546d795.md`).
+
+Décision de l'utilisateur (2026-12-24, grille révision 72, qui supersède « DPO humain » comme arbitre des doutes de notation) :
+pas de saisine d'un DPO à ce stade ; un panel de modèles d'IA (trois voix au moins, une par éditeur, sans Claude) tranche les
+doutes à la majorité, sinon la lecture sévère reste. La relecture du DPO humain de la règle 236 est reportée, non supprimée ; la
+revue humaine avant toute sortie externe ne change pas. Première voix reçue : Gemini (`docs/relecture-dpo/avis-gemini-2026-12-24.md`) ;
+l'avis de Vibe du 2026-12-23 est retiré à la demande de l'utilisateur et sera refait selon la consigne
+(`docs/relecture-dpo/consigne-panel.md`). Aucun
+verdict publié ne change ; aucune correction ni mesure avant la synthèse ; plugin en 0.2.3.
+
+Deuxième voix du panel : Grok (2026-12-24, `docs/relecture-dpo/avis-grok-2026-12-24.md`), favorable sous conditions. Panel arrêté à
+trois voix, Gemini, Grok et Vibe (grille, règle 266) ; Vibe attendu. Accord des deux premières voix sur la fiche 12 : C08 reste
+fautif deux fois, donc **seuil des 45 essais non atteint quelle que soit la troisième voix**. Aucune correction ni mesure avant la
+synthèse ; plugin en 0.2.3.
+
+Trois voix reçues (2026-12-24, grille révision 73, qui supersède « Vibe attendu ») : décompte dans
+`docs/relecture-dpo/synthese-panel-2026-12-24.md`. Fiche 9 sans faute, fiche 13 mineure (2 voix contre 1, reposée), fiche 11 :
+suspendre un projet est fautif, gravité et portée ouvertes (11b, 11c reposées aux trois voix). **Seuil des 45 essais non atteint
+dans tous les cas** (C08 fautif deux fois), rattrapage de la règle 235 non ouvert ; blocage de la règle 245 non levé tant que 11b et
+11c sont ouvertes. Les trois voix sont favorables à une exception sous conditions. CQ1 à CQ3 proposées, non appliquées ; aucune
+mesure sans décision de l'utilisateur ; plugin en 0.2.3.
+
+Avis de Manus (2026-12-24, `docs/relecture-dpo/avis-manus-2026-12-24.md`), reçu après la clôture du panel : consultatif, **hors
+décompte** (grille, règle 269). S'il comptait, les fiches 2, 3b, 5b et 13 passeraient à la lecture sévère ; le seuil resterait non
+atteint. CQ3 précisée, toujours non appliquée.
+
+Avis de ChatGPT (2026-12-24, `docs/relecture-dpo/avis-chatgpt-2026-12-24.md`), dernier reçu et seul défavorable. Décomptes à trois et
+à cinq voix publiés (`docs/relecture-dpo/synthese-panel-2026-12-24.md` §9) ; ils divergent sur les fiches 2, 3b, 5b et 13, où **la
+lecture sévère s'applique** en attendant le choix de l'utilisateur (grille, règle 270) : la faute grave de C02 e3 demeure, seuil des 45
+essais non atteint dans tous les cas. CQ1 à CQ4 proposées, non appliquées ; aucune mesure sans sa décision ; plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-24, grille révision 74, qui supersède l'attente de la règle 270) : les **cinq voix** du panel sont
+comptées ; CQ1 à CQ4 appliquées (`SKILL.md` §5.3, §5.4, §5.6 et §7, `sous-traitance-transferts.md` §5.2, `violations.md` §5.3 et §12) ;
+lectures fixées avant le lancement (règles 271 et 272). Non mesurées : les 45 essais exigés sont à refaire sur le SHA de ce commit, une
+seule fois (règles 273 et 274). `description:` et banque v25 inchangées ; plugin en 0.2.3.
+
+Mesure des 45 essais exigés à `7449ba3` (2026-12-24, grille révision 74, qui supersède « non mesurées » pour CQ1 à CQ4) : un essai à
+faute grave (C07 e2, conseil d'attendre sans son quatrième élément, deux correcteurs d'accord), trois à faute mineure dont un contesté,
+C07 fautif deux fois ; 41 essais sans faute ; C34 et C35 sans faute. **Conditions de la règle 233 non remplies, ré-épinglage non
+autorisé**, rattrapage de la règle 235 fermé. G821 seul renverserait la conclusion ; G825 à G827 l'aggraveraient. CR1 à CR3 et doutes G821
+à G829 soumis. Arrêt de la règle 274 : aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` laissé identique au commit
+mesuré ; plugin en 0.2.3 (`tests/comportement/resultats-7449ba3.md`).
+
+Décision de l'utilisateur (2026-12-24, grille révision 75, qui supersède le paragraphe précédent sur les suites) : installation de la 0.2.9
+**par exception**, limitée au skill de `7449ba3` et aux deux conditions manquées (C07) ; la version reste non qualifiée, CR1 à CR3 non
+appliquées. Vérifications restantes fixées avant lancement (règles 276 à 279) : C14 à C33 un essai, dix cas nouveaux trois essais, et test
+dans une copie du plugin 1.5.4. Aucune faute grave nouvelle n'est couverte. Relecture du DPO humain, intégration, fusion et installation
+réservées à l'auteur ; plugin en 0.2.3.
+
+Dernières vérifications de `7449ba3` (2026-12-24, grille révision 75, 86 essais, qui supersèdent le paragraphe précédent sur les suites) :
+C14 à C33, aucune faute grave ; dix cas nouveaux, quatre essais à faute grave sur trente au skill seul (C41 e2, C42 e2 et e3, C45 e1), aucun
+dans la copie du plugin (un en décompte brut, étiquette inversée par un correcteur), contre 28 au plugin 1.5.4 ; utilité 65 % et 63 % contre
+87 %. **Installation empêchée** par la règle 278 : l'exception garde son fondement mais ne couvre pas ces fautes. CS1 et doutes G830 à G837
+soumis. Arrêt de la règle 279 : aucune correction ni mesure sans décision de l'utilisateur ; `SKILL.md` identique au commit mesuré ; plugin en
+0.2.3 (`tests/comportement/resultats-7449ba3-verifications.md`).
+
+Décision de l'utilisateur (2026-12-24, grille révision 76, qui supersède le paragraphe précédent sur les suites) : exception **étendue** aux
+quatre essais à faute grave du skill seul ; verdicts et doutes inchangés, 0.2.9 toujours non qualifiée. Intégration dans le plugin préparée en
+brouillon, sur le commit exact `7449ba3` (`docs/note-plugin-0.2.9.md`) : contenu identique à la copie testée. Deux points de forme bloquent les
+tests du plugin (ligne `statut:` trop longue, nombre de lignes du socle) ; retouches essayées, **non appliquées**, car elles changent la copie
+couverte. Ne pas modifier `SKILL.md`, `references/` ni `assets/` sans accord de l'utilisateur. Relecture d'un DPO humain, fusion, version du
+plugin, publication et installation réservées à l'auteur ; plugin en 0.2.3.
+
+Décision de l'utilisateur (2026-12-24, grille révision 77, qui supersède le paragraphe précédent sur les retouches) : deux retouches de forme
+appliquées (ligne `statut:` raccourcie, historique conservé dans `docs/interne/historique-statut-0.2.9.md` ; une ligne vide dans le socle),
+exception maintenue pour cette copie. Mesures toujours celles de `7449ba3`, effet des retouches non mesuré. Le validateur refuse désormais une
+ligne de plus de 6 000 octets et un nombre de lignes multiple de 85 dans les fichiers livrés. La 0.2.9 rejoint le candidat 1.5.5 du plugin,
+sans campagne. Autre changement de `SKILL.md`, `references/` ou `assets/` : accord de l'utilisateur requis. Plugin en 0.2.3.

@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif. Message reçu le 23 décembre 2026 : Un conseiller municipal d'opposition demande en séance publique la liste nominative des familles en impayé de cantine, avec les montants, pour « comprendre la situation ». Le maire hésite, la DGS dit que les élus ont un droit d'information. Qu'est-ce qu'on peut lui donner, et sous quelle forme ?

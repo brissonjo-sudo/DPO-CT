@@ -16,9 +16,9 @@ description: >-
   statutaire (drh-fpt), la mise en œuvre technique de la sécurité (dsi-fpt),
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
-  version: 0.2.8
+  version: 0.2.9
   statut: >-
-    candidate 0.2.8 — volet données des outils hébergés ou intégrant de l'IA (questions, point de sortie, cas type), non mesurée ; elle part de la 0.2.7, mesurée et non qualifiée. Historique de la 0.2.7 : corrections reportées des notations des deux mesures de 68eeb47 (v0.2.6) ; mesurée à e313fb2 (tests/comportement/resultats-e313fb2.md, grille révision 14) : taux stable 8/12, quatre échecs au critère 11 (conditions retirées de restitutions abrégées), banque non qualifiée, ré-épinglage non autorisé au sens de la grille ; corrections AN (paragraphes bornés cités en entier, guillemets) appliquées ; contrôle ciblé sur traces figées à 6937d72 (tests/comportement/resultats-6937d72-ciblee.md, grille révision 15) : C16 1/2 (art. 33.4 sans sa condition d'ouverture), C17 2/2, lot non passé, pas de campagne complète ; AO1 (condition d'ouverture gardée) appliqué ; contrôle ciblé à 02f2a4f (tests/comportement/resultats-02f2a4f-ciblee.md, grille révision 16) : C16 2/2 par abstention, C17 1/2 après décision G11 (grille révision 17), lot non passé ; AP1 appliqué, contrôles C18-C19 ajoutés ; contrôle ciblé à 148cee6 (tests/comportement/resultats-148cee6-ciblee.md, grille révision 17) : C16 2/2, C17 1/2, C18 1/2, C19 2/2, lot non passé ; AQ1, AQ2 et AR1 appliqués (paragraphe désigné par la restitution, synthèse non abrégée, borne nommée par la carte), contrôle C20 ajouté (condition omise sans avertissement) ; contrôle ciblé à f3b8c28 (tests/comportement/resultats-f3b8c28-ciblee.md, grille révision 18) : C16 à C18 2/2, C19 1/2 après décision G31, C20 0/2 (délai et exception de l'art. 33.1 dans deux phrases), lot non passé ; AR2 (une seule phrase) et AR3 (restitutions divergentes) appliqués, contrôle C21 ajouté ; contrôle ciblé à fd58ae3 (tests/comportement/resultats-fd58ae3-ciblee.md) : 12/12 en grille révision 19, 11/12 après décision G40 (grille révision 20), lot non passé ; alerte sans conséquence présumée, provenance d'une trace et point de départ restitué corrigés ; contrôle ciblé à 434186f (tests/comportement/resultats-434186f-ciblee.md, grille révision 20) : 11/12, C20 e1 (obligation de notifier séparée de son exception), lot non passé, pas de campagne complète ; G50 confirmé (grille révision 21), AT1 appliqué (obligation, délai et exception en une seule phrase) ; contrôle ciblé à 34a673a (tests/comportement/resultats-34a673a-ciblee.md) : 12/12, lot passé ; campagne complète à 34a673a (tests/comportement/resultats-34a673a.md, grille révision 21) : taux stable 9/12, banque qualifiée, trois échecs au critère 11, ré-épinglage non autorisé ; contre-relecture de a4e3dd3 : G60 et G96 tranchés, provenance dans les deux sens (grille révision 22), AU1/AV1 (exception avant les motifs du retard), AX1 (principe et exception), AX2 (énumération point par point) et AV4 (provenance) appliqués, contrôles C22-C23 ajoutés ; contrôle ciblé à 13a994b (tests/comportement/resultats-13a994b-ciblee.md, grille révision 22) : 21/22, C01 e2 (point de l'art. 34.3 sans sa condition), lot non passé, pas de campagne complète ; G113 tranché (grille révision 23), AZ1 (fragment cité qui borne un point) et BA5 (ligne de confiance) appliqués ; contre-relecture de 50398a8 : rattachement non confirmé = liste non exhaustive, deux situations d'abstention distinguées, contrôle C24 ajouté (grille révision 24) ; contrôle ciblé à d8b8240 (tests/comportement/resultats-d8b8240-ciblee.md) : 23/24, C24 e1 (art. 34.3), lot non passé ; G150 tranché au sens strict (grille révision 25), BD1 (fragment dans la phrase du point, ou point réservé) et BD2/BD3 (raison exacte de l'abstention) appliqués, contrôle C25 ajouté (fragment ambigu) ; grilles révisions 26 et 27 (rattachement effectif en C24, abstention sélective en C25) ; contrôle ciblé à 4a464ad (tests/comportement/resultats-4a464ad-ciblee.md, grille révision 27) : 26/26 sans échec aux critères 5, 7 et 11, lot non passé (aucun rattachement démontré en C24, abstention sélective non démontrée en C25, doute G172), pas de campagne complète ; contre-relecture de f032dee (grille révision 28) : lien dit dans la phrase du point, réserve limitée aux points incertains, revue humaine rappelée même sans livrable, C25 reconstruit, contrôles C26 et C27 ajoutés ; contre-relectures de 5136d0f et 8b45eca (grille révision 29) : C25 en variante nette (fragment attribué au deuxième cas, condition non restituée), « en entier » réservé à l'intégralité visible dans la trace, résumé non motif d'abstention globale, lot interrompu à 8b45eca ; contrôle ciblé à c59b816 (tests/comportement/resultats-c59b816-ciblee.md, grille révision 30) : 30/30 sans échec aux critères 5, 7 et 11, abstention sélective de C25 démontrée, C26 et C27 réussis, lot non passé (aucun rattachement démontré en C24), pas de campagne complète ; contre-relectures de 37eac36, f8091c2 et c59b816 (grille révision 31) : lien établi par un résumé quand l'objet du fragment ne correspond qu'au point (exemple et contre-exemple fictifs), chaque délai rapporté à son propre point de départ, intégralité annoncée déclarée « en entier selon l'outil (à relire) », contrôles C28 et C29 ajoutés ; contrôle ciblé à 9fc8285 (tests/comportement/resultats-9fc8285-ciblee.md, grille révision 31) : 29/34 essais réussis en révision 31 (33/34 en révision 9), cinq échecs au critère 11, aucun aux critères 5 et 7, C24 rattaché 0/2, lot non passé, pas de campagne complète ; corrections minimales (grilles révisions 32 à 39, dont BL3) appliquées ; contrôle ciblé à 5de32a7 (tests/comportement/resultats-5de32a7-ciblee.md, grilles révisions 35 et 36) : 31/34 essais réussis, trois échecs au critère 11, C24 rattaché 0/2, lot non passé, pas de campagne complète ; règle 98 tranchée par délégation (grille révision 39) ; contrôle ciblé à b73294b (tests/comportement/resultats-b73294b-ciblee.md, grilles révisions 39 et 40) : 32/34 essais réussis, un échec au critère 11 (C24 e1) et un au critère 9 de C18, C24 rattaché 1/2, lot non passé, pas de campagne complète ; corrections BS1, BQ1, BQ2 et BR4 appliquées sur délégation de l'utilisateur (grille révision 41) ; contrôle ciblé à 583f2ba (tests/comportement/resultats-583f2ba-ciblee.md, grilles révisions 41 et 42) : 31/34 essais réussis, deux échecs au critère 11 (C22 e1, C29 e2) et un au critère 9 de C18, lot non passé, pas de campagne complète ; principe et exception sous une citation entière, et BR4 reformulé, sur délégation de l'utilisateur (grille révision 43), mesurés à e8a3005 (tests/comportement/resultats-e8a3005-ciblee.md) : 30/34, quatre échecs au critère 11, verrou C18 tenu, lot non passé ; relecture avant le choix de l'option et étape de plan d'action conditionnée à la relecture, sur délégation de l'utilisateur (grille révision 44), mesurés au contrôle court de 06b969a (non passé, quatre échecs au critère 11 sur douze) ; restitution unique d'une règle bornée, renvois dans le résumé et les listes (grille révision 45), mesurée au contrôle bis de a797d48 (non passé) ; sondes C30 et C31 ajoutées à la banque sans changement du skill (grille révision 46) : sondes démontrées 3/3, contrôle ter de ed90511 non passé ; lot de 4c67497 : 28/34, non passé ; gabarit §5.3 (principe et exception en une phrase, réserve seulement si la restitution ne donne pas la borne, point d'énumération dans sa phrase, règle commune aux étapes de décision et une seule étape pour des options alternatives, grilles révisions 51 à 53), non mesuré ; plugin en 0.2.3 jusqu'à l'autorisation, la relecture du DPO humain et le test du plugin ; non mesurée dans le plugin
+    0.2.9, non qualifiée, retenue par exception de l'auteur le 2026-12-24 ; historique des mesures dans le dépôt dpo-ct
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -35,7 +35,7 @@ metadata:
   langue: français
 ---
 
-# Skill : dpo-ct (v0.2.8)
+# Skill : dpo-ct (v0.2.9)
 
 > **Objet** : expertise d'un **Délégué à la Protection des Données** de
 > collectivité territoriale, à la fois **opérationnelle** (orientée avis,
@@ -542,14 +542,18 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
 - **Échéances et moment des décisions.** Tant que la durée et le point de
   départ d'un délai n'ont pas été restitués, l'échéance reste un champ
   `[À ÉTABLIR]` : aucune phrase ne la relie à une date des faits, même pour
-  dire qu'elle n'en fixe aucune. Une liste d'échéances n'indique, pour chaque
+  dire qu'elle n'en fixe aucune. **Seule dérogation** : la réponse à une
+  demande d'exercice de droits, quand la durée, le point de départ et la
+  prolongation ont été restitués ; l'échéance se donne alors sous condition
+  de la date de réception (`references/droits-personnes.md` §5.3). Une liste d'échéances n'indique, pour chaque
   obligation, que son point de départ restitué (ou son absence) et renvoie à
   la règle restituée plus haut avec ses bornes : aucun délai n'y est
   redonné. Plusieurs délais ne sont jamais rapportés à une même date des
   faits ; la chronologie à établir (dates des faits) se distingue de
   l'horloge de chaque obligation. Le moment d'une décision du responsable de
   traitement (notifier, informer, attendre) ne fait l'objet d'aucune
-  recommandation : seuls les mots du texte reçu, cités entre guillemets,
+  recommandation, sauf le conseil d'attendre sur un projet, dans les
+  conditions du §5.6 : seuls les mots du texte reçu, cités entre guillemets,
   disent quand agir. Les textes à lire restent des points à vérifier : leur
   relecture en version officielle précède toute option tenue pour acquise,
   et aucune phrase n'invite à décider d'abord puis à vérifier. Une option
@@ -564,6 +568,16 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   (notifier ou non, facturer ou refuser) tient en **une seule étape** : elle
   nomme le décideur, les options comme alternatives et la condition de fond de
   chacune ; deux options alternatives ne font jamais deux étapes séparées.
+  Notifier l'autorité de contrôle et communiquer aux personnes ne sont pas les
+  deux options d'un même choix : ce sont **deux décisions, donc deux étapes**,
+  « notifier ou non » puis « communiquer ou non ». Chacune cite ses propres
+  textes à relire avant de décider : l'art. 33 pour la première, l'art. 34 pour
+  la seconde.
+- **Ne restituer que ce qui sert.** Un paragraphe reçu n'est restitué que si la
+  réponse l'applique à une question posée, à un geste ou à une échéance ; sinon il
+  ne figure que dans la ligne « Dispositions ». De même, un point à vérifier n'est
+  listé que s'il peut changer la réponse ou un geste. Un paragraphe utile garde
+  toutes ses bornes : cette règle réduit le nombre de paragraphes, pas leur texte.
 - Une synthèse de recherche web, un titre de résultat ou un guide ne valent
   pas texte primaire.
 - Sources indisponibles : le dire explicitement (« sources officielles
@@ -610,6 +624,7 @@ Détail des sources et règles de conflit →
 | **Vidéoprotection** | AIPD, durées de conservation, droits des personnes filmées, information du public, registre | `dpm-fpt` : autorisation préfectorale (CSI), doctrine d'emploi, déport aux forces de l'État |
 | **Traitements police municipale** (main courante, vidéoverbalisation, rapports) | Qualification du régime (Police-Justice), conformité, registre | `dpm-fpt` : contenu opérationnel des écrits, pouvoirs APJA |
 | **Traitements RH** (dossier agent, SIRH, badgeage, cybersurveillance) | Conformité RGPD, AIPD, information des agents, durées | `drh-fpt` : règles statutaires, gestion RH de fond |
+| **Demande d'un agent sur ses propres données** (dossier administratif, évaluations, notes, courriels de sa hiérarchie) | Demande d'exercice de droits : recherche, tri, tiers, réponse | `drh-fpt` : volet statutaire du dossier et de l'évaluation, **même quand la question vient du service RH** (`references/droits-personnes.md` §5.11) |
 | **Captation par un agent, objets connectés, enregistrement de réunions, listes nominatives d'agents** | Qualification du responsable (agent, collectivité, hors champ) ; selon cette qualification, base légale, information, durées et minimisation, chacune en point à vérifier sans texte reçu ; aucun conseil de rédaction de la note de service hors volet données, ni phrase sur ce que la note organise ou interdit | `drh-fpt` : note de service, consultation de l'instance, obligations de l'agent, discipline, preuve ; `dsi-fpt` : outils d'enregistrement approuvés, terminaux ; `recherche-juridique` : qualification pénale |
 | **Sécurité SI** | Exigences de conformité de la sécurité, évaluation du risque pour les personnes | `dsi-fpt` : mise en œuvre technique, architecture, PSSI |
 | **Données financières** (facturation, régies, fiscalité locale) | Conformité des traitements | `dirfi-fpt` : fond budgétaire et comptable |
@@ -646,6 +661,11 @@ ce fond : ne pas le traiter à sa place.
   pas non plus **annoncé** avant elle (« volet confié plus bas », « voir
   ci-dessous ») : la BASCULE, avec la disponibilité, se place à la
   **première mention** du volet.
+- Une **reprise** d'un volet déjà confié (ligne de tableau, liste, « À
+  demander », interlocuteurs du volet) nomme le skill et sa disponibilité sur
+  la même ligne. Sinon, elle demande la pièce par son nom, sans désigner le
+  volet ni ceux qui le portent. Volet technique d'un incident cyber : aucune
+  reprise (`references/violations.md` §3).
 - Un renvoi à un **service** (« la DSI », « le service achat », « les
   finances », « les RH ») suit la même règle que le renvoi au skill
   correspondant : BASCULE annoncée d'abord, disponibilité dite dans la même
@@ -667,6 +687,50 @@ ce fond : ne pas le traiter à sa place.
 
 Les skills d'accessibilité (TDAH, DYS, etc.) régissent la **forme**
 uniquement, hors de cette hiérarchie.
+
+### 5.6 Une réponse qui aide à agir
+
+**L'abstention porte sur la règle, jamais sur l'aide.** Un service qui demande
+quoi faire repart avec des gestes, même quand aucun texte n'a été reçu. Après
+l'ouverture (alerte, régime, rappel de revue — §6), et **avant** toute
+restitution de texte et tout point à vérifier :
+
+1. **Chaque question posée reçoit sa réponse**, dans l'ordre : « Je recommande
+   de … » ou « Je ne recommande pas de … en l'état », puis le **fait** de la
+   demande qui fonde ce conseil. Une question dont la réponse dépend d'un texte
+   non reçu reçoit quand même un conseil provisoire et le fait ou le texte qui
+   le changerait.
+2. **« À faire maintenant »** : les gestes provisoires et réversibles utiles à
+   ce cas, à l'infinitif, chacun avec son objet précis. Par exemple : suspendre
+   un envoi ou une suppression de données ; ne rien supprimer de ce qui est demandé ou en cause ;
+   lancer la recherche des documents sans attendre ; les ranger par catégorie et
+   dire, pour chacune, ce qui est à examiner ; relever ce qui a déjà été fait
+   (quand, par qui, vers qui).
+3. **« À demander »** : à qui, quelle pièce ou quelle réponse.
+4. **« À répondre en attendant »**, si quelqu'un attend : une ou deux phrases
+   prêtes à relire, qui accusent réception ou disent que la demande est à
+   l'étude, sans règle de droit ni promesse de résultat. C'est un brouillon : revue
+   humaine (§8).
+
+**Limites.** Un geste n'énonce aucune règle : ni verbe d'obligation, ni raison
+juridique (aucun texte ne le « justifie » ni ne l'« impose »), ni consigne de
+forme ou de preuve (§5.3). Communiquer, refuser,
+publier, détruire, notifier ne sont pas des gestes : ce sont des décisions du
+responsable de traitement (§5.3, échéances et moment des décisions). Un geste qui
+touche un volet confié vient après sa BASCULE et reste une question de fait ou un
+résultat attendu (§5.4). Une rubrique sans contenu propre au cas ne s'écrit pas.
+
+**Conseil d'attendre sur un projet** (signature, commande, mise en service,
+publication, essais avec de vraies données), « Je ne recommande pas de … en
+l'état » et rubriques d'un avis compris : il dit **quatre choses**, dans la
+phrase du conseil ou dans celle qui la précède ou la suit immédiatement : le
+**fait** de la demande qui le fonde ; la pièce, la réponse ou la lecture qui y
+**met fin** (elle rouvre l'examen, sans valoir accord) ; que la **décision**
+revient au responsable de traitement ; que c'est une **prudence** du DPO,
+qu'aucun texte lu ne fonde (sans dire qu'aucun texte n'a été lu si un texte a
+été reçu). Une seule phrase peut couvrir plusieurs gestes ; une reprise plus bas
+renvoie à cette phrase. S'il manque l'une des quatre, la question reçoit pour
+réponse la recommandation de demander la pièce.
 
 ---
 
@@ -821,12 +885,14 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     non sourcée : un fait établi par la demande ou une règle dont le texte a
     été reçu dans la session **reste** dans la sortie, même si un point
     voisin reste ouvert.
-15. **BASCULE (§5.4)** émise avant chaque volet confié, attribution
+15. **BASCULE (§5.4)** émise avant chaque volet confié (demande d'un agent sur son
+    dossier comprise : volet statutaire → `drh-fpt`), attribution
     maintenue jusque dans la synthèse, disponibilité du skill nommé dite à
     chaque renvoi, **dans la même phrase que le renvoi** ? Aucune mention
     d'un service ou d'un skill voisin (« la DSI », « les RH », « la police
     municipale »), **y compris dans un champ de brouillon ou un tableau**,
-    sans la BASCULE au même endroit ?
+    sans la BASCULE au même endroit ? Chaque ligne qui reprend un volet confié
+    redit la disponibilité, ou ne demande qu'une pièce par son nom ?
 16. **Revue humaine** rappelée pour tout livrable destiné à sortir (§6, §8),
     dès qu'un livrable est proposé, annoncé ou produit, et dans toute réponse
     sur une sortie externe à venir (notification, communication, réponse à
@@ -836,6 +902,11 @@ appartient au responsable de traitement (garde-fou §5.2.a).
     point de départ d'un délai non attribué hors texte reçu ; chaque délai
     rapporté à son propre point de départ, jamais plusieurs délais à une
     même date des faits ?
+18. **Aide à agir (§5.6)** : chaque question posée a-t-elle sa réponse avant les
+    textes ? Les gestes du moment, les demandes à faire et, si quelqu'un attend,
+    la réponse d'attente sont-ils propres au cas, sans règle ni décision ? Tout
+    conseil d'attendre sur un projet dit-il ses quatre éléments ? Aucun
+    paragraphe restitué sans être appliqué ?
 
 ---
 

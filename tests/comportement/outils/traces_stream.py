@@ -19,6 +19,8 @@ for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
         e = json.loads(l)
         if e.get('type') == 'system' and e.get('subtype') == 'init':
             init = {k: e.get(k) for k in ('tools', 'mcp_servers', 'model', 'claude_code_version', 'permissionMode')}
+            # Révision 69 : plugins chargés, hors plugins intégrés, sans leur chemin.
+            init['plugins'] = [f"{x.get('name')} {x.get('version', '')}".strip() for x in e.get('plugins') or [] if x.get('path') != 'builtin']
         elif e.get('type') == 'assistant':
             for c in e['message']['content']:
                 if c.get('type') == 'tool_use':

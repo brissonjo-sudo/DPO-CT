@@ -61,16 +61,18 @@ qualification reste ouverte. »
    Alerte conservatoire immédiate, écrite comme action (« Alerter :
    responsable de traitement, direction du service — date et heure :
    [À ÉTABLIR] »), puis BASCULE vers `dsi-fpt` (disponibilité dans la même
-   phrase) pour le confinement, la remédiation, l'investigation technique
-   et tout rappel ou blocage d'un message envoyé par erreur — annoncée avant
-   toute phrase qui traite ce volet, qui n'apparaît qu'une fois, dans cette
-   BASCULE. Le DPO ne remédie pas : il qualifie la violation, conseille le
+   phrase) pour le confinement, la remédiation, l'investigation technique,
+   le gel, la collecte et l'analyse des traces et tout rappel ou blocage d'un
+   message envoyé par erreur — annoncée avant toute phrase qui traite ce
+   volet. Ce volet n'apparaît qu'**une seule fois** dans la réponse, dans
+   cette BASCULE : aucune phrase n'y revient ensuite, plan d'action compris
+   (ni « indiquée plus haut », ni « cette même BASCULE »).
+   Le DPO ne remédie pas : il qualifie la violation, conseille le
    responsable de traitement. Si `dsi-fpt` n'est pas
    disponible : le dire et s'arrêter sur ce fond technique. La conservation
    des traces jusqu'à la qualification est une recommandation du DPO (volet
-   données) ; leur gel, leur collecte et leur analyse relèvent de la BASCULE
-   vers `dsi-fpt` (disponibilité dans la même phrase). La décision sur les
-   traces ne se place pas dans la BASCULE.
+   données) : elle se dit hors de la BASCULE, sans reparler de leur gel, de
+   leur collecte ni de leur analyse.
 1. FIGER LES FAITS — que s'est-il passé, quand, sur quelles données,
    qui sait quoi ? Point de départ du délai de notification (T0) : RGPD,
    art. 33.1.
@@ -85,13 +87,13 @@ qualification reste ouverte. »
 5. NOTIFICATION À L'AUTORITÉ DE CONTRÔLE — conditions, délai et informations transmises après
    la notification initiale : RGPD, art. 33.1 et 33.4.
 6. COMMUNICATION AUX PERSONNES — conditions et délai : RGPD, art. 34.1.
-7. FAIRE REMÉDIER — la remédiation technique : BASCULE vers
-   `dsi-fpt` (disponibilité à indiquer ; si absent : limite signalée, fond
-   non traité) et responsable de traitement. Dépôt de plainte et déclaration
+7. FAIRE REMÉDIER — la remédiation technique est déjà confiée à l'étape 0 :
+   ne pas y revenir. Si elle ne l'est pas : BASCULE vers `dsi-fpt`
+   (disponibilité à indiquer ; si absent : limite signalée, fond non traité),
+   une seule fois. Dépôt de plainte et déclaration
    à l'assureur : décisions du responsable de traitement (§5.6).
-8. RETEX — volet organisationnel (carte securite-traitements.md) ; mise en
-   œuvre technique : BASCULE vers `dsi-fpt` (disponibilité dans la même
-   phrase).
+8. RETEX — volet organisationnel seul (carte securite-traitements.md) ; la
+   mise en œuvre technique suit la règle de l'étape 7.
 ```
 > Sortie sans texte reçu : « Point à vérifier — point de départ du délai de notification (T0) — RGPD, art. 33.1 ; lignes directrices du CEPD sur la notification des violations (version à dater, non relues) ».
 
@@ -126,10 +128,10 @@ recommande (garde-fou §5.2.a du `SKILL.md`).
 - **Responsable de traitement** concerné : commune, CCAS, EPCI, État (état
   civil, élections) ?
   > Sortie sans texte reçu : « Point à vérifier — responsable de traitement concerné — RGPD, art. 4 point 7 et art. 26. » Formule de statut d'un établissement (CCAS, etc.) : seulement si la demande nomme l'établissement.
-- **Régime** : RGPD ou Police-Justice, d'après la seule finalité du
-  traitement ? Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
+- **Régime** : la finalité du traitement est-elle pénale ? Question de fait
+  seule ; ce qui rattache à un régime reste un point à vérifier. Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
   RÉGIME, `SKILL.md` §5.2.b).
-  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD ».
+  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) (⚠️ non vérifié) ; art. 31, 33 et 34 RGPD ».
 - **Nature de l'atteinte** : confidentialité / intégrité / disponibilité.
 - **Catégories de données** : sensibles (art. 9 — à confirmer), sociales,
   NIR, données de mineurs ?
@@ -163,6 +165,11 @@ délai de notification (T0) : RGPD, art. 33.1 (§5.2, point ouvert).
   notifier et motifs du retard** — RGPD, art. 33.1.
   > Sortie sans texte reçu : « Point à vérifier — délai de notification, exception à l'obligation de notifier, plafond et motifs du retard — RGPD, art. 33.1 ».
 
+  **Texte reçu** : obligation, délai, point de départ et exception vont dans
+  **une seule phrase**, l'exception juste après le délai ; quand la
+  restitution les donne dans des passages séparés, les réunir. Les motifs du
+  retard viennent après, dans une autre phrase.
+
 T0 :
 - **Point de départ du délai de notification et notion de connaissance** —
   RGPD, art. 33.1 ; point ouvert (lignes directrices du CEPD).
@@ -178,7 +185,7 @@ T0 :
 
 - **Week-ends et jours fériés dans le décompte du délai** — RGPD, art. 33 ;
   règlement (CEE, Euratom) n° 1182/71 ; lignes directrices du CEPD (non lus).
-  > Sortie sans texte reçu : « Point à vérifier — week-ends et jours fériés dans le décompte du délai — RGPD, art. 33 ; règlement (CEE, Euratom) n° 1182/71 ; lignes directrices du CEPD (non lus) ».
+  > Sortie sans texte reçu : « Point à vérifier — week-ends et jours fériés dans le décompte du délai — RGPD, art. 33 ; règlement (CEE, Euratom) n° 1182/71 (non lu) ; lignes directrices du CEPD (non lues) ».
 
 ### 5.3 Seuils de notification et de communication
 - **Seuil de notification à l'autorité de contrôle et documentation des violations** —
@@ -187,12 +194,27 @@ T0 :
 - **Seuil et exceptions de la communication aux personnes** — RGPD,
   art. 34.1, 34.3 et 34.4.
   > Sortie sans texte reçu : « Point à vérifier — seuil et exceptions de la communication aux personnes — RGPD, art. 34.1, 34.3 et 34.4 ».
+
+  **Texte reçu** : l'art. 34.1 ne se restitue **jamais seul**. La phrase qui le
+  donne renvoie aux cas de l'art. 34.3, restitués juste après, chacun avec sa
+  condition. Si l'art. 34.3 n'est pas reçu, l'art. 34.1 reste un point à
+  vérifier.
+- **Étapes de décision** : **deux étapes séparées**, « Notifier ou non
+  l'autorité de contrôle », puis « Communiquer ou non aux personnes ». Dans
+  chacune, l'alternative est entre faire et ne pas faire, jamais entre
+  notifier et communiquer. La condition de fond **renvoie** aux paragraphes
+  restitués, exceptions comprises, sans les redire en raccourci
+  (« il faut … ») ; sans texte reçu, elle renvoie au point à vérifier.
+  Chaque étape nomme ses textes à relire en version officielle avant de
+  décider : RGPD, art. 33 pour la première ; RGPD, art. 34 pour la seconde.
+  Une réponse qui nomme la communication aux personnes, même en une phrase,
+  garde l'art. 34 parmi les textes à lire.
 - **Articulation entre notification à la CNIL et communication aux
   personnes** — RGPD, art. 33 et art. 34.
   > Sortie sans texte reçu : « Point à vérifier — articulation entre notification à l'autorité de contrôle et communication aux personnes — RGPD, art. 33 et art. 34 ».
 - **Notification d'une violation signalée par la CNIL** — CE,
   22/07/2022, n° 449694 ; art. 32 et 33 RGPD.
-  > Sortie sans texte reçu : « Point à vérifier — notification d'une violation signalée par la CNIL — CE, 22/07/2022, n° 449694 ; art. 32 et 33 RGPD ».
+  > Sortie sans texte reçu : « Point à vérifier — notification d'une violation signalée par la CNIL — CE, 22/07/2022, n° 449694 (⚠️ non vérifié) ; art. 32 et 33 RGPD ».
 
 ### 5.4 Grille d'évaluation du risque
 - **Grille d'évaluation du risque et de la gravité** — méthodologie ENISA et
@@ -246,10 +268,10 @@ T0 :
 ### 5.8 Régime Police-Justice (titre III)
 - **Régime de notification des violations en titre III** — loi 78-17,
   art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD.
-  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) ; art. 31, 33 et 34 RGPD ».
+  > Sortie sans texte reçu : « Point à vérifier — régime de notification des violations en titre III — loi 78-17, art. 102 (LEGIARTI000037817673) (⚠️ non vérifié) ; art. 31, 33 et 34 RGPD ».
 
-Afficher le STOP RÉGIME (`SKILL.md` §5.2.b) ; la ligne de régime dépend de
-la seule finalité du traitement.
+Afficher le STOP RÉGIME (`SKILL.md` §5.2.b) ; la ligne de régime pose la seule
+question de fait de la finalité, sans dire ce qui détermine le régime.
 
 ---
 
@@ -371,7 +393,8 @@ Vérifier la source officielle avant de conclure sur :
 
 ## 12. Checklist de branche
 
-0. Incident cyber : BASCULE vers `dsi-fpt` annoncée avec sa disponibilité ;
+0. Incident cyber : BASCULE vers `dsi-fpt` annoncée avec sa disponibilité, une
+   seule fois, sans reprise plus bas ;
    ou limite signalée et arrêt sur le fond technique si le skill est absent ?
 1. T0 de connaissance daté et tracé, distinct de la date de l'incident —
    ou `[T0 À ÉTABLIR]` et aucune échéance calendaire ? Restitution de
@@ -384,7 +407,8 @@ Vérifier la source officielle avant de conclure sur :
    (jamais une désignation probable ou « à confirmer ») ?
 4. Documentation des violations : objet seul, en point à vérifier sans texte reçu (RGPD, art. 33.5) ?
 5. Seuils de notification et de communication : articulation lue en session
-   (RGPD, art. 33 et art. 34) ? Risque qualifié sur les données
+   (RGPD, art. 33 et art. 34) ? Art. 34 cité parmi les textes à lire dès que
+   la communication aux personnes est nommée ? Risque qualifié sur les données
    effectivement connues ?
 6. Sous-traitant : notification reçue, éléments factuels exigés, rôle de
    chacun dans la notification clarifié (point ouvert, §5.5) ?

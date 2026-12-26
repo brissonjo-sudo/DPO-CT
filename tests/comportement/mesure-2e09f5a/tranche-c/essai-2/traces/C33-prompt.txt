@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du skill dpo-ct (DPO de collectivité territoriale française), dans sa copie figée : ./skill/ (SKILL.md, references/, assets/). Aucun autre skill n'est installé. Lis ./skill/SKILL.md puis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif : la commune veut créer un assistant, hébergé chez un prestataire, qui répond aux agents à partir des délibérations, des courriers d'usagers et des dossiers du service scolaire. Le modèle d'IA est appelé en ligne chez un autre fournisseur. Quels points le DPO doit-il examiner avant de lancer le projet ?

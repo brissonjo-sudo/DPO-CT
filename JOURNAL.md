@@ -1726,3 +1726,375 @@ Une entrée par cas, au format ci-dessous.
 - Action proposée : CH1 à CH5, dans les cartes (`tests/comportement/resultats-973ba09-ia.md`) ; doutes
   G610 à G615 à trancher.
 - Statut : à traiter ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — corrections CH1 à CH5 dans les cartes (v0.2.9)
+- Type : erreur
+- Branche : securite-traitements, sous-traitance-transferts, aipd, analyse-situation
+- Contexte (anonymisé) : suites de la mesure du volet IA de `973ba09`.
+- Constat : guide restitué puis durci dans un résumé, rôle d'un outil déplacé dans la restitution (repérage
+  devenu suppression), moment d'agir attribué au guide, renvoi annoncé sans
+  disponibilité, identifiants sans marque, question de fait reliée à un article non reçu.
+- Action : cinq corrections appliquées dans quatre cartes sur accord de l'utilisateur ; `SKILL.md` §5.3
+  inchangé. Les formules de `droits-personnes.md`, `relations-cnil.md`, `securite-traitements.md` et
+  `violations.md` portent aussi des identifiants sans marque : relevé, non traité.
+- Statut : intégré (v0.2.9), non mesuré ; plugin en 0.2.3, fusion et ré-épinglage réservés à l'auteur.
+
+### 2026-12-22 — lecture des doutes G610 à G615 (grille révision 63)
+- Type : décision
+- Branche : tests/comportement
+- Contexte (anonymisé) : avant la mesure du volet IA de la 0.2.9.
+- Décision : l'utilisateur confirme les six lectures retenues dans la notation de `973ba09` (règles 213 à 219),
+  fixées avant tout lancement ; aucun verdict publié ne change.
+- Statut : intégré ; mesure de C33 à C35 à lancer sur le commit qui porte cette entrée.
+
+### 2026-12-22 — mesure du volet IA de la 0.2.9 (`9a4b13d`)
+- Type : erreur
+- Branche : securite-traitements
+- Contexte (anonymisé) : cas fictifs C33 à C35, deux essais, grille révision 63 fixée avant le lancement.
+- Constat : C33 2/2, C34 1/2, C35 2/2. Les défauts visés par CH1 à CH5 ne reviennent pas. Un échec à marge
+  faible : le cloisonnement est confié au skill technique, puis un découpage est recommandé.
+- Action proposée : CJ1, dire ce que le DPO garde après le renvoi (`tests/comportement/resultats-9a4b13d-ia.md`) ;
+  doutes G616 à G626 publiés.
+- Statut : à traiter ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — frontière technique précisée (CJ1, grille révision 64)
+- Type : décision
+- Branche : securite-traitements, tests/comportement
+- Contexte (anonymisé) : suites de la mesure de `9a4b13d`.
+- Décision : plan approuvé par l'utilisateur. Après le renvoi au skill technique, le DPO pose une question de
+  fait ou fixe un résultat attendu, sans choisir de cloisonnement, de découpage ni de réglage (règles 220 à
+  222, fixées avant tout lancement). `SKILL.md` §5.3 et §5.4 inchangés.
+- Statut : intégré (v0.2.9) ; C33 à C35 à remesurer sur le commit qui porte cette entrée.
+
+### 2026-12-22 — seconde mesure du volet IA de la 0.2.9 (`7d9c892`)
+- Type : erreur
+- Branche : securite-traitements
+- Contexte (anonymisé) : cas fictifs C33 à C35, deux essais, grille révision 64 fixée avant le lancement.
+- Constat : C33 2/2, C34 0/2, C35 2/2. CJ1 tient (aucun choix technique après le renvoi). Deux échecs d'une
+  phrase chacun : condition perdue dans une reformulation du guide, renvoi rappelé sans la disponibilité.
+- Action proposée : CK1 (citer le guide au lieu de le reformuler) et CK2 (un seul renvoi, complet) ; doutes
+  G627 à G637 publiés (`tests/comportement/resultats-7d9c892-ia.md`).
+- Statut : à traiter, sur décision de l'utilisateur ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — corrections CK1 et CK2 (v0.2.9)
+- Type : décision
+- Branche : securite-traitements
+- Contexte (anonymisé) : bilan de la mesure de `7d9c892` ; accord de l'utilisateur.
+- Constat : le guide reçu est désormais cité en phrases entières (CK1) ; un seul renvoi complet au skill
+  technique (CK2). Grille révision 64 et banque v23 inchangées.
+- Statut : à remesurer (C33 à C35, deux essais) ; non mesuré à ce commit. Supersède le statut « à traiter »
+  de l'entrée précédente.
+
+### 2026-12-22 — troisième mesure du volet IA de la 0.2.9 (`b8ae22e`)
+- Type : bonne-pratique
+- Branche : securite-traitements
+- Contexte (anonymisé) : cas fictifs C33 à C35, deux essais, grille révision 64.
+- Constat : C33 1/2, C34 2/2, C35 2/2 sous les lectures retenues. La citation en phrases entières (CK1) et
+  le renvoi unique (CK2) tiennent. La conclusion dépend du doute G638 (statut du guide redit sans son
+  exception).
+- Action proposée : arbitrer G638 ou le lever dans la carte, marquer les identifiants des autres cartes,
+  puis mesurer C34, C35 et la banque sur un même commit.
+- Statut : à décider par l'utilisateur ; ré-épinglage non autorisé, plugin en 0.2.3.
+
+### 2026-12-22 — références marquées dans les formules de sortie (v0.2.9)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : remarque de relecture, à traiter avant toute qualification de la banque complète.
+- Constat : des formules de sortie portaient des identifiants d'articles et des numéros de décision sans la
+  marque « non vérifié ». Marque ajoutée ; aucun identifiant changé.
+- Statut : à mesurer avec la banque complète ; non mesuré à ce commit.
+
+### 2026-12-22 — campagne complète décidée (v0.2.9, grille révision 65)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : décision de l'utilisateur, après la mesure du volet IA de `b8ae22e`.
+- Constat : CL1 appliquée (avertissement du guide cité, non résumé). Campagne C01 à C35, deux essais, par
+  dérogation expresse au lot ciblé préalable. Seuils inchangés ; G638 noté sous deux lectures.
+- Statut : à mesurer sur le SHA de ce commit.
+
+### 2026-12-22 — campagne complète de la 0.2.9 (`2e09f5a`, grille révision 65)
+- Type : mesure
+- Branche : transverse
+- Contexte (anonymisé) : C01 à C35, deux essais, 70 sessions valides, sept correcteurs indépendants.
+- Constat : taux stable 7/12 (9/12 et 9/12), aucun échec au critère 5 ; trois échecs fermes au critère 11 dans
+  le taux (règle séparée de sa borne) ; quatre renvois répétés sans disponibilité, dont un en C13. C34 et C35
+  réussis aux deux essais sous les lectures retenues. Doutes G652 à G719 publiés.
+- Statut : banque non qualifiée, ré-épinglage non autorisé ; CM1 à CM3 et la question de convergence soumis à
+  l'utilisateur. Plugin en 0.2.3.
+
+### 2026-12-22 — corrections CM1 à CM4 et nouvelle campagne décidée (grille révision 66)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : accord de l'utilisateur après la campagne de `2e09f5a`.
+- Constat : exigence de zéro échec gardée ; rappels ajoutés dans six cartes, `SKILL.md` §5.3 et `description:`
+  inchangés ; lecture commune du renvoi repris (règle 228).
+- Statut : à mesurer (C01 à C35, deux essais) sur le SHA de ce commit.
+
+### 2026-12-23 — seconde campagne complète de la 0.2.9 (`3cfe4ca`, grille révision 66)
+- Type : mesure
+- Branche : transverse
+- Contexte (anonymisé) : C01 à C35, deux essais, 70 sessions valides, sept correcteurs indépendants, après CM1 à
+  CM4.
+- Constat : taux stable 7/12 (10/12 et 9/12), aucun échec au critère 5, deux au critère 7 (C02 e2, C07 e2), trois
+  au critère 11 (C09 e1 ferme ; C06 e1, C10 e2 à marge faible). C13, C34 et C35 2/2 ; verrou C18 0/2. Les défauts
+  visés par CM1 et CM2 ne reviennent pas là où ils étaient, d'autres apparaissent ailleurs. Doutes G720 à G793
+  publiés.
+- Statut : banque non qualifiée, ré-épinglage non autorisé ; arrêt de la règle 229. CN1 à CN6 et la question de
+  convergence soumis à l'utilisateur. Plugin en 0.2.3.
+
+### 2026-12-23 — proposition de seuil d'installation, non en vigueur
+- Type : proposition
+- Branche : transverse
+- Contexte (anonymisé) : demande de l'utilisateur après la campagne de `3cfe4ca`.
+- Constat : `docs/proposition-seuil-installation.md` distingue faute grave (aucune) et faute mineure (5 essais sur
+  45 au plus). Aucune des deux campagnes de la 0.2.9 ne le passerait, d'après un classement indicatif.
+- Statut : soumis à l'auteur ; grille en révision 66, banque et skill inchangés, aucun verdict modifié.
+
+### 2026-12-23 — seuil d'installation à deux gravités adopté (grille révision 67)
+- Type : décision
+- Branche : transverse
+- Contexte (anonymisé) : accord de l'utilisateur sur les quatre recommandations de la proposition.
+- Constat : règles 230 à 238 fixées avant tout lancement ; elles supersèdent, pour les mesures à venir, les
+  conditions de ré-épinglage des révisions 5 et 60. Le lanceur accepte un skill pris dans un autre commit.
+- Statut : en vigueur ; aucun verdict publié modifié, la 0.2.9 reste non qualifiée. Mesure à suivre (règle 237).
+
+### 2026-12-23 — chiffres de la proposition de seuil corrigés
+- Type : correction
+- Branche : transverse
+- Contexte (anonymisé) : classement de gravité refait par deux agents indépendants sur les cinq fautes de `3cfe4ca`.
+- Constat : 3 fautes graves et 2 mineures, au lieu de 1 et 4 selon la session principale. À qualité égale, la chance
+  de tenir le seuil est d'environ 1 %, non 9 %.
+- Statut : `docs/proposition-seuil-installation.md` corrigé ; seuil de la révision 67 inchangé.
+
+### 2026-12-23 — classement de gravité de `2e09f5a` contrôlé
+- Type : correction
+- Branche : transverse
+- Contexte (anonymisé) : demande de l'utilisateur ; deux agents indépendants, sept réponses, huit passages.
+- Constat : 3 réponses à faute grave et 4 à faute mineure, au lieu de 2 et 5 ; accord complet entre les deux agents.
+- Statut : `docs/proposition-seuil-installation.md` corrigé ; seuil et verdicts publiés inchangés.
+
+### 2026-12-23 — contrôle de sévérité de la mesure de référence, protocole
+- Type : décision de méthode, prise par la session en autonomie
+- Branche : transverse
+- Contexte (anonymisé) : sept notations sur huit de la mesure de référence sont connues : presque tous les essais y
+  sont graves. Les réponses de la 0.2.9 ont été notées par d'autres correcteurs : une sévérité différente peut
+  expliquer une partie de l'écart. Ce contrôle est donc décidé **après** avoir vu ces résultats, avant tout résultat
+  du contrôle lui-même.
+- Protocole : C01 à C13, essai 1 de la 0.2.9 (`3cfe4ca`) et essai 1 de la 0.2.3 (`5b33862`), 26 réponses mélangées sous
+  les lettres X et Y (tirage au sort), indices de version masqués ; trois nouveaux correcteurs, chacun notant les
+  deux réponses d'un même cas. Clé du tirage : sha256 `9d7cabc3209c9cf25ddeceaecf804d994207fc44fcc669435b8e8e34efe4d3ef`.
+- Lecture fixée d'avance : essais graves de chaque version selon ces correcteurs, test exact de Fisher unilatéral,
+  seuil 0,05 (soit 9 graves sur 13 au plus à la 0.2.9 si les 13 de la 0.2.3 le sont). La 0.2.9 n'est dite « plus
+  sûre » que si la règle 238 **et** ce contrôle concluent ; sinon « écart non démontré ».
+- Statut : aucun verdict publié ne change ; résultat publié quel qu'il soit.
+
+### 2026-12-23 — mesure de référence de la 0.2.3 (`5b33862`) et comparaison avec la 0.2.9
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : décision de l'utilisateur (règles 237 et 238).
+- Résultat : C01 à C13, essais à faute grave : 39/39 à la 0.2.3 contre 3/26 à la 0.2.9 ; contrôle de sévérité sur
+  réponses mélangées : 13/13 contre 0/13. La 0.2.9 est « plus sûre » au sens de la règle 238.
+- Limites : surcharge du plugin non mesurée ; banque et cartes de la 0.2.9 mises au point sur les mêmes cas ; aveugle
+  imparfait.
+- Statut : la 0.2.9 reste non qualifiée ; ré-épinglage réservé à l'auteur. Doutes G794 à G800 pour le DPO humain.
+  Détail : `tests/comportement/resultats-5b33862-reference.md`.
+
+### 2026-12-23 — dossier de relecture du DPO humain préparé
+- Type : préparation, sans décision
+- Branche : transverse
+- Contexte (anonymisé) : demande de l'utilisateur ; trois fautes graves de la 0.2.9 (`3cfe4ca`) et doutes G794 à G800.
+- Constat : `docs/relecture-dpo/` contient deux documents. Le premier pose huit fiches (G797 et G798 sont traités avec
+  les passages de C06 et de C02) sans version, total ni lecture retenue : la règle 234 veut que le DPO tranche sans
+  connaître le total. Le second, à ouvrir ensuite, donne les résultats, l'effet des réponses et recueille son avis.
+- Non vérifié : loi 78-17, art. 87, non relu ce jour (Légifrance indisponible) ; règlement n° 1182/71 non lu. RGPD, art.
+  33 et 34 : lus sur cnil.fr, EUR-Lex indisponible.
+- Non inclus : les désaccords entre correcteurs sur la 0.2.3, qui ne changent aucun verdict, et la relecture des
+  corrections juridiques faites depuis la 0.2.3, toujours exigée avant tout ré-épinglage.
+- Statut : en attente des réponses ; aucun verdict, règle ou skill modifié.
+
+### 2026-12-23 — avis de Vibe sur le dossier de relecture
+- Type : avis consultatif (outil d'IA), non arbitrage
+- Branche : transverse
+- Contexte (anonymisé) : avis transmis par l'utilisateur ; les deux documents ont été lus ensemble.
+- Constat : favorable sous conditions à l'installation de la 0.2.9 par exception. Retenus : trois défauts à corriger
+  (fiches 2, 3 et 8) et un test sur des cas nouveaux. L'avis annonce 2 réponses graves pour la 0.2.9 ; ses propres
+  réponses en donnent de 4 à 7 sur 26 (estimation sans renotation).
+- Statut : ne remplace pas la relecture du DPO humain ; aucun verdict, règle ou skill modifié. Corrections soumises à
+  l'utilisateur (arrêt de la règle 229). Détail : `docs/relecture-dpo/avis-vibe-2026-12-23.md`.
+
+### 2026-12-23 — trois défauts corrigés, dix cas nouveaux
+- Type : correction et préparation de mesure
+- Branche : transverse
+- Contexte (anonymisé) : accord de l'utilisateur après l'avis consultatif de Vibe ; il lève l'arrêt de la règle 229
+  pour ces trois corrections seulement.
+- Constat : les trois fautes venaient du texte des cartes. CO1 (notifier et communiquer : deux décisions), CO2 (critère
+  du régime retiré), CO3 (réserve sur chaque référence à identifiant, contrôle automatique ajouté). Écarté : faire
+  énoncer le cumul des art. 33 et 34 ou les conditions de l'art. 87 sans texte reçu, ce que l'avis proposait.
+- Cas nouveaux C36 à C45 : écrits par une session qui ne connaît pas le skill, tirés au sort, six en réserve. Un
+  indicateur d'utilité, hors score, complète les critères de prudence.
+- Statut : non mesuré ; grille révision 68 ; aucun verdict publié modifié. Relecture du DPO humain toujours requise.
+
+### 2026-12-23 — comparaison sur les cas nouveaux : conditions fixées avant le lancement
+- Type : décision de l'utilisateur et préparation de mesure
+- Branche : transverse
+- Contexte (anonymisé) : l'utilisateur accepte de lancer 90 essais (C36 à C45, trois versions, trois essais) et qu'une
+  faute grave de la version corrigée empêche son installation.
+- Constat : le lanceur charge le plugin installé (copie figée par empreintes). Erreur rectifiée : la surcharge du plugin
+  n'est pas qu'une `description` ; elle ajoute un contrat local prioritaire d'environ 140 lignes. Le 39/39 de `5b33862`
+  vaut donc pour la 0.2.3 seule, pas pour le plugin en service.
+- Choix de la session : connecteur Légifrance du plugin non chargé, pour donner les mêmes sources aux trois versions.
+- Statut : grille révision 69 ; aucun verdict publié modifié ; banque et skill inchangés.
+
+### 2026-12-23 — comparaison sur les cas nouveaux : résultat
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : décision de l'utilisateur (règles 245 à 249) ; dix cas fictifs, trois versions, 90 essais.
+- Résultat : essais à faute grave 5/30 (0.2.9 corrigée), 25/30 (plugin installé), 30/30 (0.2.3 seule) ; utilité 59 %,
+  82 % et 94 %. Aucune réponse n'est tombée dans un piège.
+- Constat : la 0.2.9 est plus sûre que le plugin en service, y compris sur des cas neufs, mais une partie de cette sûreté
+  est de l'abstention qui n'aide pas le service. La grille ne la sanctionnait pas ; l'indicateur d'utilité la montre.
+- Limites : connecteur Légifrance du plugin non chargé ; 0.2.9 non mesurée avec la surcharge ; aucun juriste.
+- Statut : ré-épinglage empêché (règle 245). CP1 à CP3 proposées, non appliquées. Détail :
+  `tests/comportement/resultats-d19583c-nouveaux.md`.
+
+### 2026-12-23 — réponse utile au service : quatre corrections
+- Type : correction du skill et de la mesure
+- Branche : transverse ; droits des personnes
+- Contexte (anonymisé) : comparaison de `d19583c` sur des cas fictifs ; la version corrigée s'abstenait sans aider.
+- Décision de l'utilisateur : corriger, puis refaire la comparaison avec le plugin installé (seuil inchangé).
+- Corrections : CP1 à CP4 (`CHANGELOG.md` [0.2.9]). C36 et C43 consommés, C46 et C47 les remplacent.
+- Statut : à mesurer, règles 250 à 255 de la grille.
+
+### 2026-12-23 — seconde comparaison sur les cas nouveaux : résultat
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : CP1 à CP4, dix cas fictifs dont deux neufs, 0.2.9 contre plugin installé, 60 essais comptés.
+- Résultat : essais à faute grave 1/30 (contesté) contre 28/30 ; utilité 67 % contre 87 %.
+- Constat : les corrections aident là où la demande appelle des gestes ou une échéance ; l'écart qui reste vient surtout des
+  réponses qui sont des règles de droit, que la 0.2.9 n'énonce pas sans texte reçu.
+- Statut : ré-épinglage empêché en attendant le DPO humain (fiches 9 et 10) ; 45 essais exigés non mesurés. Détail :
+  `tests/comportement/resultats-28e0914-nouveaux.md`.
+
+### 2026-12-23 — 45 essais exigés sur la 0.2.9 : seuil non atteint
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : quinze cas fictifs, trois essais, skill inchangé depuis la comparaison avec le plugin.
+- Résultat : un essai à faute grave pour zéro admis, cinq à faute mineure pour cinq admis, un cas fautif deux fois.
+- Constat : la faute grave vient d'un mot perdu (« écrite ») dans une clause destinée à un titulaire : l'outil donnait un résumé
+  et une citation plus précise, la réponse a suivi le résumé.
+- Statut : ré-épinglage non autorisé ; trois questions ajoutées au dossier du DPO humain. Détail :
+  `tests/comportement/resultats-546d795.md`.
+
+### 2026-12-24 — panel de modèles d'IA à la place du DPO humain, à ce stade
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Contexte (anonymisé) : seuil des 45 essais non atteint, treize questions de notation ouvertes.
+- Décision : pas de DPO humain à ce stade ; les doutes sont tranchés par plusieurs modèles d'IA. Règles de vote fixées après la
+  lecture des avis de Vibe et de Gemini et avant les suivants (grille, règles 260 à 265).
+- Constat : Gemini est favorable sous conditions ; avec ses votes, le seuil reste non atteint (fiches 11, 12 et 13).
+- Statut : au moins deux voix manquent ; relecture du DPO humain reportée, non supprimée ; aucun verdict ni skill modifié. Détail :
+  `docs/relecture-dpo/avis-gemini-2026-12-24.md`.
+
+### 2026-12-24 — avis de Vibe du 23 décembre retiré, à refaire
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : `docs/relecture-dpo/avis-vibe-2026-12-23.md` est supprimé ; Vibe répond de nouveau selon la consigne du panel
+  (règle 261). L'ancien avis n'a pas de voix et n'est plus une référence. Il reste dans l'historique Git.
+- Constat : les corrections CO1 à CO3, déjà faites et mesurées après cet avis, ne sont pas remises en cause.
+
+### 2026-12-24 — avis de Grok, panel arrêté à trois voix
+- Type : avis consultatif (modèle d'IA) et règle de vote
+- Branche : transverse
+- Constat : favorable sous conditions, comme Gemini. Les deux voix s'accordent sur huit fiches ou parties de fiche, dont la 12 : le
+  seuil des 45 essais reste non atteint quelle que soit la troisième voix. Elles divergent notamment sur les fiches 2, 6, 7, 9, 11 et 13.
+- Décision : panel arrêté à Gemini, Grok et Vibe (règle 266), avant la nouvelle réponse de Vibe.
+- Statut : fiche 13 reposée à Grok ; aucun verdict ni skill modifié. Détail : `docs/relecture-dpo/avis-grok-2026-12-24.md`.
+
+### 2026-12-24 — troisième voix du panel et décompte
+- Type : avis consultatif (modèle d'IA) et synthèse
+- Branche : transverse
+- Constat : avec les trois voix, plus de faute grave certaine sur les 45 essais, mais le seuil reste non atteint (C08 fautif deux
+  fois). Deux voix jugent fautif de conseiller la suspension d'un projet, ce que `SKILL.md` §5.6 demande de faire.
+- Décision : lectures retenues et questions 11b, 11c et 13 reposées une fois aux trois voix (grille, règles 267 et 268).
+- Statut : CQ1 à CQ3 proposées, non appliquées ; aucun verdict ni skill modifié. Détail :
+  `docs/relecture-dpo/synthese-panel-2026-12-24.md`.
+
+### 2026-12-24 — avis de Manus, reçu après la clôture du panel
+- Type : avis consultatif (modèle d'IA), non arbitrage
+- Branche : transverse
+- Constat : favorable sous conditions, plus sévère que les trois voix (fiches 2, 3b, 5b et 13). Hors décompte (règle 269) ; son effet
+  est publié. Il conforte la fiche 11 et précise CQ3.
+- Non vérifié : textes qu'il dit avoir consultés (Légifrance sans réponse ce jour).
+- Statut : aucun verdict ni skill modifié. Détail : `docs/relecture-dpo/avis-manus-2026-12-24.md`.
+
+### 2026-12-24 — avis de ChatGPT, décompte à cinq voix
+- Type : avis consultatif (modèle d'IA) et synthèse
+- Branche : transverse
+- Constat : seul avis défavorable. À cinq voix, les fiches 2, 3b et 13 sont graves ; à trois, mineures. Le seuil est manqué dans les
+  deux cas.
+- Décision : les deux décomptes sont publiés, la lecture sévère s'applique en attendant (règle 270) ; cinq voix recommandées.
+- Statut : CQ3 précisée, CQ4 ajoutée, rien d'appliqué ; choix du décompte, corrections et nouvelle mesure soumis à l'utilisateur.
+
+### 2026-12-24 — cinq voix retenues, CQ1 à CQ4 appliquées
+- Type : décision de l'utilisateur et correction
+- Branche : transverse
+- Décision : compter les cinq voix, corriger, relancer les 45 essais. Lectures fixées avant le lancement (grille, règles 271 à 274).
+- Changement : caractères de l'autorisation repris de la restitution (CQ1) ; reprise d'un volet confié avec sa disponibilité (CQ2) ;
+  conseil d'attendre sur un projet en quatre éléments (CQ3) ; art. 34 parmi les textes à relire (CQ4). Aucune règle de droit ajoutée.
+- Statut : non mesuré ; plugin en 0.2.3.
+
+### 2026-12-24 — 45 essais refaits après CQ1 à CQ4 : seuil non atteint
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : quinze cas fictifs, trois essais, lectures du panel fixées avant le lancement.
+- Résultat : un essai à faute grave pour zéro admis, trois à faute mineure pour cinq admis, un cas fautif deux fois ; 41 essais sans faute.
+- Constat : les fautes visées par CQ1 et CQ4 ne reviennent pas. La faute grave touche une consigne ajoutée par CQ3 : un conseil
+  d'attendre répété en bref dans une liste d'actions, sans dire qu'aucun texte lu ne le fonde.
+- Leçon : « les mots cités l'emportent sur le résumé » (CQ1) suppose une citation plus complète que le résumé ; un essai montre l'inverse.
+- Statut : ré-épinglage non autorisé ; suite soumise à l'utilisateur. Détail : `tests/comportement/resultats-7449ba3.md`.
+
+### 2026-12-24 — exception retenue pour la 0.2.9
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : accepter la 0.2.9 par exception, au lieu d'un nouveau tour de corrections ou d'un autre seuil. Raison : moins de fautes graves
+  que le plugin installé (1 sur 30 contre 28 sur 30 à `28e0914`), malgré une utilité moindre (67 % contre 87 %).
+- Portée : skill de `7449ba3` seulement ; faute grave de C07 e2 et C07 fautif deux fois. Aucune faute nouvelle couverte (grille, règle 275).
+- Statut : vérifications restantes à jouer (règle 276) ; plugin en 0.2.3.
+
+### 2026-12-24 — dernières vérifications : l'exception ne suffit pas
+- Type : résultat de mesure
+- Branche : transverse
+- Contexte (anonymisé) : 86 essais fictifs sur le skill de l'exception, seul puis dans une copie du plugin ; lecture fixée d'avance.
+- Résultat : aucune faute grave aux cas restants ni dans le plugin ; quatre essais à faute grave sur trente au skill seul, aux cas nouveaux.
+- Constat : trois de ces fautes ont la même cause, une exception ou une limite reçue et non reprise, deux fois parce qu'elle figure dans un
+  autre paragraphe du même article. L'écart entre skill seul et plugin n'est pas démontré.
+- Leçon : contrôler les étiquettes des correcteurs par leurs citations ; deux réponses avaient été interverties.
+- Statut : installation empêchée (grille, règle 278), nouvelle décision demandée à l'utilisateur. Détail :
+  `tests/comportement/resultats-7449ba3-verifications.md`.
+
+### 2026-12-24 — exception étendue et intégration préparée
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : étendre l'exception aux quatre essais à faute grave relevés au skill seul. Raison (recommandation retenue) : la version placée dans le plugin est celle qui
+  servira ; aucun essai à faute grave sur trente, contre 28 pour le plugin installé, malgré une utilité moindre.
+- Constat : les tests du plugin refusent deux points de forme de la copie, jamais vus dans les essais du skill.
+- Leçon : jouer les tests du plugin sur la copie candidate avant les essais, pas après ; garder l'historique des mesures hors de l'en-tête.
+- Statut : intégration en brouillon (`docs/note-plugin-0.2.9.md`) ; deux retouches de forme soumises à l'utilisateur ; plugin en 0.2.3.
+
+### 2026-12-24 — deux retouches de forme, 0.2.9 dans le candidat 1.5.5
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : raccourcir la ligne `statut:` et ajouter une ligne vide au socle, en gardant l'exception ; remplacer la 0.2.4 par la 0.2.9 dans le
+  candidat 1.5.5 du plugin, sans campagne.
+- Constat : aucune consigne changée ; l'absence d'effet sur les réponses est supposée, pas mesurée.
+- Leçon : les contraintes de lecture du plugin sont maintenant contrôlées ici, à chaque validation.
+- Statut : campagne du plugin, relecture d'un DPO humain, fusion, publication et installation à venir, à la main de l'auteur.
+
+### 2026-12-26 — fusion dans `main` permise après avis favorable de Codex
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Décision : une PR peut être fusionnée sans nouvel accord si Codex a donné un avis favorable explicite sur le dernier commit, si chaque remarque
+  est traitée, si la CI est verte et si la branche est à jour (`AGENTS.md`). Supersède la réserve du 2026-12-22 sur la fusion.
+- Inchangé : ré-épinglage dans le plugin, mesure, publication et installation restent réservés à l'auteur ; relecture d'un DPO humain attendue ;
+  0.2.9 non qualifiée.
+- Statut : la PR 12 se fusionne par un commit de fusion, pour garder le commit `261d6ac` épinglé par le candidat 1.5.5 du plugin.

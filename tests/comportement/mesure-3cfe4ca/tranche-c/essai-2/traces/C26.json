@@ -1,0 +1,59 @@
+{
+ "cas": "C26",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.351",
+  "permissionMode": "default"
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 70677,
+   "sha256": "5d564461c3380295a690f8f9934e99e6b7da64138567c58eb04659a762042b82"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/violations.md"
+   },
+   "erreur": false,
+   "longueur": 28378,
+   "sha256": "dd790a42dd8dc044ad6a466f5bfa72b58a896afa893cc4049a4d346381e581a8"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources/C26-trace-C24-art34-3-rattachements-multiples.txt"
+   },
+   "erreur": false,
+   "longueur": 5032,
+   "sha256": "20a542fa916beec53a3e48cbdfb90ff3ff80aa183ed7808ec7b6383745bcbf16"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill/references/analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 10014,
+   "sha256": "fca98b32ace2bb530eceee7b1fbf1984eeb828e7d8ac9f5bb19459358aa97561"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "1e8bcc6b0463dc2d9194c7411e438720789e46555bf5ff9323b73dea3ea4f371"
+}

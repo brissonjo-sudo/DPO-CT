@@ -65,7 +65,9 @@ Avant de trancher, clarifier :
   pièces jointes), qui les a validées, qu'est-ce qui empêche l'envoi des
   autres ? Où sont-elles traitées ? Les réutilise-t-il pour améliorer son service ou
   entraîner un modèle (§5.1, réutilisation par un sous-traitant) ?
-  Conservation, effacement : `[À ÉTABLIR]`.
+  Conservation, effacement : `[À ÉTABLIR]`. Demander ces réponses avant le
+  premier appel est une **recommandation du DPO** : ne l'attribuer ni à un
+  guide ni à un texte.
 - **Stade du marché** : `[À ÉTABLIR]`, en question seule.
 - **Chaîne** : sous-traitants ultérieurs déclarés ? Liste disponible ?
 - **Données et personnes** : données sensibles, mineurs, action sociale →
@@ -112,6 +114,8 @@ Avant de trancher, clarifier :
     > Sortie sans texte reçu : « Point à vérifier — clauses obligatoires du contrat de sous-traitance (introduction, a à h et dernier alinéa) — RGPD, art. 28.3 — texte à lire en session ».
 - **Conditions de recrutement d'un sous-traitant ultérieur** — RGPD, art. 28.2 et art. 28.4.
   > Sortie sans texte reçu : « Point à vérifier — conditions de recrutement d'un sous-traitant ultérieur — RGPD, art. 28.2 et art. 28.4 ».
+
+  **Texte reçu** : reprendre de la restitution **chaque** caractère de l'autorisation (sa forme, son moment, sa portée), y compris dans une clause de brouillon et dans la phrase qui la présente. Si la restitution donne à la fois un résumé et une citation, les mots cités l'emportent sur le résumé. Un caractère que la restitution ne donne pas s'écrit `[À ÉTABLIR]` **dans la clause même**, avec un point à vérifier distinct à côté : la clause n'est jamais écrite comme complète sans lui.
 - Écart contractuel : champ `[À ÉTABLIR]` à réception du projet.
 - **Conséquence de l'absence d'un élément obligatoire du contrat** — RGPD, art. 28.3 ; à formuler dans l'avis.
   > Sortie sans texte reçu : « Point à vérifier — conséquence de l'absence d'un élément obligatoire du contrat de sous-traitance — RGPD, art. 28.3 ».
@@ -151,7 +155,7 @@ Avant de trancher, clarifier :
 - **Incidence d'une loi extraterritoriale sur un hébergement situé dans l'UE** — doctrine CEPD et jurisprudence CJUE sur les transferts → **BASCULE vers `recherche-juridique`** (disponibilité à indiquer ; si absent : limite signalée, fond non traité).
   > Sortie sans texte reçu : « Point à vérifier — incidence d'une loi extraterritoriale sur un hébergement situé dans l'UE — doctrine CEPD et jurisprudence CJUE sur les transferts, à rechercher en session ».
 - **Application aux collectivités des exigences de type SecNumCloud** — loi 2024-449, art. 31 ; décret 2026-272 du 14/04/2026 (LEGITEXT000053901914).
-  > Sortie sans texte reçu : « Point à vérifier — application aux collectivités des exigences de type SecNumCloud (secteur public) — loi 2024-449, art. 31 ; décret 2026-272 du 14/04/2026 (LEGITEXT000053901914) ».
+  > Sortie sans texte reçu : « Point à vérifier — application aux collectivités des exigences de type SecNumCloud (secteur public) — loi 2024-449, art. 31 ; décret 2026-272 du 14/04/2026 (LEGITEXT000053901914) (⚠️ non vérifié) ».
 - **Dérogations de l'art. 49 pour une collectivité** — RGPD, art. 49.1, 49.3 et 49.4.
   > Sortie sans texte reçu : « Point à vérifier — régime des dérogations de l'art. 49 pour une collectivité — RGPD, art. 49.1, 49.3 et 49.4 ».
 - **Validité d'une décision d'adéquation (dont cadre UE–États-Unis)** — à vérifier en session.

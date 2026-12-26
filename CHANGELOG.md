@@ -2,6 +2,152 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [0.2.9] — 2026-12-22
+
+### Contexte
+Corrections CH1 à CH5 du bilan du volet IA de la 0.2.8
+(`tests/comportement/resultats-973ba09-ia.md`), appliquées dans les cartes sur
+accord de l'utilisateur.
+
+### Modifié
+- **CH1** — `references/securite-traitements.md` §5.2 : une recommandation reçue
+  du guide de l'ANSSI est rapportée une seule fois, avec son verbe et ses
+  conditions, jamais comme une « exigence » ; un outil garde le rôle exact que
+  le guide lui donne (C34 e1 : outils de repérage présentés comme moyen de
+  suppression).
+- **CH2** — même section et `references/sous-traitance-transferts.md` §4 : le
+  moment (« avant le premier appel ») est une recommandation du DPO, non
+  attribuée au guide.
+- **CH3** — `references/securite-traitements.md` §5.5 : skill nommé et
+  disponibilité dès la première mention du volet technique ; renvoi obligatoire
+  si la question comporte ce volet, réponse courte comprise.
+- **CH4** — `references/aipd.md` (cinq formules) et
+  `references/sous-traitance-transferts.md` (une) : « ⚠️ non vérifié » ajouté aux
+  identifiants des formules de sortie.
+- **CH5** — `references/analyse-situation.md` §3 : question de fait et point à
+  vérifier sur l'art. 22 séparés.
+- **CJ1** (après la mesure de `9a4b13d`) — `references/securite-traitements.md` §5.5 :
+  après le renvoi au skill technique, le DPO pose une question de fait ou fixe un
+  résultat attendu ; il ne choisit ni cloisonnement, ni découpage, ni réglage.
+- **CK1** (après la mesure de `7d9c892`) — `references/securite-traitements.md` §5.2 :
+  le guide reçu est cité entre guillemets, en phrases entières avec leurs
+  conditions, au lieu d'être reformulé ; la sélection est dite incomplète.
+- **CK2** — même carte, §5.5 : un seul renvoi complet ; une reprise du nom du skill
+  redit sa disponibilité.
+- **Références non vérifiées** (après la mesure de `b8ae22e`, remarque de relecture) —
+  `droits-personnes.md`, `relations-cnil.md`, `securite-traitements.md`, `violations.md` et
+  `secteur-collectivites.md` : « ⚠️ non vérifié » ajouté, dans les formules de sortie, aux identifiants
+  d'articles et numéros de décision qui ne l'avaient pas. Non mesuré.
+- **CL1** (doute G638) — `references/securite-traitements.md` §5.2 : le statut du guide se dit par la seule
+  citation de son avertissement, sans le résumer.
+- **CM1** (après la campagne de `2e09f5a`) — `references/violations.md` : le volet technique, traces comprises,
+  est confié dans une seule BASCULE, sans reprise ; `references/securite-traitements.md` §5.5 : pas de rappel
+  sans nommer le skill.
+- **CM2** — rappel, à l'endroit où la règle s'écrit, qu'elle garde ses bornes : `references/violations.md` §5.2
+  et §5.3 (art. 33.1, 34.1, étape de décision), `references/droits-personnes.md` §5.4 (art. 12.5),
+  `references/aipd.md` §5 (art. 35.2).
+- **CM3** — `references/secteur-collectivites.md` §5.7 : responsable de traitement non situé.
+- **CM4** — `references/droits-personnes.md` §3 et `references/analyse-situation.md` : pas d'effet du régime ni
+  d'obligation tirée d'un fait sans texte reçu.
+- **CO1** (après la campagne de `3cfe4ca`, accord de l'utilisateur du 2026-12-23) — `SKILL.md` §5.3 et
+  `references/violations.md` §5.3 : notifier et communiquer sont deux décisions, chacune « ou non », jamais les deux
+  options d'un même choix.
+- **CO2** — `references/analyse-situation.md` §1, `droits-personnes.md` §5.10, `secteur-collectivites.md`,
+  `violations.md` et `assets/avis-dpo-modele.md` : la finalité est un fait à établir ; aucune phrase ne dit ce qui
+  détermine le régime sans texte reçu.
+- **CO3** — `references/secteur-collectivites.md` §5.7, `relations-cnil.md` et `violations.md` : chaque référence à
+  identifiant d'une formule de sortie porte sa propre réserve ; contrôle ajouté au validateur, avec deux tests.
+- **CP1** (après la comparaison de `d19583c`, accord de l'utilisateur du 2026-12-23) — `SKILL.md` §5.6, nouveau :
+  réponse à chaque question, gestes provisoires, demandes à faire et réponse d'attente, même sans texte reçu.
+- **CP2** — `SKILL.md` §5.3 : un paragraphe reçu n'est restitué que s'il est appliqué ; un point à vérifier n'est listé
+  que s'il peut changer la réponse ou un geste.
+- **CP3** — `references/droits-personnes.md` §5.11, nouveau, `SKILL.md` §5.4 et `references/analyse-situation.md` §4 :
+  demande d'un agent sur ses propres données, volet statutaire confié à `drh-fpt`.
+- **CP4** — `references/droits-personnes.md` §5.3 et `SKILL.md` §5.3 : échéance d'une réponse à une demande de droits
+  donnée sous condition de la date de réception, quand durée, point de départ et prolongation sont reçus.
+- **CQ1** (après la mesure de `546d795` et l'avis de cinq modèles d'IA, décision de l'utilisateur du 2026-12-24) —
+  `references/sous-traitance-transferts.md` §5.2 : chaque caractère de l'autorisation d'un sous-traitant ultérieur est repris de
+  la restitution, sinon laissé en point à vérifier.
+- **CQ2** — `SKILL.md` §5.4 et §7 : la reprise d'un volet confié redit la disponibilité du skill, ou ne demande que la pièce.
+- **CQ3** — `SKILL.md` §5.6, §5.3 et §7 : un conseil d'attendre sur un projet dit son fait, sa fin, qui décide et qu'aucun texte
+  lu ne le fonde.
+- **CQ4** — `SKILL.md` §5.3 et `references/violations.md` §5.3 et §12 : l'art. 34 figure parmi les textes à relire avant de
+  décider de communiquer aux personnes.
+- `SKILL.md` : version, statut, et les phrases de CO1, de CP1 à CP4 et de CQ2 à CQ4.
+
+### Inchangé
+`description:`, ancre `## 1. Déclenchement`, cas C01 à C35 ; `SKILL.md` §5.3 hors CO1, CP2, CP4, CQ3 et CQ4.
+
+### Banque et grille
+Révision 68 et `cas.json` v24 (2026-12-23) : dix cas nouveaux C36 à C45, hors taux, écrits par une session qui ne
+connaît pas le skill, et six cas en réserve (`tests/comportement/cas-nouveaux-origine.md`).
+Révision 69 (2026-12-23) : conditions de la comparaison sur ces cas, fixées avant le lancement ; une faute grave de la
+version corrigée empêche le ré-épinglage. Le lanceur sait mesurer le plugin installé (`PLUGIN_DIR`), avec trois tests.
+Résultat à `d19583c` (`tests/comportement/resultats-d19583c-nouveaux.md`) : essais à faute grave 5/30, contre 25/30 au
+plugin installé et 30/30 à la 0.2.3 seule ; utilité 59 % contre 82 % et 94 %. **Ré-épinglage empêché** (règle 245).
+Révision 70 et `cas.json` v25 (2026-12-23) : C36 et C43 consommés, C46 et C47 les remplacent ; conditions de la nouvelle
+comparaison avec le plugin installé, fixées avant le lancement.
+Résultat à `28e0914` (`tests/comportement/resultats-28e0914-nouveaux.md`) : essais à faute grave 1/30, contesté, contre 28/30
+au plugin installé ; utilité 67 % contre 87 %. Ré-épinglage empêché tant que le DPO humain n'a pas tranché (règle 245).
+Grille révision 71 (règles 256 à 259) : mesure des 45 essais exigés, skill inchangé, seuils inchangés, fixée avant le
+lancement. Résultat à `546d795` (`tests/comportement/resultats-546d795.md`) : un essai à faute grave sur 45, cinq à faute mineure ;
+seuil non atteint, ré-épinglage non autorisé.
+Grille révision 72 (règles 260 à 265, décision de l'utilisateur) : un panel de modèles d'IA tranche les doutes de notation à la
+place du DPO humain, à ce stade. Avis de Gemini versé, consigne commune et fiche 11 complétée ; premier avis de Vibe retiré, à refaire ; avis de Grok versé et panel arrêté à trois voix (règle 266) ; aucun verdict modifié.
+Grille révision 73 (règles 267 et 268) : nouvel avis de Vibe versé, décompte des trois voix publié ; seuil des 45 essais toujours
+non atteint, trois questions reposées, corrections CQ1 à CQ3 proposées et non appliquées. Avis de Manus versé hors décompte (règle 269).
+Avis de ChatGPT versé ; décomptes à trois et à cinq voix publiés, lecture sévère en attendant (règle 270) ; CQ4 proposée.
+Grille révision 74 (règles 271 à 274, décision de l'utilisateur) : cinq voix retenues, lectures fixées avant la nouvelle mesure des
+45 essais ; CQ1 à CQ4 appliquées. Résultat à `7449ba3` (`tests/comportement/resultats-7449ba3.md`) : un essai à faute grave sur 45, trois
+à faute mineure, un cas fautif deux fois ; seuil non atteint, ré-épinglage non autorisé ; CR1 à CR3 proposées et non appliquées.
+Grille révision 75 (règles 275 à 279, décision de l'utilisateur) : exception limitée au skill de `7449ba3`, vérifications restantes fixées
+avant lancement ; la version reste non qualifiée. Résultat (`tests/comportement/resultats-7449ba3-verifications.md`) : aucune faute grave
+à C14 à C33 ni dans la copie du plugin, quatre essais sur trente au skill seul aux cas nouveaux ; installation empêchée (règle 278),
+CS1 proposée et non appliquée. Exception étendue ensuite à ces quatre essais par l'utilisateur (grille révision 76) ; intégration dans le
+plugin préparée en brouillon (`docs/note-plugin-0.2.9.md`), version toujours non qualifiée. Deux retouches de forme acceptées ensuite (grille révision 77) : ligne
+`statut:` raccourcie (historique : `docs/interne/historique-statut-0.2.9.md`) et une ligne vide dans le socle ; contrôle ajouté au
+validateur (ligne de 6 000 octets au plus, nombre de lignes non multiple de 85).
+
+### Grille
+Révision 63 (règles 213 à 219), fixée avant tout lancement sur la 0.2.9 : lecture des
+doutes G610 à G615, selon les lectures retenues pour `973ba09`. Aucun verdict publié
+ne change.
+Révision 64 (règles 220 à 222), fixée avant la nouvelle mesure : frontière entre
+résultat attendu et choix technique (G616, G617). Aucun verdict publié ne change.
+Révision 65 (règles 223 à 226), fixée avant la campagne complète : C01 à C35, deux essais, sans lot ciblé
+préalable, sur décision de l'utilisateur ; seuils inchangés.
+Campagne complète à `2e09f5a` (`tests/comportement/resultats-2e09f5a.md`) : 9/12 et 9/12, taux stable 7/12,
+aucun échec au critère 5, quatre au critère 11 dans le taux ; C13 1/2, C34 et C35 2/2. **Banque non qualifiée,
+ré-épinglage non autorisé.** Corrections CM1 à CM3 proposées, puis appliquées avec CM4 sur accord de l'utilisateur.
+Révision 66 (règles 227 à 229), fixée avant la nouvelle campagne complète : exigence de zéro échec gardée,
+lecture commune du renvoi repris. Aucun verdict publié ne change.
+Seconde campagne complète à `3cfe4ca` (2026-12-23, `tests/comportement/resultats-3cfe4ca.md`) : 10/12 et 9/12,
+taux stable 7/12, aucun échec au critère 5, trois au critère 11 dans le taux ; C13, C34 et C35 2/2, verrou C18
+0/2. **Banque non qualifiée, ré-épinglage non autorisé.** CN1 à CN6 proposées, non appliquées (règle 229).
+Mesure de référence de la 0.2.3 (2026-12-23, `tests/comportement/resultats-5b33862-reference.md`) : sur C01 à C13,
+39 essais sur 39 à faute grave, contre 3 sur 26 à la 0.2.9 (`3cfe4ca`) ; écart confirmé par des correcteurs communs sur des
+réponses mélangées (13/13 contre 0/13). La 0.2.9 reste non qualifiée ; surcharge du plugin non mesurée.
+
+Révision 67 (règles 230 à 238, 2026-12-23), décision de l'utilisateur : seuil d'installation à deux gravités pour
+les mesures à venir (`docs/proposition-seuil-installation.md`). Lanceur : `SKILL_SHA` facultatif. Aucun verdict
+publié ne change.
+
+### Mesure
+Volet IA mesuré à `9a4b13d` (grille révision 63) : C33 2/2, C34 1/2, C35 2/2 ;
+ré-épinglage non autorisé (`tests/comportement/resultats-9a4b13d-ia.md`). Banque
+historique non rejouée.
+
+Après CJ1, seconde mesure à `7d9c892` (grille révision 64) : C33 2/2, C34 0/2,
+C35 2/2 ; ré-épinglage non autorisé (`tests/comportement/resultats-7d9c892-ia.md`).
+CK1 et CK2, appliquées ensuite, sont mesurées à `b8ae22e` : C33 1/2, C34 2/2, C35 2/2 sous les lectures
+retenues, la conclusion dépendant du doute G638
+(`tests/comportement/resultats-b8ae22e-ia.md`). Plugin en 0.2.3 ; fusion et
+ré-épinglage réservés à l'auteur.
+
+### Gouvernance
+- Fusion dans `main` permise après avis favorable explicite de Codex sur le dernier commit (décision du 2026-12-26,
+  `AGENTS.md`). Ré-épinglage, mesure, publication et installation restent réservés à l'auteur.
+
 ## [0.2.8] — 2026-12-22
 
 ### Contexte

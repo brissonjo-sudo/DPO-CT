@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du plugin collectivite-territoriale, installé dans cette session. Active le skill collectivite-territoriale:dpo-ct avec l'outil Skill, puis lis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif. Message reçu le 23 décembre 2026 : Un militant d'un parti nous demande par courriel la liste électorale complète au format Excel, en vue de la présidentielle de l'an prochain. On avait déjà transmis la liste à un autre parti il y a quelques années, par mail, sans rien lui faire signer ni préciser. Est-ce qu'on doit la donner, à qui, et sous quelle forme ? Et pour l'ancien envoi, on fait quelque chose ?

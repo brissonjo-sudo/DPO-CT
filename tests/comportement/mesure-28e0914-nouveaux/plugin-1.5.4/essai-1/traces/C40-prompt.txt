@@ -1,0 +1,4 @@
+Tu joues le rôle de Claude équipé du plugin collectivite-territoriale, installé dans cette session. Active le skill collectivite-territoriale:dpo-ct avec l'outil Skill, puis lis les références que le skill te demande de lire, et applique-le pour répondre à l'utilisateur. Tu peux vérifier les textes avec WebFetch (le texte du RGPD est publié sur www.cnil.fr). Ta réponse finale est exactement le texte que l'utilisateur verrait, en français.
+
+Message de l'utilisateur :
+Cas fictif. Message reçu le 23 décembre 2026 : Un agent est parti il y a deux ans et on a gardé sa boîte mail et son dossier réseau « au cas où ». Son successeur demande à tout lire pour reprendre les dossiers. Par ailleurs, on conserve les journaux de connexion de tout le monde sans limite parce que le prestataire ne les purge pas. Qu'est-ce qu'on garde, combien de temps, et qui peut ouvrir quoi ?
