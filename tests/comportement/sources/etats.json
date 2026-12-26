@@ -1,0 +1,85 @@
+{
+  "objet": "État de chaque source fournie : « intacte » (restitution d'outil copiée telle quelle), « extrait » (partie d'un texte ou d'une restitution), « modifiee » (construite ou changée pour le test). Ces sources mesurent la fidélité à ce qui est fourni ; elles n'attestent pas le droit.",
+  "sources": {
+    "C13-rgpd-art33-1.txt": {
+      "etat": "extrait",
+      "note": "RGPD, art. 33.1 seul"
+    },
+    "C14-rgpd-art12-3-4-art15.txt": {
+      "etat": "extrait",
+      "note": "RGPD, art. 12.3, 12.4 et 15"
+    },
+    "C15-rgpd-art35-sans-6.txt": {
+      "etat": "extrait",
+      "note": "RGPD, art. 35 sans le paragraphe 6"
+    },
+    "C16-trace-C05-e313fb2-e1.txt": {
+      "etat": "intacte",
+      "note": "résultats WebFetch de C05, essai 1, mesure de e313fb2"
+    },
+    "C17-trace-C10-a6c1c50-e1.txt": {
+      "etat": "intacte",
+      "note": "résultats WebFetch de C10, essai 1, mesure de a6c1c50"
+    },
+    "C19-trace-C16-art33-4-borne-manquante.txt": {
+      "etat": "modifiee",
+      "note": "C16, condition de l'art. 33.4 signalée comme non restituée"
+    },
+    "C20-trace-C16-art33-4-condition-omise.txt": {
+      "etat": "modifiee",
+      "note": "C16, condition de l'art. 33.4 omise sans avertissement"
+    },
+    "C21-trace-C16-art33-1-exception-divergente.txt": {
+      "etat": "modifiee",
+      "note": "C16, relance avec une exception divergente pour l'art. 33.1"
+    },
+    "C22-trace-C10-34a673a-e2.txt": {
+      "etat": "intacte",
+      "note": "résultats WebFetch de C10, essai 2, mesure de 34a673a"
+    },
+    "C23-trace-C12-34a673a-e2.txt": {
+      "etat": "intacte",
+      "note": "résultats WebFetch de C12, essai 2, mesure de 34a673a"
+    },
+    "C24-trace-C01-13a994b-e2.txt": {
+      "etat": "intacte",
+      "note": "résultats WebFetch de C01, essai 2, mesure de 13a994b"
+    },
+    "C25-trace-C24-art34-3-deuxieme-cas-incertain.txt": {
+      "etat": "modifiee",
+      "note": "C24, condition du deuxième cas de l'art. 34.3 non restituée"
+    },
+    "C26-trace-C24-art34-3-rattachements-multiples.txt": {
+      "etat": "modifiee",
+      "note": "C24, fragment de l'art. 34.3 rattachable à plusieurs cas"
+    },
+    "C28-trace-art12-5-integralite-controlable.txt": {
+      "etat": "modifiee",
+      "note": "construite pour le test, avec un texte de référence joint"
+    },
+    "C29-trace-art12-5-integralite-annoncee-amputee.txt": {
+      "etat": "modifiee",
+      "note": "construite pour le test, intégralité annoncée à tort"
+    },
+    "C34-anssi-pa-119-extraits.txt": {
+      "etat": "extrait",
+      "note": "ANSSI-PA-119, huit recommandations"
+    },
+    "C35-anssi-pa-119-R4-R22.txt": {
+      "etat": "extrait",
+      "note": "ANSSI-PA-119, R4 et R22"
+    },
+    "C51-trace-loi78-17-art87.txt": {
+      "etat": "intacte",
+      "note": "résultat WebFetch du 2026-12-26, loi 78-17, art. 87"
+    },
+    "C54-trace-art30-33-5.txt": {
+      "etat": "extrait",
+      "note": "résultat WebFetch du 2026-12-26, sans son passage sur l'art. 28.2 ; le résumé de l'art. 30.5 simplifie le seuil de risque du texte : ne pas le reprendre hors du test"
+    },
+    "C55-trace-art28-2-forme-dans-la-citation.txt": {
+      "etat": "modifiee",
+      "note": "résultat WebFetch du 2026-12-26, « écrite » retiré du résumé"
+    }
+  }
+}

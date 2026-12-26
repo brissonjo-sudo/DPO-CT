@@ -83,6 +83,11 @@ class ValidateRepoTests(unittest.TestCase):
         (self.root / "tests/comportement/sources/C17-trace-C10-a6c1c50-e1.txt").unlink()
         self.assertTrue(any("fichier source absent" in error for error in self.errors()))
 
+    def test_banque_etat_de_source_non_declare(self) -> None:
+        self.copier_banque()
+        self.edit("tests/comportement/sources/etats.json", '"C17-trace-C10-a6c1c50-e1.txt"', '"autre.txt"')
+        self.assertTrue(any("état de la source non déclaré" in error for error in self.errors()))
+
     def test_formule_reference_sans_reserve(self) -> None:
         """Régression CO3 : une référence voisine marquée ne couvre pas celle qui ne l'est pas."""
         self.edit("references/secteur-collectivites.md", "    > 14 (⚠️ non vérifié) ».", "    > 14 ».")

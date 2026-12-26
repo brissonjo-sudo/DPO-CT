@@ -2139,3 +2139,12 @@ Une entrée par cas, au format ci-dessous.
 - Précision : l'arrêt se fait **entre** les lots, jamais en cours de lot. Supersède la formule « arrêt à la première faute grave » de l'entrée
   précédente. Le total passe de 104 à 116 sessions.
 - Statut : non mesuré ; aucun essai lancé.
+
+### 2026-12-26 — contre-relecture de `f7ae606` : prévol et état des sources
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : la grille exigeait des empreintes et le modèle effectivement servi, mais le lanceur demandait un alias et ne contrôlait ni l'un ni
+  l'autre ; le prompt présentait comme intactes des restitutions extraites ou modifiées pour le test.
+- Action : manifeste et contrôle de fin dans le lanceur, testés avec un modèle absent, un modèle différent et une empreinte divergente ; état de
+  chaque source déclaré (grille révision 80). Skill inchangé.
+- Statut : non mesuré ; aucun essai lancé.

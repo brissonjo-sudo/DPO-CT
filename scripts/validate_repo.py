@@ -675,6 +675,10 @@ def validate_case_bank(validation: Validation, root: Path) -> None:
         validation.require(False, f"tests/comportement/cas.json illisible : {error}")
         return
     ids = [case.get("id") for case in cases]
+    try:
+        etats = json.loads(read_text(path.parent / "sources" / "etats.json")).get("sources", {})
+    except (OSError, ValueError):
+        etats = {}
     validation.require(len(ids) == len(set(ids)), "tests/comportement/cas.json : identifiant de cas en double")
     for case in cases:
         ident, sources = case.get("id"), case.get("sources")
@@ -684,6 +688,10 @@ def validate_case_bank(validation: Validation, root: Path) -> None:
             validation.require(
                 bool(fichier) and (root / fichier).is_file() and (root / fichier).stat().st_size > 0,
                 f"cas {ident} : fichier source absent ou vide « {fichier} »",
+            )
+            validation.require(
+                etats.get(Path(fichier).name, {}).get("etat") in {"intacte", "extrait", "modifiee"},
+                f"cas {ident} : état de la source non déclaré dans etats.json « {fichier} »",
             )
 
 

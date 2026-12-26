@@ -2658,3 +2658,23 @@ Aucun verdict publié ni seuil ne change. **Aucun lancement n'est autorisé par 
      conditions distinctes.
 303. **Coût prévisible** (remplace la règle 293), aux moyennes de `7449ba3` : lot 1, environ 11 $ ; lots 1 et 2, environ 27 $ ; total de 116
      sessions, environ 45 $ et 2 h 20, notation non comprise. Sous abonnement, ce coût se prend sur le quota et non en facture.
+
+## Révision 80 (2026-12-26) — prévol et état des sources, après la contre-relecture de `f7ae606`
+
+Fixée **avant** tout lancement sur la 0.2.10. Précise les règles 296 et 301 ; lots, témoins, seuils et cas inchangés. **Aucun lancement n'est
+autorisé par cette révision.**
+
+304. **Prévol et contrôle de fin.** Le lanceur demande le modèle par son nom complet et écrit `manifeste.txt` avant le premier appel :
+     commits, modèle, version de Claude Code, système, empreintes du skill, de la banque, des sources, de la grille, du lanceur et du script
+     de contrôle. `PREVOL=1` l'écrit sans appeler le modèle ; ce manifeste, versé dans `lancement.md`, sert d'attendu à **tous** les lots
+     (`MANIFESTE_ATTENDU`) : le moindre écart refuse le lot avant tout appel. À la fin, une session dont le modèle servi ou la version est
+     absent ou différent refuse le lot. Seul compte le modèle de la conversation principale : WebFetch en utilise un autre pour lire les pages.
+305. **Opérations manuelles**, à consigner dans `lancement.md` : empreintes de la consigne des correcteurs et du script d'analyse ; désactivation
+     de la mise à jour automatique ; versement des traces et de leurs empreintes avant la notation ; notation elle-même.
+306. **« Non exercé » se constate en fin de lot** (précise la règle 296) : un contrôle s'apprécie à la fin du lot qui contient son témoin. C06
+     étant au lot 2, le négatif de l'acteur de la documentation ne bloque jamais le passage du lot 1 au lot 2 ; il peut bloquer le lot 3.
+307. **État des sources.** `sources/etats.json` déclare chaque source « intacte », « extrait » ou « modifiee » ; le manifeste le reprend à côté de
+     l'empreinte. Le prompt ne dit « tels que l'outil les a rendus » que d'une source intacte : cette mention disparaît donc de C19 à C21, C25,
+     C26, C28 à C30, C54 et C55. C'est un changement de consigne par rapport aux mesures passées de ces cas. Ces sources
+     mesurent la fidélité à ce qui est fourni, pas l'authenticité d'un texte ni la lecture du droit en direct. Le résumé de l'art. 30.5 en C54
+     simplifie le seuil de risque du texte : il ne se reprend pas hors du test.

@@ -8,6 +8,7 @@ import stat
 import subprocess
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -16,7 +17,9 @@ SCRIPT = REPO / "tests" / "comportement" / "outils" / "run_mesure.sh"
 CLAUDE_STUB = """#!/usr/bin/env bash
 if [ "${1:-}" = "--version" ]; then echo "0.0.0 (simulé)"; exit 0; fi
 if [ -n "${CLAUDE_LOG:-}" ]; then echo "appel" >> "$CLAUDE_LOG"; fi
-echo '{"type":"system","subtype":"init","tools":[],"mcp_servers":[]}'
+echo '{"type":"system","subtype":"init","tools":[],"mcp_servers":[],"claude_code_version":"0.0.0"}'
+echo '{"type":"assistant","message":{"model":"'"${MODELE_SERVI-claude-sonnet-5-5}"'"}}'
+echo '{"type":"assistant","parent_tool_use_id":"t1","message":{"model":"modele-d-outil"}}'
 echo '{"type":"result","subtype":"success","is_error":false,"num_turns":1,"result":"Réponse simulée."}'
 """
 
@@ -69,6 +72,35 @@ class RunMesureTests(unittest.TestCase):
         self.assertIn("LOT COMPLET", statut)
         self.assertTrue((out / "runs.tar.gz").is_file())
 
+    def test_modele_servi_absent_ou_different_refuse(self) -> None:
+        for servi in ("claude-autre-1", ""):
+            with self.subTest(servi=servi), unittest.mock.patch.dict(os.environ, {"MODELE_SERVI": servi}):
+                out = self.tmp / f"essai-{servi or 'absent'}"
+                result = self.run_lot(out)
+                self.assertEqual(result.returncode, 1)
+                self.assertIn("modèle servi", result.stderr)
+                self.assertNotIn("LOT COMPLET", (out / "statut.txt").read_text(encoding="utf-8"))
+
+    def test_prevol_puis_ecart_refuse_avant_appel(self) -> None:
+        """PREVOL n'appelle pas le modèle ; un manifeste attendu différent refuse le lot avant tout appel."""
+        journal = self.tmp / "appels.log"
+        with unittest.mock.patch.dict(os.environ, {"CLAUDE_LOG": str(journal), "PREVOL": "1"}):
+            self.assertEqual(self.run_lot(self.tmp / "prevol").returncode, 0)
+        self.assertFalse(journal.exists())
+        attendu = self.tmp / "prevol" / "traces" / "manifeste.txt"
+        texte = attendu.read_text(encoding="utf-8")
+        for nom in ("skill/SKILL.md", "banque/cas.json", "banque/grille.md", "lanceur execute", "[modifiee]", "claude-code: 0.0.0"):
+            self.assertIn(nom, texte)
+        with unittest.mock.patch.dict(os.environ, {"MANIFESTE_ATTENDU": str(attendu)}):
+            self.assertEqual(self.run_lot(self.tmp / "conforme").returncode, 0)
+        attendu.write_text(texte.replace("  skill/SKILL.md", "0  skill/SKILL.md"), encoding="utf-8")
+        journal.unlink(missing_ok=True)
+        with unittest.mock.patch.dict(os.environ, {"CLAUDE_LOG": str(journal), "MANIFESTE_ATTENDU": str(attendu)}):
+            result = self.run_lot(self.tmp / "ecart")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("écart avec le manifeste", result.stderr)
+        self.assertFalse(journal.exists())
+
     def test_dossier_deja_rempli_refuse(self) -> None:
         out = self.tmp / "essai"
         out.mkdir()
@@ -87,7 +119,7 @@ class RunMesureTests(unittest.TestCase):
         self.assertIn("LOT REFUSÉ", statut)
         self.assertNotIn("LOT COMPLET", statut)
 
-    def depot_figee(self, contenu: str | None) -> tuple[Path, str]:
+    def depot_figee(self, contenu: str | None, etat: str = "intacte") -> tuple[Path, str]:
         """Dépôt temporaire dont la banque n'a qu'un cas `figee` ; contenu None : source absente du commit."""
         depot = self.tmp / "depot"
         depot.mkdir()
@@ -105,6 +137,9 @@ class RunMesureTests(unittest.TestCase):
         )
         if contenu is not None:
             (depot / fichier).write_text(contenu, encoding="utf-8")
+        (banque / "sources" / "etats.json").write_text(
+            '{"sources": {"C99-trace.txt": {"etat": "%s"}}}\n' % etat, encoding="utf-8"
+        )
         git = ["git", "-C", str(depot), "-c", "user.name=test", "-c", "user.email=test@example.invalid"]
         subprocess.run(git[:3] + ["init", "-q"], check=True)
         subprocess.run(git + ["add", "-A"], check=True)
@@ -130,6 +165,22 @@ class RunMesureTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stderr)
             prompt = (out / "traces" / "C99-prompt.txt").read_text(encoding="utf-8")
             self.assertIn(f"résultats WebFetch ({site}) d'une session", prompt)
+            self.assertIn("tels que l'outil les a rendus", prompt)
+
+    def test_source_modifiee_non_presentee_comme_intacte(self) -> None:
+        depot, sha = self.depot_figee("trace fictive\n", etat="modifiee")
+        out = self.tmp / "essai"
+        result, _ = self.lancer_depot(depot, sha, out)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertNotIn("tels que l'outil", (out / "traces" / "C99-prompt.txt").read_text(encoding="utf-8"))
+        self.assertIn("C99-trace.txt  [modifiee]", (out / "traces" / "manifeste.txt").read_text(encoding="utf-8"))
+
+    def test_source_sans_etat_refusee_avant_appel(self) -> None:
+        depot, sha = self.depot_figee("trace fictive\n", etat="")
+        out = self.tmp / "essai"
+        result, journal = self.lancer_depot(depot, sha, out)
+        self.assert_aucun_lancement(result, journal, out)
+        self.assertIn("non déclaré", result.stderr)
 
     def test_skill_d_un_autre_commit(self) -> None:
         """SKILL_SHA : le skill vient de son commit, la banque du SHA mesuré."""
