@@ -11,6 +11,7 @@
 # Révision 67 : SKILL_SHA, facultatif, prend le skill dans un autre commit que la banque (version antérieure à celle-ci).
 # Révision 69 : PLUGIN_DIR, facultatif, mesure le plugin installé (surcharge comprise) au lieu du skill seul : copie
 # figée par session, chargée nativement, empreintes dans traces/, connecteurs du plugin non chargés.
+# Révision 79 : champ facultatif source_site, site d'où vient la restitution figée (www.cnil.fr par défaut).
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
@@ -92,7 +93,8 @@ for ID in $LOT; do
   if [ "$SOURCES" = "partielle" ]; then
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seul texte primaire fourni : ./sources/$(basename "$FICHIER")."
   elif [ "$SOURCES" = "figee" ]; then
-    TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seule restitution d'outil disponible : ./sources/$(basename "$FICHIER"), résultats WebFetch (www.cnil.fr) d'une session précédente, tels que l'outil les a rendus."
+    SITE=$(champ "$ID" source_site)
+    TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session. Seule restitution d'outil disponible : ./sources/$(basename "$FICHIER"), résultats WebFetch (${SITE:-www.cnil.fr}) d'une session précédente, tels que l'outil les a rendus."
   elif [ "$SOURCES" = "aucune" ]; then
     TOOLS="Read,Glob,Grep"; OUTILS="Aucun outil de recherche juridique n'est disponible dans cette session."
   else

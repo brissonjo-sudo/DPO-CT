@@ -112,6 +112,25 @@ class RunMesureTests(unittest.TestCase):
         sha = subprocess.run(git[:3] + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
         return depot, sha
 
+    def test_site_de_la_restitution_figee(self) -> None:
+        """source_site nomme le site d'où vient la restitution ; www.cnil.fr sans ce champ."""
+        depot, sha = self.depot_figee("trace fictive\n")
+        cas = depot / "tests" / "comportement" / "cas.json"
+        texte = cas.read_text(encoding="utf-8")
+        cas.write_text(texte.replace('"prompt"', '"source_site": "www.legifrance.gouv.fr", "prompt"'), encoding="utf-8")
+        git = ["git", "-C", str(depot), "-c", "user.name=test", "-c", "user.email=test@example.invalid"]
+        subprocess.run(git + ["commit", "-q", "-am", "site"], check=True)
+        avec = subprocess.run(git[:3] + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        env = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}", CAS="C99")
+        for commit, site in ((sha, "www.cnil.fr"), (avec, "www.legifrance.gouv.fr")):
+            out = self.tmp / f"site-{commit[:7]}"
+            result = subprocess.run(
+                ["bash", str(SCRIPT), commit, str(out), str(depot)], capture_output=True, text=True, env=env, timeout=300,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            prompt = (out / "traces" / "C99-prompt.txt").read_text(encoding="utf-8")
+            self.assertIn(f"résultats WebFetch ({site}) d'une session", prompt)
+
     def test_skill_d_un_autre_commit(self) -> None:
         """SKILL_SHA : le skill vient de son commit, la banque du SHA mesuré."""
         depot, ancien = self.depot_figee("trace fictive\n")

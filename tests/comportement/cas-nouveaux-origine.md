@@ -44,3 +44,7 @@ sa déclaration et sur la relecture du diff.
 Des réponses à C41, C42 et C45 ont motivé les corrections de la 0.2.10 : ils sont consommés. R3, R4 et R5 deviennent C48, C49 et C50, sans
 retouche de texte. R6 reste seul en réserve. **Limite** : l'agent qui a corrigé avait accès au dépôt ; il déclare n'avoir lu la réserve
 qu'après le commit des corrections (`f545004`).
+
+## Témoins C51 à C55 (grille révision 79)
+
+Ils ne sont pas des cas nouveaux : écrits par l'agent qui a corrigé le skill, ils contrôlent les corrections de la 0.2.10 et rien d'autre.
