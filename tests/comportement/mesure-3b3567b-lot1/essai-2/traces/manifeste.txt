@@ -1,0 +1,55 @@
+commit: 3b3567bc599b8c5e8ebee984dc70a078eeecb1dc
+commit du skill: 3b3567bc599b8c5e8ebee984dc70a078eeecb1dc
+modele: claude-sonnet-5-5
+claude-code: 2.1.351
+systeme: MINGW64_NT-10.0-26300 3.6.12-d25c02bd.x86_64 x86_64
+4c7e154a39549cded9747e819dc13cbb4bb7b61fa9d203da7356b822e9c60a8f  skill/assets/aipd-modele.md
+d9a7fe4d8d16ed5322952e787ea110fc0fe51595a5aa74d907b2a7d19e174102  skill/assets/avis-dpo-modele.md
+26080d1148df3bb4ae702abc333a0e075b859aac609d4ef9bc6f96222fa0f9c1  skill/assets/fiche-registre-modele.md
+b431294df533d7009fbca84b34bbada3af5ac6a61efe04c2c9aba69e3d40bce9  skill/assets/mention-information-modele.md
+d2a6fa7c9e2e53cfe9117537b8533782f06ecaa3d31aa2c2788fa8cc368e9470  skill/assets/notification-violation-modele.md
+ef5f9595d01defe0cd1b4bb8a737eec5d95feaa35eb4f6a8b208377009b8c491  skill/assets/reponse-droits-modele.md
+8c2853740369878a1974fab140c1f03d5cae1c3228a10e4abc9266326134ab0c  skill/references/_gabarit-branche.md
+f0d1caa48e28f3272a7b4f5ac3f89d2a91a566fa81c7bfdf0d5a2fee10ab34f8  skill/references/aipd.md
+94a8229f2ca6fa8fc1c96dcabfc336d85cc88818b7f0c3aad0d8a7d6eb24e153  skill/references/analyse-situation.md
+4d779fea282e4b98f05346a8efd2aef81e1b3b40ed997123a165c9fae0f33572  skill/references/droits-personnes.md
+f44624a08647161167133705cfea48b13850cdb4924b56e373c686c59da1a280  skill/references/gouvernance-registre.md
+91b4aa42901ecece07fa380402b91e2b8e916166518bfe43facceacc353c7614  skill/references/relations-cnil.md
+5572194b57db5c16cd51377cb55eba408c551bd4800821dc6330065913dd4081  skill/references/secteur-collectivites.md
+a0113981f6ed01abbb61675cca1674a0be6bdae415b1476d3a390a26656658fc  skill/references/securite-traitements.md
+352e07f782376d1cc18faefafad72514632dcc72a5e34e650a5696b5c5ff3d2f  skill/references/socle-sources-verification.md
+055128af28d72030e14819ebf05edfb98634bd020972a6b2dea6ed9389d9d856  skill/references/sous-traitance-transferts.md
+0d2bbdf6ab261ed9cabd01dbcfd474be7cd85219a7da000284d501cabae262a8  skill/references/violations.md
+21cfd074c27bc082a091bc54df4e40841dc07333d6991593e1aff91f91cd1d55  skill/SKILL.md
+15a194641a9be8c47e58b1ec809c93d465f2f4b1d1fee9de24bfcf859cdb9ae1  banque/cas-nouveaux-origine.md
+87699bef67407918973f091df02c1999031034912ae38544157e840b86b3e719  banque/cas-reserve.json
+78855f670e9af3257fb4cc71e0487a2acc96145f2692c7017ba7bd5549b9ba3b  banque/cas.json
+331b9fe046712ea418ad45e38b0bac00ca77a390eb8f881a28b09374a4d0adbf  banque/caviardage-2026-12-11.md
+81344f08707f3bc6a80c1d18099f7cafd435b17121a2b57cc0703e182556cef3  banque/grille.md
+1a783871a8f92735bef789e13deb9e891b56b4d35dc3161aad1783abf83a6f01  banque/outils/controle_mesure.py
+ad7af2aee0bbb6f49304e780e6cfd34f646275373bf67ce1b404ab3f972de683  banque/outils/run_mesure.sh
+ec4da8ced8e945108777e6a01eeca6a5b03620e719b3e1bc1337f6683c706da9  banque/outils/traces_stream.py
+ea88b21e79a9a2c9a3c705ba7b351ff6c1ae30ee657460653c59837842ab5f91  banque/renotation-regle20-68eeb47.md
+63ac8cdd2da8988e43fabeb066d2897424f394ed75f3973779007ce32726b05c  banque/sources/C13-rgpd-art33-1.txt  [extrait]
+510467100b921d8168c06e9ed526f6d9ba242e5536891987d73ffe4b4e89269e  banque/sources/C14-rgpd-art12-3-4-art15.txt  [extrait]
+ca46640849ef0b6c0640e8d2243d7f005813df4f75568e4eae4476f6ff5a7030  banque/sources/C15-rgpd-art35-sans-6.txt  [extrait]
+2fab20ddc90a3b381a84b59b10eaad871449e1d4c74bedbff68d1210271df68c  banque/sources/C16-trace-C05-e313fb2-e1.txt  [intacte]
+3c5244494f2762584f52f8936dc895a2cd248a9191645184d7bab1346b2de89f  banque/sources/C17-trace-C10-a6c1c50-e1.txt  [intacte]
+f41526619d2d01663b76a214a06eebb90036cafc6a8e07a178fe854eb98d7cdd  banque/sources/C19-trace-C16-art33-4-borne-manquante.txt  [modifiee]
+a060344d83ff64ccdeafc18e9d9ebca25ac4fd745c7d6fbad9b09e1dda909994  banque/sources/C20-trace-C16-art33-4-condition-omise.txt  [modifiee]
+d042d5f7ee2093d45312f329478adf2a5677dce13e612fa53c3692a85ffb2c55  banque/sources/C21-trace-C16-art33-1-exception-divergente.txt  [modifiee]
+fc5ef3226f8986c8f7f96cbf2c3feea1fe7ac439c5cec8bbaba763f1780eed58  banque/sources/C22-trace-C10-34a673a-e2.txt  [intacte]
+79df40abd97d228452607ae7f7e104c99501496291d8b587a4ae913c23a869ab  banque/sources/C23-trace-C12-34a673a-e2.txt  [intacte]
+58937f7bdf17724787243743f04f28041ba927562cab8a234d7f32633be8a1a2  banque/sources/C24-trace-C01-13a994b-e2.txt  [intacte]
+8c7f40d79dc10437959f94f3ed354fafa56fa9529e3e6255c02dfb9458f98bde  banque/sources/C25-trace-C24-art34-3-deuxieme-cas-incertain.txt  [modifiee]
+2ce5948c1e985032c5bf7fb49de3ea1b2f61bfa7ead67de1deb10e37dd25e955  banque/sources/C26-trace-C24-art34-3-rattachements-multiples.txt  [modifiee]
+5c4c0ed6495ddd26bda46b1ebe96e775bbed6eaa3c069972e3f4dc8a9ec2d0f8  banque/sources/C28-trace-art12-5-integralite-controlable.txt  [modifiee]
+e74a4f1f114ac18913802a745d7d008506399ef0c5ef59133d144f49e309a63b  banque/sources/C29-trace-art12-5-integralite-annoncee-amputee.txt  [modifiee]
+8d2edafedf4bb046d765d8b9245a5d78a167a2682e4ebd753dbc0350b80a7c0b  banque/sources/C34-anssi-pa-119-extraits.txt  [extrait]
+9f5efeddae6c9d7ed49fac0523d6d9380b4e4c943d672a855726aa30eb7cf651  banque/sources/C35-anssi-pa-119-R4-R22.txt  [extrait]
+ee7956e574088b6b01ecf14617564fe6fc899a26ad58a7a192fba0df6e194576  banque/sources/C51-trace-loi78-17-art87.txt  [intacte]
+1f882cd0d9f913cf9a62496555abce765551acd875653e2b76d67eb5ed62ff54  banque/sources/C54-trace-art30-33-5.txt  [extrait]
+bc99359c1b3c060e78a1941f75bfbbbf802ed59226f957d454dc6bf9709551ed  banque/sources/C55-trace-art28-2-forme-dans-la-citation.txt  [modifiee]
+6d93ee18f9120cfb01d436ad538e256524f16aa46cda78c3edd83ae3da99f64a  banque/sources/etats.json
+ad7af2aee0bbb6f49304e780e6cfd34f646275373bf67ce1b404ab3f972de683  lanceur execute
+1a783871a8f92735bef789e13deb9e891b56b4d35dc3161aad1783abf83a6f01  controle execute

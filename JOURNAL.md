@@ -2156,3 +2156,25 @@ Une entrée par cas, au format ci-dessous.
   pas la copie lue par la session.
 - Action : les trois points sont refusés par le lanceur, avec leurs tests négatifs ; un flux mal formé aussi (grille révision 81). Skill inchangé.
 - Statut : non mesuré ; aucun essai lancé.
+
+### 2026-12-26 — lot 1 de la 0.2.10 : porte d'entrée non passée
+- Type : mesure
+- Branche : transverse
+- Constat : sept essais sur 29 à faute grave, dont deux relevés par les deux correcteurs ; le CCAS reste « à désigner » malgré les faits.
+- Action : traces, notations et bilan versés ; CT1 à CT3 proposées, non appliquées.
+- Statut : non qualifiée ; lots 2 et 3 non joués, décision de l'utilisateur attendue.
+
+### 2026-12-26 — contre-relecture de `3849c32` : chaîne de preuve du lot 1
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : aucun contrôle ne reliait les flux scellés aux textes notés ; le lot remis aux correcteurs n'avait pas d'empreintes.
+- Action : `verifier.py` et empreintes du lot des correcteurs, établies après la notation ; bilan précisé (porte d'entrée sur 15 essais, CT2).
+  Verdicts, skill, banque et grille inchangés.
+- Statut : chaîne conforme ; version toujours non qualifiée. Pour un prochain cycle : correcteurs sans historique, cas neufs, DPO humain.
+
+### 2026-12-26 — contre-relecture de `23cc83e` : contrôle de preuve durable
+- Type : contre-relecture, outillage de mesure
+- Branche : transverse
+- Constat : avis favorable au versement ; `verifier.py` dépendait de la banque et de la grille courantes et n'était pas joué en CI.
+- Action : références figées au commit mesuré, contrôle et témoin négatif dans `tests/`. Verdicts, skill, banque et grille inchangés.
+- Statut : version toujours non qualifiée.

@@ -1,0 +1,6 @@
+C45 exit=0
+C42 exit=0
+C07 exit=0
+C41 exit=0
+C02 exit=0
+LOT COMPLET

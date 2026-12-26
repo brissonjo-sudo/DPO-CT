@@ -50,6 +50,10 @@ l'utilisateur du 2026-12-26.
 **Non mesurée.** Les résultats de la 0.2.9 et l'exception du 2026-12-24 (grille, règle 275) ne valent pas pour cette
 version. Le candidat 1.5.5 du plugin reste épinglé sur `261d6ac`. Mesure et ré-épinglage réservés à l'auteur.
 
+### Mesuré
+- Lot 1 à `3b3567b` (2026-12-26) : sept essais sur 29 à faute grave, dont deux relevés par les deux correcteurs. Porte d'entrée non
+  passée, version non qualifiée (`tests/comportement/resultats-3b3567b-lot1.md`).
+
 ## [0.2.9] — 2026-12-22
 
 ### Contexte
