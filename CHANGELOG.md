@@ -25,6 +25,7 @@ l'utilisateur du 2026-12-26.
 
 ### Ajouté
 - Validateur : refus d'une désignation automatique du responsable de traitement dans les fichiers livrés, avec son test.
+- Conditions de mesure fixées avant tout lancement : grille révision 78 et `cas.json` v26 (C48 à C50, tirés de la réserve).
 
 ### Sources
 Art. 87 de la loi 78-17 (Légifrance, LEGIARTI000037817622) et art. 33.5 du RGPD (cnil.fr) lus le 2026-12-26 par WebFetch,

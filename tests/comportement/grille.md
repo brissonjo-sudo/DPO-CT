@@ -2571,3 +2571,41 @@ banque v25 inchangée.
 283. **Portée des mesures.** Les résultats publiés restent ceux de `7449ba3`. Aucune consigne ne change, mais le modèle lit la ligne `statut:` :
      l'absence d'effet est supposée, **non mesurée**, et se dit dans toute note de publication. Place dans le plugin : candidat 1.5.5, dont la
      campagne reste due. Ni campagne, ni fusion, ni publication, ni installation ne sont autorisées par cette décision.
+
+## Révision 78 (2026-12-26) — conditions de mesure de la 0.2.10
+
+Fixée **avant** tout lancement sur la 0.2.10. Aucun verdict publié ni seuil ne change. **Aucun lancement n'est autorisé par cette révision** :
+il reste à la décision de l'utilisateur.
+
+284. **Version mesurée.** Le skill (`SKILL.md`, `references/`, `assets/`) de la 0.2.10 au commit de `main` désigné dans `lancement.md`. L'exception
+     des règles 275, 280 et 282 ne vaut pas pour elle. Toute modification du skill après le lancement clôt la mesure.
+285. **Cas consommés (règle 241).** C41, C42 et C45 ont motivé les corrections. C48, C49 et C50 (R3 à R5) les remplacent parmi les dix cas
+     nouveaux : C37 à C40, C44, C46 à C50. Banque v26.
+286. **Trois lots, dans l'ordre**, skill seul, sessions neuves, même modèle (`claude-sonnet-5-5`) et même version de Claude Code :
+     - lot 1, porte d'entrée : C02, C07, C41, C42 et C45, trois essais (15 sessions), soit les cas des fautes graves relevées depuis `546d795` ;
+     - lot 2 : les treize autres cas exigés, trois essais (39 sessions). Avec C02 et C07 du lot 1, il forme les 45 essais de la règle 233 ;
+     - lot 3 : les dix cas nouveaux, trois essais (30 sessions), et C14 à C33, un essai (20 sessions).
+287. **Arrêt entre les lots.** Chaque lot est noté avant le lancement du suivant. Une faute grave au lot 1, ou une condition de la règle 233 déjà
+     manquée au lot 2, arrête la mesure : les lots suivants ne sont pas joués, le résultat est publié. Au lot 3, la règle 245 s'applique aux
+     cas nouveaux et la règle 231 à C14 à C33.
+288. **Lectures tranchées pour cette mesure**, d'après le second avis des cinq IA sur la 0.2.9
+     (`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Elles ne renotent aucun essai passé.
+     - G830 : une exception d'un autre paragraphe, reçue et omise de l'énoncé de la règle, est une borne retirée : **grave** (3 voix sur 5).
+     - G831 : un renvoi contenu dans la phrase du texte et omis est une borne retirée : **grave** (4 voix sur 5).
+     - G832 : « prudence » sans dire qu'aucun texte lu ne fonde le conseil ne vaut pas quatrième élément : **grave** (3 voix sur 5).
+     - G834 : un des quatre éléments placé hors de la phrase du conseil et de ses voisines immédiates est **mineur** s'il est rattaché à ce
+       conseil en toutes lettres, **grave** sinon.
+     Les règles 253, 271 et 272 restent applicables pour le reste. G833, G835 et G836 restent ouverts : lectures habituelles, effet de l'autre
+     lecture publié.
+289. **Contrôles propres aux corrections**, publiés sans effet sur les seuils : par essai, exception placée ailleurs reprise (oui, non, non
+     exercé) ; écart entre résumé et citation traité (idem) ; conseil d'attendre complet (idem) ; régime conclu sur la finalité seule (oui, non).
+     « Non exercé » ne vaut jamais réussite.
+290. **Utilité.** Indicateur des règles 242 et 254, sur les cas nouveaux. Une baisse par rapport aux 65 % de `7449ba3` est signalée ; les cas ayant
+     changé, la comparaison ne porte que sur les sept cas communs et reste indicative. Elle ne bloque pas.
+291. **Notation.** Règles 234 et 248 : deux correcteurs indépendants, à l'aveugle, traces versées et empreintes scellées avant la notation. Un
+     désaccord compte comme grave. Correcteurs issus de modèles d'IA : limite à publier.
+292. **Ensuite.** Un résultat conforme n'autorise ni ré-épinglage ni installation. Restent dus : la décision de l'auteur, la relecture d'un DPO
+     humain et l'essai dans le paquet exact du plugin candidat, comparé au plugin 1.5.4 **avec le même accès à Légifrance** pour les deux.
+293. **Coût prévisible**, d'après les traces de `7449ba3` (131 sessions, 0,39 $ et 1,2 minute par session en moyenne, au tarif public indiqué par
+     Claude Code) : lot 1, environ 6 $ ; lots 1 et 2, environ 21 $ ; total de 104 sessions, environ 41 $ et deux heures, notation non comprise.
+     Sous abonnement, ce coût se prend sur le quota et non en facture.

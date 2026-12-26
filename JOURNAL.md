@@ -2120,3 +2120,11 @@ Une entrée par cas, au format ci-dessous.
   exigeant ; la carte ne donne toujours pas le contenu des critères de l'art. 87.
 - Risque : plus de prudence peut encore réduire l'utilité, déjà en recul ; à surveiller dans la prochaine mesure.
 - Statut : non mesurée ; mesure, relecture d'un DPO humain et ré-épinglage à la main de l'auteur.
+
+### 2026-12-26 — conditions de mesure de la 0.2.10 fixées
+- Type : préparation de mesure
+- Branche : transverse
+- Décision : trois lots successifs avec arrêt à la première faute grave, au lieu d'une campagne d'un bloc (grille révision 78). Le premier lot
+  rejoue les cas des fautes déjà vues : s'il échoue, le reste n'est pas dépensé.
+- Choix : les doutes G830 à G832 sont tranchés dans le sens sévère, selon la majorité des cinq avis, pour cette mesure seulement.
+- Statut : aucun essai lancé ; lancement à la décision de l'utilisateur.
