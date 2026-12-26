@@ -2098,3 +2098,15 @@ Une entrée par cas, au format ci-dessous.
 - Inchangé : ré-épinglage dans le plugin, mesure, publication et installation restent réservés à l'auteur ; relecture d'un DPO humain attendue ;
   0.2.9 non qualifiée.
 - Statut : la PR 12 se fusionne par un commit de fusion, pour garder le commit `261d6ac` épinglé par le candidat 1.5.5 du plugin.
+
+### 2026-12-26 — second avis des cinq IA sur la version finale de la 0.2.9
+- Type : relecture consultative
+- Branche : transverse
+- Contexte (anonymisé) : dossier de douze questions soumis à cinq modèles d'IA, à la demande de l'utilisateur, sur la copie `261d6ac`.
+- Résultat : quatre avis défavorables à l'installation en l'état, un favorable sous conditions ; les cinq demandent CS1 et la révision de la
+  priorité citation / résumé avant l'installation, puis de nouveaux essais.
+- Constat : trois défauts signalés se retrouvent dans la copie (modèle de registre, tableau des violations, STOP RÉGIME) ; le fond de droit
+  des deux derniers reste à vérifier à la source officielle.
+- Leçon : dater l'état des décisions dans un dossier de relecture ; celui-ci présentait comme envisagée une exception déjà accordée.
+- Statut : skill inchangé, exception en vigueur ; corriger ou maintenir l'exception est une décision de l'auteur. Détail :
+  `docs/relecture-dpo/synthese-version-finale-2026-12-26.md`.

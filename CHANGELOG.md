@@ -147,6 +147,12 @@ ré-épinglage réservés à l'auteur.
 ### Gouvernance
 - Fusion dans `main` permise après avis favorable explicite de Codex sur le dernier commit (décision du 2026-12-26,
   `AGENTS.md`). Ré-épinglage, mesure, publication et installation restent réservés à l'auteur.
+- Les mentions « fusion réservée à l'auteur » écrites avant cette date, ici et dans les entrées antérieures, sont
+  historiques.
+
+### Relecture
+- Second avis de cinq modèles d'IA sur la copie `261d6ac` : quatre défavorables à l'installation en l'état, un
+  favorable sous conditions (`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Skill inchangé.
 
 ## [0.2.8] — 2026-12-22
 
