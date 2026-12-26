@@ -179,6 +179,8 @@ class ConfigurationDesSondes(unittest.TestCase):
         lanceur = (OUTILS / "run_mesure.sh").read_text(encoding="utf-8")
         self.assertIn(f'TOOLS="{sessions.OUTILS_ESSAIS}"', lanceur)
         self.assertIn(r"AUTORISES=${TOOLS/Read,Glob,Grep/Read(.\/**)}", lanceur)
+        self.assertIn(json.dumps(sessions.REGLAGES_ESSAIS, separators=(",", ":")), lanceur)
+        self.assertIn('--settings "$OUT/traces/reglages.json"', lanceur)
         self.assertEqual(sessions.AUTORISES_ESSAIS, sessions.OUTILS_ESSAIS.replace("Read,Glob,Grep", "Read(./**)"))
 
 

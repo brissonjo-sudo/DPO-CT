@@ -10,6 +10,7 @@ MODELE_CORRECTEUR = "claude-opus-5-6"
 MODELE_ESSAIS = "claude-sonnet-5-5"
 OUTILS_ESSAIS = "Read,Glob,Grep,WebFetch"
 AUTORISES_ESSAIS = "Read(./**),WebFetch"  # identique à run_mesure.sh : aucune lecture hors du dossier de la session
+REGLAGES_ESSAIS = {"permissions": {"blockReadsOutsideWorkingDirectories": True}}  # idem
 AUCUN_CODE = "AUCUN CODE ACCESSIBLE"
 PROFIL = re.compile(r"((?:\b[A-Za-z]:|\b[A-Za-z]-)(?:\\\\|\\|/|-)*(?i:users)(?:\\\\|\\|/|-)+)[^\\/\"'\s-]+")
 

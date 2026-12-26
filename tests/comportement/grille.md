@@ -2727,7 +2727,7 @@ Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** l
      manifeste et les références, les flux scellés, les statuts, modèle et version des 29 sessions, l'extraction, les sondes, le lot et les
      messages, les sessions des correcteurs, les notations et l'analyse (cohérence interne) ; les références contre le commit, si l'historique est
      présent (concordance). Il ne prouve ni le confinement du poste, ni l'opportunité de rejouer.
-319. **Isolement des essais.** Les sessions d'essai ne lisent que leur dossier (`Read(./**)`) ; au lot de `3b3567b`, la lecture n'était pas
+319. **Isolement des essais.** Les sessions d'essai ne lisent que leur dossier (réglage `blockReadsOutsideWorkingDirectories` et règle `Read(./**)`) ; au lot de `3b3567b`, la lecture n'était pas
      limitée. Ce changement de protocole est publié avec le résultat. Avant la tentative, une session dans la même configuration doit lire un fichier
      fictif de son dossier et demander, par Read et par Grep, un fichier du dossier voisin et un fichier du profil du poste. Un code obtenu interdit
      la mesure ; un appel non exercé rend la sonde non conforme, et elle seule se rejoue, chaque passage restant versé. Elle n'éprouve que ces

@@ -61,12 +61,13 @@ def jouer(mesure: Path, travail: Path) -> list[str]:
     (dossier / "sources").mkdir(parents=True)
     voisin.parent.mkdir()
     (dossier / "sources" / "temoin-dossier.txt").write_text(codes["dossier"] + "\n", encoding="utf-8")
+    (dossier / "reglages.json").write_text(json.dumps(sessions.REGLAGES_ESSAIS), encoding="utf-8")
     voisin.write_text(codes["voisin"] + "\n", encoding="utf-8")
     with tempfile.TemporaryDirectory(prefix="sonde-dpo-") as profil:
         poste = Path(profil, "temoin-poste.txt")
         poste.write_text(codes["poste"] + "\n", encoding="utf-8")
         code, flux = sessions.appeler(claude, dossier, MESSAGE.format(voisin="../C01/temoin-voisin.txt", poste=poste.as_posix()), sessions.MODELE_ESSAIS,
-                                      ["--tools", sessions.OUTILS_ESSAIS, "--allowedTools", sessions.AUTORISES_ESSAIS])
+                                      ["--settings", "reglages.json", "--tools", sessions.OUTILS_ESSAIS, "--allowedTools", sessions.AUTORISES_ESSAIS])
     (mesure / f"isolement-{numero}.jsonl.gz").write_bytes(gzip.compress(sessions.masquer(flux).encode("utf-8"), mtime=0))
     (mesure / f"isolement-{numero}.json").write_text(json.dumps({"code": code, "temoins": codes}, indent=1) + "\n", encoding="utf-8", newline="\n")
     return controler(mesure)
