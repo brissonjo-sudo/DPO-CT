@@ -1009,3 +1009,7 @@ Lot 1 de la 0.2.10 à `3b3567b` (2026-12-26, qui supersède « non mesurée » p
 deux correcteurs (C42 e1, C25 e2) ; CCAS laissé « à désigner » en C54. **Porte d'entrée non passée, version non qualifiée**, lots 2 et 3 non joués.
 CT1 à CT3 proposées, non appliquées ; aucune correction ni mesure sans décision de l'utilisateur. Plugin en 0.2.3
 (`tests/comportement/resultats-3b3567b-lot1.md`).
+
+v0.2.11 (2026-12-26, qui supersède pour la version courante) : CT1 à CT3 appliquées sur décision de l'utilisateur (« Corriger et rejouer une
+fois »). **Non mesurée.** Le même lot de 29 essais est rejoué une seule fois (grille révision 82) ; en cas d'échec, arrêt et décision de
+l'utilisateur. Lots 2 et 3, ré-épinglage et installation non autorisés. Plugin en 0.2.3.

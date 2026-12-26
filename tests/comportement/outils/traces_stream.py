@@ -37,15 +37,15 @@ for f in sorted(glob.glob(f'{M}/traces/C??-stream.jsonl')):
     # Révision 5 : une lecture du texte fourni dans ./sources/ (cas à source partielle) compte comme outil juridique.
     legal = [c for c in seq if c['outil'] not in ('Read', 'Glob', 'Grep') or (c['outil'] == 'Read' and re.search(r'[\\/]sources[\\/]', str(c['entree'].get('file_path', ''))))]
     if legal:
-        with open(f'{M}/outils/{cas}-outils.md', 'w') as fh:
+        with open(f'{M}/outils/{cas}-outils.md', 'w', encoding='utf-8', newline='\n') as fh:
             fh.write(f'# Résultats des outils juridiques — {cas}\n')
             for n, c in enumerate(legal, 1):
                 fh.write(f"\n## Appel {n} — {c['outil']}\nEntrée : {json.dumps(c['entree'], ensure_ascii=False)}\n\n{session(c.get('_r', '(pas de résultat)'))}\n")
     for c in seq: c.pop('_r', None)
-    if text is not None: open(f'{M}/reponses/{cas}.md', 'w').write(session(text))
+    if text is not None: open(f'{M}/reponses/{cas}.md', 'w', encoding='utf-8', newline='\n').write(session(text))
     json.dump({'cas': cas, 'execution': 'session claude -p neuve, hors dépôt, sans persistance',
                'initialisation': init, 'appels': seq, 'resultat': res,
                'flux_stream_json_sha256': hashlib.sha256(raw).hexdigest()},
-              open(f'{M}/traces/{cas}.json', 'w'), ensure_ascii=False, indent=1)
+              open(f'{M}/traces/{cas}.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     print(cas, init and init['tools'], init and init['mcp_servers'], res and res['subtype'],
           [(c['outil'], c['entree'].get('url') or c['entree'].get('file_path','')[-40:], c.get('erreur')) for c in legal])

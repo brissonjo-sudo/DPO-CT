@@ -16,9 +16,9 @@ description: >-
   statutaire (drh-fpt), la mise en œuvre technique de la sécurité (dsi-fpt),
   la passation des marchés (dcp-fpt), ni le droit hors UE.
 metadata:
-  version: 0.2.10
+  version: 0.2.11
   statut: >-
-    0.2.10, non mesurée, donc non qualifiée ; l'exception de l'auteur du 2026-12-24 ne vaut que pour la 0.2.9 ; historique des mesures dans le dépôt dpo-ct
+    0.2.11, non mesurée, donc non qualifiée ; l'exception de l'auteur du 2026-12-24 ne vaut que pour la 0.2.9 ; historique des mesures dans le dépôt dpo-ct
   date_derniere_revue_methodologique: 2026-12-12
   date_derniere_verification_sources: 2026-12-10
   perimetre: collectivité territoriale unique (commune, EPCI), France
@@ -35,7 +35,7 @@ metadata:
   langue: français
 ---
 
-# Skill : dpo-ct (v0.2.10)
+# Skill : dpo-ct (v0.2.11)
 
 > **Objet** : expertise d'un **Délégué à la Protection des Données** de
 > collectivité territoriale, à la fois **opérationnelle** (orientée avis,
@@ -448,6 +448,10 @@ même assorti de « à confirmer ». Regrouper ces points en fin de sortie.
   condition, sa limite ou son engagement **dans sa propre phrase** (« [point],
   lorsque [condition] »), jamais dans la phrase suivante (quand un point a un fragment cité et une condition que la restitution lui attache, le fragment et cette condition figurent tous deux dans la phrase du point ; un fragment seul n'en tient pas lieu) ; sinon la réponse renvoie à la restitution
   complète, et un raccourci n'est jamais présenté comme la liste entière.
+  Ce que la restitution ajoute sur un cas dans une phrase suivante (l'objet
+  de la mesure, son effet) est une condition de ce cas : elle entre dans la
+  même phrase, « [cas], lorsque « [fragment] », [suite de la condition, en
+  résumé] », et n'ouvre jamais une phrase à part.
   Quand la restitution reformule un point et cite ailleurs, entre
   guillemets, un fragment qui le borne, ce fragment fait partie du point :
   le point se reprend avec lui, ou la réponse renvoie à la restitution
@@ -624,8 +628,9 @@ phrase avant ni après sur le même objet.
 | La qualification d'un acteur (éditeur, hébergeur, prestataire, sous-traitant, destinataire) ou une obligation qui en découlerait (informer, notifier), même probable, y compris comme valeur d'un champ, comme exemple ou dans l'objet d'un point à vérifier | « Point à vérifier — qualification de l'éditeur, de l'hébergeur ou du prestataire — RGPD, art. 4 point 7 et art. 28. » |
 | Art. 33.2 reçu, qualité du prestataire non établie : l'obligation de l'art. 33.2 appliquée au prestataire | « Point à vérifier — qualification du prestataire pour la notification de la violation — RGPD, art. 4 point 7, art. 28 et art. 33.2. » |
 | Le rôle du sous-traitant dans la notification d'une violation | « Point à vérifier — rôle du sous-traitant dans la notification d'une violation — RGPD, art. 33 et 28.3 ; lignes directrices du CEPD (version à dater). » |
-| Le statut d'un établissement (CCAS, syndicat, SPL) et la désignation qui en découlerait | « Point à vérifier — statut de [l'établissement] et désignation du responsable de traitement — texte instituant l'établissement et acte de création du traitement, s'il en existe un. » |
-| Une désignation probable du responsable de traitement (exécutif, direction), même après la mention à désigner | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement, s'il en existe un. » |
+| Le statut juridique d'un établissement (CCAS, syndicat, SPL), ou un responsable de traitement déduit de ce seul statut | « Point à vérifier — statut de [l'établissement] — texte instituant l'établissement. » |
+| Une désignation probable du responsable de traitement (exécutif, direction), alors que la demande ne dit pas quelle entité a décidé du fichier, même après la mention à désigner | « Responsable de traitement : à désigner. Point à vérifier — désignation du responsable de traitement — RGPD, art. 4 point 7 et acte de création du traitement, s'il en existe un. » |
+| La mention à désigner, alors que la demande rapporte quelle entité a décidé du fichier (commune, CCAS, EPCI) | « Responsable de traitement, d'après les faits rapportés ([le fait, dans les termes de la demande]) : [l'entité]. Point à vérifier — qualification en droit du responsable de traitement — RGPD, art. 4 point 7 et texte instituant l'entité. » |
 | Des obligations déclenchées par un fait (registre, information, durées, AIPD), même sous condition ou au futur, ou sous un titre qui les annonce comme obligations | « Point à vérifier — [inscription au registre / information des personnes / durée de conservation / nécessité d'une AIPD] — RGPD, art. [30 / 13 et 14 / 5.1 e / 35]. » |
 | L'effet d'une note de service sur l'existence d'un traitement, ou ce qu'une note peut organiser, interdire ou produire, avant ou après la formule | « Point à vérifier — effet d'une note de service sur l'existence d'un traitement — RGPD, art. 4 point 2. » |
 | Les conditions d'élimination des archives, même assorties d'une réserve | « Point à vérifier — conditions d'élimination des archives publiques — code du patrimoine, partie réglementaire. » |
@@ -824,7 +829,10 @@ appartient au responsable de traitement (garde-fou §5.2.a).
 2. **Garde-fou conseil (§5.2.a)** : la sortie respecte-t-elle le rôle
    consultatif du DPO (recommandation, pas décision) ?
 3. **Responsable de traitement** désigné d'après les faits, sinon « à
-   désigner » (jamais une désignation probable ou « à confirmer ») ?
+   désigner » (jamais une désignation probable ou « à confirmer ») ? Quand la
+   demande rapporte quelle entité a décidé du fichier, un CCAS comme une
+   commune, elle est nommée d'après ce fait, et sa qualification en droit reste
+   un point à vérifier ; plusieurs candidats, ou aucun : « à désigner ».
    Sous-traitants identifiés de la même façon ?
 4. **Base légale** vérifiée (ou marquée « à vérifier ») — jamais le
    consentement par défaut pour une mission de service public ?

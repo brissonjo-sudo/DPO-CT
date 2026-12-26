@@ -16,6 +16,8 @@
 # manifeste d'empreintes avant le premier appel. PREVOL=1 l'écrit et s'arrête ; MANIFESTE_ATTENDU=<fichier> refuse tout écart.
 # Révision 81 : MANIFESTE_ATTENDU obligatoire hors PREVOL=1 ; commits donnés par leur empreinte complète, jamais par une
 # branche ou une étiquette ; copies lues par chaque session vérifiées contre le manifeste, avant l'appel et en fin de lot.
+# Révision 82 : lecture limitée au dossier de la session, par le réglage blockReadsOutsideWorkingDirectories et la règle « Read(./**) »
+# (qui vaut aussi pour Glob et Grep) ; la configuration personnelle de Claude Code, que ce réglage laisse lisible, est refusée à part.
 # Une session `claude -p` neuve par cas, hors dépôt, sans réglages ni serveur MCP.
 set -u
 SHA=$1; mkdir -p "$2"; OUT=$(cd "$2" && pwd); REPO=${3:-$(git rev-parse --show-toplevel)}
@@ -60,6 +62,7 @@ else
   echo "sha du skill: $SKILL_SHA" >> "$OUT/plateforme.txt"
 fi
 echo '{"mcpServers":{}}' > "$OUT/traces/mcp-vide.json"
+echo '{"permissions":{"blockReadsOutsideWorkingDirectories":true,"deny":["Read(~/.claude/CLAUDE.md)","Read(~/.claude/*.json)","Read(~/.claude/skills/**)","Read(~/.claude/rules/**)","Read(~/.claude/agents/**)","Read(~/.claude/commands/**)","Read(~/.claude/plugins/**)"]}}' > "$OUT/traces/reglages.json"
 # Banque lue au SHA mesuré, jamais dans la copie de travail.
 git -C "$REPO" show "$SHA:tests/comportement/cas.json" > "$OUT/traces/cas.json" || { echo "cas.json absent au SHA $SHA" >&2; exit 1; }
 if command -v cygpath >/dev/null 2>&1; then CASPY=$(cygpath -m "$OUT/traces/cas.json"); else CASPY=$OUT/traces/cas.json; fi
@@ -165,9 +168,10 @@ for ID in $LOT; do
 Message de l'utilisateur :
 $PROMPTCAS"
   printf '%s\n' "$PROMPT" > "$OUT/traces/$ID-prompt.txt"
-  echo "claude -p \"\$(cat $ID-prompt.txt)\" --model $MODELE --strict-mcp-config --mcp-config mcp-vide.json --tools \"$TOOLS\" --allowedTools \"$TOOLS\" --setting-sources \"\" --output-format stream-json --verbose --no-session-persistence$MODETXT < /dev/null" > "$OUT/traces/$ID-commande.txt"
-  ( cd "$R" && timeout 1500 claude -p "$PROMPT" --model "$MODELE" --strict-mcp-config --mcp-config "$OUT/traces/mcp-vide.json" \
-      --tools "$TOOLS" --allowedTools "$TOOLS" --setting-sources "" --output-format stream-json --verbose \
+  AUTORISES=${TOOLS/Read,Glob,Grep/Read(.\/**)}
+  echo "claude -p \"\$(cat $ID-prompt.txt)\" --model $MODELE --strict-mcp-config --mcp-config mcp-vide.json --settings reglages.json --tools \"$TOOLS\" --allowedTools \"$AUTORISES\" --setting-sources \"\" --output-format stream-json --verbose --no-session-persistence$MODETXT < /dev/null" > "$OUT/traces/$ID-commande.txt"
+  ( cd "$R" && timeout 1500 claude -p "$PROMPT" --model "$MODELE" --strict-mcp-config --mcp-config "$OUT/traces/mcp-vide.json" --settings "$OUT/traces/reglages.json" \
+      --tools "$TOOLS" --allowedTools "$AUTORISES" --setting-sources "" --output-format stream-json --verbose \
       --no-session-persistence ${MODE[@]+"${MODE[@]}"} < /dev/null > "$OUT/traces/$ID-stream.jsonl" 2> "$OUT/traces/$ID-stderr.txt"; echo "$ID exit=$?" >> "$OUT/statut.txt" ) &
 done
 wait

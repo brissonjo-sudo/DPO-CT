@@ -126,8 +126,13 @@ retouches de forme non mesurées, sans publication ni installation
 `docs/note-plugin-0.2.9.md`).
 
 La **0.2.10** corrige les défauts relevés par un second avis de cinq modèles d'IA
-(`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Elle n'est **pas
-mesurée** : ni les résultats de la 0.2.9, ni l'exception ne valent pour elle.
+(`docs/relecture-dpo/synthese-version-finale-2026-12-26.md`). Son premier lot
+d'essais a échoué : elle n'est **pas qualifiée**
+(`tests/comportement/resultats-3b3567b-lot1.md`).
+
+La **0.2.11** corrige les trois défauts de ce lot. Elle n'est **pas mesurée** :
+ni les résultats des versions précédentes, ni l'exception de la 0.2.9 ne valent
+pour elle. Le même lot sera rejoué une seule fois (grille révision 82).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

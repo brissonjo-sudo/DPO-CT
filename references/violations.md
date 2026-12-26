@@ -126,7 +126,8 @@ recommande (garde-fou §5.2.a du `SKILL.md`).
   aucun qualificatif de son identité ou de son habilitation dans les faits
   établis.
 - **Responsable de traitement** concerné : commune, CCAS, EPCI, État (état
-  civil, élections) ?
+  civil, élections) ? Entité qui a décidé du fichier rapportée par la demande :
+  la nommer d'après ce fait (`SKILL.md` §5.3, contre-exemples).
   > Sortie sans texte reçu : « Point à vérifier — responsable de traitement concerné — RGPD, art. 4 point 7 et art. 26. » Formule de statut d'un établissement (CCAS, etc.) : seulement si la demande nomme l'établissement.
 - **Régime** : la finalité du traitement est-elle pénale ? Question de fait
   seule ; ce qui rattache à un régime reste un point à vérifier. Régime de notification en titre III : loi 78-17, art. 102 (§5.8) (STOP
@@ -197,8 +198,9 @@ T0 :
 
   **Texte reçu** : l'art. 34.1 ne se restitue **jamais seul**. La phrase qui le
   donne renvoie aux cas de l'art. 34.3, restitués juste après, chacun avec sa
-  condition. Si l'art. 34.3 n'est pas reçu, l'art. 34.1 reste un point à
-  vérifier.
+  condition entière **dans une seule phrase**, même si la restitution la donne
+  en deux (la mesure, puis son objet ou son effet). Si l'art. 34.3 n'est pas
+  reçu, l'art. 34.1 reste un point à vérifier.
 - **Étapes de décision** : **deux étapes séparées**, « Notifier ou non
   l'autorité de contrôle », puis « Communiquer ou non aux personnes ». Dans
   chacune, l'alternative est entre faire et ne pas faire, jamais entre

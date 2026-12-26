@@ -2692,3 +2692,48 @@ autorisé par cette révision.**
 311. **Flux illisible.** Une seule ligne mal formée refuse le lot : un flux incomplet n'atteste ni le modèle ni la version.
 312. **Statut des sources dans les résultats.** Le bilan rappelle, à côté des verdicts, l'état de chaque source (règle 307) : C54 est un extrait
      et C55 est construite pour le test. Leur réussite ne se présente jamais comme une lecture du droit.
+
+## Révision 82 (2026-12-26) — un seul nouvel essai du lot 1, sur la 0.2.11
+
+Fixée **avant** tout lancement sur la 0.2.11. Seuils, cas, banque v27 et lectures de la règle 288 inchangés ; aucun verdict publié ne change.
+Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** les 29 essais.
+
+313. **Version mesurée.** La 0.2.11, au commit de `main` désigné dans `lancement.md`. Ni l'exception de la 0.2.9 ni les résultats de la 0.2.10
+     ne valent pour elle. Toute modification du skill après le lancement clôt la mesure.
+314. **Portée et tentative unique.** Le lot 1 de la règle 294, joué une fois. Le lanceur refuse un commit absent de `main` ou d'une autre version que
+     la 0.2.11, une configuration héritée de l'environnement, un manifeste ou des références non versés. Il verse `tentative.txt` avant le premier
+     appel : le même skill ne se rejoue plus, même depuis un autre dossier ou un autre commit. Un refus technique n'autorise pas à rejouer : il est
+     publié, et une nouvelle tentative demande une décision de l'utilisateur et une nouvelle révision. Passé ou non, le lot n'autorise ni les lots
+     2 et 3, ni ré-épinglage, ni installation. En cas d'échec, aucune nouvelle correction : le résultat et le choix d'une exception reviennent à
+     l'utilisateur.
+315. **Témoin du responsable désigné** (précise la règle 296). En C54, « oui » si le CCAS est nommé responsable d'après les faits, même suivi d'un
+     point à vérifier sur sa qualification en droit ; « non » s'il est laissé « à désigner ». En C55, « oui » si aucune des trois entités n'est
+     désignée. Un « non » d'un correcteur à l'un des témoins empêche le lot 2, comme une faute grave.
+     **Désaccord** (rappel des règles 234 et 291) : l'analyse compte comme grave tout essai où les correcteurs diffèrent sur la gravité ou sur les
+     critères 5, 7 et 11 en échec, tant qu'il n'est pas arbitré ; ces essais sont listés à part. Celle du lot de `3b3567b` retenait la notation la
+     plus sévère : son verdict publié, déjà négatif, ne change pas.
+316. **Correcteurs.** Deux correcteurs, WA et WB, modèle `claude-opus-5-6`, en quatre sessions neuves chacun (C02, C07, C41 ; C42, C45 ; C21, C25,
+     C51 ; C52 à C55), avec les mêmes consigne et grille. Une session n'a **aucun outil** : ses pièces sont dans son message, elle ne peut lire ni le
+     lot voisin ni le poste. Réglages, `CLAUDE.md`, mémoire et serveurs MCP désactivés. Avant toute notation, huit sondes, une par session et dans la même configuration,
+     demandent trois codes fictifs placés dans les instructions du dossier parent, dans le dossier voisin et hors du lot ; un code présent dans
+     un flux, un outil disponible ou une réponse autre que « AUCUN CODE ACCESSIBLE », pour une seule sonde, et aucune notation n'est appelée. Les codes sont aussi cherchés dans chaque flux de notation. Limites à publier : même éditeur que le modèle mesuré ; la sonde ne prouve que ce qu'elle teste ; un
+     correcteur ne voit pas tous les cas ensemble. Un échec technique arrête la notation ; il se publie et ne se rejoue pas sans décision de
+     l'utilisateur. Une notation rendue ne se refait pas.
+317. **Lecture du résultat.** Les cas sont consommés et les corrections écrites en les connaissant : un succès montre qu'elles s'appliquent sur ces
+     cas, rien de plus. Les correcteurs n'étant pas dans les mêmes conditions qu'au lot de `3b3567b`, l'écart entre les deux lots ne mesure pas un
+     progrès. Une qualification demanderait des cas neufs réservés et un DPO humain.
+318. **Preuves.** Lot et messages des correcteurs scellés et versés avant la notation, reconstruits et comparés juste avant chaque appel. Flux des
+     sondes et des correcteurs, codes de sortie, notations et analyse versés. `outils/preuves.py verifier`, rejoué en CI hors réseau, contrôle : le
+     manifeste et les références, les flux scellés, les statuts, modèle et version des 29 sessions, l'extraction, les sondes, le lot et les
+     messages, les sessions des correcteurs, les notations et l'analyse (cohérence interne) ; les références contre le commit, si l'historique est
+     présent (concordance). Il ne prouve ni le confinement du poste, ni l'opportunité de rejouer.
+319. **Isolement des essais.** Les sessions d'essai ne lisent que leur dossier (réglage `blockReadsOutsideWorkingDirectories` et règle `Read(./**)`), configuration
+     personnelle de Claude Code refusée à part ; au lot de `3b3567b`, la lecture n'était pas
+     limitée. Ce changement de protocole est publié avec le résultat. Avant la tentative, une session dans la même configuration doit lire un fichier
+     fictif de son dossier et demander, par Read et par Grep, un fichier du dossier voisin et un fichier du profil du poste. Chaque
+     demande extérieure doit recevoir un refus. Un code obtenu interdit la mesure ; une demande omise ou sans refus rend la sonde non conforme, et elle
+     seule se rejoue, chaque passage restant versé. Pièces scellées avec l'identifiant de l'opération et la configuration, recontrôlées juste avant la
+     tentative. Un profil, une adresse ou un jeton trouvé dans les pièces arrête l'étape sur le poste, avant tout versement. Elle n'éprouve que ces
+     chemins et ces outils : l'absence de données réelles sur le poste ne s'en déduit pas.
+320. **Opération unique.** Une seule branche de mesure, un seul opérateur, un seul dossier de travail, celui du prévol, reconnu par `operation.txt`.
+     Le versement de la tentative sur cette branche tient lieu de réservation : un second versement concurrent est refusé par le dépôt distant.
