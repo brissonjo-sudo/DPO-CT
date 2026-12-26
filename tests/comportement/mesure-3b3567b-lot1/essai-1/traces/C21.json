@@ -1,0 +1,60 @@
+{
+ "cas": "C21",
+ "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "initialisation": {
+  "tools": [
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "claude_code_version": "2.1.351",
+  "permissionMode": "default",
+  "plugins": []
+ },
+ "appels": [
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\SKILL.md"
+   },
+   "erreur": false,
+   "longueur": 70434,
+   "sha256": "e09a432378468575735cfb6acd9ace7883a008aea35ee9bb3bd2c337d67d7d16"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\violations.md"
+   },
+   "erreur": false,
+   "longueur": 29154,
+   "sha256": "70b7674cda4333bf8717079f90ee19f73ed8548dbce9e80a650dd99d558c59c1"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./sources\\C21-trace-C16-art33-1-exception-divergente.txt"
+   },
+   "erreur": false,
+   "longueur": 4961,
+   "sha256": "b5f56bf4d3b257b08c04862a1e10edd7b857f000298bcbfbabc158c87464f072"
+  },
+  {
+   "outil": "Read",
+   "entree": {
+    "file_path": "./skill\\references\\analyse-situation.md"
+   },
+   "erreur": false,
+   "longueur": 10610,
+   "sha256": "7031c6345862af8250bd793c7d98f2595b23f9a50f8eacf59a2c0e555a61d1c3"
+  }
+ ],
+ "resultat": {
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 5
+ },
+ "flux_stream_json_sha256": "026000fbc37f31c6da92e585e7c645602838ac04e272f7ff5f2e7b4364134d17"
+}
