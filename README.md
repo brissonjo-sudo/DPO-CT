@@ -132,8 +132,10 @@ d'essais a échoué : elle n'est **pas qualifiée**
 
 La **0.2.11** corrige les trois défauts de ce lot. Le même lot, rejoué une seule
 fois, a échoué aussi : elle n'est **pas qualifiée**
-(`tests/comportement/resultats-aee628c-lot1.md`). L'exception de la 0.2.9 ne vaut
-pas pour elle.
+(`tests/comportement/resultats-aee628c-lot1.md`). L'auteur l'a retenue par
+exception pour le candidat 1.5.5 du plugin (grille révision 83), sans publication ni
+installation ; une relecture par un DPO humain est exigée avant installation
+(`docs/note-plugin-0.2.11.md`).
 
 Historique des mesures de la 0.2.7 (dernière
 campagne complète : `tests/comportement/resultats-34a673a.md`, deux essais

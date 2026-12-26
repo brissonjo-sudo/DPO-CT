@@ -1018,3 +1018,8 @@ Lot 1 de la 0.2.11 à `aee628c` (2026-12-26, qui supersède « Non mesurée » p
 deux correcteurs ; les trois corrections s'appliquent sur leurs cas, C42 échoue aux trois essais. **Porte d'entrée non passée, version non qualifiée.**
 Arrêt prévu : aucune nouvelle correction ni mesure ; le choix d'une exception revient à l'utilisateur. Plugin en 0.2.3
 (`tests/comportement/resultats-aee628c-lot1.md`).
+
+Décision de l'utilisateur (2026-12-26, grille révision 83, qui supersède le paragraphe précédent sur les suites) : la 0.2.11 est retenue **par
+exception**, pour la seule copie de `aee628c`, et remplace la 0.2.9 dans le candidat 1.5.5 (`docs/note-plugin-0.2.11.md`). Elle reste non qualifiée ;
+Codex est défavorable à cette exception. Ne pas modifier `SKILL.md`, `references/` ni `assets/` sans accord de l'utilisateur. Relecture d'un DPO humain
+exigée avant installation ; mesure, publication et installation réservées à l'auteur. Plugin publié en 0.2.3.

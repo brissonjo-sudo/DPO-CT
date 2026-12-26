@@ -2746,3 +2746,19 @@ Les huit sessions sont complètes. Rien n'est rejoué ni corrigé dans les notat
 321. **Renvoi dans une cellule.** Un renvoi « (voir …) » en fin de cellule n'est pas une partie de sa valeur ; la règle vaut pour toutes les cellules
      des deux correcteurs. L'analyse ainsi rectifiée est versée dans la mesure (`notation/analyse.py`). Cette règle est écrite et versée sans avoir
      calculé de résultat ni lu les notations, hors cette cellule. Le bilan publie aussi l'effet de la lecture contraire : la cellule comptée « non ».
+
+## Révision 83 (2026-12-26) — 0.2.11 retenue par exception par l'utilisateur
+
+Décision de l'utilisateur du 2026-12-26 (« Prendre la 0.2.11, par exception »), **prise au vu** du bilan de `aee628c` et après avoir été informé que
+la contre-relecture de `1478c7c` est défavorable à l'installation et à une exception. Aucun verdict, seuil ni témoin n'est modifié ; banque v27
+inchangée.
+
+322. **Portée.** L'exception vaut pour la copie de `SKILL.md`, `references/` et `assets/` au commit `aee628c`, et pour elle seule ; toute
+     modification la fait tomber. Elle couvre les sept essais à faute grave du bilan (C41 e2, C42 e1 à e3, C51 e2, C52 e1, C53 e2) et les deux
+     témoins démentis (E+ en C54, G- en C53 e2), qui restent comptés comme tels. Aucune faute grave nouvelle n'est couverte. La 0.2.11 reste
+     **non qualifiée** : toute note d'installation ou de publication le dit. Pour le candidat 1.5.5, elle remplace l'exception des règles 275,
+     280 et 282, qui ne portait que sur la 0.2.9.
+323. **Effet.** Elle autorise le ré-épinglage de cette copie dans le candidat 1.5.5. Elle n'autorise ni mesure, ni publication, ni installation.
+     La relecture d'un DPO humain est exigée **avant installation**. La 0.2.11 n'a jamais été essayée dans le plugin : les résultats de la 0.2.9
+     en copie du plugin ne lui sont pas transférés. La ligne `statut:` de la copie, écrite avant l'essai, dit encore « non mesurée » ; elle est
+     laissée telle que mesurée.

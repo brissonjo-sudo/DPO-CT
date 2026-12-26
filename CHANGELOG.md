@@ -29,6 +29,7 @@ d'entrée non passée, **version non qualifiée** (`tests/comportement/resultats
 
 ### Mesure
 - Règle 321 (renvoi « (voir …) » hors de la valeur d'une cellule), versée après la notation et avant le calcul du résultat.
+- Grille révision 83 : 0.2.11 retenue par exception par l'utilisateur pour la seule copie de `aee628c` ; note `docs/note-plugin-0.2.11.md`.
 - `preuves.py` : sceau identique sous Windows et Linux ; analyse rectifiée d'une mesure admise seulement si
   le contrôleur la désigne par son empreinte ; toute autre est refusée sans être exécutée, et aucun module voisin n'est importé.
 

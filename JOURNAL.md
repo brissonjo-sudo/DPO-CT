@@ -2197,3 +2197,10 @@ Une entrée par cas, au format ci-dessous.
   élément du conseil d'attendre, borne reçue hors de la phrase, énoncé sans texte reçu. CT1 à CT3 s'appliquent sur leurs cas.
 - Action : arrêt prévu, aucune correction. Règle 321 (renvoi dans une cellule) versée avant le calcul.
 - Statut : non qualifiée ; exception ou non, décision de l'utilisateur.
+
+### 2026-12-26 — 0.2.11 retenue par exception pour le candidat 1.5.5
+- Type : décision de l'utilisateur
+- Branche : transverse
+- Constat : porte d'entrée non passée à `aee628c` ; contre-relecture défavorable à une exception, portée à l'utilisateur avant sa décision.
+- Action : grille révision 83 (règles 322 et 323), `docs/note-plugin-0.2.11.md` ; ré-épinglage préparé sur la copie exacte de `aee628c`.
+- Statut : non qualifiée ; DPO humain exigé avant installation ; ni mesure, ni publication, ni installation autorisées.
