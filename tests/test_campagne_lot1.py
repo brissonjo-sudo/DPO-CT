@@ -88,7 +88,8 @@ class CampagneLot1(unittest.TestCase):
     def jouer_jusqu_aux_traces(self):
         for nom in ("prevol", "essais", "traces"):
             self.reussir(nom)
-            self.verser()
+            if nom != "essais":  # la tentative se verse elle-même
+                self.verser()
 
     def test_campagne_complete_et_refus(self):
         self.refuser("MODELE est défini", "prevol", MODELE="autre")
