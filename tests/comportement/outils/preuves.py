@@ -211,7 +211,7 @@ def verifier_essais(mesure: Path, banque: Path, travail: Path) -> list[str]:
     if valeurs.get("modele") != sessions.MODELE_ESSAIS:
         erreurs.append("modèle du manifeste différent")
     for flux in sorted(travail.glob("essai-*/traces/*-stream.jsonl")):
-        r = subprocess.run([sys.executable, "-X", "utf8", str(banque / "outils" / "controle_mesure.py"), "session", str(flux), sessions.MODELE_ESSAIS,
+        r = subprocess.run([sys.executable, "-I", "-X", "utf8", str(banque / "outils" / "controle_mesure.py"), "session", str(flux), sessions.MODELE_ESSAIS,
                             valeurs.get("claude-code", "")], capture_output=True, text=True, encoding="utf-8")
         if r.returncode:
             erreurs.append(f"session non conforme : {flux.relative_to(travail).as_posix()} ({r.stderr.strip()})")
@@ -281,7 +281,8 @@ def verifier_correcteurs(mesure: Path, banque: Path) -> list[str]:
     script = analyse_admise(mesure, banque)
     if script is None:
         return erreurs + ["analyse versée avec la mesure inconnue du contrôleur, non exécutée"]
-    analyse = subprocess.run([sys.executable, "-X", "utf8", str(script),
+    # Mode isolé (-I) : aucun module déposé à côté du script n'est importé.
+    analyse = subprocess.run([sys.executable, "-I", "-X", "utf8", str(script),
                               *(str(notation / f"notation-{c}.md") for c in CORRECTEURS)], capture_output=True, text=True, encoding="utf-8")
     if analyse.returncode or analyse.stdout != lire(notation / "analyse-sortie.txt"):
         erreurs.append("analyse différente")

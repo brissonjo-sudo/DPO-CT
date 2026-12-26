@@ -30,7 +30,7 @@ d'entrée non passée, **version non qualifiée** (`tests/comportement/resultats
 ### Mesure
 - Règle 321 (renvoi « (voir …) » hors de la valeur d'une cellule), versée après la notation et avant le calcul du résultat.
 - `preuves.py` : sceau identique sous Windows et Linux ; analyse rectifiée d'une mesure admise seulement si
-  le contrôleur la désigne par son empreinte ; toute autre est refusée sans être exécutée.
+  le contrôleur la désigne par son empreinte ; toute autre est refusée sans être exécutée, et aucun module voisin n'est importé.
 
 ## [0.2.10] — 2026-12-26
 

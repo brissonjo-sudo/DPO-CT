@@ -299,8 +299,14 @@ class PreuvesVersees(unittest.TestCase):
             banque = preuves.extraire_references(mesure, Path(temporaire, "references"))
             self.assertEqual(preuves.verifier_correcteurs(mesure, banque), [])
             trace = Path(temporaire, "executee")
+            intrus = f"open({str(trace)!r}, 'w').close()\n"
+            module = mesure / "notation" / "re.py"
+            module.write_text(intrus, encoding="utf-8")
+            self.assertEqual(preuves.verifier_correcteurs(mesure, banque), [], "analyse admise altérée par un module voisin")
+            self.assertFalse(trace.exists(), "module voisin de l'analyse admise importé")
+            module.unlink()
             (mesure / "notation" / "analyse.py").write_text(
-                f"import pathlib, sys\npathlib.Path({str(trace)!r}).touch()\n"
+                f"import pathlib, sys\n{intrus}"
                 "sys.stdout.write(pathlib.Path(__file__).with_name('analyse-sortie.txt').read_text(encoding='utf-8'))\n", encoding="utf-8")
             self.assertEqual(preuves.verifier_correcteurs(mesure, banque),
                              ["analyse versée avec la mesure inconnue du contrôleur, non exécutée"])
