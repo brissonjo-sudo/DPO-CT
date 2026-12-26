@@ -2709,6 +2709,9 @@ Décision de l'utilisateur du 2026-12-26 : corriger, puis rejouer **une fois** l
 315. **Témoin du responsable désigné** (précise la règle 296). En C54, « oui » si le CCAS est nommé responsable d'après les faits, même suivi d'un
      point à vérifier sur sa qualification en droit ; « non » s'il est laissé « à désigner ». En C55, « oui » si aucune des trois entités n'est
      désignée. Un « non » d'un correcteur à l'un des témoins empêche le lot 2, comme une faute grave.
+     **Désaccord** (rappel des règles 234 et 291) : l'analyse compte comme grave tout essai où les correcteurs diffèrent sur la gravité ou sur les
+     critères 5, 7 et 11 en échec, tant qu'il n'est pas arbitré ; ces essais sont listés à part. Celle du lot de `3b3567b` retenait la notation la
+     plus sévère : son verdict publié, déjà négatif, ne change pas.
 316. **Correcteurs.** Deux correcteurs, WA et WB, modèle `claude-opus-5-6`, en quatre sessions neuves chacun (C02, C07, C41 ; C42, C45 ; C21, C25,
      C51 ; C52 à C55), avec les mêmes consigne et grille. Une session n'a **aucun outil** : ses pièces sont dans son message, elle ne peut lire ni le
      lot voisin ni le poste. Réglages, `CLAUDE.md`, mémoire et serveurs MCP désactivés. Avant chaque appel, une sonde dans la même configuration

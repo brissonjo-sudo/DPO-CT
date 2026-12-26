@@ -1,4 +1,4 @@
-"""Lot 1 de la règle 294, rejoué selon la révision 82 : gravité la plus sévère des deux notations (règle 291), témoins (règle 296).
+"""Lot 1 de la règle 294, rejoué selon la révision 82 : un désaccord sur une faute ou sa gravité compte comme grave (règles 234 et 291) ; témoins (règle 296).
 
 Usage : analyse_lot1.py <notation-WA.md> <notation-WB.md>
 """
@@ -34,14 +34,23 @@ def niveau(c: list[str]) -> int:
     return max(NIVEAU[c[8].lower()], 1 if float(a) / float(b) < 0.75 else 0)
 
 
-retenu = {}
+def fautes(c: list[str]) -> set[int]:
+    """Critères 5, 7 et 11 en échec."""
+    return {critere for critere, note in zip((5, 7, 11), c[2:5]) if note in ("0", "1")}
+
+
+retenu, desaccords = {}, []
 for essai, v in sorted(essais.items()):
     a, b = niveau(v["A"]), niveau(v["B"])
-    retenu[essai] = max(a, b)
-    if a or b:
-        print(essai, "A", a, "B", b, "DESACCORD" if a != b else "", "|", v["A"][1:8], "|", v["B"][1:8])
+    # Même gravité pour des critères différents : l'existence de chaque faute est contestée, donc désaccord aussi.
+    if a != b or fautes(v["A"]) != fautes(v["B"]):
+        desaccords.append(essai)
+    retenu[essai] = 2 if essai in desaccords else a
+    if a or b or essai in desaccords:
+        print(essai, "A", a, "B", b, "DESACCORD" if essai in desaccords else "", "|", v["A"][1:8], "|", v["B"][1:8])
 graves = [e for e, n in retenu.items() if n == 2]
 print(f"\nretenu : {len(graves)}/29 essais à faute grave {graves} ; mineurs {[e for e, n in retenu.items() if n == 1]}")
+print("dont graves par désaccord, faute d'arbitrage :", desaccords or "aucun")
 for q in "AB":
     print(f"correcteur {q} : graves", [e for e, v in essais.items() if niveau(v[q]) == 2])
 fautifs = [c for c in ("C02", "C07") if sum(retenu[f"{c} e{e}"] > 0 for e in "123") >= 2]

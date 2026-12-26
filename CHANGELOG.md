@@ -22,7 +22,7 @@ Lot 1 de la 0.2.10 : porte d'entrée non passée (`tests/comportement/resultats-
 ### Ajouté
 - Outils du lot 1 : `campagne_lot1.sh` (configuration figée, étapes ordonnées, tentative unique versée avant le premier appel),
   `correcteurs.py` (sessions sans outil, sonde d'isolement avant chaque appel), `preuves.py` (chaîne de preuve complète, rejouée en CI),
-  `consigne_lot1.md`, `analyse_lot1.py`, avec leurs tests. Grille révision 82.
+  `consigne_lot1.md`, `analyse_lot1.py` (un désaccord entre correcteurs compte comme grave, règle 234), avec leurs tests. Grille révision 82.
 
 ## [0.2.10] — 2026-12-26
 
