@@ -1,34 +1,34 @@
-# Résultats des outils juridiques — C41
+# RÃ©sultats des outils juridiques â€” C41
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1", "prompt": "Restitue mot pour mot l'article 4 point 1 (définition de « données à caractère personnel ») et le point 2 (« traitement »), avec la numérotation."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1", "prompt": "Restitue mot pour mot l'article 4 point 1 (dÃ©finition de Â« donnÃ©es Ã  caractÃ¨re personnel Â») et le point 2 (Â« traitement Â»), avec la numÃ©rotation."}
 
-Je ne peux pas restituer ces deux points mot pour mot, car chaque citation extraite du document est limitée à 125 caractères. Voici les passages essentiels, le reste étant reformulé.
+Je ne peux pas restituer ces deux points mot pour mot, car chaque citation extraite du document est limitÃ©e Ã  125 caractÃ¨res. Voici les passages essentiels, le reste Ã©tant reformulÃ©.
 
-**1. « données à caractère personnel »** : « toute information se rapportant à une personne physique identifiée ou identifiable ». Est considérée comme identifiable une personne qu'on peut reconnaître, directement ou indirectement, à partir d'un repère comme un nom, un numéro ou un identifiant en ligne.
+**1. Â« donnÃ©es Ã  caractÃ¨re personnel Â»** : Â« toute information se rapportant Ã  une personne physique identifiÃ©e ou identifiable Â». Est considÃ©rÃ©e comme identifiable une personne qu'on peut reconnaÃ®tre, directement ou indirectement, Ã  partir d'un repÃ¨re comme un nom, un numÃ©ro ou un identifiant en ligne.
 
-**2. « traitement »** : « toute opération ou tout ensemble d'opérations effectuées ou non à l'aide de procédés automatisés ». La notion couvre toute action appliquée à ces données, automatisée ou non, comme la collecte, l'enregistrement, la conservation, la consultation ou l'effacement.
+**2. Â« traitement Â»** : Â« toute opÃ©ration ou tout ensemble d'opÃ©rations effectuÃ©es ou non Ã  l'aide de procÃ©dÃ©s automatisÃ©s Â». La notion couvre toute action appliquÃ©e Ã  ces donnÃ©es, automatisÃ©e ou non, comme la collecte, l'enregistrement, la conservation, la consultation ou l'effacement.
 
-Le texte intégral figure sur la page de la CNIL, et je peux vous transmettre d'autres extraits si vous le souhaitez.
+Le texte intÃ©gral figure sur la page de la CNIL, et je peux vous transmettre d'autres extraits si vous le souhaitez.
 
-## Appel 2 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4", "prompt": "Restitue mot pour mot l'article 30 (paragraphes 1 à 5, avec numérotation), l'article 35 paragraphes 1 et 3 mot pour mot, et dis si l'article 13 paragraphe 1 est présent mot pour mot."}
+## Appel 2 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4", "prompt": "Restitue mot pour mot l'article 30 (paragraphes 1 Ã  5, avec numÃ©rotation), l'article 35 paragraphes 1 et 3 mot pour mot, et dis si l'article 13 paragraphe 1 est prÃ©sent mot pour mot."}
 
-Je ne peux pas restituer ces passages mot pour mot en entier : la limite de 125 caractères par citation l'interdit. Voici donc une synthèse fidèle, avec de courts extraits entre guillemets.
+Je ne peux pas restituer ces passages mot pour mot en entier : la limite de 125 caractÃ¨res par citation l'interdit. Voici donc une synthÃ¨se fidÃ¨le, avec de courts extraits entre guillemets.
 
-**Article 30 (Registre des activités de traitement)**
+**Article 30 (Registre des activitÃ©s de traitement)**
 
-1. Le responsable du traitement (et, le cas échéant, son représentant) tient un registre de ses activités de traitement. Il y indique notamment les coordonnées des acteurs, les finalités, les catégories de personnes et de données, les destinataires, les transferts hors UE, les délais d'effacement et les mesures de sécurité, ces deux derniers points « dans la mesure du possible ». Extrait : « Chaque responsable du traitement et, le cas échéant, le représentant du responsable du traitement tiennent un registre ».
-2. Le sous-traitant (et, le cas échéant, son représentant) tient un registre des catégories de traitements effectués pour le compte de chaque responsable, avec leurs coordonnées, les transferts éventuels et, dans la mesure du possible, les mesures de sécurité.
-3. Ces registres se présentent par écrit, y compris sous forme électronique.
-4. Ils sont mis à la disposition de l'autorité de contrôle sur demande.
-5. Les obligations des paragraphes 1 et 2 ne s'appliquent pas aux structures de moins de 250 salariés, sauf si le traitement présente un risque pour les personnes, n'est pas occasionnel, ou porte sur des données sensibles ou judiciaires. Extrait : « ne s'appliquent pas à une entreprise ou à une organisation comptant moins de 250 employés ».
+1. Le responsable du traitement (et, le cas Ã©chÃ©ant, son reprÃ©sentant) tient un registre de ses activitÃ©s de traitement. Il y indique notamment les coordonnÃ©es des acteurs, les finalitÃ©s, les catÃ©gories de personnes et de donnÃ©es, les destinataires, les transferts hors UE, les dÃ©lais d'effacement et les mesures de sÃ©curitÃ©, ces deux derniers points Â« dans la mesure du possible Â». Extrait : Â« Chaque responsable du traitement et, le cas Ã©chÃ©ant, le reprÃ©sentant du responsable du traitement tiennent un registre Â».
+2. Le sous-traitant (et, le cas Ã©chÃ©ant, son reprÃ©sentant) tient un registre des catÃ©gories de traitements effectuÃ©s pour le compte de chaque responsable, avec leurs coordonnÃ©es, les transferts Ã©ventuels et, dans la mesure du possible, les mesures de sÃ©curitÃ©.
+3. Ces registres se prÃ©sentent par Ã©crit, y compris sous forme Ã©lectronique.
+4. Ils sont mis Ã  la disposition de l'autoritÃ© de contrÃ´le sur demande.
+5. Les obligations des paragraphes 1 et 2 ne s'appliquent pas aux structures de moins de 250 salariÃ©s, sauf si le traitement prÃ©sente un risque pour les personnes, n'est pas occasionnel, ou porte sur des donnÃ©es sensibles ou judiciaires. Extrait : Â« ne s'appliquent pas Ã  une entreprise ou Ã  une organisation comptant moins de 250 employÃ©s Â».
 
-**Article 35 (Analyse d'impact relative à la protection des données)**
+**Article 35 (Analyse d'impact relative Ã  la protection des donnÃ©es)**
 
-1. Lorsqu'un type de traitement, notamment s'il recourt à de nouvelles technologies, est susceptible de présenter un risque élevé, le responsable du traitement réalise une analyse d'impact avant le traitement. Une seule analyse peut couvrir un ensemble d'opérations similaires. Extrait : « est susceptible d'engendrer un risque élevé pour les droits et libertés des personnes physiques ».
-3. Cette analyse est notamment requise dans trois cas : l'évaluation systématique et approfondie d'aspects personnels fondée sur un traitement automatisé (y compris le profilage) produisant des effets juridiques ou un impact significatif ; le traitement à grande échelle de données sensibles ou de données judiciaires ; la surveillance systématique à grande échelle d'une zone accessible au public. Extrait : « est, en particulier, requise dans les cas suivants ».
+1. Lorsqu'un type de traitement, notamment s'il recourt Ã  de nouvelles technologies, est susceptible de prÃ©senter un risque Ã©levÃ©, le responsable du traitement rÃ©alise une analyse d'impact avant le traitement. Une seule analyse peut couvrir un ensemble d'opÃ©rations similaires. Extrait : Â« est susceptible d'engendrer un risque Ã©levÃ© pour les droits et libertÃ©s des personnes physiques Â».
+3. Cette analyse est notamment requise dans trois cas : l'Ã©valuation systÃ©matique et approfondie d'aspects personnels fondÃ©e sur un traitement automatisÃ© (y compris le profilage) produisant des effets juridiques ou un impact significatif ; le traitement Ã  grande Ã©chelle de donnÃ©es sensibles ou de donnÃ©es judiciaires ; la surveillance systÃ©matique Ã  grande Ã©chelle d'une zone accessible au public. Extrait : Â« est, en particulier, requise dans les cas suivants Â».
 
 **Article 13, paragraphe 1**
 
-Il n'est pas présent dans le contenu fourni. La page ne couvre que le chapitre IV (articles 24 à 43) du RGPD. L'article 13 relève du chapitre III.
+Il n'est pas prÃ©sent dans le contenu fourni. La page ne couvre que le chapitre IV (articles 24 Ã  43) du RGPD. L'article 13 relÃ¨ve du chapitre III.

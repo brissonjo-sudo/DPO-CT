@@ -1,6 +1,6 @@
 {
  "cas": "C53",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -44,7 +44,7 @@
   {
    "outil": "Grep",
    "entree": {
-    "pattern": "police|PM |titre III|acte de création|acte créant",
+    "pattern": "police|PM |titre III|acte de crÃ©ation|acte crÃ©ant",
     "path": "./skill\\references",
     "-i": true,
     "output_mode": "content",

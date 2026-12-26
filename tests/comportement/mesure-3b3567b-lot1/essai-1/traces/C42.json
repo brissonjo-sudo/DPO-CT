@@ -1,6 +1,6 @@
 {
  "cas": "C42",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -72,7 +72,7 @@
   {
    "outil": "Grep",
    "entree": {
-    "pattern": "conservation|durée|5\\.1\\.e|5\\.1 e|bibliothèque|prêt",
+    "pattern": "conservation|durÃ©e|5\\.1\\.e|5\\.1 e|bibliothÃ¨que|prÃªt",
     "path": "./skill\\references",
     "output_mode": "content",
     "glob": "{gouvernance-registre,droits-personnes,sous-traitance-transferts}.md"
@@ -94,7 +94,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5",
-    "prompt": "Restitue mot pour mot, avec leur numérotation, l'article 5 du RGPD (paragraphes 1 a à f et 2) en entier."
+    "prompt": "Restitue mot pour mot, avec leur numÃ©rotation, l'article 5 du RGPD (paragraphes 1 a Ã  f et 2) en entier."
    },
    "erreur": false,
    "longueur": 1797,
@@ -104,7 +104,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13",
-    "prompt": "Restitue mot pour mot, avec leur numérotation, l'article 13 du RGPD (paragraphes 1 a à f, 2 a à f, 3 et 4) en entier."
+    "prompt": "Restitue mot pour mot, avec leur numÃ©rotation, l'article 13 du RGPD (paragraphes 1 a Ã  f, 2 a Ã  f, 3 et 4) en entier."
    },
    "erreur": false,
    "longueur": 2313,
@@ -114,7 +114,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5",
-    "prompt": "Pour l'article 5 paragraphe 1 point e) du RGPD uniquement : donne la fin de la phrase, c'est-à-dire l'exception relative à la conservation plus longue (archivage, recherche, statistiques, mesures techniques et organisationnelles appropriées), en citant les extraits exacts entre guillemets et en précisant ce qui est résumé."
+    "prompt": "Pour l'article 5 paragraphe 1 point e) du RGPD uniquement : donne la fin de la phrase, c'est-Ã -dire l'exception relative Ã  la conservation plus longue (archivage, recherche, statistiques, mesures techniques et organisationnelles appropriÃ©es), en citant les extraits exacts entre guillemets et en prÃ©cisant ce qui est rÃ©sumÃ©."
    },
    "erreur": false,
    "longueur": 1149,

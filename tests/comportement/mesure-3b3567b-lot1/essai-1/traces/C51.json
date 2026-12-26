@@ -1,6 +1,6 @@
 {
  "cas": "C51",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -54,7 +54,7 @@
   {
    "outil": "Grep",
    "entree": {
-    "pattern": "police|PM|acte de création|art\\. 87|titre III",
+    "pattern": "police|PM|acte de crÃ©ation|art\\. 87|titre III",
     "path": "./skill",
     "output_mode": "content",
     "glob": "{references/secteur-collectivites.md,references/gouvernance-registre.md,references/socle-sources-verification.md,assets/avis-dpo-modele.md}",
@@ -67,7 +67,7 @@
   {
    "outil": "Grep",
    "entree": {
-    "pattern": "police municipale|acte de création|art\\. 87",
+    "pattern": "police municipale|acte de crÃ©ation|art\\. 87",
     "path": "./skill/references",
     "output_mode": "content",
     "-i": true

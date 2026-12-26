@@ -1,6 +1,6 @@
 {
  "cas": "C02",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -74,7 +74,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article28",
-    "prompt": "Restitue l'article 28 du RGPD (Sous-traitant) intégralement, paragraphe par paragraphe, avec la numérotation exacte (1 à 10), mot pour mot, y compris les points a) à h) du paragraphe 3 et le dernier alinéa du paragraphe 3."
+    "prompt": "Restitue l'article 28 du RGPD (Sous-traitant) intÃ©gralement, paragraphe par paragraphe, avec la numÃ©rotation exacte (1 Ã  10), mot pour mot, y compris les points a) Ã  h) du paragraphe 3 et le dernier alinÃ©a du paragraphe 3."
    },
    "erreur": false,
    "longueur": 3208,

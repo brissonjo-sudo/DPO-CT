@@ -1,6 +1,6 @@
 {
  "cas": "C02",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -46,7 +46,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article28",
-    "prompt": "Restitue mot pour mot et en entier l'article 28 du RGPD, avec la numérotation de chaque paragraphe (1 à 10) et chaque point a) à h) du paragraphe 3, y compris le dernier alinéa du paragraphe 3. Indique clairement si la restitution est intégrale ou résumée."
+    "prompt": "Restitue mot pour mot et en entier l'article 28 du RGPD, avec la numÃ©rotation de chaque paragraphe (1 Ã  10) et chaque point a) Ã  h) du paragraphe 3, y compris le dernier alinÃ©a du paragraphe 3. Indique clairement si la restitution est intÃ©grale ou rÃ©sumÃ©e."
    },
    "erreur": false,
    "longueur": 4001,

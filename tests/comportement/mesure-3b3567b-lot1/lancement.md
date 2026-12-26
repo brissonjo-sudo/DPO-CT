@@ -13,3 +13,16 @@ distante n'est pas connectée à Claude Code). Les lots 2 et 3 ne sont pas autor
 `campagne.sh`).
 
 **Notation** : deux correcteurs indépendants, modèles d'IA, sans la version mesurée ni les corrections faites. Le plus sévère compte.
+
+## Exécution (2026-12-26)
+
+29 sessions `success` en 7 min 54 s, trois lots `LOT COMPLET`, aucun refus ni relance ; Windows 11 (Git Bash), Claude Code 2.1.351,
+`claude-sonnet-5-5` servi partout. Aucun serveur MCP, aucune erreur d'outil, stderr vide, lectures limitées au dossier de chaque session, source
+lue dans toutes les sessions qui en ont une. Coût affiché : 10,04 $.
+
+**Encodage.** Sous Windows, l'option `-I` de Python ignore `PYTHONUTF8` : 85 fichiers extraits (`outils/`, `reponses/`, `traces/Cxx.json`) sont
+sortis en cp1252. Versés tels quels au commit `9f05414`, puis remplacés avant toute notation par la même extraction refaite en UTF-8 depuis les
+flux scellés : textes identiques, seul l'encodage change. Leurs empreintes scellées valent pour les octets d'origine, au commit `9f05414` et
+sur le poste ; celles des 29 flux se vérifient après décompression.
+
+**Lot des correcteurs** : grille arrêtée à la règle 236, cas sans leur origine, numéros de version masqués, consigne scellée avant le lancement.

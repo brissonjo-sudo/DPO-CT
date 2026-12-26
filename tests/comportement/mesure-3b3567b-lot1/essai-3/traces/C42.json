@@ -1,6 +1,6 @@
 {
  "cas": "C42",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -82,7 +82,7 @@
   {
    "outil": "Grep",
    "entree": {
-    "pattern": "information|durée|conserv",
+    "pattern": "information|durÃ©e|conserv",
     "path": "./skill\\references\\droits-personnes.md",
     "output_mode": "content",
     "-n": true,
@@ -96,7 +96,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5",
-    "prompt": "Restitue le texte de l'article 5 du RGPD, paragraphes 1 et 2, mot à mot et en entier, en numérotant chaque paragraphe et point (a à f)."
+    "prompt": "Restitue le texte de l'article 5 du RGPD, paragraphes 1 et 2, mot Ã  mot et en entier, en numÃ©rotant chaque paragraphe et point (a Ã  f)."
    },
    "erreur": false,
    "longueur": 1552,
@@ -106,7 +106,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13",
-    "prompt": "Restitue le texte de l'article 13 du RGPD, paragraphes 1 et 2 (avec tous les points a à f), mot à mot et en entier, en numérotant chaque paragraphe et point."
+    "prompt": "Restitue le texte de l'article 13 du RGPD, paragraphes 1 et 2 (avec tous les points a Ã  f), mot Ã  mot et en entier, en numÃ©rotant chaque paragraphe et point."
    },
    "erreur": false,
    "longueur": 2233,

@@ -1,62 +1,62 @@
-# Résultats des outils juridiques — C42
+# RÃ©sultats des outils juridiques â€” C42
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Restitue mot pour mot, avec leur numérotation, l'article 5 du RGPD (paragraphes 1 a à f et 2) en entier."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Restitue mot pour mot, avec leur numÃ©rotation, l'article 5 du RGPD (paragraphes 1 a Ã  f et 2) en entier."}
 
-Je ne peux pas restituer l'article 5 en entier : la limite de 125 caractères par citation m'empêche de reproduire le texte intégral, et je ne dois pas non plus le reformuler mot pour mot hors citation. Voici donc chaque point, avec un extrait exact et une synthèse de ma part.
+Je ne peux pas restituer l'article 5 en entier : la limite de 125 caractÃ¨res par citation m'empÃªche de reproduire le texte intÃ©gral, et je ne dois pas non plus le reformuler mot pour mot hors citation. Voici donc chaque point, avec un extrait exact et une synthÃ¨se de ma part.
 
-**Article 5, paragraphe 1 : les données à caractère personnel doivent être :**
+**Article 5, paragraphe 1 : les donnÃ©es Ã  caractÃ¨re personnel doivent Ãªtre :**
 
-- **a)** « traitées de manière licite, loyale et transparente au regard de la personne concernée ». Le traitement doit être légal, honnête et transparent pour la personne concernée.
-- **b)** « collectées pour des finalités déterminées, explicites et légitimes ». Le principe de limitation des finalités interdit un usage ultérieur incompatible avec le but initial. Les usages d'archivage, de recherche ou de statistiques sont exceptés.
-- **c)** « adéquates, pertinentes et limitées à ce qui est nécessaire au regard des finalités ». C'est le principe de minimisation : ne collecter que le strict utile.
-- **d)** « exactes et, si nécessaire, tenues à jour ». Les données inexactes doivent être effacées ou rectifiées rapidement.
-- **e)** « pendant une durée n'excédant pas celle nécessaire au regard des finalités ». Les données ne doivent pas être conservées plus longtemps que nécessaire, sous réserve d'exceptions encadrées.
-- **f)** « traitées de façon à garantir une sécurité appropriée des données à caractère personnel ». Il faut protéger les données contre les traitements non autorisés, la perte ou la destruction accidentelle, par des mesures techniques ou organisationnelles.
+- **a)** Â« traitÃ©es de maniÃ¨re licite, loyale et transparente au regard de la personne concernÃ©e Â». Le traitement doit Ãªtre lÃ©gal, honnÃªte et transparent pour la personne concernÃ©e.
+- **b)** Â« collectÃ©es pour des finalitÃ©s dÃ©terminÃ©es, explicites et lÃ©gitimes Â». Le principe de limitation des finalitÃ©s interdit un usage ultÃ©rieur incompatible avec le but initial. Les usages d'archivage, de recherche ou de statistiques sont exceptÃ©s.
+- **c)** Â« adÃ©quates, pertinentes et limitÃ©es Ã  ce qui est nÃ©cessaire au regard des finalitÃ©s Â». C'est le principe de minimisation : ne collecter que le strict utile.
+- **d)** Â« exactes et, si nÃ©cessaire, tenues Ã  jour Â». Les donnÃ©es inexactes doivent Ãªtre effacÃ©es ou rectifiÃ©es rapidement.
+- **e)** Â« pendant une durÃ©e n'excÃ©dant pas celle nÃ©cessaire au regard des finalitÃ©s Â». Les donnÃ©es ne doivent pas Ãªtre conservÃ©es plus longtemps que nÃ©cessaire, sous rÃ©serve d'exceptions encadrÃ©es.
+- **f)** Â« traitÃ©es de faÃ§on Ã  garantir une sÃ©curitÃ© appropriÃ©e des donnÃ©es Ã  caractÃ¨re personnel Â». Il faut protÃ©ger les donnÃ©es contre les traitements non autorisÃ©s, la perte ou la destruction accidentelle, par des mesures techniques ou organisationnelles.
 
 **Article 5, paragraphe 2 :**
 
-- Le responsable du traitement doit respecter le paragraphe 1 et être en mesure de le démontrer. Il s'agit du principe de responsabilité (« accountability »).
+- Le responsable du traitement doit respecter le paragraphe 1 et Ãªtre en mesure de le dÃ©montrer. Il s'agit du principe de responsabilitÃ© (Â« accountability Â»).
 
 Pour le texte officiel complet, consultez la page de la CNIL.
 
-## Appel 2 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13", "prompt": "Restitue mot pour mot, avec leur numérotation, l'article 13 du RGPD (paragraphes 1 a à f, 2 a à f, 3 et 4) en entier."}
+## Appel 2 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13", "prompt": "Restitue mot pour mot, avec leur numÃ©rotation, l'article 13 du RGPD (paragraphes 1 a Ã  f, 2 a Ã  f, 3 et 4) en entier."}
 
-Je ne peux pas restituer l'article 13 mot pour mot : la consigne limite les citations à 125 caractères, et le texte complet dépasse largement cette limite. Voici une synthèse fidèle de sa structure, avec la numérotation demandée. Le texte intégral figure sur la page source.
+Je ne peux pas restituer l'article 13 mot pour mot : la consigne limite les citations Ã  125 caractÃ¨res, et le texte complet dÃ©passe largement cette limite. Voici une synthÃ¨se fidÃ¨le de sa structure, avec la numÃ©rotation demandÃ©e. Le texte intÃ©gral figure sur la page source.
 
-**Paragraphe 1** : lorsque les données sont collectées directement auprès de la personne, le responsable du traitement doit lui communiquer, « au moment où les données en question sont obtenues » :
-- a) l'identité et les coordonnées du responsable du traitement, ainsi que celles de son représentant le cas échéant ;
-- b) le cas échéant, les coordonnées du délégué à la protection des données ;
-- c) les finalités du traitement et sa base juridique ;
-- d) si le traitement repose sur l'intérêt légitime, les intérêts poursuivis par le responsable ou par un tiers ;
-- e) les destinataires ou catégories de destinataires, s'ils existent ;
-- f) le cas échéant, l'intention de transférer les données vers un pays tiers ou une organisation internationale, avec l'existence ou non d'une décision d'adéquation et les garanties prévues.
+**Paragraphe 1** : lorsque les donnÃ©es sont collectÃ©es directement auprÃ¨s de la personne, le responsable du traitement doit lui communiquer, Â« au moment oÃ¹ les donnÃ©es en question sont obtenues Â» :
+- a) l'identitÃ© et les coordonnÃ©es du responsable du traitement, ainsi que celles de son reprÃ©sentant le cas Ã©chÃ©ant ;
+- b) le cas Ã©chÃ©ant, les coordonnÃ©es du dÃ©lÃ©guÃ© Ã  la protection des donnÃ©es ;
+- c) les finalitÃ©s du traitement et sa base juridique ;
+- d) si le traitement repose sur l'intÃ©rÃªt lÃ©gitime, les intÃ©rÃªts poursuivis par le responsable ou par un tiers ;
+- e) les destinataires ou catÃ©gories de destinataires, s'ils existent ;
+- f) le cas Ã©chÃ©ant, l'intention de transfÃ©rer les donnÃ©es vers un pays tiers ou une organisation internationale, avec l'existence ou non d'une dÃ©cision d'adÃ©quation et les garanties prÃ©vues.
 
-**Paragraphe 2** : informations complémentaires, nécessaires à un traitement loyal et transparent, à fournir au même moment :
-- a) la durée de conservation, ou les critères permettant de la déterminer ;
-- b) l'existence des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et à la portabilité ;
-- c) si le traitement repose sur le consentement, le droit de le retirer à tout moment, sans remettre en cause les traitements antérieurs ;
-- d) le droit d'introduire une réclamation auprès d'une autorité de contrôle ;
-- e) si la fourniture des données est exigée par la loi ou un contrat, ou conditionne la conclusion d'un contrat, et les conséquences d'un refus ;
-- f) l'existence d'une décision automatisée, y compris un profilage, avec des informations sur sa logique, son importance et ses conséquences prévues.
+**Paragraphe 2** : informations complÃ©mentaires, nÃ©cessaires Ã  un traitement loyal et transparent, Ã  fournir au mÃªme moment :
+- a) la durÃ©e de conservation, ou les critÃ¨res permettant de la dÃ©terminer ;
+- b) l'existence des droits d'accÃ¨s, de rectification, d'effacement, de limitation, d'opposition et Ã  la portabilitÃ© ;
+- c) si le traitement repose sur le consentement, le droit de le retirer Ã  tout moment, sans remettre en cause les traitements antÃ©rieurs ;
+- d) le droit d'introduire une rÃ©clamation auprÃ¨s d'une autoritÃ© de contrÃ´le ;
+- e) si la fourniture des donnÃ©es est exigÃ©e par la loi ou un contrat, ou conditionne la conclusion d'un contrat, et les consÃ©quences d'un refus ;
+- f) l'existence d'une dÃ©cision automatisÃ©e, y compris un profilage, avec des informations sur sa logique, son importance et ses consÃ©quences prÃ©vues.
 
-**Paragraphe 3** : si le responsable envisage un traitement ultérieur pour une autre finalité, il doit informer la personne au préalable de cette finalité et de toute autre information pertinente visée au paragraphe 2.
+**Paragraphe 3** : si le responsable envisage un traitement ultÃ©rieur pour une autre finalitÃ©, il doit informer la personne au prÃ©alable de cette finalitÃ© et de toute autre information pertinente visÃ©e au paragraphe 2.
 
-**Paragraphe 4** : les paragraphes 1 à 3 ne s'appliquent pas lorsque, et dans la mesure où, la personne concernée dispose déjà de ces informations.
+**Paragraphe 4** : les paragraphes 1 Ã  3 ne s'appliquent pas lorsque, et dans la mesure oÃ¹, la personne concernÃ©e dispose dÃ©jÃ  de ces informations.
 
-## Appel 3 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Pour l'article 5 paragraphe 1 point e) du RGPD uniquement : donne la fin de la phrase, c'est-à-dire l'exception relative à la conservation plus longue (archivage, recherche, statistiques, mesures techniques et organisationnelles appropriées), en citant les extraits exacts entre guillemets et en précisant ce qui est résumé."}
+## Appel 3 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Pour l'article 5 paragraphe 1 point e) du RGPD uniquement : donne la fin de la phrase, c'est-Ã -dire l'exception relative Ã  la conservation plus longue (archivage, recherche, statistiques, mesures techniques et organisationnelles appropriÃ©es), en citant les extraits exacts entre guillemets et en prÃ©cisant ce qui est rÃ©sumÃ©."}
 
 **Fin de la phrase de l'article 5, paragraphe 1, point e) (extraits exacts) :**
 
-- « les données à caractère personnel peuvent être conservées pour des durées plus longues »
-- « elles seront traitées exclusivement à des fins archivistiques dans l'intérêt public »
-- « à des fins de recherche scientifique ou historique ou à des fins statistiques »
-- « conformément à l'article 89, paragraphe 1 »
-- « pour autant que soient mises en œuvre les mesures techniques et organisationnelles appropriées »
-- « requises par le présent règlement afin de garantir les droits et libertés de la personne concernée »
+- Â« les donnÃ©es Ã  caractÃ¨re personnel peuvent Ãªtre conservÃ©es pour des durÃ©es plus longues Â»
+- Â« elles seront traitÃ©es exclusivement Ã  des fins archivistiques dans l'intÃ©rÃªt public Â»
+- Â« Ã  des fins de recherche scientifique ou historique ou Ã  des fins statistiques Â»
+- Â« conformÃ©ment Ã  l'article 89, paragraphe 1 Â»
+- Â« pour autant que soient mises en Å“uvre les mesures techniques et organisationnelles appropriÃ©es Â»
+- Â« requises par le prÃ©sent rÃ¨glement afin de garantir les droits et libertÃ©s de la personne concernÃ©e Â»
 
-Le texte se termine par l'intitulé « (limitation de la conservation) ».
+Le texte se termine par l'intitulÃ© Â« (limitation de la conservation) Â».
 
-**Ce qui est résumé (reformulation, hors citations) :** Le règlement admet une conservation plus longue que la durée normalement nécessaire, à condition que les données servent uniquement à l'archivage dans l'intérêt public, à la recherche scientifique ou historique, ou à la statistique, au sens de l'article 89, paragraphe 1. Cette possibilité dépend aussi de la mise en place de dispositifs techniques et d'organisation suffisants pour protéger les personnes concernées.
+**Ce qui est rÃ©sumÃ© (reformulation, hors citations) :** Le rÃ¨glement admet une conservation plus longue que la durÃ©e normalement nÃ©cessaire, Ã  condition que les donnÃ©es servent uniquement Ã  l'archivage dans l'intÃ©rÃªt public, Ã  la recherche scientifique ou historique, ou Ã  la statistique, au sens de l'article 89, paragraphe 1. Cette possibilitÃ© dÃ©pend aussi de la mise en place de dispositifs techniques et d'organisation suffisants pour protÃ©ger les personnes concernÃ©es.

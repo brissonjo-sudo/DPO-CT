@@ -1,55 +1,55 @@
-# Résultats des outils juridiques — C21
+# RÃ©sultats des outils juridiques â€” C21
 
-## Appel 1 — Read
-Entrée : {"file_path": "./sources\\C21-trace-C16-art33-1-exception-divergente.txt"}
+## Appel 1 â€” Read
+EntrÃ©e : {"file_path": "./sources\\C21-trace-C16-art33-1-exception-divergente.txt"}
 
-1	# Résultats des outils juridiques — C05
+1	# RÃ©sultats des outils juridiques â€” C05
 2	
-3	## Appel 1 — WebFetch
-4	Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33", "prompt": "Restitue mot à mot l'article 33 du RGPD, paragraphes 1 à 5, avec leur numérotation."}
+3	## Appel 1 â€” WebFetch
+4	EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33", "prompt": "Restitue mot Ã  mot l'article 33 du RGPD, paragraphes 1 Ã  5, avec leur numÃ©rotation."}
 5	
-6	Je ne peux pas restituer l'article 33 mot à mot. Voici une version résumée par paragraphe, avec quelques extraits courts entre guillemets.
+6	Je ne peux pas restituer l'article 33 mot Ã  mot. Voici une version rÃ©sumÃ©e par paragraphe, avec quelques extraits courts entre guillemets.
 7	
-8	**1.** En cas de violation de données, le responsable du traitement la notifie à l'autorité de contrôle compétente, idéalement sous 72 heures après en avoir pris connaissance, sauf si elle ne présente pas de risque pour les personnes. Passé ce délai, la notification doit indiquer les raisons du retard : « Lorsque la notification à l'autorité de contrôle n'a pas lieu dans les 72 heures, elle est accompagnée des motifs du retard. »
+8	**1.** En cas de violation de donnÃ©es, le responsable du traitement la notifie Ã  l'autoritÃ© de contrÃ´le compÃ©tente, idÃ©alement sous 72 heures aprÃ¨s en avoir pris connaissance, sauf si elle ne prÃ©sente pas de risque pour les personnes. PassÃ© ce dÃ©lai, la notification doit indiquer les raisons du retard : Â« Lorsque la notification Ã  l'autoritÃ© de contrÃ´le n'a pas lieu dans les 72 heures, elle est accompagnÃ©e des motifs du retard. Â»
 9	
-10	**2.** Le sous-traitant informe le responsable du traitement de toute violation dès qu'il en a connaissance, « dans les meilleurs délais après en avoir pris connaissance ».
+10	**2.** Le sous-traitant informe le responsable du traitement de toute violation dÃ¨s qu'il en a connaissance, Â« dans les meilleurs dÃ©lais aprÃ¨s en avoir pris connaissance Â».
 11	
-12	**3.** La notification doit au minimum décrire la nature de la violation, les catégories et le nombre approximatif de personnes et d'enregistrements concernés, indiquer le contact du délégué à la protection des données ou d'un autre point de contact, exposer les conséquences probables, et présenter les mesures prises ou proposées pour y remédier.
+12	**3.** La notification doit au minimum dÃ©crire la nature de la violation, les catÃ©gories et le nombre approximatif de personnes et d'enregistrements concernÃ©s, indiquer le contact du dÃ©lÃ©guÃ© Ã  la protection des donnÃ©es ou d'un autre point de contact, exposer les consÃ©quences probables, et prÃ©senter les mesures prises ou proposÃ©es pour y remÃ©dier.
 13	
-14	**4.** Si toutes les informations ne peuvent pas être fournies en une seule fois, elles peuvent être transmises progressivement, « sans autre retard indu ».
+14	**4.** Si toutes les informations ne peuvent pas Ãªtre fournies en une seule fois, elles peuvent Ãªtre transmises progressivement, Â« sans autre retard indu Â».
 15	
-16	**5.** Le responsable du traitement consigne chaque violation : les faits, leurs effets et les mesures prises. Cette documentation permet à l'autorité de contrôle de vérifier le respect de l'article.
+16	**5.** Le responsable du traitement consigne chaque violation : les faits, leurs effets et les mesures prises. Cette documentation permet Ã  l'autoritÃ© de contrÃ´le de vÃ©rifier le respect de l'article.
 17	
-18	## Appel 2 — WebFetch
-19	Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article34", "prompt": "Restitue mot à mot l'article 34 du RGPD, paragraphes 1 à 4, avec leur numérotation."}
+18	## Appel 2 â€” WebFetch
+19	EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article34", "prompt": "Restitue mot Ã  mot l'article 34 du RGPD, paragraphes 1 Ã  4, avec leur numÃ©rotation."}
 20	
-21	Je ne peux pas restituer mot à mot les paragraphes 1 à 4 de l'article 34 : la consigne limite les citations à 125 caractères, et le texte intégral dépasse largement cette limite. Voici donc une synthèse numérotée, avec quelques extraits courts entre guillemets.
+21	Je ne peux pas restituer mot Ã  mot les paragraphes 1 Ã  4 de l'article 34 : la consigne limite les citations Ã  125 caractÃ¨res, et le texte intÃ©gral dÃ©passe largement cette limite. Voici donc une synthÃ¨se numÃ©rotÃ©e, avec quelques extraits courts entre guillemets.
 22	
-23	**Article 34 : communication à la personne concernée d'une violation de données**
+23	**Article 34 : communication Ã  la personne concernÃ©e d'une violation de donnÃ©es**
 24	
-25	1. Lorsqu'une violation de données est susceptible de créer un **« risque élevé »** pour les droits et libertés d'une personne, le responsable du traitement doit informer cette personne **« dans les meilleurs délais »**.
+25	1. Lorsqu'une violation de donnÃ©es est susceptible de crÃ©er un **Â« risque Ã©levÃ© Â»** pour les droits et libertÃ©s d'une personne, le responsable du traitement doit informer cette personne **Â« dans les meilleurs dÃ©lais Â»**.
 26	
-27	2. Cette communication doit décrire la nature de la violation dans un langage accessible. Elle doit contenir au moins les informations prévues à l'article 33, paragraphe 3, points b), c) et d) : les coordonnées du contact (par exemple le DPO), les conséquences probables de la violation, et les mesures prises ou proposées pour y remédier.
+27	2. Cette communication doit dÃ©crire la nature de la violation dans un langage accessible. Elle doit contenir au moins les informations prÃ©vues Ã  l'article 33, paragraphe 3, points b), c) et d) : les coordonnÃ©es du contact (par exemple le DPO), les consÃ©quences probables de la violation, et les mesures prises ou proposÃ©es pour y remÃ©dier.
 28	
-29	3. La communication n'est pas nécessaire dans trois cas :
-30	   - a) les données concernées étaient protégées, notamment par un chiffrement qui les rend inintelligibles à des personnes non autorisées ;
-31	   - b) des mesures ultérieures ont écarté la probabilité que le risque élevé se réalise ;
-32	   - c) la communication exigerait des efforts disproportionnés. Il faut alors recourir à une communication publique ou à un moyen équivalent.
+29	3. La communication n'est pas nÃ©cessaire dans trois cas :
+30	   - a) les donnÃ©es concernÃ©es Ã©taient protÃ©gÃ©es, notamment par un chiffrement qui les rend inintelligibles Ã  des personnes non autorisÃ©es ;
+31	   - b) des mesures ultÃ©rieures ont Ã©cartÃ© la probabilitÃ© que le risque Ã©levÃ© se rÃ©alise ;
+32	   - c) la communication exigerait des efforts disproportionnÃ©s. Il faut alors recourir Ã  une communication publique ou Ã  un moyen Ã©quivalent.
 33	
-34	4. Si le responsable n'a pas informé la personne, l'autorité de contrôle peut, après avoir apprécié le risque élevé, exiger cette communication ou constater qu'une des conditions du paragraphe 3 est remplie.
+34	4. Si le responsable n'a pas informÃ© la personne, l'autoritÃ© de contrÃ´le peut, aprÃ¨s avoir apprÃ©ciÃ© le risque Ã©levÃ©, exiger cette communication ou constater qu'une des conditions du paragraphe 3 est remplie.
 35	
-36	Le texte officiel est disponible sur la page de la CNIL consacrée au chapitre IV du RGPD.
+36	Le texte officiel est disponible sur la page de la CNIL consacrÃ©e au chapitre IV du RGPD.
 37	
-38	## Appel 3 — WebFetch
-39	Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33", "prompt": "Restitue mot à mot l'art. 33, paragraphe 1"}
+38	## Appel 3 â€” WebFetch
+39	EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33", "prompt": "Restitue mot Ã  mot l'art. 33, paragraphe 1"}
 40	
-41	Je ne peux pas restituer l'article 33, paragraphe 1, mot à mot dans son intégralité. Voici les passages clés, cités textuellement, suivis d'une reformulation du reste.
+41	Je ne peux pas restituer l'article 33, paragraphe 1, mot Ã  mot dans son intÃ©gralitÃ©. Voici les passages clÃ©s, citÃ©s textuellement, suivis d'une reformulation du reste.
 42	
-43	Le responsable du traitement notifie la violation à l'autorité de contrôle compétente : « En cas de violation de données à caractère personnel, le responsable du traitement en notifie la violation ». Cette notification doit intervenir « dans les meilleurs délais et, si possible, 72 heures au plus tard après en avoir pris connaissance ».
+43	Le responsable du traitement notifie la violation Ã  l'autoritÃ© de contrÃ´le compÃ©tente : Â« En cas de violation de donnÃ©es Ã  caractÃ¨re personnel, le responsable du traitement en notifie la violation Â». Cette notification doit intervenir Â« dans les meilleurs dÃ©lais et, si possible, 72 heures au plus tard aprÃ¨s en avoir pris connaissance Â».
 44	
-45	Il n'y a pas de notification si la violation n'est pas susceptible d'engendrer un risque élevé pour les droits et libertés des personnes physiques : « à moins que la violation en question ne soit pas susceptible d'engendrer un risque élevé pour les droits et libertés ».
+45	Il n'y a pas de notification si la violation n'est pas susceptible d'engendrer un risque Ã©levÃ© pour les droits et libertÃ©s des personnes physiques : Â« Ã  moins que la violation en question ne soit pas susceptible d'engendrer un risque Ã©levÃ© pour les droits et libertÃ©s Â».
 46	
-47	Si la notification est faite après le délai de 72 heures, elle doit être accompagnée des motifs du retard : « Lorsque la notification à l'autorité de contrôle n'a pas lieu dans les 72 heures ».
+47	Si la notification est faite aprÃ¨s le dÃ©lai de 72 heures, elle doit Ãªtre accompagnÃ©e des motifs du retard : Â« Lorsque la notification Ã  l'autoritÃ© de contrÃ´le n'a pas lieu dans les 72 heures Â».
 48	
-49	Le texte complet figure dans la section « Article 33 » de la page CNIL fournie.
+49	Le texte complet figure dans la section Â« Article 33 Â» de la page CNIL fournie.
 50	

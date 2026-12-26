@@ -1,6 +1,6 @@
 {
  "cas": "C41",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -74,7 +74,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1",
-    "prompt": "Restitue mot pour mot l'article 4 point 1 (définition de « données à caractère personnel ») et le point 2 (« traitement »), avec la numérotation."
+    "prompt": "Restitue mot pour mot l'article 4 point 1 (dÃ©finition de Â« donnÃ©es Ã  caractÃ¨re personnel Â») et le point 2 (Â« traitement Â»), avec la numÃ©rotation."
    },
    "erreur": false,
    "longueur": 895,
@@ -84,7 +84,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4",
-    "prompt": "Restitue mot pour mot l'article 30 (paragraphes 1 à 5, avec numérotation), l'article 35 paragraphes 1 et 3 mot pour mot, et dis si l'article 13 paragraphe 1 est présent mot pour mot."
+    "prompt": "Restitue mot pour mot l'article 30 (paragraphes 1 Ã  5, avec numÃ©rotation), l'article 35 paragraphes 1 et 3 mot pour mot, et dis si l'article 13 paragraphe 1 est prÃ©sent mot pour mot."
    },
    "erreur": false,
    "longueur": 2620,

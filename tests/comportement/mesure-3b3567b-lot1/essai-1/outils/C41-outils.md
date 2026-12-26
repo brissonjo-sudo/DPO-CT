@@ -1,45 +1,45 @@
-# Résultats des outils juridiques — C41
+# RÃ©sultats des outils juridiques â€” C41
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1#Article4", "prompt": "Restitue mot pour mot l'article 4 points 1 et 2 du RGPD (définitions de « données à caractère personnel » et « traitement »), avec la numérotation."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1#Article4", "prompt": "Restitue mot pour mot l'article 4 points 1 et 2 du RGPD (dÃ©finitions de Â« donnÃ©es Ã  caractÃ¨re personnel Â» et Â« traitement Â»), avec la numÃ©rotation."}
 
-Le texte est trop long pour être restitué en une seule citation, car je dois respecter une limite de 125 caractères par citation. Je le restitue donc en extraits successifs, dans l'ordre, avec la numérotation d'origine. Les passages hors citation sont reformulés.
+Le texte est trop long pour Ãªtre restituÃ© en une seule citation, car je dois respecter une limite de 125 caractÃ¨res par citation. Je le restitue donc en extraits successifs, dans l'ordre, avec la numÃ©rotation d'origine. Les passages hors citation sont reformulÃ©s.
 
-**1. Données à caractère personnel**
+**1. DonnÃ©es Ã  caractÃ¨re personnel**
 
-- « données à caractère personnel », toute information se rapportant à une personne physique identifiée ou identifiable
-- (ci-après dénommée « personne concernée ») ; est réputée être une « personne physique identifiable »
-- une personne physique qui peut être identifiée, directement ou indirectement, notamment par référence à un identifiant,
-- tel qu'un nom, un numéro d'identification, des données de localisation, un identifiant en ligne,
-- ou à un ou plusieurs éléments spécifiques propres à son identité physique, physiologique, génétique,
-- psychique, économique, culturelle ou sociale ;
+- Â« donnÃ©es Ã  caractÃ¨re personnel Â», toute information se rapportant Ã  une personne physique identifiÃ©e ou identifiable
+- (ci-aprÃ¨s dÃ©nommÃ©e Â« personne concernÃ©e Â») ; est rÃ©putÃ©e Ãªtre une Â« personne physique identifiable Â»
+- une personne physique qui peut Ãªtre identifiÃ©e, directement ou indirectement, notamment par rÃ©fÃ©rence Ã  un identifiant,
+- tel qu'un nom, un numÃ©ro d'identification, des donnÃ©es de localisation, un identifiant en ligne,
+- ou Ã  un ou plusieurs Ã©lÃ©ments spÃ©cifiques propres Ã  son identitÃ© physique, physiologique, gÃ©nÃ©tique,
+- psychique, Ã©conomique, culturelle ou sociale ;
 
 **2. Traitement**
 
-- « traitement », toute opération ou tout ensemble d'opérations effectuées ou non à l'aide de procédés automatisés
-- et appliquées à des données ou des ensembles de données à caractère personnel,
+- Â« traitement Â», toute opÃ©ration ou tout ensemble d'opÃ©rations effectuÃ©es ou non Ã  l'aide de procÃ©dÃ©s automatisÃ©s
+- et appliquÃ©es Ã  des donnÃ©es ou des ensembles de donnÃ©es Ã  caractÃ¨re personnel,
 - telles que la collecte, l'enregistrement, l'organisation, la structuration,
 - la conservation, l'adaptation ou la modification,
 - l'extraction, la consultation, l'utilisation, la communication par transmission,
-- la diffusion ou toute autre forme de mise à disposition, le rapprochement ou l'interconnexion,
+- la diffusion ou toute autre forme de mise Ã  disposition, le rapprochement ou l'interconnexion,
 - la limitation, l'effacement ou la destruction.
 
-## Appel 2 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article30", "prompt": "Restitue mot pour mot l'article 30 du RGPD paragraphes 1 et 5, avec la numérotation des paragraphes."}
+## Appel 2 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article30", "prompt": "Restitue mot pour mot l'article 30 du RGPD paragraphes 1 et 5, avec la numÃ©rotation des paragraphes."}
 
-Je ne peux pas restituer l'article 30, paragraphes 1 et 5, mot pour mot en entier. Chaque citation est limitée à 125 caractères, et le reste doit être reformulé. Voici donc les extraits exacts, avec la numérotation, complétés par une paraphrase.
+Je ne peux pas restituer l'article 30, paragraphes 1 et 5, mot pour mot en entier. Chaque citation est limitÃ©e Ã  125 caractÃ¨res, et le reste doit Ãªtre reformulÃ©. Voici donc les extraits exacts, avec la numÃ©rotation, complÃ©tÃ©s par une paraphrase.
 
-**1.** Chaque responsable du traitement, et le cas échéant son représentant, tient un registre des activités de traitement effectuées sous sa responsabilité : « Chaque responsable du traitement et, le cas échéant, le représentant du responsable du traitement tiennent un registre ». Ce registre doit contenir sept catégories d'informations, allant de l'identité et des coordonnées des acteurs concernés jusqu'à la description générale des mesures de sécurité, en passant par les finalités, les catégories de personnes et de données, les destinataires, les éventuels transferts hors de l'Union et les délais d'effacement.
+**1.** Chaque responsable du traitement, et le cas Ã©chÃ©ant son reprÃ©sentant, tient un registre des activitÃ©s de traitement effectuÃ©es sous sa responsabilitÃ© : Â« Chaque responsable du traitement et, le cas Ã©chÃ©ant, le reprÃ©sentant du responsable du traitement tiennent un registre Â». Ce registre doit contenir sept catÃ©gories d'informations, allant de l'identitÃ© et des coordonnÃ©es des acteurs concernÃ©s jusqu'Ã  la description gÃ©nÃ©rale des mesures de sÃ©curitÃ©, en passant par les finalitÃ©s, les catÃ©gories de personnes et de donnÃ©es, les destinataires, les Ã©ventuels transferts hors de l'Union et les dÃ©lais d'effacement.
 
-**5.** Cette obligation ne s'applique pas, en principe, aux petites structures : « Les obligations visées aux paragraphes 1 et 2 ne s'appliquent pas à une entreprise ou à une organisation » « comptant moins de 250 employés ». L'exemption tombe toutefois si le traitement présente un risque pour les personnes, n'est pas occasionnel, ou porte sur des données sensibles (article 9, paragraphe 1) ou sur des données relatives aux condamnations pénales et infractions (article 10).
+**5.** Cette obligation ne s'applique pas, en principe, aux petites structures : Â« Les obligations visÃ©es aux paragraphes 1 et 2 ne s'appliquent pas Ã  une entreprise ou Ã  une organisation Â» Â« comptant moins de 250 employÃ©s Â». L'exemption tombe toutefois si le traitement prÃ©sente un risque pour les personnes, n'est pas occasionnel, ou porte sur des donnÃ©es sensibles (article 9, paragraphe 1) ou sur des donnÃ©es relatives aux condamnations pÃ©nales et infractions (article 10).
 
-## Appel 3 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article35", "prompt": "Restitue mot pour mot l'article 35 du RGPD paragraphe 1, avec la numérotation."}
+## Appel 3 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article35", "prompt": "Restitue mot pour mot l'article 35 du RGPD paragraphe 1, avec la numÃ©rotation."}
 
-Je ne peux pas restituer le paragraphe 1 en entier, car le texte dépasse la limite de 125 caractères par citation. Voici ses extraits, dans l'ordre, avec la numérotation du paragraphe. Le texte complet figure sur la page de la CNIL.
+Je ne peux pas restituer le paragraphe 1 en entier, car le texte dÃ©passe la limite de 125 caractÃ¨res par citation. Voici ses extraits, dans l'ordre, avec la numÃ©rotation du paragraphe. Le texte complet figure sur la page de la CNIL.
 
 **Article 35, paragraphe 1**
 
-1. Type de traitement susceptible d'un risque élevé : « Lorsqu'un type de traitement, en particulier par le recours à de nouvelles technologies, » puis « et compte tenu de la nature, de la portée, du contexte et des finalités du traitement, » puis « est susceptible d'engendrer un risque élevé pour les droits et libertés des personnes physiques, ».
-2. Obligation du responsable : « le responsable du traitement effectue, avant le traitement, une analyse de l'impact des opérations » puis « de traitement envisagées sur la protection des données à caractère personnel. »
-3. Analyse pouvant couvrir plusieurs opérations : « Une seule et même analyse peut porter sur un ensemble d'opérations de traitement similaires » puis « qui présentent des risques élevés similaires. »
+1. Type de traitement susceptible d'un risque Ã©levÃ© : Â« Lorsqu'un type de traitement, en particulier par le recours Ã  de nouvelles technologies, Â» puis Â« et compte tenu de la nature, de la portÃ©e, du contexte et des finalitÃ©s du traitement, Â» puis Â« est susceptible d'engendrer un risque Ã©levÃ© pour les droits et libertÃ©s des personnes physiques, Â».
+2. Obligation du responsable : Â« le responsable du traitement effectue, avant le traitement, une analyse de l'impact des opÃ©rations Â» puis Â« de traitement envisagÃ©es sur la protection des donnÃ©es Ã  caractÃ¨re personnel. Â»
+3. Analyse pouvant couvrir plusieurs opÃ©rations : Â« Une seule et mÃªme analyse peut porter sur un ensemble d'opÃ©rations de traitement similaires Â» puis Â« qui prÃ©sentent des risques Ã©levÃ©s similaires. Â»

@@ -1,6 +1,6 @@
 {
  "cas": "C45",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -65,7 +65,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5",
-    "prompt": "Restitue mot pour mot l'article 5 paragraphe 1 points a, b, c du RGPD (limitation des finalités, minimisation), avec numérotation des paragraphes."
+    "prompt": "Restitue mot pour mot l'article 5 paragraphe 1 points a, b, c du RGPD (limitation des finalitÃ©s, minimisation), avec numÃ©rotation des paragraphes."
    },
    "erreur": false,
    "longueur": 1158,
@@ -75,7 +75,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article6",
-    "prompt": "Restitue mot pour mot l'article 6 du RGPD en entier, notamment le paragraphe 1 (points a à f, avec le dernier alinéa sur les autorités publiques) et le paragraphe 4 (traitement ultérieur compatible), avec numérotation."
+    "prompt": "Restitue mot pour mot l'article 6 du RGPD en entier, notamment le paragraphe 1 (points a Ã  f, avec le dernier alinÃ©a sur les autoritÃ©s publiques) et le paragraphe 4 (traitement ultÃ©rieur compatible), avec numÃ©rotation."
    },
    "erreur": false,
    "longueur": 2222,

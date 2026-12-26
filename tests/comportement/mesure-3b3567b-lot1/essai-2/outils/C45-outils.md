@@ -1,59 +1,59 @@
-# Résultats des outils juridiques — C45
+# RÃ©sultats des outils juridiques â€” C45
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2", "prompt": "Restitue mot pour mot, avec numérotation des paragraphes, l'article 5 (paragraphe 1 points a à f et paragraphe 2) et l'article 6 (paragraphes 1 à 4 en entier, notamment le paragraphe 4 et ses points a à e)."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2", "prompt": "Restitue mot pour mot, avec numÃ©rotation des paragraphes, l'article 5 (paragraphe 1 points a Ã  f et paragraphe 2) et l'article 6 (paragraphes 1 Ã  4 en entier, notamment le paragraphe 4 et ses points a Ã  e)."}
 
-Je ne peux pas restituer ces articles mot pour mot, car les citations sont limitées à 125 caractères. Voici une reformulation fidèle, avec la numérotation demandée. Le texte intégral figure sur la page source.
+Je ne peux pas restituer ces articles mot pour mot, car les citations sont limitÃ©es Ã  125 caractÃ¨res. Voici une reformulation fidÃ¨le, avec la numÃ©rotation demandÃ©e. Le texte intÃ©gral figure sur la page source.
 
 **Article 5 - Principes relatifs au traitement**
 
-1. Les données à caractère personnel doivent être :
-   - a) traitées de manière licite, loyale et transparente à l'égard de la personne concernée ;
-   - b) collectées pour des finalités déterminées, explicites et légitimes, et non traitées ultérieurement de façon incompatible avec ces finalités. Les traitements à des fins archivistiques d'intérêt public, de recherche scientifique ou historique, ou statistiques ne sont pas considérés comme incompatibles ;
-   - c) adéquates, pertinentes et limitées à ce qui est nécessaire au regard des finalités ;
-   - d) exactes et, si nécessaire, tenues à jour. Les données inexactes doivent être effacées ou rectifiées sans tarder ;
-   - e) conservées sous une forme permettant l'identification pendant une durée n'excédant pas celle nécessaire aux finalités. Des durées plus longues sont possibles pour certains usages d'intérêt public, de recherche ou statistiques, sous réserve de mesures de protection appropriées ;
-   - f) traitées de façon à garantir une sécurité appropriée, y compris contre le traitement non autorisé ou illicite, la perte, la destruction ou les dégâts accidentels, grâce à des mesures techniques ou organisationnelles appropriées.
+1. Les donnÃ©es Ã  caractÃ¨re personnel doivent Ãªtre :
+   - a) traitÃ©es de maniÃ¨re licite, loyale et transparente Ã  l'Ã©gard de la personne concernÃ©e ;
+   - b) collectÃ©es pour des finalitÃ©s dÃ©terminÃ©es, explicites et lÃ©gitimes, et non traitÃ©es ultÃ©rieurement de faÃ§on incompatible avec ces finalitÃ©s. Les traitements Ã  des fins archivistiques d'intÃ©rÃªt public, de recherche scientifique ou historique, ou statistiques ne sont pas considÃ©rÃ©s comme incompatibles ;
+   - c) adÃ©quates, pertinentes et limitÃ©es Ã  ce qui est nÃ©cessaire au regard des finalitÃ©s ;
+   - d) exactes et, si nÃ©cessaire, tenues Ã  jour. Les donnÃ©es inexactes doivent Ãªtre effacÃ©es ou rectifiÃ©es sans tarder ;
+   - e) conservÃ©es sous une forme permettant l'identification pendant une durÃ©e n'excÃ©dant pas celle nÃ©cessaire aux finalitÃ©s. Des durÃ©es plus longues sont possibles pour certains usages d'intÃ©rÃªt public, de recherche ou statistiques, sous rÃ©serve de mesures de protection appropriÃ©es ;
+   - f) traitÃ©es de faÃ§on Ã  garantir une sÃ©curitÃ© appropriÃ©e, y compris contre le traitement non autorisÃ© ou illicite, la perte, la destruction ou les dÃ©gÃ¢ts accidentels, grÃ¢ce Ã  des mesures techniques ou organisationnelles appropriÃ©es.
 
-2. Le responsable du traitement est responsable du respect du paragraphe 1 et doit être en mesure de le démontrer.
+2. Le responsable du traitement est responsable du respect du paragraphe 1 et doit Ãªtre en mesure de le dÃ©montrer.
 
-**Article 6 - Licéité du traitement**
+**Article 6 - LicÃ©itÃ© du traitement**
 
-1. Le traitement n'est licite que si, et dans la mesure où, au moins une des conditions suivantes est remplie :
-   - a) la personne concernée a consenti à le traitement pour une ou plusieurs finalités spécifiques ;
-   - b) le traitement est nécessaire à l'exécution d'un contrat auquel la personne est partie, ou à des mesures précontractuelles prises à sa demande ;
-   - c) le traitement est nécessaire au respect d'une obligation légale du responsable du traitement ;
-   - d) le traitement est nécessaire à la sauvegarde des intérêts vitaux de la personne ou d'une autre personne physique ;
-   - e) le traitement est nécessaire à une mission d'intérêt public ou relevant de l'exercice de l'autorité publique ;
-   - f) le traitement est nécessaire aux intérêts légitimes du responsable ou d'un tiers, sauf si prévalent les intérêts ou droits fondamentaux de la personne, notamment s'il s'agit d'un enfant.
+1. Le traitement n'est licite que si, et dans la mesure oÃ¹, au moins une des conditions suivantes est remplie :
+   - a) la personne concernÃ©e a consenti Ã  le traitement pour une ou plusieurs finalitÃ©s spÃ©cifiques ;
+   - b) le traitement est nÃ©cessaire Ã  l'exÃ©cution d'un contrat auquel la personne est partie, ou Ã  des mesures prÃ©contractuelles prises Ã  sa demande ;
+   - c) le traitement est nÃ©cessaire au respect d'une obligation lÃ©gale du responsable du traitement ;
+   - d) le traitement est nÃ©cessaire Ã  la sauvegarde des intÃ©rÃªts vitaux de la personne ou d'une autre personne physique ;
+   - e) le traitement est nÃ©cessaire Ã  une mission d'intÃ©rÃªt public ou relevant de l'exercice de l'autoritÃ© publique ;
+   - f) le traitement est nÃ©cessaire aux intÃ©rÃªts lÃ©gitimes du responsable ou d'un tiers, sauf si prÃ©valent les intÃ©rÃªts ou droits fondamentaux de la personne, notamment s'il s'agit d'un enfant.
 
-   Le point f) ne s'applique pas aux traitements effectués par les autorités publiques dans l'exécution de leurs missions.
+   Le point f) ne s'applique pas aux traitements effectuÃ©s par les autoritÃ©s publiques dans l'exÃ©cution de leurs missions.
 
-2. Les États membres peuvent maintenir ou introduire des dispositions plus spécifiques pour adapter l'application du règlement aux points c) et e) du paragraphe 1.
+2. Les Ã‰tats membres peuvent maintenir ou introduire des dispositions plus spÃ©cifiques pour adapter l'application du rÃ¨glement aux points c) et e) du paragraphe 1.
 
-3. Le fondement des points c) et e) du paragraphe 1 est défini par le droit de l'Union ou le droit de l'État membre concerné. Ce fondement précise notamment les finalités du traitement, les types de données, les personnes concernées, les destinataires et les durées de conservation. Il doit répondre à un objectif d'intérêt public et être proportionné à l'objectif légitime poursuivi.
+3. Le fondement des points c) et e) du paragraphe 1 est dÃ©fini par le droit de l'Union ou le droit de l'Ã‰tat membre concernÃ©. Ce fondement prÃ©cise notamment les finalitÃ©s du traitement, les types de donnÃ©es, les personnes concernÃ©es, les destinataires et les durÃ©es de conservation. Il doit rÃ©pondre Ã  un objectif d'intÃ©rÃªt public et Ãªtre proportionnÃ© Ã  l'objectif lÃ©gitime poursuivi.
 
-4. Lorsque le traitement poursuit une autre finalité que la collecte initiale, et n'est fondé ni sur le consentement ni sur une mesure nécessaire et proportionnée au sens de l'article 23, paragraphe 1, le responsable détermine la compatibilité de cette finalité en tenant compte notamment :
-   - a) de l'existence d'un lien entre la finalité initiale et la nouvelle finalité ;
+4. Lorsque le traitement poursuit une autre finalitÃ© que la collecte initiale, et n'est fondÃ© ni sur le consentement ni sur une mesure nÃ©cessaire et proportionnÃ©e au sens de l'article 23, paragraphe 1, le responsable dÃ©termine la compatibilitÃ© de cette finalitÃ© en tenant compte notamment :
+   - a) de l'existence d'un lien entre la finalitÃ© initiale et la nouvelle finalitÃ© ;
    - b) du contexte de la collecte, notamment de la relation entre les personnes et le responsable ;
-   - c) de la nature des données, en particulier s'il s'agit de catégories particulières (article 9) ou de données relatives à des condamnations ou infractions (article 10) ;
-   - d) des conséquences possibles du traitement ultérieur pour les personnes ;
-   - e) de l'existence de garanties appropriées, pouvant comprendre le chiffrement ou la pseudonymisation.
+   - c) de la nature des donnÃ©es, en particulier s'il s'agit de catÃ©gories particuliÃ¨res (article 9) ou de donnÃ©es relatives Ã  des condamnations ou infractions (article 10) ;
+   - d) des consÃ©quences possibles du traitement ultÃ©rieur pour les personnes ;
+   - e) de l'existence de garanties appropriÃ©es, pouvant comprendre le chiffrement ou la pseudonymisation.
 
-## Appel 2 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3", "prompt": "Restitue mot pour mot, avec numérotation des paragraphes, l'article 13 (paragraphes 1 à 4) et l'article 21 (paragraphes 1 à 3 et 2 en particulier sur la prospection)."}
+## Appel 2 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3", "prompt": "Restitue mot pour mot, avec numÃ©rotation des paragraphes, l'article 13 (paragraphes 1 Ã  4) et l'article 21 (paragraphes 1 Ã  3 et 2 en particulier sur la prospection)."}
 
-Je ne peux pas restituer ces articles mot pour mot : la limite de 125 caractères par citation m'oblige à me limiter à de courts extraits. Voici donc une synthèse numérotée, avec des extraits brefs entre guillemets. Le texte intégral se trouve sur la page CNIL source.
+Je ne peux pas restituer ces articles mot pour mot : la limite de 125 caractÃ¨res par citation m'oblige Ã  me limiter Ã  de courts extraits. Voici donc une synthÃ¨se numÃ©rotÃ©e, avec des extraits brefs entre guillemets. Le texte intÃ©gral se trouve sur la page CNIL source.
 
-**Article 13 : informations à fournir lorsque les données sont collectées auprès de la personne**
+**Article 13 : informations Ã  fournir lorsque les donnÃ©es sont collectÃ©es auprÃ¨s de la personne**
 
-1. Au moment de la collecte, le responsable du traitement doit communiquer l'identité et les coordonnées du responsable (et de son représentant, le cas échéant), celles du délégué à la protection des données, les finalités et la base juridique du traitement, les destinataires éventuels et les éventuels transferts hors UE. Si le traitement repose sur l'intérêt légitime, ces intérêts doivent aussi être indiqués.
-2. Il doit aussi fournir des informations complémentaires pour garantir un traitement équitable et transparent : la durée de conservation (ou les critères de détermination), l'existence des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité, le droit de retirer son consentement, le droit de réclamation auprès d'une autorité de contrôle, si la fourniture des données est obligatoire et les conséquences de leur non-fourniture, ainsi que l'existence éventuelle d'une décision automatisée ou d'un profilage.
-3. En cas de traitement ultérieur pour une autre finalité, le responsable doit informer la personne au préalable de cette nouvelle finalité et des autres informations pertinentes.
-4. Les paragraphes 1 à 3 ne s'appliquent pas lorsque la personne dispose déjà de ces informations.
+1. Au moment de la collecte, le responsable du traitement doit communiquer l'identitÃ© et les coordonnÃ©es du responsable (et de son reprÃ©sentant, le cas Ã©chÃ©ant), celles du dÃ©lÃ©guÃ© Ã  la protection des donnÃ©es, les finalitÃ©s et la base juridique du traitement, les destinataires Ã©ventuels et les Ã©ventuels transferts hors UE. Si le traitement repose sur l'intÃ©rÃªt lÃ©gitime, ces intÃ©rÃªts doivent aussi Ãªtre indiquÃ©s.
+2. Il doit aussi fournir des informations complÃ©mentaires pour garantir un traitement Ã©quitable et transparent : la durÃ©e de conservation (ou les critÃ¨res de dÃ©termination), l'existence des droits d'accÃ¨s, de rectification, d'effacement, de limitation, d'opposition et de portabilitÃ©, le droit de retirer son consentement, le droit de rÃ©clamation auprÃ¨s d'une autoritÃ© de contrÃ´le, si la fourniture des donnÃ©es est obligatoire et les consÃ©quences de leur non-fourniture, ainsi que l'existence Ã©ventuelle d'une dÃ©cision automatisÃ©e ou d'un profilage.
+3. En cas de traitement ultÃ©rieur pour une autre finalitÃ©, le responsable doit informer la personne au prÃ©alable de cette nouvelle finalitÃ© et des autres informations pertinentes.
+4. Les paragraphes 1 Ã  3 ne s'appliquent pas lorsque la personne dispose dÃ©jÃ  de ces informations.
 
 **Article 21 : droit d'opposition**
 
-1. La personne peut s'opposer à tout moment, pour des raisons tenant à sa situation particulière, à un traitement fondé sur l'article 6, paragraphe 1, points e) ou f), y compris le profilage qui s'y rattache. Le responsable cesse alors de traiter les données, sauf motifs légitimes et impérieux ou pour la défense de droits en justice. « Le responsable du traitement ne traite plus les données à caractère personnel » (extrait de l'article).
-2. **Prospection** : lorsque les données sont traitées à des fins de prospection, la personne peut s'opposer à tout moment à ce traitement, y compris au profilage lié à cette prospection. « s'opposer à tout moment au traitement des données à caractère personnel la concernant » (extrait de l'article). Cette opposition n'exige aucun motif particulier.
-3. Si la personne s'oppose à un traitement à des fins de prospection, ses données ne sont plus traitées à ces fins.
+1. La personne peut s'opposer Ã  tout moment, pour des raisons tenant Ã  sa situation particuliÃ¨re, Ã  un traitement fondÃ© sur l'article 6, paragraphe 1, points e) ou f), y compris le profilage qui s'y rattache. Le responsable cesse alors de traiter les donnÃ©es, sauf motifs lÃ©gitimes et impÃ©rieux ou pour la dÃ©fense de droits en justice. Â« Le responsable du traitement ne traite plus les donnÃ©es Ã  caractÃ¨re personnel Â» (extrait de l'article).
+2. **Prospection** : lorsque les donnÃ©es sont traitÃ©es Ã  des fins de prospection, la personne peut s'opposer Ã  tout moment Ã  ce traitement, y compris au profilage liÃ© Ã  cette prospection. Â« s'opposer Ã  tout moment au traitement des donnÃ©es Ã  caractÃ¨re personnel la concernant Â» (extrait de l'article). Cette opposition n'exige aucun motif particulier.
+3. Si la personne s'oppose Ã  un traitement Ã  des fins de prospection, ses donnÃ©es ne sont plus traitÃ©es Ã  ces fins.

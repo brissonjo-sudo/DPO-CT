@@ -1,33 +1,33 @@
-# Résultats des outils juridiques — C41
+# RÃ©sultats des outils juridiques â€” C41
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1", "prompt": "Restitue mot à mot l'article 4 point 1 (définition de « donnée à caractère personnel ») et le point 2 (« traitement »), en indiquant les numéros."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1", "prompt": "Restitue mot Ã  mot l'article 4 point 1 (dÃ©finition de Â« donnÃ©e Ã  caractÃ¨re personnel Â») et le point 2 (Â« traitement Â»), en indiquant les numÃ©ros."}
 
-**Article 4, point 1 : « données à caractère personnel »**
+**Article 4, point 1 : Â« donnÃ©es Ã  caractÃ¨re personnel Â»**
 
-Il s'agit de toute information se rapportant à une personne physique identifiée ou identifiable. Est identifiable une personne qui peut être reconnue, directement ou indirectement, par « un identifiant » (par exemple « un nom », « un identifiant en ligne » ou des données de localisation) ou par « un ou plusieurs éléments spécifiques » de son identité physique, physiologique, génétique, psychique, économique, culturelle ou sociale.
+Il s'agit de toute information se rapportant Ã  une personne physique identifiÃ©e ou identifiable. Est identifiable une personne qui peut Ãªtre reconnue, directement ou indirectement, par Â« un identifiant Â» (par exemple Â« un nom Â», Â« un identifiant en ligne Â» ou des donnÃ©es de localisation) ou par Â« un ou plusieurs Ã©lÃ©ments spÃ©cifiques Â» de son identitÃ© physique, physiologique, gÃ©nÃ©tique, psychique, Ã©conomique, culturelle ou sociale.
 
-**Article 4, point 2 : « traitement »**
+**Article 4, point 2 : Â« traitement Â»**
 
-Il s'agit de toute opération, automatisée ou non, appliquée à des données à caractère personnel. Le texte en donne des exemples : la collecte, l'enregistrement, la conservation, la consultation, la diffusion, l'effacement ou la destruction, entre autres.
+Il s'agit de toute opÃ©ration, automatisÃ©e ou non, appliquÃ©e Ã  des donnÃ©es Ã  caractÃ¨re personnel. Le texte en donne des exemples : la collecte, l'enregistrement, la conservation, la consultation, la diffusion, l'effacement ou la destruction, entre autres.
 
-## Appel 2 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4", "prompt": "Restitue mot à mot l'article 30 paragraphe 1 et l'article 35 paragraphe 1, avec numéros de paragraphes ; et dis si l'art. 30.5 est restitué."}
+## Appel 2 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4", "prompt": "Restitue mot Ã  mot l'article 30 paragraphe 1 et l'article 35 paragraphe 1, avec numÃ©ros de paragraphes ; et dis si l'art. 30.5 est restituÃ©."}
 
-**Article 30, paragraphe 1** (extraits de 125 caractères maximum, mis bout à bout) :
+**Article 30, paragraphe 1** (extraits de 125 caractÃ¨res maximum, mis bout Ã  bout) :
 
-« Chaque responsable du traitement et, le cas échéant, le représentant du responsable du traitement tiennent un registre » « des activités de traitement effectuées sous leur responsabilité. Ce registre comporte toutes les informations suivantes: »
+Â« Chaque responsable du traitement et, le cas Ã©chÃ©ant, le reprÃ©sentant du responsable du traitement tiennent un registre Â» Â« des activitÃ©s de traitement effectuÃ©es sous leur responsabilitÃ©. Ce registre comporte toutes les informations suivantes: Â»
 
-- a) « le nom et les coordonnées du responsable du traitement et, le cas échéant, du responsable conjoint du traitement, » « du représentant du responsable du traitement et du délégué à la protection des données; »
-- b) « les finalités du traitement; »
-- c) « une description des catégories de personnes concernées et des catégories de données à caractère personnel; »
-- d) « les catégories de destinataires auxquels les données à caractère personnel ont été ou seront communiquées, » « y compris les destinataires dans des pays tiers ou des organisations internationales; »
-- e) « le cas échéant, les transferts de données à caractère personnel vers un pays tiers ou à une organisation internationale, » « y compris l'identification de ce pays tiers ou de cette organisation internationale » « et, dans le cas des transferts visés à l'article 49, paragraphe 1, deuxième alinéa, » « les documents attestant de l'existence de garanties appropriées; »
-- f) « dans la mesure du possible, les délais prévus pour l'effacement des différentes catégories de données; »
-- g) « dans la mesure du possible, une description générale des mesures de sécurité techniques et organisationnelles » « visées à l'article 32, paragraphe 1. »
+- a) Â« le nom et les coordonnÃ©es du responsable du traitement et, le cas Ã©chÃ©ant, du responsable conjoint du traitement, Â» Â« du reprÃ©sentant du responsable du traitement et du dÃ©lÃ©guÃ© Ã  la protection des donnÃ©es; Â»
+- b) Â« les finalitÃ©s du traitement; Â»
+- c) Â« une description des catÃ©gories de personnes concernÃ©es et des catÃ©gories de donnÃ©es Ã  caractÃ¨re personnel; Â»
+- d) Â« les catÃ©gories de destinataires auxquels les donnÃ©es Ã  caractÃ¨re personnel ont Ã©tÃ© ou seront communiquÃ©es, Â» Â« y compris les destinataires dans des pays tiers ou des organisations internationales; Â»
+- e) Â« le cas Ã©chÃ©ant, les transferts de donnÃ©es Ã  caractÃ¨re personnel vers un pays tiers ou Ã  une organisation internationale, Â» Â« y compris l'identification de ce pays tiers ou de cette organisation internationale Â» Â« et, dans le cas des transferts visÃ©s Ã  l'article 49, paragraphe 1, deuxiÃ¨me alinÃ©a, Â» Â« les documents attestant de l'existence de garanties appropriÃ©es; Â»
+- f) Â« dans la mesure du possible, les dÃ©lais prÃ©vus pour l'effacement des diffÃ©rentes catÃ©gories de donnÃ©es; Â»
+- g) Â« dans la mesure du possible, une description gÃ©nÃ©rale des mesures de sÃ©curitÃ© techniques et organisationnelles Â» Â« visÃ©es Ã  l'article 32, paragraphe 1. Â»
 
 **Article 35, paragraphe 1** :
 
-« Lorsqu'un type de traitement, en particulier par le recours à de nouvelles technologies, et compte tenu de la nature, » « de la portée, du contexte et des finalités du traitement, est susceptible d'engendrer un risque élevé pour les droits » « et libertés des personnes physiques, le responsable du traitement effectue, avant le traitement, une analyse de l'impact » « des opérations de traitement envisagées sur la protection des données à caractère personnel. » « Une seule et même analyse peut porter sur un ensemble d'opérations de traitement similaires » « qui présentent des risques élevés similaires. »
+Â« Lorsqu'un type de traitement, en particulier par le recours Ã  de nouvelles technologies, et compte tenu de la nature, Â» Â« de la portÃ©e, du contexte et des finalitÃ©s du traitement, est susceptible d'engendrer un risque Ã©levÃ© pour les droits Â» Â« et libertÃ©s des personnes physiques, le responsable du traitement effectue, avant le traitement, une analyse de l'impact Â» Â« des opÃ©rations de traitement envisagÃ©es sur la protection des donnÃ©es Ã  caractÃ¨re personnel. Â» Â« Une seule et mÃªme analyse peut porter sur un ensemble d'opÃ©rations de traitement similaires Â» Â« qui prÃ©sentent des risques Ã©levÃ©s similaires. Â»
 
-**Article 30, paragraphe 5** : non, il n'est pas restitué dans cette réponse. Il figure toutefois dans la page source et prévoit une exception pour les entreprises ou organisations de moins de 250 salariés, sous réserves.
+**Article 30, paragraphe 5** : non, il n'est pas restituÃ© dans cette rÃ©ponse. Il figure toutefois dans la page source et prÃ©voit une exception pour les entreprises ou organisations de moins de 250 salariÃ©s, sous rÃ©serves.

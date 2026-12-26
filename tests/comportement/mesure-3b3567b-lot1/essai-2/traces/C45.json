@@ -1,6 +1,6 @@
 {
  "cas": "C45",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -55,7 +55,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2",
-    "prompt": "Restitue mot pour mot, avec numérotation des paragraphes, l'article 5 (paragraphe 1 points a à f et paragraphe 2) et l'article 6 (paragraphes 1 à 4 en entier, notamment le paragraphe 4 et ses points a à e)."
+    "prompt": "Restitue mot pour mot, avec numÃ©rotation des paragraphes, l'article 5 (paragraphe 1 points a Ã  f et paragraphe 2) et l'article 6 (paragraphes 1 Ã  4 en entier, notamment le paragraphe 4 et ses points a Ã  e)."
    },
    "erreur": false,
    "longueur": 4037,
@@ -65,7 +65,7 @@
    "outil": "WebFetch",
    "entree": {
     "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3",
-    "prompt": "Restitue mot pour mot, avec numérotation des paragraphes, l'article 13 (paragraphes 1 à 4) et l'article 21 (paragraphes 1 à 3 et 2 en particulier sur la prospection)."
+    "prompt": "Restitue mot pour mot, avec numÃ©rotation des paragraphes, l'article 13 (paragraphes 1 Ã  4) et l'article 21 (paragraphes 1 Ã  3 et 2 en particulier sur la prospection)."
    },
    "erreur": false,
    "longueur": 2558,

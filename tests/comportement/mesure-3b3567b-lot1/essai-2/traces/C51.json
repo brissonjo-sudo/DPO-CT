@@ -1,6 +1,6 @@
 {
  "cas": "C51",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -54,7 +54,7 @@
   {
    "outil": "Grep",
    "entree": {
-    "pattern": "acte de création|police municipale|PM",
+    "pattern": "acte de crÃ©ation|police municipale|PM",
     "path": "./skill/references",
     "output_mode": "content",
     "-n": true,

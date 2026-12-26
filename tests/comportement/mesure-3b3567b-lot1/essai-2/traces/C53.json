@@ -1,6 +1,6 @@
 {
  "cas": "C53",
- "execution": "session claude -p neuve, hors dépôt, sans persistance",
+ "execution": "session claude -p neuve, hors dÃ©pÃ´t, sans persistance",
  "initialisation": {
   "tools": [
    "Glob",
@@ -45,7 +45,7 @@
   {
    "outil": "Grep",
    "entree": {
-    "pattern": "police|PM|art\\. 87|titre III|acte de création|autorité compétente",
+    "pattern": "police|PM|art\\. 87|titre III|acte de crÃ©ation|autoritÃ© compÃ©tente",
     "path": "./skill\\references",
     "output_mode": "content",
     "-i": true,

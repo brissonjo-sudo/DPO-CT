@@ -1,90 +1,90 @@
-# Résultats des outils juridiques — C42
+# RÃ©sultats des outils juridiques â€” C42
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Restitue mot pour mot, avec numérotation des paragraphes, l'article 5 (tous les paragraphes 1 a à f et 2) et l'article 6 paragraphes 1 et 4 du RGPD. Indique si ta restitution est mot à mot ou résumée."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Restitue mot pour mot, avec numÃ©rotation des paragraphes, l'article 5 (tous les paragraphes 1 a Ã  f et 2) et l'article 6 paragraphes 1 et 4 du RGPD. Indique si ta restitution est mot Ã  mot ou rÃ©sumÃ©e."}
 
-**Restitution résumée (et non mot pour mot).** Une reproduction intégrale dépasserait la limite de 125 caractères par citation. Chaque point ci-dessous combine une courte citation exacte entre guillemets et une reformulation.
+**Restitution rÃ©sumÃ©e (et non mot pour mot).** Une reproduction intÃ©grale dÃ©passerait la limite de 125 caractÃ¨res par citation. Chaque point ci-dessous combine une courte citation exacte entre guillemets et une reformulation.
 
-**Article 5 – Principes relatifs au traitement**
+**Article 5 â€“ Principes relatifs au traitement**
 
-**5.1.a (licéité, loyauté, transparence)** : « traitées de manière licite, loyale et transparente au regard de la personne concernée ». Les données doivent être traitées légalement, équitablement et de façon claire pour la personne concernée.
+**5.1.a (licÃ©itÃ©, loyautÃ©, transparence)** : Â« traitÃ©es de maniÃ¨re licite, loyale et transparente au regard de la personne concernÃ©e Â». Les donnÃ©es doivent Ãªtre traitÃ©es lÃ©galement, Ã©quitablement et de faÃ§on claire pour la personne concernÃ©e.
 
-**5.1.b (limitation des finalités)** : « collectées pour des finalités déterminées, explicites et légitimes ». Les données ne doivent être collectées que pour des buts précis et légitimes, sans réutilisation incompatible avec ces buts.
+**5.1.b (limitation des finalitÃ©s)** : Â« collectÃ©es pour des finalitÃ©s dÃ©terminÃ©es, explicites et lÃ©gitimes Â». Les donnÃ©es ne doivent Ãªtre collectÃ©es que pour des buts prÃ©cis et lÃ©gitimes, sans rÃ©utilisation incompatible avec ces buts.
 
-**5.1.c (minimisation)** : « adéquates, pertinentes et limitées à ce qui est nécessaire ». Seules les données réellement utiles aux finalités visées peuvent être collectées.
+**5.1.c (minimisation)** : Â« adÃ©quates, pertinentes et limitÃ©es Ã  ce qui est nÃ©cessaire Â». Seules les donnÃ©es rÃ©ellement utiles aux finalitÃ©s visÃ©es peuvent Ãªtre collectÃ©es.
 
-**5.1.d (exactitude)** : « exactes et, si nécessaire, tenues à jour ». Les données doivent être correctes et actualisées, et les erreurs corrigées ou effacées rapidement.
+**5.1.d (exactitude)** : Â« exactes et, si nÃ©cessaire, tenues Ã  jour Â». Les donnÃ©es doivent Ãªtre correctes et actualisÃ©es, et les erreurs corrigÃ©es ou effacÃ©es rapidement.
 
-**5.1.e (limitation de la conservation)** : « pendant une durée n'excédant pas celle nécessaire au regard des finalités ». La conservation doit être limitée à ce qui est utile, avec des exceptions encadrées pour l'archivage, la recherche ou les statistiques.
+**5.1.e (limitation de la conservation)** : Â« pendant une durÃ©e n'excÃ©dant pas celle nÃ©cessaire au regard des finalitÃ©s Â». La conservation doit Ãªtre limitÃ©e Ã  ce qui est utile, avec des exceptions encadrÃ©es pour l'archivage, la recherche ou les statistiques.
 
-**5.1.f (intégrité et confidentialité)** : « traitées de façon à garantir une sécurité appropriée ». Les données doivent être protégées contre les accès non autorisés, la perte ou la destruction accidentelle, par des mesures adaptées.
+**5.1.f (intÃ©gritÃ© et confidentialitÃ©)** : Â« traitÃ©es de faÃ§on Ã  garantir une sÃ©curitÃ© appropriÃ©e Â». Les donnÃ©es doivent Ãªtre protÃ©gÃ©es contre les accÃ¨s non autorisÃ©s, la perte ou la destruction accidentelle, par des mesures adaptÃ©es.
 
-**5.2 (responsabilité)** : le responsable du traitement doit respecter le paragraphe 1 et être capable de le démontrer.
+**5.2 (responsabilitÃ©)** : le responsable du traitement doit respecter le paragraphe 1 et Ãªtre capable de le dÃ©montrer.
 
-**Article 6 – Licéité du traitement**
+**Article 6 â€“ LicÃ©itÃ© du traitement**
 
-**6.1 (conditions de licéité)** : « Le traitement n'est licite que si, et dans la mesure où, au moins une des conditions suivantes est remplie ». Un traitement n'est légal que si l'une des six bases juridiques prévues s'applique :
+**6.1 (conditions de licÃ©itÃ©)** : Â« Le traitement n'est licite que si, et dans la mesure oÃ¹, au moins une des conditions suivantes est remplie Â». Un traitement n'est lÃ©gal que si l'une des six bases juridiques prÃ©vues s'applique :
 
-- **6.1.a** : la personne a consenti au traitement de ses données pour des finalités précises.
-- **6.1.b** : le traitement est nécessaire à l'exécution d'un contrat avec la personne, ou à des démarches précontractuelles demandées par elle.
-- **6.1.c** : le traitement est nécessaire au respect d'une obligation légale.
-- **6.1.d** : le traitement protège les intérêts vitaux de la personne ou d'autrui.
-- **6.1.e** : le traitement sert une mission d'intérêt public ou relève de l'autorité publique.
-- **6.1.f** : le traitement sert un intérêt légitime, sauf si les droits fondamentaux de la personne l'emportent, notamment s'il s'agit d'un enfant.
+- **6.1.a** : la personne a consenti au traitement de ses donnÃ©es pour des finalitÃ©s prÃ©cises.
+- **6.1.b** : le traitement est nÃ©cessaire Ã  l'exÃ©cution d'un contrat avec la personne, ou Ã  des dÃ©marches prÃ©contractuelles demandÃ©es par elle.
+- **6.1.c** : le traitement est nÃ©cessaire au respect d'une obligation lÃ©gale.
+- **6.1.d** : le traitement protÃ¨ge les intÃ©rÃªts vitaux de la personne ou d'autrui.
+- **6.1.e** : le traitement sert une mission d'intÃ©rÃªt public ou relÃ¨ve de l'autoritÃ© publique.
+- **6.1.f** : le traitement sert un intÃ©rÃªt lÃ©gitime, sauf si les droits fondamentaux de la personne l'emportent, notamment s'il s'agit d'un enfant.
 
-**6.4 (traitement pour une autre finalité)** : pour juger si un usage nouveau est compatible avec la finalité initiale, le responsable examine notamment :
+**6.4 (traitement pour une autre finalitÃ©)** : pour juger si un usage nouveau est compatible avec la finalitÃ© initiale, le responsable examine notamment :
 
-- **a)** le lien entre la finalité initiale et la nouvelle ;
+- **a)** le lien entre la finalitÃ© initiale et la nouvelle ;
 - **b)** le contexte de la collecte et la relation avec la personne ;
-- **c)** la nature des données, notamment les données sensibles ou pénales ;
-- **d)** les conséquences possibles pour la personne ;
-- **e)** les garanties appropriées, comme le chiffrement ou la pseudonymisation.
+- **c)** la nature des donnÃ©es, notamment les donnÃ©es sensibles ou pÃ©nales ;
+- **d)** les consÃ©quences possibles pour la personne ;
+- **e)** les garanties appropriÃ©es, comme le chiffrement ou la pseudonymisation.
 
-## Appel 2 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13", "prompt": "Restitue mot pour mot, avec numérotation des paragraphes et points, l'article 13 du RGPD (paragraphes 1, 2, 3) . Indique si ta restitution est mot à mot ou résumée."}
+## Appel 2 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13", "prompt": "Restitue mot pour mot, avec numÃ©rotation des paragraphes et points, l'article 13 du RGPD (paragraphes 1, 2, 3) . Indique si ta restitution est mot Ã  mot ou rÃ©sumÃ©e."}
 
-**Type de restitution : résumée.** Je ne peux pas reproduire l'article mot pour mot, car les citations sont limitées à 125 caractères. Les extraits entre guillemets sont des passages exacts, et le reste est reformulé.
+**Type de restitution : rÃ©sumÃ©e.** Je ne peux pas reproduire l'article mot pour mot, car les citations sont limitÃ©es Ã  125 caractÃ¨res. Les extraits entre guillemets sont des passages exacts, et le reste est reformulÃ©.
 
 **Article 13, paragraphe 1**
 
-Lorsque des données sont « collectées auprès de cette personne », le responsable du traitement lui fournit, au moment de la collecte :
+Lorsque des donnÃ©es sont Â« collectÃ©es auprÃ¨s de cette personne Â», le responsable du traitement lui fournit, au moment de la collecte :
 
-- a) son identité et ses coordonnées, ainsi que celles de son représentant le cas échéant ;
-- b) les coordonnées du délégué à la protection des données, le cas échéant ;
-- c) les finalités du traitement et sa base juridique ;
-- d) si le traitement repose sur l'intérêt légitime, les intérêts poursuivis ;
-- e) les destinataires ou catégories de destinataires, s'ils existent ;
-- f) le cas échéant, un éventuel transfert vers un pays tiers ou une organisation internationale, avec l'existence ou l'absence de décision d'adéquation et les garanties appropriées.
+- a) son identitÃ© et ses coordonnÃ©es, ainsi que celles de son reprÃ©sentant le cas Ã©chÃ©ant ;
+- b) les coordonnÃ©es du dÃ©lÃ©guÃ© Ã  la protection des donnÃ©es, le cas Ã©chÃ©ant ;
+- c) les finalitÃ©s du traitement et sa base juridique ;
+- d) si le traitement repose sur l'intÃ©rÃªt lÃ©gitime, les intÃ©rÃªts poursuivis ;
+- e) les destinataires ou catÃ©gories de destinataires, s'ils existent ;
+- f) le cas Ã©chÃ©ant, un Ã©ventuel transfert vers un pays tiers ou une organisation internationale, avec l'existence ou l'absence de dÃ©cision d'adÃ©quation et les garanties appropriÃ©es.
 
 **Article 13, paragraphe 2**
 
-En plus des informations du paragraphe 1, le responsable du traitement fournit, au moment de la collecte, les informations complémentaires nécessaires à un traitement « équitable et transparent » :
+En plus des informations du paragraphe 1, le responsable du traitement fournit, au moment de la collecte, les informations complÃ©mentaires nÃ©cessaires Ã  un traitement Â« Ã©quitable et transparent Â» :
 
-- a) la durée de conservation, ou les critères pour la déterminer ;
-- b) l'existence des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité ;
-- c) si le traitement repose sur le consentement, le droit de le retirer à tout moment, sans effet sur la licéité du traitement antérieur ;
-- d) le droit d'introduire une réclamation auprès d'une autorité de contrôle ;
-- e) si la fourniture des données est réglementaire ou contractuelle, ou conditionne la conclusion d'un contrat, ainsi que les conséquences de la non-fourniture ;
-- f) l'existence d'une prise de décision automatisée, y compris le profilage, avec des informations sur la logique sous-jacente, ainsi que l'importance et les conséquences prévues pour la personne.
+- a) la durÃ©e de conservation, ou les critÃ¨res pour la dÃ©terminer ;
+- b) l'existence des droits d'accÃ¨s, de rectification, d'effacement, de limitation, d'opposition et de portabilitÃ© ;
+- c) si le traitement repose sur le consentement, le droit de le retirer Ã  tout moment, sans effet sur la licÃ©itÃ© du traitement antÃ©rieur ;
+- d) le droit d'introduire une rÃ©clamation auprÃ¨s d'une autoritÃ© de contrÃ´le ;
+- e) si la fourniture des donnÃ©es est rÃ©glementaire ou contractuelle, ou conditionne la conclusion d'un contrat, ainsi que les consÃ©quences de la non-fourniture ;
+- f) l'existence d'une prise de dÃ©cision automatisÃ©e, y compris le profilage, avec des informations sur la logique sous-jacente, ainsi que l'importance et les consÃ©quences prÃ©vues pour la personne.
 
 **Article 13, paragraphe 3**
 
-Si le responsable du traitement envisage un traitement ultérieur pour une autre finalité que celle de la collecte, il informe au préalable la personne de cette nouvelle finalité et de toute information pertinente visée au paragraphe 2.
+Si le responsable du traitement envisage un traitement ultÃ©rieur pour une autre finalitÃ© que celle de la collecte, il informe au prÃ©alable la personne de cette nouvelle finalitÃ© et de toute information pertinente visÃ©e au paragraphe 2.
 
-## Appel 3 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Pour l'article 5, paragraphe 1, point e) du RGPD uniquement : donne la phrase complète, en la découpant en plusieurs citations exactes consécutives si besoin, sans rien omettre, y compris la partie après le point-virgule sur l'archivage dans l'intérêt public, la recherche et les statistiques, et la condition de l'article 89 paragraphe 1."}
+## Appel 3 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Pour l'article 5, paragraphe 1, point e) du RGPD uniquement : donne la phrase complÃ¨te, en la dÃ©coupant en plusieurs citations exactes consÃ©cutives si besoin, sans rien omettre, y compris la partie aprÃ¨s le point-virgule sur l'archivage dans l'intÃ©rÃªt public, la recherche et les statistiques, et la condition de l'article 89 paragraphe 1."}
 
-Article 5, paragraphe 1, point e) du RGPD, découpé en citations consécutives :
+Article 5, paragraphe 1, point e) du RGPD, dÃ©coupÃ© en citations consÃ©cutives :
 
-« conservées sous une forme permettant l'identification des personnes concernées pendant une durée » « n'excédant pas celle nécessaire au regard des finalités pour lesquelles elles sont traitées; » « les données à caractère personnel peuvent être conservées pour des durées plus longues dans la mesure où elles seront » « traitées exclusivement à des fins archivistiques dans l'intérêt public, à des fins de recherche scientifique ou historique » « ou à des fins statistiques conformément à l'article 89, paragraphe 1, » « pour autant que soient mises en œuvre les mesures techniques et organisationnelles appropriées requises par le présent » « règlement afin de garantir les droits et libertés de la personne concernée (limitation de la conservation); »
+Â« conservÃ©es sous une forme permettant l'identification des personnes concernÃ©es pendant une durÃ©e Â» Â« n'excÃ©dant pas celle nÃ©cessaire au regard des finalitÃ©s pour lesquelles elles sont traitÃ©es; Â» Â« les donnÃ©es Ã  caractÃ¨re personnel peuvent Ãªtre conservÃ©es pour des durÃ©es plus longues dans la mesure oÃ¹ elles seront Â» Â« traitÃ©es exclusivement Ã  des fins archivistiques dans l'intÃ©rÃªt public, Ã  des fins de recherche scientifique ou historique Â» Â« ou Ã  des fins statistiques conformÃ©ment Ã  l'article 89, paragraphe 1, Â» Â« pour autant que soient mises en Å“uvre les mesures techniques et organisationnelles appropriÃ©es requises par le prÃ©sent Â» Â« rÃ¨glement afin de garantir les droits et libertÃ©s de la personne concernÃ©e (limitation de la conservation); Â»
 
-Le point e) se rattache à la liste des données devant être « exactes » et « traitées de manière » sécurisée, précédée de l'énoncé introductif de l'article 5, paragraphe 1.
+Le point e) se rattache Ã  la liste des donnÃ©es devant Ãªtre Â« exactes Â» et Â« traitÃ©es de maniÃ¨re Â» sÃ©curisÃ©e, prÃ©cÃ©dÃ©e de l'Ã©noncÃ© introductif de l'article 5, paragraphe 1.
 
-## Appel 4 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/les-durees-de-conservation-des-donnees", "prompt": "Existe-t-il un référentiel ou une fiche de la CNIL sur les durées de conservation des données d'inscription et d'historique de prêts des usagers de bibliothèques ou médiathèques ? Si oui, donne son titre exact, sa date, son URL et les durées indiquées avec leurs conditions (citations exactes). Sinon dis-le."}
+## Appel 4 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/les-durees-de-conservation-des-donnees", "prompt": "Existe-t-il un rÃ©fÃ©rentiel ou une fiche de la CNIL sur les durÃ©es de conservation des donnÃ©es d'inscription et d'historique de prÃªts des usagers de bibliothÃ¨ques ou mÃ©diathÃ¨ques ? Si oui, donne son titre exact, sa date, son URL et les durÃ©es indiquÃ©es avec leurs conditions (citations exactes). Sinon dis-le."}
 
-**Non.** La page consultée, datée du 02 avril 2026 et accessible à l'adresse `https://www.cnil.fr/fr/passer-laction/les-durees-de-conservation-des-donnees`, ne mentionne ni référentiel ni fiche sur les bibliothèques ou médiathèques, ni sur les données d'inscription ou l'historique de prêts.
+**Non.** La page consultÃ©e, datÃ©e du 02 avril 2026 et accessible Ã  l'adresse `https://www.cnil.fr/fr/passer-laction/les-durees-de-conservation-des-donnees`, ne mentionne ni rÃ©fÃ©rentiel ni fiche sur les bibliothÃ¨ques ou mÃ©diathÃ¨ques, ni sur les donnÃ©es d'inscription ou l'historique de prÃªts.
 
-Les référentiels cités concernent la santé (hors recherche), la recherche en santé, le secteur social et médico-social, la gestion des ressources humaines, et les cabinets médicaux et paramédicaux.
+Les rÃ©fÃ©rentiels citÃ©s concernent la santÃ© (hors recherche), la recherche en santÃ©, le secteur social et mÃ©dico-social, la gestion des ressources humaines, et les cabinets mÃ©dicaux et paramÃ©dicaux.
 
-La page précise que ces documents « ne listent que les traitements les plus fréquents », et recommande de vérifier si une réglementation sectorielle s'applique. En l'absence de texte, la durée doit être définie selon la finalité du traitement, en se reportant à la grille d'analyse du guide pratique sur les durées de conservation (pages 13 et 14). Je ne peux pas vérifier le contenu de ce guide à partir de cette page.
+La page prÃ©cise que ces documents Â« ne listent que les traitements les plus frÃ©quents Â», et recommande de vÃ©rifier si une rÃ©glementation sectorielle s'applique. En l'absence de texte, la durÃ©e doit Ãªtre dÃ©finie selon la finalitÃ© du traitement, en se reportant Ã  la grille d'analyse du guide pratique sur les durÃ©es de conservation (pages 13 et 14). Je ne peux pas vÃ©rifier le contenu de ce guide Ã  partir de cette page.

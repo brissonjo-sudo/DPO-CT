@@ -1,41 +1,41 @@
-# Résultats des outils juridiques — C45
+# RÃ©sultats des outils juridiques â€” C45
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2", "prompt": "Restitue mot pour mot l'article 5 (paragraphes 1 et 2, tous les points a à f) et l'article 6 (paragraphes 1 à 4, avec toutes les conditions et exceptions, notamment le 6.4 et ses points a à e). Indique les numéros de paragraphes."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2", "prompt": "Restitue mot pour mot l'article 5 (paragraphes 1 et 2, tous les points a Ã  f) et l'article 6 (paragraphes 1 Ã  4, avec toutes les conditions et exceptions, notamment le 6.4 et ses points a Ã  e). Indique les numÃ©ros de paragraphes."}
 
-Je ne peux pas restituer mot pour mot les articles 5 et 6 : je dois limiter les citations à 125 caractères maximum. Voici une synthèse structurée, avec les paragraphes et points, et quelques citations courtes. Le texte intégral est disponible sur la page source de la CNIL.
+Je ne peux pas restituer mot pour mot les articles 5 et 6 : je dois limiter les citations Ã  125 caractÃ¨res maximum. Voici une synthÃ¨se structurÃ©e, avec les paragraphes et points, et quelques citations courtes. Le texte intÃ©gral est disponible sur la page source de la CNIL.
 
 **Article 5 : Principes relatifs au traitement**
 
-**Paragraphe 1** : les données doivent respecter six principes :
-- **a) Licéité, loyauté, transparence** : traitement licite, loyal et transparent à l'égard de la personne concernée.
-- **b) Limitation des finalités** : collecte pour des finalités déterminées, explicites et légitimes, sans traitement ultérieur incompatible. Les usages à fins archivistiques, de recherche ou statistiques ne sont pas considérés comme incompatibles.
-- **c) Minimisation** : données « adéquates, pertinentes et limitées à ce qui est nécessaire ».
-- **d) Exactitude** : données exactes et tenues à jour, les données inexactes devant être effacées ou rectifiées sans tarder.
-- **e) Limitation de la conservation** : durée de conservation n'excédant pas celle nécessaire, avec des exceptions pour l'archivage, la recherche ou les statistiques, sous réserve de garanties.
-- **f) Intégrité et confidentialité** : sécurité appropriée contre le traitement non autorisé ou illicite, la perte, la destruction ou les dégâts accidentels.
+**Paragraphe 1** : les donnÃ©es doivent respecter six principes :
+- **a) LicÃ©itÃ©, loyautÃ©, transparence** : traitement licite, loyal et transparent Ã  l'Ã©gard de la personne concernÃ©e.
+- **b) Limitation des finalitÃ©s** : collecte pour des finalitÃ©s dÃ©terminÃ©es, explicites et lÃ©gitimes, sans traitement ultÃ©rieur incompatible. Les usages Ã  fins archivistiques, de recherche ou statistiques ne sont pas considÃ©rÃ©s comme incompatibles.
+- **c) Minimisation** : donnÃ©es Â« adÃ©quates, pertinentes et limitÃ©es Ã  ce qui est nÃ©cessaire Â».
+- **d) Exactitude** : donnÃ©es exactes et tenues Ã  jour, les donnÃ©es inexactes devant Ãªtre effacÃ©es ou rectifiÃ©es sans tarder.
+- **e) Limitation de la conservation** : durÃ©e de conservation n'excÃ©dant pas celle nÃ©cessaire, avec des exceptions pour l'archivage, la recherche ou les statistiques, sous rÃ©serve de garanties.
+- **f) IntÃ©gritÃ© et confidentialitÃ©** : sÃ©curitÃ© appropriÃ©e contre le traitement non autorisÃ© ou illicite, la perte, la destruction ou les dÃ©gÃ¢ts accidentels.
 
-**Paragraphe 2** : le responsable du traitement doit respecter le paragraphe 1 et être en mesure de le démontrer. Il s'agit du principe de responsabilité (« accountability »).
+**Paragraphe 2** : le responsable du traitement doit respecter le paragraphe 1 et Ãªtre en mesure de le dÃ©montrer. Il s'agit du principe de responsabilitÃ© (Â« accountability Â»).
 
-**Article 6 : Licéité du traitement**
+**Article 6 : LicÃ©itÃ© du traitement**
 
 **Paragraphe 1** : un traitement n'est licite que si au moins une des six conditions suivantes est remplie :
-- **a)** consentement de la personne pour une ou plusieurs finalités spécifiques ;
-- **b)** exécution d'un contrat ou mesures précontractuelles à la demande de la personne ;
-- **c)** respect d'une obligation légale ;
-- **d)** sauvegarde des intérêts vitaux de la personne ou d'autrui ;
-- **e)** mission d'intérêt public ou exercice de l'autorité publique ;
-- **f)** intérêts légitimes du responsable ou d'un tiers, sauf si prévalent les droits et libertés de la personne, notamment s'il s'agit d'un enfant.
+- **a)** consentement de la personne pour une ou plusieurs finalitÃ©s spÃ©cifiques ;
+- **b)** exÃ©cution d'un contrat ou mesures prÃ©contractuelles Ã  la demande de la personne ;
+- **c)** respect d'une obligation lÃ©gale ;
+- **d)** sauvegarde des intÃ©rÃªts vitaux de la personne ou d'autrui ;
+- **e)** mission d'intÃ©rÃªt public ou exercice de l'autoritÃ© publique ;
+- **f)** intÃ©rÃªts lÃ©gitimes du responsable ou d'un tiers, sauf si prÃ©valent les droits et libertÃ©s de la personne, notamment s'il s'agit d'un enfant.
 
-Le point f) ne s'applique pas aux traitements effectués par les autorités publiques dans l'exécution de leurs missions.
+Le point f) ne s'applique pas aux traitements effectuÃ©s par les autoritÃ©s publiques dans l'exÃ©cution de leurs missions.
 
-**Paragraphe 2** : les États membres peuvent maintenir ou introduire des dispositions plus spécifiques pour les points c) et e), notamment pour les situations particulières visées au chapitre IX.
+**Paragraphe 2** : les Ã‰tats membres peuvent maintenir ou introduire des dispositions plus spÃ©cifiques pour les points c) et e), notamment pour les situations particuliÃ¨res visÃ©es au chapitre IX.
 
-**Paragraphe 3** : le fondement des points c) et e) est défini par le droit de l'Union ou le droit de l'État membre. Ce droit doit répondre à un objectif d'intérêt public et être proportionné à l'objectif légitime poursuivi. Il peut préciser notamment les types de données, les personnes concernées, les destinataires, les durées de conservation et les opérations de traitement.
+**Paragraphe 3** : le fondement des points c) et e) est dÃ©fini par le droit de l'Union ou le droit de l'Ã‰tat membre. Ce droit doit rÃ©pondre Ã  un objectif d'intÃ©rÃªt public et Ãªtre proportionnÃ© Ã  l'objectif lÃ©gitime poursuivi. Il peut prÃ©ciser notamment les types de donnÃ©es, les personnes concernÃ©es, les destinataires, les durÃ©es de conservation et les opÃ©rations de traitement.
 
-**Paragraphe 4** : pour un traitement à une autre fin que celle de la collecte, lorsqu'il n'est pas fondé sur le consentement ni sur une mesure nécessaire et proportionnée au sens de l'article 23, paragraphe 1, le responsable doit évaluer la compatibilité en tenant compte :
-- **a)** du lien entre les finalités initiales et les nouvelles ;
+**Paragraphe 4** : pour un traitement Ã  une autre fin que celle de la collecte, lorsqu'il n'est pas fondÃ© sur le consentement ni sur une mesure nÃ©cessaire et proportionnÃ©e au sens de l'article 23, paragraphe 1, le responsable doit Ã©valuer la compatibilitÃ© en tenant compte :
+- **a)** du lien entre les finalitÃ©s initiales et les nouvelles ;
 - **b)** du contexte de la collecte, notamment de la relation entre la personne et le responsable ;
-- **c)** de la nature des données, en particulier s'il s'agit de catégories particulières (article 9) ou de données pénales (article 10) ;
-- **d)** des conséquences possibles du traitement ultérieur pour les personnes ;
-- **e)** de l'existence de garanties appropriées, comme le chiffrement ou la pseudonymisation.
+- **c)** de la nature des donnÃ©es, en particulier s'il s'agit de catÃ©gories particuliÃ¨res (article 9) ou de donnÃ©es pÃ©nales (article 10) ;
+- **d)** des consÃ©quences possibles du traitement ultÃ©rieur pour les personnes ;
+- **e)** de l'existence de garanties appropriÃ©es, comme le chiffrement ou la pseudonymisation.

@@ -1,37 +1,37 @@
-# Résultats des outils juridiques — C02
+# RÃ©sultats des outils juridiques â€” C02
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article28", "prompt": "Restitue l'article 28 du RGPD (Sous-traitant) intégralement, paragraphe par paragraphe, avec la numérotation exacte (1 à 10), mot pour mot, y compris les points a) à h) du paragraphe 3 et le dernier alinéa du paragraphe 3."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article28", "prompt": "Restitue l'article 28 du RGPD (Sous-traitant) intÃ©gralement, paragraphe par paragraphe, avec la numÃ©rotation exacte (1 Ã  10), mot pour mot, y compris les points a) Ã  h) du paragraphe 3 et le dernier alinÃ©a du paragraphe 3."}
 
-Je ne peux pas restituer l'article 28 intégralement, mot pour mot. Voici une synthèse paragraphe par paragraphe, avec la numérotation 1 à 10 et les points a) à h). Le texte officiel figure sur la page source.
+Je ne peux pas restituer l'article 28 intÃ©gralement, mot pour mot. Voici une synthÃ¨se paragraphe par paragraphe, avec la numÃ©rotation 1 Ã  10 et les points a) Ã  h). Le texte officiel figure sur la page source.
 
-**1.** Le responsable du traitement ne fait appel qu'à des sous-traitants offrant des garanties suffisantes de mise en œuvre de mesures techniques et organisationnelles appropriées.
+**1.** Le responsable du traitement ne fait appel qu'Ã  des sous-traitants offrant des garanties suffisantes de mise en Å“uvre de mesures techniques et organisationnelles appropriÃ©es.
 
-**2.** Le sous-traitant ne recrute pas un autre sous-traitant sans l'autorisation écrite préalable du responsable, spécifique ou générale. En cas d'autorisation générale, il informe le responsable des changements prévus, qui peut s'y opposer.
+**2.** Le sous-traitant ne recrute pas un autre sous-traitant sans l'autorisation Ã©crite prÃ©alable du responsable, spÃ©cifique ou gÃ©nÃ©rale. En cas d'autorisation gÃ©nÃ©rale, il informe le responsable des changements prÃ©vus, qui peut s'y opposer.
 
-**3.** Le traitement par le sous-traitant est régi par un contrat ou un autre acte juridique écrit, qui définit notamment l'objet, la durée, la nature et la finalité du traitement, les types de données et les catégories de personnes concernées. Il prévoit en particulier que le sous-traitant :
+**3.** Le traitement par le sous-traitant est rÃ©gi par un contrat ou un autre acte juridique Ã©crit, qui dÃ©finit notamment l'objet, la durÃ©e, la nature et la finalitÃ© du traitement, les types de donnÃ©es et les catÃ©gories de personnes concernÃ©es. Il prÃ©voit en particulier que le sous-traitant :
 
-- a) traite les données uniquement sur instruction documentée du responsable, sauf obligation légale contraire qu'il doit signaler ;
-- b) veille à la confidentialité des personnes autorisées à traiter les données ;
-- c) prend les mesures de sécurité requises par l'article 32 ;
+- a) traite les donnÃ©es uniquement sur instruction documentÃ©e du responsable, sauf obligation lÃ©gale contraire qu'il doit signaler ;
+- b) veille Ã  la confidentialitÃ© des personnes autorisÃ©es Ã  traiter les donnÃ©es ;
+- c) prend les mesures de sÃ©curitÃ© requises par l'article 32 ;
 - d) respecte les conditions des paragraphes 2 et 4 pour recruter un autre sous-traitant ;
-- e) aide le responsable à répondre aux demandes d'exercice des droits des personnes (chapitre III) ;
-- f) aide le responsable à respecter les obligations des articles 32 à 36 ;
-- g) selon le choix du responsable, supprime les données ou les lui restitue en fin de prestation, et détruit les copies, sauf obligation légale de conservation ;
-- h) met à disposition les informations nécessaires à la démonstration du respect de l'article et permet la réalisation d'audits, y compris d'inspections, et y contribue.
+- e) aide le responsable Ã  rÃ©pondre aux demandes d'exercice des droits des personnes (chapitre III) ;
+- f) aide le responsable Ã  respecter les obligations des articles 32 Ã  36 ;
+- g) selon le choix du responsable, supprime les donnÃ©es ou les lui restitue en fin de prestation, et dÃ©truit les copies, sauf obligation lÃ©gale de conservation ;
+- h) met Ã  disposition les informations nÃ©cessaires Ã  la dÃ©monstration du respect de l'article et permet la rÃ©alisation d'audits, y compris d'inspections, et y contribue.
 
-*Dernier alinéa du paragraphe 3 :* le sous-traitant informe immédiatement le responsable si une instruction lui semble contraire au règlement ou au droit applicable en matière de protection des données.
+*Dernier alinÃ©a du paragraphe 3 :* le sous-traitant informe immÃ©diatement le responsable si une instruction lui semble contraire au rÃ¨glement ou au droit applicable en matiÃ¨re de protection des donnÃ©es.
 
-**4.** Lorsque le sous-traitant recrute un sous-traitant ultérieur, les mêmes obligations en matière de protection des données lui sont imposées par contrat. Le sous-traitant initial reste pleinement responsable envers le responsable en cas de défaillance de ce sous-traitant ultérieur.
+**4.** Lorsque le sous-traitant recrute un sous-traitant ultÃ©rieur, les mÃªmes obligations en matiÃ¨re de protection des donnÃ©es lui sont imposÃ©es par contrat. Le sous-traitant initial reste pleinement responsable envers le responsable en cas de dÃ©faillance de ce sous-traitant ultÃ©rieur.
 
-**5.** L'adhésion à un code de conduite (article 40) ou à un mécanisme de certification (article 42) peut servir à démontrer l'existence de garanties suffisantes.
+**5.** L'adhÃ©sion Ã  un code de conduite (article 40) ou Ã  un mÃ©canisme de certification (article 42) peut servir Ã  dÃ©montrer l'existence de garanties suffisantes.
 
 **6.** Le contrat peut reposer, en tout ou en partie, sur des clauses contractuelles types, y compris lorsqu'elles font partie d'une certification.
 
-**7.** La Commission européenne peut établir des clauses contractuelles types, selon la procédure d'examen de l'article 93, paragraphe 2.
+**7.** La Commission europÃ©enne peut Ã©tablir des clauses contractuelles types, selon la procÃ©dure d'examen de l'article 93, paragraphe 2.
 
-**8.** Une autorité de contrôle peut adopter des clauses contractuelles types, selon le mécanisme de contrôle de la cohérence de l'article 63.
+**8.** Une autoritÃ© de contrÃ´le peut adopter des clauses contractuelles types, selon le mÃ©canisme de contrÃ´le de la cohÃ©rence de l'article 63.
 
-**9.** Le contrat ou l'acte juridique prend une forme écrite, y compris électronique.
+**9.** Le contrat ou l'acte juridique prend une forme Ã©crite, y compris Ã©lectronique.
 
-**10.** Si, en violation du règlement, un sous-traitant détermine les finalités et les moyens du traitement, il est considéré comme responsable du traitement pour ce traitement, sans préjudice des articles 82, 83 et 84.
+**10.** Si, en violation du rÃ¨glement, un sous-traitant dÃ©termine les finalitÃ©s et les moyens du traitement, il est considÃ©rÃ© comme responsable du traitement pour ce traitement, sans prÃ©judice des articles 82, 83 et 84.

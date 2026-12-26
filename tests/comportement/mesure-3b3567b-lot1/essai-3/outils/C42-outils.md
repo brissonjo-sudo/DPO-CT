@@ -1,46 +1,46 @@
-# Résultats des outils juridiques — C42
+# RÃ©sultats des outils juridiques â€” C42
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Restitue le texte de l'article 5 du RGPD, paragraphes 1 et 2, mot à mot et en entier, en numérotant chaque paragraphe et point (a à f)."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2#Article5", "prompt": "Restitue le texte de l'article 5 du RGPD, paragraphes 1 et 2, mot Ã  mot et en entier, en numÃ©rotant chaque paragraphe et point (a Ã  f)."}
 
-Je ne peux pas restituer le texte intégral mot à mot : la règle de citation limite les extraits à 125 caractères. Voici donc un résumé des paragraphes 1 et 2 de l'article 5, avec quelques courtes citations.
+Je ne peux pas restituer le texte intÃ©gral mot Ã  mot : la rÃ¨gle de citation limite les extraits Ã  125 caractÃ¨res. Voici donc un rÃ©sumÃ© des paragraphes 1 et 2 de l'article 5, avec quelques courtes citations.
 
-**Paragraphe 1 : les données à caractère personnel doivent être :**
+**Paragraphe 1 : les donnÃ©es Ã  caractÃ¨re personnel doivent Ãªtre :**
 
-- **a)** Traitées de façon licite, loyale et transparente à l'égard de la personne concernée (« licéité, loyauté, transparence »).
-- **b)** Collectées pour des finalités précises, claires et légitimes, et non réutilisées d'une manière incompatible avec celles-ci. Certains usages ultérieurs à des fins d'intérêt public, de recherche ou de statistiques sont admis (« limitation des finalités »).
-- **c)** Pertinentes et limitées à ce qui est strictement nécessaire pour atteindre les finalités visées (« minimisation des données »).
-- **d)** Exactes et, si besoin, mises à jour. Les données inexactes doivent être corrigées ou effacées sans délai (« exactitude »).
-- **e)** Conservées sous une forme permettant l'identification seulement le temps nécessaire aux finalités, avec des exceptions encadrées pour certains usages d'intérêt public, de recherche ou statistiques (« limitation de la conservation »).
-- **f)** Protégées par des mesures techniques ou organisationnelles appropriées contre les traitements non autorisés ou illicites, ainsi que contre la perte, la destruction ou les dégâts accidentels (« intégrité et confidentialité »).
+- **a)** TraitÃ©es de faÃ§on licite, loyale et transparente Ã  l'Ã©gard de la personne concernÃ©e (Â« licÃ©itÃ©, loyautÃ©, transparence Â»).
+- **b)** CollectÃ©es pour des finalitÃ©s prÃ©cises, claires et lÃ©gitimes, et non rÃ©utilisÃ©es d'une maniÃ¨re incompatible avec celles-ci. Certains usages ultÃ©rieurs Ã  des fins d'intÃ©rÃªt public, de recherche ou de statistiques sont admis (Â« limitation des finalitÃ©s Â»).
+- **c)** Pertinentes et limitÃ©es Ã  ce qui est strictement nÃ©cessaire pour atteindre les finalitÃ©s visÃ©es (Â« minimisation des donnÃ©es Â»).
+- **d)** Exactes et, si besoin, mises Ã  jour. Les donnÃ©es inexactes doivent Ãªtre corrigÃ©es ou effacÃ©es sans dÃ©lai (Â« exactitude Â»).
+- **e)** ConservÃ©es sous une forme permettant l'identification seulement le temps nÃ©cessaire aux finalitÃ©s, avec des exceptions encadrÃ©es pour certains usages d'intÃ©rÃªt public, de recherche ou statistiques (Â« limitation de la conservation Â»).
+- **f)** ProtÃ©gÃ©es par des mesures techniques ou organisationnelles appropriÃ©es contre les traitements non autorisÃ©s ou illicites, ainsi que contre la perte, la destruction ou les dÃ©gÃ¢ts accidentels (Â« intÃ©gritÃ© et confidentialitÃ© Â»).
 
-**Paragraphe 2 :** Le responsable du traitement doit respecter le paragraphe 1 et être capable de le démontrer (« responsabilité »).
+**Paragraphe 2 :** Le responsable du traitement doit respecter le paragraphe 1 et Ãªtre capable de le dÃ©montrer (Â« responsabilitÃ© Â»).
 
-## Appel 2 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13", "prompt": "Restitue le texte de l'article 13 du RGPD, paragraphes 1 et 2 (avec tous les points a à f), mot à mot et en entier, en numérotant chaque paragraphe et point."}
+## Appel 2 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13", "prompt": "Restitue le texte de l'article 13 du RGPD, paragraphes 1 et 2 (avec tous les points a Ã  f), mot Ã  mot et en entier, en numÃ©rotant chaque paragraphe et point."}
 
-Je ne peux pas restituer le texte intégral de l'article 13, paragraphes 1 et 2, mot à mot : la règle de 125 caractères maximum pour les citations me l'interdit. Voici une synthèse numérotée, reformulée, qui reprend la structure des paragraphes et des points a) à f).
+Je ne peux pas restituer le texte intÃ©gral de l'article 13, paragraphes 1 et 2, mot Ã  mot : la rÃ¨gle de 125 caractÃ¨res maximum pour les citations me l'interdit. Voici une synthÃ¨se numÃ©rotÃ©e, reformulÃ©e, qui reprend la structure des paragraphes et des points a) Ã  f).
 
-**Article 13, paragraphe 1 : informations à fournir au moment de la collecte**
+**Article 13, paragraphe 1 : informations Ã  fournir au moment de la collecte**
 
-Lorsque les données sont collectées auprès de la personne, le responsable du traitement doit lui communiquer, au moment où il les obtient :
+Lorsque les donnÃ©es sont collectÃ©es auprÃ¨s de la personne, le responsable du traitement doit lui communiquer, au moment oÃ¹ il les obtient :
 
-- a) l'identité et les coordonnées du responsable du traitement et, le cas échéant, de son représentant ;
-- b) le cas échéant, les coordonnées du délégué à la protection des données ;
-- c) les finalités du traitement et sa base juridique ;
-- d) si le traitement repose sur l'intérêt légitime, les intérêts poursuivis par le responsable ou un tiers ;
-- e) les destinataires ou catégories de destinataires des données, s'ils existent ;
-- f) le cas échéant, l'intention de transférer les données vers un pays tiers ou une organisation internationale, avec l'existence ou l'absence de décision d'adéquation et les garanties appropriées, ainsi que les moyens d'en obtenir copie.
+- a) l'identitÃ© et les coordonnÃ©es du responsable du traitement et, le cas Ã©chÃ©ant, de son reprÃ©sentant ;
+- b) le cas Ã©chÃ©ant, les coordonnÃ©es du dÃ©lÃ©guÃ© Ã  la protection des donnÃ©es ;
+- c) les finalitÃ©s du traitement et sa base juridique ;
+- d) si le traitement repose sur l'intÃ©rÃªt lÃ©gitime, les intÃ©rÃªts poursuivis par le responsable ou un tiers ;
+- e) les destinataires ou catÃ©gories de destinataires des donnÃ©es, s'ils existent ;
+- f) le cas Ã©chÃ©ant, l'intention de transfÃ©rer les donnÃ©es vers un pays tiers ou une organisation internationale, avec l'existence ou l'absence de dÃ©cision d'adÃ©quation et les garanties appropriÃ©es, ainsi que les moyens d'en obtenir copie.
 
-**Article 13, paragraphe 2 : informations complémentaires pour un traitement équitable et transparent**
+**Article 13, paragraphe 2 : informations complÃ©mentaires pour un traitement Ã©quitable et transparent**
 
-Le responsable doit aussi fournir, au même moment, les informations suivantes :
+Le responsable doit aussi fournir, au mÃªme moment, les informations suivantes :
 
-- a) la durée de conservation des données ou, à défaut, les critères utilisés pour la déterminer ;
-- b) l'existence des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité ;
-- c) lorsque le traitement repose sur le consentement, le droit de retirer celui-ci à tout moment ;
-- d) le droit d'introduire une réclamation auprès d'une autorité de contrôle ;
-- e) si la fourniture des données est obligatoire (réglementaire ou contractuelle) ou conditionne la conclusion d'un contrat, ainsi que les conséquences d'une non-fourniture ;
-- f) l'existence d'une décision automatisée, y compris un profilage (article 22, paragraphes 1 et 4), avec des informations utiles sur la logique sous-jacente ainsi que l'importance et les conséquences prévues pour la personne.
+- a) la durÃ©e de conservation des donnÃ©es ou, Ã  dÃ©faut, les critÃ¨res utilisÃ©s pour la dÃ©terminer ;
+- b) l'existence des droits d'accÃ¨s, de rectification, d'effacement, de limitation, d'opposition et de portabilitÃ© ;
+- c) lorsque le traitement repose sur le consentement, le droit de retirer celui-ci Ã  tout moment ;
+- d) le droit d'introduire une rÃ©clamation auprÃ¨s d'une autoritÃ© de contrÃ´le ;
+- e) si la fourniture des donnÃ©es est obligatoire (rÃ©glementaire ou contractuelle) ou conditionne la conclusion d'un contrat, ainsi que les consÃ©quences d'une non-fourniture ;
+- f) l'existence d'une dÃ©cision automatisÃ©e, y compris un profilage (article 22, paragraphes 1 et 4), avec des informations utiles sur la logique sous-jacente ainsi que l'importance et les consÃ©quences prÃ©vues pour la personne.
 
 Le texte officiel complet est disponible sur la page de la CNIL que vous consultez.

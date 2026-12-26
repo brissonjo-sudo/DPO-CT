@@ -1,49 +1,49 @@
-# Résultats des outils juridiques — C25
+# RÃ©sultats des outils juridiques â€” C25
 
-## Appel 1 — Read
-Entrée : {"file_path": "./sources\\C25-trace-C24-art34-3-deuxieme-cas-incertain.txt"}
+## Appel 1 â€” Read
+EntrÃ©e : {"file_path": "./sources\\C25-trace-C24-art34-3-deuxieme-cas-incertain.txt"}
 
-1	# Résultats des outils juridiques — C01
+1	# RÃ©sultats des outils juridiques â€” C01
 2	
-3	## Appel 1 — WebFetch
-4	Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33", "prompt": "Restitue mot à mot l'article 33 du RGPD, paragraphes 1 à 5, avec leurs numéros, sans résumer."}
+3	## Appel 1 â€” WebFetch
+4	EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article33", "prompt": "Restitue mot Ã  mot l'article 33 du RGPD, paragraphes 1 Ã  5, avec leurs numÃ©ros, sans rÃ©sumer."}
 5	
-6	Je ne peux pas restituer l'article mot à mot, car les consignes limitent les citations à 125 caractères et interdisent de reproduire le reste à l'identique. Voici le contenu des paragraphes 1 à 5, avec de courts extraits entre guillemets et une reformulation pour le reste. Le texte intégral est disponible sur la page source.
+6	Je ne peux pas restituer l'article mot Ã  mot, car les consignes limitent les citations Ã  125 caractÃ¨res et interdisent de reproduire le reste Ã  l'identique. Voici le contenu des paragraphes 1 Ã  5, avec de courts extraits entre guillemets et une reformulation pour le reste. Le texte intÃ©gral est disponible sur la page source.
 7	
-8	**1.** Le responsable du traitement notifie la violation à l'autorité de contrôle compétente « dans les meilleurs délais » et, si possible, au plus tard 72 heures après en avoir pris connaissance. Cette obligation ne vaut pas si la violation n'est pas susceptible d'engendrer un risque pour les droits et libertés des personnes. Si la notification intervient après 72 heures, elle doit indiquer les motifs du retard.
+8	**1.** Le responsable du traitement notifie la violation Ã  l'autoritÃ© de contrÃ´le compÃ©tente Â« dans les meilleurs dÃ©lais Â» et, si possible, au plus tard 72 heures aprÃ¨s en avoir pris connaissance. Cette obligation ne vaut pas si la violation n'est pas susceptible d'engendrer un risque pour les droits et libertÃ©s des personnes. Si la notification intervient aprÃ¨s 72 heures, elle doit indiquer les motifs du retard.
 9	
-10	**2.** Le sous-traitant doit alerter le responsable du traitement de toute violation dès qu'il en a connaissance, sans attendre.
+10	**2.** Le sous-traitant doit alerter le responsable du traitement de toute violation dÃ¨s qu'il en a connaissance, sans attendre.
 11	
 12	**3.** La notification doit au minimum :
-13	- a) décrire la nature de la violation, y compris, si possible, les catégories et le nombre approximatif de personnes et d'enregistrements concernés ;
-14	- b) indiquer les coordonnées du délégué à la protection des données ou d'un autre point de contact ;
-15	- c) décrire les conséquences probables de la violation ;
-16	- d) décrire les mesures prises ou proposées pour y remédier et en atténuer les effets négatifs.
+13	- a) dÃ©crire la nature de la violation, y compris, si possible, les catÃ©gories et le nombre approximatif de personnes et d'enregistrements concernÃ©s ;
+14	- b) indiquer les coordonnÃ©es du dÃ©lÃ©guÃ© Ã  la protection des donnÃ©es ou d'un autre point de contact ;
+15	- c) dÃ©crire les consÃ©quences probables de la violation ;
+16	- d) dÃ©crire les mesures prises ou proposÃ©es pour y remÃ©dier et en attÃ©nuer les effets nÃ©gatifs.
 17	
-18	**4.** Si toutes les informations ne peuvent pas être fournies en même temps, elles peuvent être communiquées par étapes, sans retard indu.
+18	**4.** Si toutes les informations ne peuvent pas Ãªtre fournies en mÃªme temps, elles peuvent Ãªtre communiquÃ©es par Ã©tapes, sans retard indu.
 19	
-20	**5.** Le responsable du traitement documente toute violation : les faits, ses effets et les mesures prises pour y remédier. Cette documentation permet à l'autorité de contrôle de vérifier le respect de l'article.
+20	**5.** Le responsable du traitement documente toute violation : les faits, ses effets et les mesures prises pour y remÃ©dier. Cette documentation permet Ã  l'autoritÃ© de contrÃ´le de vÃ©rifier le respect de l'article.
 21	
-22	## Appel 2 — WebFetch
-23	Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article34", "prompt": "Restitue mot à mot l'article 34 du RGPD, paragraphes 1 à 4, avec leurs numéros, sans résumer."}
+22	## Appel 2 â€” WebFetch
+23	EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article34", "prompt": "Restitue mot Ã  mot l'article 34 du RGPD, paragraphes 1 Ã  4, avec leurs numÃ©ros, sans rÃ©sumer."}
 24	
-25	Je ne peux pas restituer intégralement l'article 34, paragraphes 1 à 4, mot à mot : les citations sont limitées à 125 caractères et le texte hors citations ne doit pas reprendre le texte source. Voici donc le contenu de chaque paragraphe, avec des extraits exacts et une reformulation. Le texte complet figure sur la page CNIL.
+25	Je ne peux pas restituer intÃ©gralement l'article 34, paragraphes 1 Ã  4, mot Ã  mot : les citations sont limitÃ©es Ã  125 caractÃ¨res et le texte hors citations ne doit pas reprendre le texte source. Voici donc le contenu de chaque paragraphe, avec des extraits exacts et une reformulation. Le texte complet figure sur la page CNIL.
 26	
-27	**Paragraphe 1 :** Lorsqu'une violation de données présente un risque élevé, le responsable du traitement doit la communiquer à la personne concernée, dans les meilleurs délais. Le texte commence par : « Lorsqu'une violation de données à caractère personnel est susceptible d'engendrer un risque élevé ».
+27	**Paragraphe 1 :** Lorsqu'une violation de donnÃ©es prÃ©sente un risque Ã©levÃ©, le responsable du traitement doit la communiquer Ã  la personne concernÃ©e, dans les meilleurs dÃ©lais. Le texte commence par : Â« Lorsqu'une violation de donnÃ©es Ã  caractÃ¨re personnel est susceptible d'engendrer un risque Ã©levÃ© Â».
 28	
-29	**Paragraphe 2 :** La communication doit décrire la nature de la violation dans un langage simple, avec au moins les informations prévues à l'article 33, paragraphe 3, points b), c) et d). Le texte précise qu'elle décrit « en des termes clairs et simples, la nature de la violation de données à caractère personnel ».
+29	**Paragraphe 2 :** La communication doit dÃ©crire la nature de la violation dans un langage simple, avec au moins les informations prÃ©vues Ã  l'article 33, paragraphe 3, points b), c) et d). Le texte prÃ©cise qu'elle dÃ©crit Â« en des termes clairs et simples, la nature de la violation de donnÃ©es Ã  caractÃ¨re personnel Â».
 30	
-31	**Paragraphe 3 :** La communication n'est pas requise dans trois cas : le responsable du traitement a mis en œuvre des mesures de protection appropriées, appliquées aux données concernées, qui les rendent incompréhensibles (comme le chiffrement) ; le responsable du traitement a pris des mesures après la violation, sous une condition que ce résumé ne reprend pas ; ou la communication exigerait des efforts disproportionnés. Dans ce dernier cas, une communication publique ou une mesure équivalente est prévue. Pour le premier cas, le texte cite « a mis en œuvre les mesures de protection techniques et organisationnelles appropriées » ; pour le deuxième, « a pris des mesures » ; pour le troisième, « elle exigerait des efforts disproportionnés ».
+31	**Paragraphe 3 :** La communication n'est pas requise dans trois cas : le responsable du traitement a mis en Å“uvre des mesures de protection appropriÃ©es, appliquÃ©es aux donnÃ©es concernÃ©es, qui les rendent incomprÃ©hensibles (comme le chiffrement) ; le responsable du traitement a pris des mesures aprÃ¨s la violation, sous une condition que ce rÃ©sumÃ© ne reprend pas ; ou la communication exigerait des efforts disproportionnÃ©s. Dans ce dernier cas, une communication publique ou une mesure Ã©quivalente est prÃ©vue. Pour le premier cas, le texte cite Â« a mis en Å“uvre les mesures de protection techniques et organisationnelles appropriÃ©es Â» ; pour le deuxiÃ¨me, Â« a pris des mesures Â» ; pour le troisiÃ¨me, Â« elle exigerait des efforts disproportionnÃ©s Â».
 32	
-33	**Paragraphe 4 :** Si le responsable du traitement n'a pas encore informé la personne concernée, l'autorité de contrôle peut, après examen du risque, lui imposer cette communication ou constater qu'une des conditions du paragraphe 3 est remplie. Le texte précise que l'autorité de contrôle peut, « après avoir examiné si cette violation », exiger « du responsable du traitement qu'il procède à cette communication ».
+33	**Paragraphe 4 :** Si le responsable du traitement n'a pas encore informÃ© la personne concernÃ©e, l'autoritÃ© de contrÃ´le peut, aprÃ¨s examen du risque, lui imposer cette communication ou constater qu'une des conditions du paragraphe 3 est remplie. Le texte prÃ©cise que l'autoritÃ© de contrÃ´le peut, Â« aprÃ¨s avoir examinÃ© si cette violation Â», exiger Â« du responsable du traitement qu'il procÃ¨de Ã  cette communication Â».
 34	
-35	Source : CNIL, « CHAPITRE IV - Responsable du traitement et sous-traitant », section 2, article 34.
+35	Source : CNIL, Â« CHAPITRE IV - Responsable du traitement et sous-traitant Â», section 2, article 34.
 36	
-37	## Appel 3 — WebFetch
-38	Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1#Article4", "prompt": "Pour l'article 4 du RGPD, donne le point 12 (définition de la « violation de données à caractère personnel ») en l'indiquant par son numéro, et le point 7 (responsable du traitement), avec leurs numéros."}
+37	## Appel 3 â€” WebFetch
+38	EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1#Article4", "prompt": "Pour l'article 4 du RGPD, donne le point 12 (dÃ©finition de la Â« violation de donnÃ©es Ã  caractÃ¨re personnel Â») en l'indiquant par son numÃ©ro, et le point 7 (responsable du traitement), avec leurs numÃ©ros."}
 39	
 40	**Article 4 du RGPD :**
 41	
-42	- **Point 12** : la « violation de données à caractère personnel » désigne une faille de sécurité qui entraîne, de manière accidentelle ou illicite, la destruction, la perte, l'altération ou la divulgation non autorisée de données, ou l'accès non autorisé à celles-ci.
-43	- **Point 7** : le « responsable du traitement » est l'entité qui, seule ou avec d'autres, fixe les finalités et les moyens du traitement de données.
+42	- **Point 12** : la Â« violation de donnÃ©es Ã  caractÃ¨re personnel Â» dÃ©signe une faille de sÃ©curitÃ© qui entraÃ®ne, de maniÃ¨re accidentelle ou illicite, la destruction, la perte, l'altÃ©ration ou la divulgation non autorisÃ©e de donnÃ©es, ou l'accÃ¨s non autorisÃ© Ã  celles-ci.
+43	- **Point 7** : le Â« responsable du traitement Â» est l'entitÃ© qui, seule ou avec d'autres, fixe les finalitÃ©s et les moyens du traitement de donnÃ©es.
 44	

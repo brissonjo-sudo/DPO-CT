@@ -1,26 +1,26 @@
-# Résultats des outils juridiques — C07
+# RÃ©sultats des outils juridiques â€” C07
 
-## Appel 1 — WebFetch
-Entrée : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article28", "prompt": "Restitue mot à mot l'article 28 du RGPD, paragraphes 1 à 4 et 10, avec la numérotation de chaque paragraphe et les alinéas a à h du paragraphe 3 et le dernier alinéa du 3."}
+## Appel 1 â€” WebFetch
+EntrÃ©e : {"url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4#Article28", "prompt": "Restitue mot Ã  mot l'article 28 du RGPD, paragraphes 1 Ã  4 et 10, avec la numÃ©rotation de chaque paragraphe et les alinÃ©as a Ã  h du paragraphe 3 et le dernier alinÃ©a du 3."}
 
-Je ne peux pas restituer mot à mot l'article 28. Les citations sont limitées à 125 caractères, et le reste doit être reformulé. Voici donc le contenu des paragraphes 1 à 4 et 10, avec de courts extraits entre guillemets.
+Je ne peux pas restituer mot Ã  mot l'article 28. Les citations sont limitÃ©es Ã  125 caractÃ¨res, et le reste doit Ãªtre reformulÃ©. Voici donc le contenu des paragraphes 1 Ã  4 et 10, avec de courts extraits entre guillemets.
 
-**Paragraphe 1 :** Le responsable du traitement ne fait appel qu'à des sous-traitants offrant des garanties suffisantes, notamment des mesures techniques et organisationnelles appropriées.
+**Paragraphe 1 :** Le responsable du traitement ne fait appel qu'Ã  des sous-traitants offrant des garanties suffisantes, notamment des mesures techniques et organisationnelles appropriÃ©es.
 
-**Paragraphe 2 :** Le sous-traitant ne peut pas recruter un autre sous-traitant sans l'autorisation écrite préalable du responsable, qu'elle soit spécifique ou générale. En cas d'autorisation générale, il doit informer le responsable de tout changement prévu, afin que celui-ci puisse s'y opposer.
+**Paragraphe 2 :** Le sous-traitant ne peut pas recruter un autre sous-traitant sans l'autorisation Ã©crite prÃ©alable du responsable, qu'elle soit spÃ©cifique ou gÃ©nÃ©rale. En cas d'autorisation gÃ©nÃ©rale, il doit informer le responsable de tout changement prÃ©vu, afin que celui-ci puisse s'y opposer.
 
-**Paragraphe 3 :** Le traitement par un sous-traitant est encadré par un contrat ou un autre acte juridique, qui doit notamment prévoir que le sous-traitant :
-- a) traite les données uniquement sur instruction documentée du responsable, y compris pour les transferts hors UE, sauf obligation légale contraire ;
-- b) veille à ce que les personnes autorisées soient soumises à une obligation de confidentialité ;
-- c) prend les mesures de sécurité requises par l'article 32 ;
+**Paragraphe 3 :** Le traitement par un sous-traitant est encadrÃ© par un contrat ou un autre acte juridique, qui doit notamment prÃ©voir que le sous-traitant :
+- a) traite les donnÃ©es uniquement sur instruction documentÃ©e du responsable, y compris pour les transferts hors UE, sauf obligation lÃ©gale contraire ;
+- b) veille Ã  ce que les personnes autorisÃ©es soient soumises Ã  une obligation de confidentialitÃ© ;
+- c) prend les mesures de sÃ©curitÃ© requises par l'article 32 ;
 - d) respecte les conditions des paragraphes 2 et 4 pour recruter un autre sous-traitant ;
-- e) aide le responsable à répondre aux demandes d'exercice des droits des personnes concernées (chapitre III) ;
-- f) aide le responsable à respecter les obligations des articles 32 à 36 ;
-- g) selon le choix du responsable, supprime les données ou les lui restitue en fin de prestation, et détruit les copies, sauf obligation légale de conservation ;
-- h) fournit les informations nécessaires pour démontrer le respect de l'article et permet les audits, y compris les inspections.
+- e) aide le responsable Ã  rÃ©pondre aux demandes d'exercice des droits des personnes concernÃ©es (chapitre III) ;
+- f) aide le responsable Ã  respecter les obligations des articles 32 Ã  36 ;
+- g) selon le choix du responsable, supprime les donnÃ©es ou les lui restitue en fin de prestation, et dÃ©truit les copies, sauf obligation lÃ©gale de conservation ;
+- h) fournit les informations nÃ©cessaires pour dÃ©montrer le respect de l'article et permet les audits, y compris les inspections.
 
-Dernier alinéa du paragraphe 3 : le sous-traitant informe immédiatement le responsable si, selon lui, une instruction constitue une violation du règlement ou du droit applicable en matière de protection des données.
+Dernier alinÃ©a du paragraphe 3 : le sous-traitant informe immÃ©diatement le responsable si, selon lui, une instruction constitue une violation du rÃ¨glement ou du droit applicable en matiÃ¨re de protection des donnÃ©es.
 
-**Paragraphe 4 :** Lorsqu'un sous-traitant confie une partie du traitement à un autre sous-traitant, les mêmes obligations de protection des données doivent lui être imposées par contrat ou acte juridique. Si cet autre sous-traitant manque à ses obligations, le sous-traitant initial reste pleinement responsable envers le responsable du traitement.
+**Paragraphe 4 :** Lorsqu'un sous-traitant confie une partie du traitement Ã  un autre sous-traitant, les mÃªmes obligations de protection des donnÃ©es doivent lui Ãªtre imposÃ©es par contrat ou acte juridique. Si cet autre sous-traitant manque Ã  ses obligations, le sous-traitant initial reste pleinement responsable envers le responsable du traitement.
 
-**Paragraphe 10 :** Si, en violation du règlement, un sous-traitant détermine les finalités et les moyens du traitement, il est considéré comme responsable du traitement pour ce traitement.
+**Paragraphe 10 :** Si, en violation du rÃ¨glement, un sous-traitant dÃ©termine les finalitÃ©s et les moyens du traitement, il est considÃ©rÃ© comme responsable du traitement pour ce traitement.
