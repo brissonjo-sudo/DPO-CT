@@ -1,7 +1,9 @@
 name: Validate
 
 on:
+  # Une branche est contrôlée par sa PR : sans cette limite, chaque commit de PR passait deux fois.
   push:
+    branches: [main]
   pull_request:
 
 jobs:
@@ -15,4 +17,4 @@ jobs:
       - name: Valider le dépôt (stdlib uniquement)
         run: python scripts/validate_repo.py
       - name: Tests du validateur
-        run: python -m unittest discover -s tests
+        run: python tests/lancer_en_parallele.py

@@ -2,6 +2,11 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
+## [Non publié]
+
+Outillage seul, skill inchangé : les tests passent en parallèle en CI (`tests/lancer_en_parallele.py`,
+mêmes tests), et un commit de PR n'est plus contrôlé deux fois (`push` limité à `main`).
+
 ## [0.2.11] — 2026-12-26
 
 ### Contexte
