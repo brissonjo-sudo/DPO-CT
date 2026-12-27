@@ -33,6 +33,10 @@ d'entrée non passée, **version non qualifiée** (`tests/comportement/resultats
 - `preuves.py` : sceau identique sous Windows et Linux ; analyse rectifiée d'une mesure admise seulement si
   le contrôleur la désigne par son empreinte ; toute autre est refusée sans être exécutée, et aucun module voisin n'est importé.
 
+### Outillage (2026-12-27, skill inchangé)
+- CI : tests en parallèle (`tests/lancer_en_parallele.py`, mêmes tests) ; un commit de PR n'est plus contrôlé deux fois
+  (`push` limité à `main`).
+
 ## [0.2.10] — 2026-12-26
 
 ### Contexte

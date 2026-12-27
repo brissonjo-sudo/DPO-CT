@@ -57,7 +57,7 @@ Voir `SKILL.md` §9 (JOURNAL, CHANGELOG, revue de rentrée du 1er septembre).
 
 ```
 python scripts/validate_repo.py
-python -m unittest discover -s tests
+python tests/lancer_en_parallele.py
 ```
 
 Contrôles statiques (frontmatter, version et dates alignées, inventaire,
