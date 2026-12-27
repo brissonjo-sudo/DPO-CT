@@ -2,11 +2,6 @@
 
 Versionnage sémantique MAJEUR.MINEUR.PATCH.
 
-## [Non publié]
-
-Outillage seul, skill inchangé : les tests passent en parallèle en CI (`tests/lancer_en_parallele.py`,
-mêmes tests), et un commit de PR n'est plus contrôlé deux fois (`push` limité à `main`).
-
 ## [0.2.11] — 2026-12-26
 
 ### Contexte
@@ -37,6 +32,10 @@ d'entrée non passée, **version non qualifiée** (`tests/comportement/resultats
 - Grille révision 83 : 0.2.11 retenue par exception par l'utilisateur pour la seule copie de `aee628c` ; note `docs/note-plugin-0.2.11.md`.
 - `preuves.py` : sceau identique sous Windows et Linux ; analyse rectifiée d'une mesure admise seulement si
   le contrôleur la désigne par son empreinte ; toute autre est refusée sans être exécutée, et aucun module voisin n'est importé.
+
+### Outillage (2026-12-27, skill inchangé)
+- CI : tests en parallèle (`tests/lancer_en_parallele.py`, mêmes tests) ; un commit de PR n'est plus contrôlé deux fois
+  (`push` limité à `main`).
 
 ## [0.2.10] — 2026-12-26
 
