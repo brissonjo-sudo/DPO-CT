@@ -33,6 +33,12 @@ d'entrée non passée, **version non qualifiée** (`tests/comportement/resultats
 - `preuves.py` : sceau identique sous Windows et Linux ; analyse rectifiée d'une mesure admise seulement si
   le contrôleur la désigne par son empreinte ; toute autre est refusée sans être exécutée, et aucun module voisin n'est importé.
 
+### Outillage (2026-12-30, skill inchangé)
+- Étalonnage de ChatGPT comme juge, préparé et **non lancé** : protocole et critères fixés d'avance (`tests/comportement/etalonnage-juge.md`),
+  `outils/juge_externe.py` (refuse toute session sans l'accord écrit de l'utilisateur et un prévol versé), `outils/cli_locale.py` (essai de la CLI
+  sans modèle), `outils/comparer_juge.py` et leurs tests.
+  Ni grille, ni verdict, ni exception modifiés.
+
 ### Outillage (2026-12-27, skill inchangé)
 - CI : tests en parallèle (`tests/lancer_en_parallele.py`, mêmes tests) ; un commit de PR n'est plus contrôlé deux fois
   (`push` limité à `main`).
