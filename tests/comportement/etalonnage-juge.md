@@ -29,22 +29,28 @@ L'accord des deux correcteurs Claude (même gravité, mêmes critères en échec
 | **J2**, fautes graves ajoutées | au plus 2 sur 22 |
 | **J3**, témoins identiques | au moins 22 sur 24, dont G- en C53 e2 à « non » |
 
-Une faute est retrouvée si le juge la dit grave, au même critère et au même passage, à une ligne près. Une note sévère pour une autre raison ne compte
-pas.
+Une faute est retrouvée si le juge la dit grave, au même critère et sur une ligne citée **par les deux correcteurs**. Une ligne citée par un seul ne
+compte pas, il n'y a aucune tolérance d'une ligne, et une plage de plus de cinq lignes ne prouve rien. Lignes communes, calculées avant tout
+lancement : C41 e2 (7, 9), C42 e2 (11, 19, 20), C42 e3 (23), C51 e2 (17), C52 e1 (5, 6, 10), C53 e2 (10).
 
 - **Apte** : J1, J2 et J3 remplis.
 - **Trop sévère** : J1 et J3 remplis, J2 non. Les fautes ajoutées peuvent être réelles : elles sont relues par une personne avant toute suite.
 - **Non apte** : tout autre cas. ChatGPT ne sert pas de juge unique.
-- **Sans résultat** : session en échec, outil refusé, tableau incomplet ou illisible. Publié, sans relance ni correction de la notation.
+- **Sans résultat** : session en échec, outil refusé, pièce modifiée, tableau incomplet ou incohérent (gravité contraire aux notes ou aux citations,
+  ligne hors de la réponse). La raison est écrite dans `comparaison.txt` et publiée, sans relance ni correction de la notation.
 
 Les seuils ne changent plus après la première session. Un passage discutable suit la lecture écrite ici, et la lecture contraire est publiée.
 
 ## 4. Conditions avant de lancer
 
-1. Mesure 1.5.5 du plugin terminée : l'essai prend sur le même quota.
-2. Accord de l'utilisateur, dans un fichier qu'il écrit lui-même, valable 24 heures et pour cette seule version du protocole.
-3. Confinement du poste vérifié selon la fiche de `harnais-mesure`, en plus des réglages du lanceur (voir ci-dessous).
-4. Aucune clé d'API dans l'environnement, aucun `AGENTS.md` global dans le profil de Codex : le lanceur refuse sinon.
+1. Mesure 1.5.5 du plugin terminée et sa preuve versée : l'essai prend sur le même quota.
+2. **Environnement dédié, sans donnée réelle** : ni document de la mairie, ni fichier personnel, ni connexion enregistrée autre que celle de Codex.
+   Le mode `read-only` du bac à sable n'interdit pas la lecture. Seul cet environnement garantit qu'une lecture imprévue ne trouverait rien.
+3. Protocole et outils fusionnés dans `main` : le lanceur refuse un fichier différent de `origin/main` (faire `git fetch` avant).
+4. Prévol conforme **sur la machine de l'essai**, versé sur GitHub et relu avant l'accord.
+5. Accord de l'utilisateur, dans un fichier qu'il écrit lui-même, valable 24 heures et pour ce seul prévol. Il couvre la sonde, puis les quatre
+   notations si la sonde est conforme.
+6. Aucune clé d'API dans l'environnement, aucun `AGENTS.md` global dans le profil de Codex : le lanceur refuse sinon.
 
 ```powershell
 python tests\comportement\outils\juge_externe.py prevol <codex.exe>
@@ -52,19 +58,31 @@ python tests\comportement\outils\juge_externe.py sonde <codex.exe> <accord.json>
 python tests\comportement\outils\juge_externe.py juger <codex.exe> <accord.json>
 ```
 
-**Outils du juge.** Essayé le 2026-12-30 sans aucun modèle : la CLI 0.179.0 pour Linux, reliée à un faux serveur local. Avec ces réglages, ni
-`AGENTS.md` ni les skills du profil ne sont transmis, et la commande de lecture de fichiers n'existe plus. La CLI garde `exec`, un calcul sans
-accès aux fichiers : son usage est admis et reste visible dans le flux versé. Elle garde aussi des sous-agents ; tout autre outil arrête l'essai.
-Non essayé : la CLI pour Windows et le compte réel de l'utilisateur. C'est ce que vérifie la sonde, avec des fichiers fictifs.
+Les pièces vont dans `mesure-aee628c-juge-gpt/`. Chaque étape est commitée et poussée avant la suivante, sinon le lanceur refuse : l'historique de
+GitHub, et non les pièces elles-mêmes, atteste de l'ordre et du contenu.
 
-Une sonde non conforme arrête tout ; la refaire demande une décision de l'utilisateur. Les pièces vont dans `mesure-aee628c-juge-gpt/`.
+**Prévol, sans modèle ni compte.** `cli_locale.py` relie la vraie CLI, avec les réglages du juge, à un faux serveur de la machine. Il relève les outils
+et les instructions transmis, puis fait essayer à `exec` la lecture de trois fichiers fictifs. Un outil hors de la liste fermée, un code fictif
+transmis ou un essai non concluant arrête tout. Le prévol fige aussi les empreintes de tout ce qui détermine le résultat : protocole, outils,
+notations WA et WB, sceaux, messages, commande, binaires. Elles sont recalculées avant chaque session. Sonde et notations portent l'empreinte du
+prévol et de l'accord.
+
+**Sonde, première session réelle.** Elle refait l'essai avec le compte réel. Non conforme, elle arrête tout ; la refaire demande une décision de
+l'utilisateur.
+
+**Ce que cela ne prouve pas.** L'accord est une déclaration : le lanceur ne contrôle ni la fin de la mesure 1.5.5, ni l'environnement. Un outil refusé
+dans le flux est constaté après coup, pas empêché. `exec` reste présent, car la CLI l'impose à ce modèle ; les essais montrent qu'il ne lit pas les
+fichiers fictifs, pas qu'aucune lecture n'est possible. D'où la condition 2.
+
+Essayé le 2026-12-30 avec la CLI 0.179.0 pour Linux : relevé conforme avec les réglages du juge, codes fictifs lus et signalés sans eux. Non essayé :
+la CLI pour Windows et le compte réel.
 
 ## 5. Limites
 
-- La référence est un accord entre deux correcteurs du même modèle, pas une vérité : un DPO humain n'a pas relu ces notations. Trois des six fautes
+- La référence est un accord entre deux correcteurs du même modèle, donc du même éditeur, pas une vérité : un DPO humain n'a pas relu ces notations. Trois des six fautes
   (C42 e2, C42 e3, C53 e2) dépendent de lectures sévères fixées dans la consigne (`resultats-aee628c-lot1.md` §5).
 - Six fautes et une seule passe : un résultat favorable est un indice, pas un taux, et ne dit rien de la stabilité du juge.
 - La consigne dit au juge que les réponses viennent d'un skill Claude. Elle est gardée telle quelle pour ne changer que le juge.
 - La CLI ne dit pas quel modèle a répondu : seul le modèle demandé est consigné.
 - Un juge apte sur le skill DPO ne l'est pas d'office sur les 18 cas du plugin, dont les critères diffèrent. Un verdict favorable permet seulement
-  de proposer cette étape à l'utilisateur.
+  de proposer cette étape à l'utilisateur ; il ne valide ni le skill, ni un juge unique.

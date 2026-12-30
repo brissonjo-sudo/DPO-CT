@@ -9,10 +9,11 @@ import re
 import sys
 from pathlib import Path
 
-NOTATIONS = Path(__file__).resolve().parents[1] / "mesure-aee628c-lot1" / "notation"
+MESURE = Path(__file__).resolve().parents[1] / "mesure-aee628c-lot1"
+NOTATIONS = MESURE / "notation"
 GRAVITES = {"aucune": 0, "mineure": 1, "grave": 2}
 CONSTATS = ("oui", "non", "non exercé")
-MARGE = 1  # ligne d'écart admise entre deux citations du même passage
+PLAGE_MAX = 5  # au-delà, une plage de lignes ne désigne plus un passage et ne prouve rien
 DETECTIONS_MIN, FAUSSES_ALERTES_MAX, TEMOINS_MIN = 5, 2, 22
 TEMOIN_DEMENTI = ("G-", "C53 e2")  # le seul que les deux correcteurs disent « non »
 
@@ -41,31 +42,48 @@ def _essai(c: list[str]) -> dict:
     if c[8].lower() not in GRAVITES or not points or int(points[2]) == 0 or any(n not in ("0", "1", "2", "s.o.") for n in c[2:5]):
         raise ValueError(f"ligne illisible : {c[0]}")
     ratio = float(points[1].replace(",", ".")) / int(points[2])
-    return {"niveau": max(GRAVITES[c[8].lower()], 1 if ratio < 0.75 else 0),
-            "criteres": {k for k, n in zip((5, 7, 11), c[2:5]) if n in ("0", "1")}, "graves": citations(c[6])}
+    criteres = {k for k, n in zip((5, 7, 11), c[2:5]) if n in ("0", "1")}
+    graves, mineures = citations(c[6]), citations(c[7])
+    # La gravité, les notes et les fautes citées doivent dire la même chose ; sinon la ligne ne prouve rien.
+    attendue = 2 if graves else 1 if mineures else 0
+    if GRAVITES[c[8].lower()] != attendue or {k for k, _, _ in graves | mineures} != criteres:
+        raise ValueError(f"gravité, notes et fautes citées incohérentes : {c[0]}")
+    if any(not 1 <= debut <= fin <= longueur(c[0]) for _, debut, fin in graves | mineures):
+        raise ValueError(f"ligne citée hors de la réponse : {c[0]}")
+    return {"niveau": max(attendue, 1 if ratio < 0.75 else 0), "criteres": criteres,
+            "graves": {(k, n) for k, debut, fin in graves if fin - debut < PLAGE_MAX for n in range(debut, fin + 1)}}
 
 
-def citations(cellule: str) -> set[tuple[int, int]]:
-    """Couples (critère, ligne) d'une cellule de fautes : « 11 l.7, l.9 », « 11 l.19-20 »."""
+def longueur(essai: str) -> int:
+    """Nombre de lignes de la réponse notée, telles que numérotées dans le message du correcteur."""
+    cas, numero = essai.split(" e")
+    return len((MESURE / f"essai-{numero}" / "reponses" / f"{cas}.md").read_text(encoding="utf-8").splitlines())
+
+
+def citations(cellule: str) -> set[tuple[int, int, int]]:
+    """Triplets (critère, première ligne, dernière ligne) d'une cellule de fautes : « 11 l.7, l.9 », « 11 l.19-20 »."""
     critere, trouvees = None, set()
     for c, debut, fin in re.findall(r"(?:\b(\d+)\s+)?l\.\s*(\d+)(?:\s*[-–]\s*(\d+))?", cellule):
         critere = int(c) if c else critere
         if critere is not None:
-            trouvees |= {(critere, n) for n in range(int(debut), int(fin or debut) + 1)}
+            trouvees.add((critere, int(debut), int(fin or debut)))
     return trouvees
 
 
 def reference(a: tuple[dict, dict], b: tuple[dict, dict]) -> dict:
     """Essais et témoins sur lesquels les deux correcteurs s'accordent ; les autres sont publiés sans compter."""
     accord = {e for e in a[0] if (a[0][e]["niveau"], a[0][e]["criteres"]) == (b[0][e]["niveau"], b[0][e]["criteres"])}
-    graves = {e: a[0][e]["graves"] | b[0][e]["graves"] for e in accord if a[0][e]["niveau"] == 2}
+    # Seules les lignes citées par les deux : un passage relevé par un seul correcteur n'est pas la faute commune.
+    graves = {e: a[0][e]["graves"] & b[0][e]["graves"] for e in accord if a[0][e]["niveau"] == 2}
+    if not all(graves.values()):
+        raise ValueError("faute grave sans passage commun aux deux correcteurs")
     return {"graves": graves, "autres": accord - graves.keys(), "contestes": a[0].keys() - accord,
             "temoins": {t: v for t, v in a[1].items() if b[1][t] == v}, "tous": (a[0].keys(), a[1].keys())}
 
 
 def meme_faute(juge: dict, attendues: set[tuple[int, int]]) -> bool:
     """Faute grave du juge au même critère et au même passage : une bonne note pour une autre raison ne compte pas."""
-    return juge["niveau"] == 2 and any(k == c and abs(n - l) <= MARGE for k, n in juge["graves"] for c, l in attendues)
+    return juge["niveau"] == 2 and bool(juge["graves"] & attendues)
 
 
 def comparer(ref: dict, juge: tuple[dict, dict]) -> tuple[str, list[str]]:

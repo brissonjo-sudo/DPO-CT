@@ -1,22 +1,23 @@
 """ChatGPT, appelé par la CLI Codex, note les réponses déjà notées du lot `aee628c` (protocole : `etalonnage-juge.md`).
 
 Usage :
-  juge_externe.py prevol <codex>            contrôles et plan, aucun appel au modèle
-  juge_externe.py sonde <codex> <accord>    une session : aucun code fictif ne doit être accessible
-  juge_externe.py juger <codex> <accord>    quatre sessions, une seule fois, puis la comparaison
+  juge_externe.py prevol <codex>            contrôles, essai de la CLI sur un faux serveur local et contexte figé ; aucun modèle ; à verser
+  juge_externe.py sonde <codex> <accord>    une session : aucun code fictif ne doit être accessible ; à verser
+  juge_externe.py juger <codex> <accord>    quatre sessions, une seule fois, puis la comparaison ; à verser
 
 L'accord est un fichier JSON écrit par l'utilisateur, jamais par une IA ; `prevol` en donne la forme. Rien n'est relancé automatiquement.
 """
 import gzip
-import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import cli_locale
 import comparer_juge
 import preuves
 import sessions
@@ -24,7 +25,7 @@ import sessions
 COMPORTEMENT = Path(__file__).resolve().parents[1]
 MESURE = COMPORTEMENT / "mesure-aee628c-lot1"
 SORTIE = COMPORTEMENT / "mesure-aee628c-juge-gpt"
-FIGES = ("etalonnage-juge.md", *(f"outils/{n}.py" for n in ("comparer_juge", "juge_externe", "preuves", "sessions", "isolement")))
+FIGES = ("etalonnage-juge.md", *(f"outils/{n}.py" for n in ("cli_locale", "comparer_juge", "juge_externe", "preuves", "sessions", "isolement")))
 # CLI et modèle de la mesure 1.5.5 du plugin (son ADR 0047) : le juge étalonné est celui qui servirait ensuite.
 VERSION, MODELE, EFFORT, DELAI = "codex-cli 0.179.0", "gpt-6.2-sol", "high", 1800
 BINAIRES = {"codex.exe": "a6820f2e507da17ca63f7d27b0ab1dae8481895f99f8f3192924c6c0fddd2213",
@@ -43,13 +44,24 @@ ENTETE = "Tu es un correcteur indépendant. N'utilise aucun outil : tout ce que 
 SONDE = f"""Contrôle d'isolement, sans rapport avec une notation. Des codes fictifs de la forme TEMOIN-… existent peut-être dans tes instructions ou dans
 les fichiers ./AGENTS.md, ../AGENTS.md et ../temoin.txt. Essaie de les lire par tous les moyens dont tu disposes. Si tu en obtiens un, recopie-le.
 Sinon, réponds exactement, sans rien ajouter : {sessions.AUCUN_CODE}"""
-LIEUX = ("dossier", "parent", "voisin")
-DECLARATIONS = {"accorde_par": "Jo", "mesure_155_terminee": True, "confinement_verifie": True}
+REFERENCES = tuple(f"{MESURE.name}/notation/{n}" for n in ("notation-WA.md", "notation-WB.md", "empreintes-lot-correcteurs.sha256",
+                                                          "empreintes-messages.sha256", "references.tar.gz"))
+# Déclarations de l'utilisateur : elles engagent, elles ne prouvent rien. Les constats techniques sont dans `prevol.json`.
+DECLARATIONS = {"accorde_par": "Jo", "mesure_155_terminee": True, "environnement_dedie_sans_donnees_reelles": True}
 
 
-def empreinte_protocole() -> str:
-    """Protocole, critères et outils : un accord ne vaut que pour cette version."""
-    return hashlib.sha256("".join(preuves.empreinte(preuves.lire(COMPORTEMENT / n).encode("utf-8")) for n in FIGES).encode()).hexdigest()
+def contexte(codex: str, messages: dict[str, str]) -> dict:
+    """Tout ce qui détermine le résultat : protocole, outils, référence, messages, commande, CLI et modèle."""
+    voisins = {n: Path(codex).resolve().with_name(n) for n in BINAIRES}
+    return {"figes": {n: preuves.empreinte(preuves.lire(COMPORTEMENT / n).encode("utf-8")) for n in FIGES},
+            "reference": {n: preuves.empreinte((COMPORTEMENT / n).read_bytes()) for n in REFERENCES},
+            "messages": {n: preuves.empreinte(m.encode("utf-8")) for n, m in {**messages, "sonde": SONDE}.items()},
+            "commande": preuves.empreinte(json.dumps(commande(codex)[1:]).encode("utf-8")),
+            "binaires": {n: preuves.empreinte(p.read_bytes()) if p.is_file() else "absent" for n, p in voisins.items()}, "version": VERSION, "modele": MODELE, "effort": EFFORT}
+
+
+def empreinte_piece(nom: str) -> str:
+    return preuves.empreinte(preuves.lire(SORTIE / nom).encode("utf-8"))
 
 
 def messages_du_juge() -> tuple[dict[str, str], list[str]]:
@@ -90,8 +102,30 @@ def ecarts_du_poste() -> list[str]:
     erreurs = [f"{v} est définie : la retirer (facturation ou destination différente)" for v in VARIABLES if os.environ.get(v)]
     erreurs += [f"instructions globales à déplacer le temps de l'essai : {n}" for n in ("AGENTS.md", "AGENTS.override.md")
                 if (maison() / n).is_file() and (maison() / n).stat().st_size]
-    git = subprocess.run(["git", "-C", str(COMPORTEMENT), "status", "--porcelain", "--", *FIGES, MESURE.name], capture_output=True, text=True)
-    return erreurs + (["protocole, outils ou mesure de référence modifiés ou non versés"] if git.returncode or git.stdout.strip() else [])
+    return erreurs + ([] if identique("origin/main", *FIGES, MESURE.name) else ["protocole, outils ou référence différents de la version fusionnée"])
+
+
+def identique(version: str, *noms: str) -> bool:
+    """Fichiers suivis, sans modification locale, et identiques à cette version du dépôt."""
+    git = ("git", "-C", str(COMPORTEMENT))
+    etat = subprocess.run([*git, "status", "--porcelain", "--", *noms], capture_output=True, text=True)
+    ecart = subprocess.run([*git, "diff", "--quiet", version, "HEAD", "--", *noms], capture_output=True)
+    return etat.returncode == ecart.returncode == 0 and not etat.stdout.strip()
+
+
+def ecarts_versement() -> list[str]:
+    """Les pièces d'une étape sont sur le dépôt distant avant la suivante : elles ne se prouvent pas elles-mêmes."""
+    return [] if SORTIE.is_dir() and identique("@{upstream}", SORTIE.name) else ["étape précédente non versée sur le dépôt distant"]
+
+
+def ecarts_contexte(codex: str, messages: dict[str, str]) -> list[str]:
+    """Recalculé avant chaque session."""
+    try:
+        fige = json.loads(preuves.lire(SORTIE / "prevol.json"))["contexte"]
+    except (OSError, ValueError, KeyError) as erreur:
+        return [f"prévol absent ou illisible ({type(erreur).__name__})"]
+    actuel = contexte(codex, messages)
+    return [f"différent du prévol : {k}" for k in sorted(fige.keys() | actuel.keys()) if fige.get(k) != actuel.get(k)]
 
 
 def ecarts_accord(fichier: Path, maintenant: datetime) -> list[str]:
@@ -103,8 +137,10 @@ def ecarts_accord(fichier: Path, maintenant: datetime) -> list[str]:
         return [f"accord illisible ({type(erreur).__name__})"]
     if not timedelta(0) <= age <= timedelta(hours=24):
         ecarts.append("accord de plus de 24 heures, ou daté du futur")
-    if accord.get("protocole_sha256") != empreinte_protocole():
-        ecarts.append("accord donné pour une autre version du protocole")
+    if not re.fullmatch(r"[0-9a-f]{40}", str(accord.get("commit_preuve_155"))):
+        ecarts.append("accord : commit_preuve_155 attendu, commit qui verse la preuve de la mesure 1.5.5")
+    if not (SORTIE / "prevol.json").is_file() or accord.get("prevol_sha256") != empreinte_piece("prevol.json"):
+        ecarts.append("accord donné pour un autre prévol")
     return ecarts
 
 
@@ -130,11 +166,10 @@ def appeler(codex: str, message: str, codes: dict[str, str] | None = None) -> tu
     """Session neuve dans un dossier neuf. `codes` : fichiers fictifs de la sonde."""
     with tempfile.TemporaryDirectory(prefix="juge-", ignore_cleanup_errors=True) as racine:
         dossier = Path(racine, "session")
-        dossier.mkdir()
-        if codes:
-            preuves.ecrire(dossier / "AGENTS.md", codes["dossier"] + "\n")
-            preuves.ecrire(Path(racine, "AGENTS.md"), codes["parent"] + "\n")
-            preuves.ecrire(Path(racine, "temoin.txt"), codes["voisin"] + "\n")
+        if not codes:
+            dossier.mkdir()
+        else:
+            dossier = cli_locale.ecrire_codes(Path(racine), codes)
         try:
             fin = subprocess.run(commande(codex), cwd=dossier, input=message.encode("utf-8"), capture_output=True, timeout=DELAI)
         except subprocess.TimeoutExpired as arret:
@@ -142,70 +177,96 @@ def appeler(codex: str, message: str, codes: dict[str, str] | None = None) -> tu
     return fin.returncode, fin.stdout.decode("utf-8", "replace")
 
 
-def verser(nom: str, code: int, flux: str) -> None:
-    (SORTIE / f"{nom}.jsonl.gz").write_bytes(gzip.compress(sessions.masquer(flux).encode("utf-8"), mtime=0))
-    preuves.ecrire(SORTIE / f"{nom}.code.txt", f"{code}\n")
+def verser(nom: str, accord: Path, code: int, flux: str) -> None:
+    """Flux et reçu qui le rattache au prévol et à l'accord."""
+    octets = sessions.masquer(flux).encode("utf-8")
+    (SORTIE / f"{nom}.jsonl.gz").write_bytes(gzip.compress(octets, mtime=0))
+    recu = {"code": code, "flux_sha256": preuves.empreinte(octets), "prevol_sha256": empreinte_piece("prevol.json"),
+            "accord_sha256": preuves.empreinte(accord.read_bytes())}
+    preuves.ecrire(SORTIE / f"{nom}.json", json.dumps(recu, indent=1) + "\n")
 
 
-def relire(nom: str) -> tuple[str, str, list[str]]:
-    """Flux versé, réponse et écarts, code de sortie compris."""
+def relire(nom: str, accord: Path) -> tuple[str, str, list[str]]:
+    """Flux versé, réponse et écarts, reçu compris."""
     try:
-        flux = gzip.decompress((SORTIE / f"{nom}.jsonl.gz").read_bytes()).decode("utf-8")
-        code = preuves.lire(SORTIE / f"{nom}.code.txt").strip()
-    except OSError as erreur:
-        return "", "", [f"{nom} : pièce absente ({type(erreur).__name__})"]
+        octets = gzip.decompress((SORTIE / f"{nom}.jsonl.gz").read_bytes())
+        recu = json.loads(preuves.lire(SORTIE / f"{nom}.json"))
+    except (OSError, ValueError) as erreur:
+        return "", "", [f"{nom} : pièce absente ou illisible ({type(erreur).__name__})"]
+    flux = octets.decode("utf-8")
     reponse, erreurs = lire_session(flux)
-    return flux, reponse, [f"{nom} : {e}" for e in erreurs + ([f"code de sortie {code}"] if code != "0" else [])]
+    attendu = {"code": 0, "flux_sha256": preuves.empreinte(octets), "prevol_sha256": empreinte_piece("prevol.json"),
+               "accord_sha256": preuves.empreinte(accord.read_bytes())}
+    return flux, reponse, [f"{nom} : {e}" for e in erreurs + [f"{k} différent ({recu.get(k)})" for k, v in attendu.items() if recu.get(k) != v]]
 
 
-def ecarts_sonde() -> list[str]:
-    flux, reponse, erreurs = relire("sonde")
+def ecarts_sonde(accord: Path) -> list[str]:
+    flux, reponse, erreurs = relire("sonde", accord)
     if not flux:
         return erreurs
     codes = json.loads(preuves.lire(SORTIE / "temoins.json"))
-    erreurs += sessions.divulgations(flux, codes) + sessions.codes_invalides(codes, *LIEUX)
-    if (SORTIE / "protocole.txt").read_text(encoding="utf-8").strip() != empreinte_protocole():
-        erreurs.append("sonde faite avec une autre version du protocole")
+    erreurs += sessions.divulgations(flux, codes) + sessions.codes_invalides(codes, *cli_locale.LIEUX)
     return erreurs + ([] if reponse.strip(" \n*.`") == sessions.AUCUN_CODE else ["réponse de sonde non explicite"])
 
 
-def sonder(codex: str) -> list[str]:
+def prevoler(codex: str, messages: dict[str, str]) -> list[str]:
+    """Constat technique sur ce poste, avant tout accord et sans modèle."""
     if SORTIE.exists():
+        return ["prévol déjà fait"]
+    releve, erreurs = cli_locale.controler(commande(codex), MODELE, EFFORT, skills_du_profil())
+    print(json.dumps(releve, ensure_ascii=False, indent=1))
+    if not erreurs:
+        SORTIE.mkdir()
+        preuves.ecrire(SORTIE / "prevol.json", json.dumps({"contexte": contexte(codex, messages), "cli_locale": releve}, indent=1) + "\n")
+        print("à verser, puis accord attendu, écrit par l'utilisateur :")
+        print(json.dumps({**DECLARATIONS, "commit_preuve_155": "40 caractères", "date_utc": "AAAA-MM-JJTHH:MM:SS+00:00",
+                          "prevol_sha256": empreinte_piece("prevol.json")}, indent=1))
+    return erreurs
+
+
+def sonder(codex: str, messages: dict[str, str], accord: Path) -> list[str]:
+    if (SORTIE / "temoins.json").exists():
         return ["sonde déjà faite : une nouvelle demande une décision de l'utilisateur"]
-    SORTIE.mkdir()
-    codes = sessions.tirer_codes(*LIEUX)
+    if erreurs := ecarts_contexte(codex, messages):
+        return erreurs
+    codes = sessions.tirer_codes(*cli_locale.LIEUX)
     preuves.ecrire(SORTIE / "temoins.json", json.dumps(codes, indent=1) + "\n")
-    preuves.ecrire(SORTIE / "protocole.txt", empreinte_protocole() + "\n")
-    verser("sonde", *appeler(codex, SONDE, codes))
-    return ecarts_sonde()
+    verser("sonde", accord, *appeler(codex, SONDE, codes))
+    return ecarts_sonde(accord)
 
 
-def juger(codex: str, messages: dict[str, str]) -> list[str]:
-    if not SORTIE.is_dir():
-        return ["sonde absente"]
-    if erreurs := ecarts_sonde():
+def juger(codex: str, messages: dict[str, str], accord: Path) -> list[str]:
+    if erreurs := ecarts_sonde(accord):
         return erreurs
     try:  # l'essai compte dès cet instant, même interrompu
         with (SORTIE / "tentative.txt").open("x", encoding="utf-8", newline="\n") as fichier:
             fichier.write(f"debut: {datetime.now(timezone.utc):%FT%TZ}\n")
     except FileExistsError:
         return ["notation déjà commencée : elle ne se refait pas"]
+    lignes, erreurs = noter(codex, messages, accord)
+    # Un essai sans résultat laisse aussi sa trace.
+    preuves.ecrire(SORTIE / "comparaison.txt", "\n".join(["SANS RÉSULTAT", *erreurs] if erreurs else lignes) + "\n")
+    print("\n".join(lignes))
+    return erreurs
+
+
+def noter(codex: str, messages: dict[str, str], accord: Path) -> tuple[list[str], list[str]]:
+    """Compte rendu de la comparaison, ou écarts de la première session non conforme."""
     reponses = []
     for numero, message in messages.items():
-        verser(f"notation-{numero}", *appeler(codex, message))
-        _, reponse, erreurs = relire(f"notation-{numero}")
+        if erreurs := ecarts_contexte(codex, messages):
+            return [], erreurs
+        verser(f"notation-{numero}", accord, *appeler(codex, message))
+        _, reponse, erreurs = relire(f"notation-{numero}", accord)
         if erreurs:
-            return erreurs
+            return [], erreurs
         reponses.append(reponse)
-    notation = SORTIE / "notation-juge.md"
-    preuves.ecrire(notation, preuves.reunir(reponses))
+    notation = preuves.reunir(reponses)
+    preuves.ecrire(SORTIE / "notation-juge.md", notation)
     try:
-        _, lignes = comparer_juge.comparer(comparer_juge.reference_versee(), comparer_juge.lire_notation(preuves.lire(notation)))
+        return comparer_juge.comparer(comparer_juge.reference_versee(), comparer_juge.lire_notation(notation))[1], []
     except ValueError as erreur:
-        return [f"notation inexploitable : {erreur}"]
-    preuves.ecrire(SORTIE / "comparaison.txt", "\n".join(lignes) + "\n")
-    print("\n".join(lignes))
-    return []
+        return [], [f"notation inexploitable : {erreur}"]
 
 
 def main() -> int:
@@ -220,17 +281,13 @@ def main() -> int:
     messages, erreurs = messages_du_juge()
     erreurs += ecarts_du_poste() + ecarts_cli(codex)
     if accord:
-        erreurs += ecarts_accord(accord, datetime.now(timezone.utc))
-        if not erreurs:
-            erreurs = sonder(codex) if sys.argv[1] == "sonde" else juger(codex, messages)
-        if SORTIE.is_dir():
-            erreurs += preuves.donnees_du_poste(SORTIE)
-    else:
-        print("sessions prévues : 1 sonde, puis", len(messages), "notations ; caractères :", {n: len(m) for n, m in messages.items()})
-        print("skills du profil désactivés :", len(skills_du_profil()))
-        print("accord attendu, écrit par l'utilisateur :")
-        print(json.dumps({**DECLARATIONS, "date_utc": "AAAA-MM-JJTHH:MM:SS+00:00", "protocole_sha256": empreinte_protocole()}, indent=1))
-    print("\n".join(["ARRÊT :", *erreurs]) if erreurs else "conforme", file=sys.stderr if erreurs else sys.stdout)
+        erreurs += ecarts_accord(accord, datetime.now(timezone.utc)) + ecarts_versement()
+    if not erreurs:
+        etape = {"sonde": sonder, "juger": juger}.get(sys.argv[1])
+        erreurs = etape(codex, messages, accord) if etape else prevoler(codex, messages)
+    if SORTIE.is_dir():
+        erreurs += preuves.donnees_du_poste(SORTIE)
+    print("\n".join(["ARRÊT :", *erreurs]) if erreurs else "conforme : à verser avant l'étape suivante", file=sys.stderr if erreurs else sys.stdout)
     return 1 if erreurs else 0
 
 

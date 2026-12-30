@@ -35,7 +35,8 @@ d'entrée non passée, **version non qualifiée** (`tests/comportement/resultats
 
 ### Outillage (2026-12-30, skill inchangé)
 - Étalonnage de ChatGPT comme juge, préparé et **non lancé** : protocole et critères fixés d'avance (`tests/comportement/etalonnage-juge.md`),
-  `outils/juge_externe.py` (refuse toute session sans l'accord écrit de l'utilisateur), `outils/comparer_juge.py` et leurs tests.
+  `outils/juge_externe.py` (refuse toute session sans l'accord écrit de l'utilisateur et un prévol versé), `outils/cli_locale.py` (essai de la CLI
+  sans modèle), `outils/comparer_juge.py` et leurs tests.
   Ni grille, ni verdict, ni exception modifiés.
 
 ### Outillage (2026-12-27, skill inchangé)
