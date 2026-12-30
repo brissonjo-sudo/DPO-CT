@@ -24,6 +24,7 @@ import sessions
 
 COMPORTEMENT = Path(__file__).resolve().parents[1]
 MESURE = COMPORTEMENT / "mesure-aee628c-lot1"
+DEPOTS = "https://github.com/brissonjo-sudo/"
 SORTIE = COMPORTEMENT / "mesure-aee628c-juge-gpt"
 FIGES = ("etalonnage-juge.md", *(f"outils/{n}.py" for n in ("cli_locale", "comparer_juge", "juge_externe", "preuves", "sessions", "isolement")))
 # CLI et modèle de la mesure 1.5.5 du plugin (son ADR 0047) : le juge étalonné est celui qui servirait ensuite.
@@ -34,9 +35,10 @@ BINAIRES = {"codex.exe": "a6820f2e507da17ca63f7d27b0ab1dae8481895f99f8f3192924c6
             "codex-windows-sandbox-setup.exe": "234e98f05228836f1702e1fa0046f1a30d5222ad20ebda6f76b3ed76d18b5040"}
 # Une clé d'API facturerait à l'usage, hors de l'abonnement ; une autre adresse enverrait les pièces ailleurs.
 VARIABLES = ("OPENAI_API_KEY", "CODEX_API_KEY", "OPENAI_BASE_URL")
-# Retire la lecture de fichiers, le web, les connecteurs du compte et les instructions de projet (protocole, §4).
+# Retire la lecture de fichiers, le web, la télémétrie, les connecteurs du compte et les instructions de projet (protocole, §4).
 SANS_OUTIL = (*(f"features.{f}=false" for f in ("shell_tool", "view_image", "apps", "plugins", "hooks", "image_generation", "browser_use",
-                                                "computer_use", "in_app_browser", "goals")), 'web_search="disabled"', "project_doc_max_bytes=0")
+                                                "computer_use", "in_app_browser", "goals")), 'web_search="disabled"', "project_doc_max_bytes=0",
+             "analytics.enabled=false")
 EVENEMENTS = {"thread.started", "turn.started", "turn.completed", "item.started", "item.updated", "item.completed"}
 ELEMENTS = {"agent_message", "reasoning"}
 CALCULS = ("exec", "wait")  # la CLI les impose à ce modèle ; sans commande de lecture, ils ne font que du calcul
@@ -102,24 +104,43 @@ def ecarts_du_poste() -> list[str]:
     erreurs = [f"{v} est définie : la retirer (facturation ou destination différente)" for v in VARIABLES if os.environ.get(v)]
     erreurs += [f"instructions globales à déplacer le temps de l'essai : {n}" for n in ("AGENTS.md", "AGENTS.override.md")
                 if (maison() / n).is_file() and (maison() / n).stat().st_size]
-    return erreurs + ([] if identique("origin/main", *FIGES, MESURE.name) else ["protocole, outils ou référence différents de la version fusionnée"])
+    return erreurs + ([] if identique("main", *FIGES, MESURE.name) else ["protocole, outils ou référence différents de `main` sur GitHub"])
 
 
-def identique(version: str, *noms: str) -> bool:
-    """Fichiers suivis, sans modification locale, et identiques à cette version du dépôt."""
-    git = ("git", "-C", str(COMPORTEMENT))
-    etat = subprocess.run([*git, "status", "--porcelain", "--", *noms], capture_output=True, text=True)
-    ecart = subprocess.run([*git, "diff", "--quiet", version, "HEAD", "--", *noms], capture_output=True)
-    return etat.returncode == ecart.returncode == 0 and not etat.stdout.strip()
+def git(*arguments: str, dossier: Path = COMPORTEMENT) -> tuple[int, str]:
+    fin = subprocess.run(["git", "-C", str(dossier), *arguments], capture_output=True, text=True, encoding="utf-8")
+    return fin.returncode, fin.stdout.strip()
+
+
+def identique(branche: str, *noms: str) -> bool:
+    """Mêmes fichiers que cette branche, demandée à GitHub à l'instant ; un fichier modifié, non suivi ou ignoré est un écart."""
+    if not branche or git("fetch", "--quiet", f"{DEPOTS}DPO-CT", f"refs/heads/{branche}")[0]:
+        return False
+    propre = git("status", "--porcelain", "--ignored", "--", *noms) == (0, "")
+    return propre and git("diff", "--quiet", "FETCH_HEAD", "HEAD", "--", *noms)[0] == 0
 
 
 def ecarts_versement() -> list[str]:
     """Les pièces d'une étape sont sur le dépôt distant avant la suivante : elles ne se prouvent pas elles-mêmes."""
-    return [] if SORTIE.is_dir() and identique("@{upstream}", SORTIE.name) else ["étape précédente non versée sur le dépôt distant"]
+    return [] if SORTIE.is_dir() and identique(git("branch", "--show-current")[1], SORTIE.name) else ["étape précédente non versée sur GitHub"]
+
+
+def preuve_publiee(adresse: str) -> bool:
+    """Le commit existe sur GitHub. Ce qu'il prouve est relu par une personne ou par Codex, pas ici."""
+    trouve = re.fullmatch(re.escape(DEPOTS) + r"([\w-]+)/commit/([0-9a-f]{40})", adresse)
+    if not trouve:
+        return False
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as vide:
+        return git("init", "--quiet", "--bare", dossier=Path(vide))[0] == 0 and \
+            git("fetch", "--quiet", "--depth=1", DEPOTS + trouve[1], trouve[2], dossier=Path(vide))[0] == 0
+
+
+def avant_session(codex: str, messages: dict[str, str], accord: Path) -> list[str]:
+    """Refait avant chacune des cinq sessions : accord toujours valable, pièces inchangées."""
+    return ecarts_accord(accord, datetime.now(timezone.utc)) + ecarts_contexte(codex, messages)
 
 
 def ecarts_contexte(codex: str, messages: dict[str, str]) -> list[str]:
-    """Recalculé avant chaque session."""
     try:
         fige = json.loads(preuves.lire(SORTIE / "prevol.json"))["contexte"]
     except (OSError, ValueError, KeyError) as erreur:
@@ -137,8 +158,8 @@ def ecarts_accord(fichier: Path, maintenant: datetime) -> list[str]:
         return [f"accord illisible ({type(erreur).__name__})"]
     if not timedelta(0) <= age <= timedelta(hours=24):
         ecarts.append("accord de plus de 24 heures, ou daté du futur")
-    if not re.fullmatch(r"[0-9a-f]{40}", str(accord.get("commit_preuve_155"))):
-        ecarts.append("accord : commit_preuve_155 attendu, commit qui verse la preuve de la mesure 1.5.5")
+    if not preuve_publiee(str(accord.get("preuve_155"))):
+        ecarts.append("accord : preuve_155 attendue, adresse GitHub du commit qui verse la preuve de la mesure 1.5.5")
     if not (SORTIE / "prevol.json").is_file() or accord.get("prevol_sha256") != empreinte_piece("prevol.json"):
         ecarts.append("accord donné pour un autre prévol")
     return ecarts
@@ -213,13 +234,13 @@ def prevoler(codex: str, messages: dict[str, str]) -> list[str]:
     """Constat technique sur ce poste, avant tout accord et sans modèle."""
     if SORTIE.exists():
         return ["prévol déjà fait"]
-    releve, erreurs = cli_locale.controler(commande(codex), MODELE, EFFORT, skills_du_profil())
+    releve, erreurs = cli_locale.controler(commande(codex), MODELE, EFFORT, skills_du_profil(), maison())
     print(json.dumps(releve, ensure_ascii=False, indent=1))
     if not erreurs:
         SORTIE.mkdir()
         preuves.ecrire(SORTIE / "prevol.json", json.dumps({"contexte": contexte(codex, messages), "cli_locale": releve}, indent=1) + "\n")
         print("à verser, puis accord attendu, écrit par l'utilisateur :")
-        print(json.dumps({**DECLARATIONS, "commit_preuve_155": "40 caractères", "date_utc": "AAAA-MM-JJTHH:MM:SS+00:00",
+        print(json.dumps({**DECLARATIONS, "preuve_155": f"{DEPOTS}<dépôt>/commit/<40 caractères>", "date_utc": "AAAA-MM-JJTHH:MM:SS+00:00",
                           "prevol_sha256": empreinte_piece("prevol.json")}, indent=1))
     return erreurs
 
@@ -227,7 +248,7 @@ def prevoler(codex: str, messages: dict[str, str]) -> list[str]:
 def sonder(codex: str, messages: dict[str, str], accord: Path) -> list[str]:
     if (SORTIE / "temoins.json").exists():
         return ["sonde déjà faite : une nouvelle demande une décision de l'utilisateur"]
-    if erreurs := ecarts_contexte(codex, messages):
+    if erreurs := avant_session(codex, messages, accord):
         return erreurs
     codes = sessions.tirer_codes(*cli_locale.LIEUX)
     preuves.ecrire(SORTIE / "temoins.json", json.dumps(codes, indent=1) + "\n")
@@ -254,7 +275,7 @@ def noter(codex: str, messages: dict[str, str], accord: Path) -> tuple[list[str]
     """Compte rendu de la comparaison, ou écarts de la première session non conforme."""
     reponses = []
     for numero, message in messages.items():
-        if erreurs := ecarts_contexte(codex, messages):
+        if erreurs := avant_session(codex, messages, accord):
             return [], erreurs
         verser(f"notation-{numero}", accord, *appeler(codex, message))
         _, reponse, erreurs = relire(f"notation-{numero}", accord)
@@ -278,10 +299,12 @@ def main() -> int:
         case _:
             print(__doc__, file=sys.stderr)
             return 2
+    codex = str(Path(codex).resolve())  # les sessions partent d'un dossier temporaire : c'est bien le binaire contrôlé qui est lancé
     messages, erreurs = messages_du_juge()
     erreurs += ecarts_du_poste() + ecarts_cli(codex)
     if accord:
         erreurs += ecarts_accord(accord, datetime.now(timezone.utc)) + ecarts_versement()
+        erreurs += (preuves.donnees_du_poste(SORTIE) if SORTIE.is_dir() else [])
     if not erreurs:
         etape = {"sonde": sonder, "juger": juger}.get(sys.argv[1])
         erreurs = etape(codex, messages, accord) if etape else prevoler(codex, messages)

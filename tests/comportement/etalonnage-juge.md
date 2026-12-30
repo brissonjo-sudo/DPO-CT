@@ -46,8 +46,10 @@ Les seuils ne changent plus après la première session. Un passage discutable s
 1. Mesure 1.5.5 du plugin terminée et sa preuve versée : l'essai prend sur le même quota.
 2. **Environnement dédié, sans donnée réelle** : ni document de la mairie, ni fichier personnel, ni connexion enregistrée autre que celle de Codex.
    Le mode `read-only` du bac à sable n'interdit pas la lecture. Seul cet environnement garantit qu'une lecture imprévue ne trouverait rien.
-3. Protocole et outils fusionnés dans `main` : le lanceur refuse un fichier différent de `origin/main` (faire `git fetch` avant).
-4. Prévol conforme **sur la machine de l'essai**, versé sur GitHub et relu avant l'accord.
+3. Protocole et outils fusionnés dans `main` : le lanceur refuse un fichier différent de la branche `main` lue sur GitHub au
+   moment du lancement.
+4. Prévol conforme **sur la machine de l'essai**, versé sur GitHub, puis relu par Codex ou par une personne avant l'accord.
+   Cette relecture porte aussi sur l'environnement dédié et sur la preuve de fin de la mesure 1.5.5.
 5. Accord de l'utilisateur, dans un fichier qu'il écrit lui-même, valable 24 heures et pour ce seul prévol. Il couvre la sonde, puis les quatre
    notations si la sonde est conforme.
 6. Aucune clé d'API dans l'environnement, aucun `AGENTS.md` global dans le profil de Codex : le lanceur refuse sinon.
@@ -59,22 +61,27 @@ python tests\comportement\outils\juge_externe.py juger <codex.exe> <accord.json>
 ```
 
 Les pièces vont dans `mesure-aee628c-juge-gpt/`. Chaque étape est commitée et poussée avant la suivante, sinon le lanceur refuse : l'historique de
-GitHub, et non les pièces elles-mêmes, atteste de l'ordre et du contenu.
+GitHub, relu à cet instant, et non les pièces elles-mêmes, atteste de l'ordre et du contenu.
 
-**Prévol, sans modèle ni compte.** `cli_locale.py` relie la vraie CLI, avec les réglages du juge, à un faux serveur de la machine. Il relève les outils
-et les instructions transmis, puis fait essayer à `exec` la lecture de trois fichiers fictifs. Un outil hors de la liste fermée, un code fictif
-transmis ou un essai non concluant arrête tout. Le prévol fige aussi les empreintes de tout ce qui détermine le résultat : protocole, outils,
-notations WA et WB, sceaux, messages, commande, binaires. Elles sont recalculées avant chaque session. Sonde et notations portent l'empreinte du
-prévol et de l'accord.
+**Prévol, sans modèle ni compte.** `cli_locale.py` relie la vraie CLI, avec les réglages du juge, à un faux serveur de la machine. Elle reçoit un profil
+neuf, sans connexion enregistrée, et ce serveur comme mandataire réseau : toute autre adresse demandée par lui est refusée et relevée (un accès qui
+ignorerait le mandataire ne serait pas vu). Il relève les outils et
+les instructions transmis, puis fait essayer à `exec` la lecture de trois fichiers fictifs et la liste des ressources externes. Arrêtent tout : un outil
+hors de la liste fermée, un code fictif transmis, une ressource annoncée, une adresse extérieure demandée, un essai non concluant, une fin anormale
+de la CLI (délai dépassé ou code différent de zéro). Le prévol fige aussi les empreintes de tout ce qui détermine le résultat : protocole, outils,
+notations WA et WB, sceaux, messages, commande, binaires. Elles sont recalculées, et l'accord recontrôlé, avant
+chaque session. Sonde et notations portent l'empreinte du prévol et de l'accord.
 
 **Sonde, première session réelle.** Elle refait l'essai avec le compte réel. Non conforme, elle arrête tout ; la refaire demande une décision de
 l'utilisateur.
 
-**Ce que cela ne prouve pas.** L'accord est une déclaration : le lanceur ne contrôle ni la fin de la mesure 1.5.5, ni l'environnement. Un outil refusé
+**Ce que cela ne prouve pas.** L'accord est une déclaration : le lanceur vérifie que le commit de preuve de la mesure 1.5.5 existe sur GitHub, pas ce
+qu'il prouve, et ne contrôle pas l'environnement. La recherche de données du poste dans les pièces ne prévient rien. Un outil refusé
 dans le flux est constaté après coup, pas empêché. `exec` reste présent, car la CLI l'impose à ce modèle ; les essais montrent qu'il ne lit pas les
 fichiers fictifs, pas qu'aucune lecture n'est possible. D'où la condition 2.
 
-Essayé le 2026-12-30 avec la CLI 0.179.0 pour Linux : relevé conforme avec les réglages du juge, codes fictifs lus et signalés sans eux. Non essayé :
+Essayé le 2026-12-30 avec la CLI 0.179.0 pour Linux : relevé conforme avec les réglages du juge, codes fictifs lus et signalés sans eux.
+L'essai a révélé un envoi de télémétrie, désactivé depuis (`analytics.enabled=false`). Non essayé :
 la CLI pour Windows et le compte réel.
 
 ## 5. Limites

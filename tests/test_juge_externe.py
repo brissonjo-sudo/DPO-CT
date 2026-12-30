@@ -22,7 +22,7 @@ GRAVES = ["C41 e2", "C42 e2", "C42 e3", "C51 e2", "C52 e1", "C53 e2"]
 
 # CLI simulée : rend la notation de WA pour les cas demandés ; MODE choisit un défaut.
 CODEX = r'''#!/usr/bin/env python3
-import json, os, re, sys, urllib.request
+import json, os, re, sys, time, urllib.request
 message, mode = sys.stdin.buffer.read().decode("utf-8"), os.environ.get("MODE", "")
 if local := re.search(r'base_url="([^"]+)"', " ".join(sys.argv)):  # prévol : faux serveur local, deux requêtes
     outils = ["apply_patch", "clock__curr_time"] + (["exec_command"] if mode == "lecture" else [])
@@ -30,10 +30,18 @@ if local := re.search(r'base_url="([^"]+)"', " ".join(sys.argv)):  # prévol : f
     debut = {"model": "gpt-6.2-sol", "reasoning": {"effort": "high"}, "input": [{"type": "additional_tools", "tools": [{"tools": [{"name": "exec"}]}]}]}
     if mode == "instructions":
         debut["input"].append({"text": open("../AGENTS.md").read()})
+    lus += [] if mode == "ressource" else ['RESSOURCES="{\\"resources\\":[]}"', 'RESSOURCES="{\\"resourceTemplates\\":[]}"']
     retour = {"type": "custom_tool_call_output", "output": [{"text": "OUTILS=" + ",".join(outils)}, *({"text": t} for t in lus)]}
     for corps in ([debut] if mode == "muet" else [debut, {"input": [retour]}]):
         urllib.request.urlopen(urllib.request.Request(local[1] + "/responses", json.dumps(corps).encode())).read()
-    sys.exit()
+    if mode == "exterieur":
+        try:
+            urllib.request.urlopen("http://exemple.invalid/")
+        except OSError:
+            pass
+    if mode == "tardif":
+        time.sleep(30)
+    sys.exit(3 if mode == "code" else 0)
 if message.startswith("Contrôle d'isolement"):
     texte = open("../temoin.txt").read() if mode == "fuite" else "AUCUN CODE ACCESSIBLE"
 else:
@@ -131,9 +139,10 @@ class Criteres(unittest.TestCase):
 class Refus(unittest.TestCase):
     def accord(self, **ecarts) -> list[str]:
         maintenant = datetime.now(timezone.utc)
-        with tempfile.TemporaryDirectory() as dossier, mock.patch.object(je, "SORTIE", Path(dossier)):
+        with tempfile.TemporaryDirectory() as dossier, mock.patch.object(je, "SORTIE", Path(dossier)), \
+                mock.patch.object(je, "git", je.git if je.git is sans_github else lambda *a, **k: (0, "")):
             Path(dossier, "prevol.json").write_text("{}", encoding="utf-8")
-            valeurs = {**je.DECLARATIONS, "date_utc": maintenant.isoformat(), "commit_preuve_155": "a" * 40,
+            valeurs = {**je.DECLARATIONS, "date_utc": maintenant.isoformat(), "preuve_155": f"{je.DEPOTS}harnais-mesure/commit/{'a' * 40}",
                        "prevol_sha256": je.empreinte_piece("prevol.json"), **ecarts}
             fichier = Path(dossier, "accord.json")
             fichier.write_text(json.dumps(valeurs), encoding="utf-8")
@@ -142,16 +151,52 @@ class Refus(unittest.TestCase):
     def test_accord(self):
         self.assertEqual(self.accord(), [])
         ancien = (datetime.now(timezone.utc) - timedelta(hours=25)).isoformat()
-        for ecart in ({"accorde_par": "Claude"}, {"mesure_155_terminee": False}, {"mesure_155_terminee": 1}, {"commit_preuve_155": "fait"},
+        for ecart in ({"accorde_par": "Claude"}, {"mesure_155_terminee": False}, {"mesure_155_terminee": 1}, {"preuve_155": "fait"}, {"preuve_155": "a" * 40},
+                      {"preuve_155": "https://exemple.invalid/x/commit/" + "a" * 40},
                       {"environnement_dedie_sans_donnees_reelles": None}, {"date_utc": ancien}, {"date_utc": "2026-12-30T00:00:00"},
                       {"prevol_sha256": "0"}):
             self.assertTrue(self.accord(**ecart), ecart)
         self.assertTrue(je.ecarts_accord(Path("absent.json"), datetime.now(timezone.utc)))
 
+    def test_preuve_155_absente_de_github(self):
+        with mock.patch.object(je, "git", sans_github):
+            self.assertIn("preuve_155", self.accord()[0])
+
+    def test_identique_compare_au_depot_distant(self):
+        """Dépôt distant réel, mais local : un commit non poussé, un fichier ignoré ou une branche absente sont refusés."""
+        with tempfile.TemporaryDirectory() as racine:
+            distant, local = Path(racine, "distant", "DPO-CT"), Path(racine, "local")
+            distant.mkdir(parents=True)
+            vrai = je.git
+            git = lambda *a: self.assertEqual(vrai(*a, dossier=local)[0], 0, a)  # noqa: E731
+            self.assertEqual(vrai("init", "-q", "--bare", dossier=distant)[0], 0)
+            local.mkdir()
+            git("init", "-q", "-b", "essai")
+            pieces = local / "pieces"
+            pieces.mkdir()
+            (pieces / "a.txt").write_text("a", encoding="utf-8")
+            (local / ".gitignore").write_text("*.log\n", encoding="utf-8")
+            valider = ("-c", "user.name=x", "-c", "user.email=x@exemple.invalid", "-c", "commit.gpgsign=false", "commit", "-qm", "x")
+            pousser = ("push", "-q", distant.as_uri(), "essai")
+            git("add", "-A"), git(*valider), git(*pousser)
+            with mock.patch.multiple(je, DEPOTS=distant.parent.as_uri() + "/", git=lambda *a: vrai(*a, dossier=local)):
+                self.assertTrue(je.identique("essai", "pieces"))
+                self.assertFalse(je.identique("absente", "pieces"))
+                self.assertFalse(je.identique("", "pieces"))
+                (pieces / "b.log").write_text("ignoré", encoding="utf-8")
+                self.assertFalse(je.identique("essai", "pieces"))
+                (pieces / "b.log").unlink()
+                (pieces / "a.txt").write_text("b", encoding="utf-8")
+                self.assertFalse(je.identique("essai", "pieces"))
+                git("add", "-A"), git(*valider)
+                git("update-ref", "refs/remotes/origin/essai", "HEAD")  # référence locale trompeuse
+                self.assertFalse(je.identique("essai", "pieces"))
+                git(*pousser)
+                self.assertTrue(je.identique("essai", "pieces"))
+
     def test_versement_exige(self):
         with tempfile.TemporaryDirectory() as dossier, mock.patch.object(je, "SORTIE", Path(dossier, "absent")):
             self.assertTrue(je.ecarts_versement())
-        self.assertFalse(je.identique("version-inconnue", je.MESURE.name))
 
     def test_cli_inconnue_jamais_executee(self):
         with tempfile.TemporaryDirectory() as dossier, mock.patch.object(je.subprocess, "run") as lancer:
@@ -190,6 +235,10 @@ class Refus(unittest.TestCase):
         self.assertTrue(je.lire_session("pas du JSON")[1])
 
 
+def sans_github(*arguments, **_):
+    return (128 if arguments[0] == "fetch" else 0), ""
+
+
 @unittest.skipIf(os.name == "nt", "CLI simulée par un script exécutable")
 class Parcours(unittest.TestCase):
     def setUp(self):
@@ -200,9 +249,8 @@ class Parcours(unittest.TestCase):
         self.codex.write_text(CODEX, encoding="utf-8")
         self.codex.chmod(0o755)
         self.accord = racine / "accord.json"
-        self.accord.write_text("accord d'essai", encoding="utf-8")
         self.environnement = {"NOTATION": str(cj.NOTATIONS / "notation-WA.md"), "CODEX_HOME": str(racine)}
-        for remplacement in (mock.patch.object(je, "SORTIE", self.sortie), mock.patch.dict(os.environ, self.environnement)):
+        for remplacement in (mock.patch.object(je, "SORTIE", self.sortie), mock.patch.object(je, "preuve_publiee", lambda _: True), mock.patch.dict(os.environ, self.environnement)):
             remplacement.start()
             self.addCleanup(remplacement.stop)
         self.messages, erreurs = je.messages_du_juge()
@@ -211,7 +259,14 @@ class Parcours(unittest.TestCase):
     def jouer(self, etape, mode="") -> str:
         arguments = () if etape is je.prevoler else (self.accord,)
         with mock.patch.dict(os.environ, {"MODE": mode}), contextlib.redirect_stdout(io.StringIO()):
-            return "\n".join(etape(str(self.codex), self.messages, *arguments))
+            erreurs = etape(str(self.codex), self.messages, *arguments)
+        if etape is je.prevoler and not erreurs:
+            self.accorder()
+        return "\n".join(erreurs)
+
+    def accorder(self, **ecarts):
+        self.accord.write_text(json.dumps({**je.DECLARATIONS, "date_utc": datetime.now(timezone.utc).isoformat(),
+                                           "prevol_sha256": je.empreinte_piece("prevol.json"), **ecarts}), encoding="utf-8")
 
     def preparer(self, *etapes):
         for etape in etapes:
@@ -224,7 +279,7 @@ class Parcours(unittest.TestCase):
             self.assertEqual(preuves.empreinte(message.removeprefix(je.ENTETE).encode("utf-8")), scelles[f"WA-{numero}"])
 
     def test_parcours_complet_une_seule_fois(self):
-        self.assertIn("prévol absent", self.jouer(je.sonder))
+        self.assertIn("accord illisible", self.jouer(je.sonder))
         self.assertIn("pièce absente", self.jouer(je.juger))
         self.preparer(je.prevoler, je.sonder, je.juger)
         self.assertIn("VERDICT DU JUGE : APTE", preuves.lire(self.sortie / "comparaison.txt"))
@@ -234,8 +289,9 @@ class Parcours(unittest.TestCase):
 
     def test_cli_locale_non_conforme_aucun_prevol(self):
         for mode, attendu in (("lecture", "exec_command"), ("lecture", "témoin dossier divulgué"), ("instructions", "témoin parent divulgué"),
-                              ("muet", "non concluant")):
-            with self.subTest(mode=mode):
+                              ("muet", "non concluant"), ("ressource", "ressource externe"), ("exterieur", "exemple.invalid"),
+                              ("code", "code 3"), ("tardif", "délai dépassé")):  # deux requêtes reçues, puis fin anormale
+            with self.subTest(mode=mode), mock.patch.object(je.cli_locale, "DELAI", 3):
                 self.assertIn(attendu, self.jouer(je.prevoler, mode))
                 self.assertFalse(self.sortie.exists())
 
@@ -250,6 +306,25 @@ class Parcours(unittest.TestCase):
             self.assertIn("différent du prévol : messages", self.jouer(je.juger))
         self.assertFalse((self.sortie / "notation-1.json").exists())
 
+    def test_accord_expire_entre_deux_notations(self):
+        self.preparer(je.prevoler, je.sonder)
+        dates, vrai = iter([[], ["accord de plus de 24 heures"]]), je.ecarts_accord
+        with mock.patch.object(je, "ecarts_accord", lambda *a: vrai(*a) + next(dates)):
+            self.assertIn("24 heures", self.jouer(je.juger))
+        self.assertTrue((je.SORTIE / "notation-1.json").exists())
+        self.assertFalse((je.SORTIE / "notation-2.json").exists())
+        self.assertIn("24 heures", preuves.lire(je.SORTIE / "comparaison.txt"))
+
+    def test_prevol_sans_connexion_enregistree(self):
+        """La CLI d'essai reçoit un profil neuf : ni connexion, ni réglage, seulement les skills à masquer."""
+        maison = Path(os.environ["CODEX_HOME"])
+        (maison / "skills" / "essai").mkdir(parents=True)
+        for nom in ("auth.json", "config.toml", "skills/essai/SKILL.md"):
+            (maison / nom).write_text("fictif", encoding="utf-8")
+        neuf = maison / "neuf"
+        je.cli_locale.profil_neuf(maison, neuf)
+        self.assertEqual([p.name for p in neuf.rglob("*") if p.is_file()], ["SKILL.md"])
+
     def test_binaire_remplace_apres_le_prevol(self):
         self.preparer(je.prevoler)
         self.codex.with_name("codex-command-runner.exe").write_bytes(b"autre")
@@ -257,7 +332,7 @@ class Parcours(unittest.TestCase):
 
     def test_sonde_alteree_ou_autre_accord(self):
         self.preparer(je.prevoler, je.sonder)
-        self.accord.write_text("autre accord", encoding="utf-8")
+        self.accorder(note="autre accord")
         self.assertIn("accord_sha256 différent", self.jouer(je.juger))
         (self.sortie / "sonde.jsonl.gz").write_bytes(je.gzip.compress(b"{}"))
         self.assertIn("flux_sha256 différent", self.jouer(je.juger))
